@@ -1,11 +1,11 @@
-import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { LayoutGrid, List, Map as MapIcon, SlidersHorizontal, X } from 'lucide-react'
-import { activeChips, categoryName, collections, countryName, passes, sortRows, useRows, type Filters, type SortKey } from '../lib/data'
-import { resetFilters, setFilters, setSort, useFilters } from '../lib/filters'
+import { activeChips, categoryName, collections, countryName, passes, sortRows, useRows, type Filters, type Row, type SortKey } from '../lib/data'
+import { resetFilters, setFilters, setSort, setTab, useFilters, type Tab } from '../lib/filters'
 import { featureLabels, gbp, hm, miles, review } from '../lib/format'
 import { actions, useStore } from '../lib/store'
-import { Card, HeartButton, PageHead, Photo, places, Seg, Sheet } from '../components/ui'
+import { Card, Photo, places, Seg, Sheet, Verdict } from '../components/ui'
 
 const CollectionMap = lazy(() => import('../components/MapView').then((m) => ({ default: m.CollectionMap })))
 
@@ -18,16 +18,50 @@ function Range({ label, value, min, max, step, show, onChange }: { label: string
   )
 }
 
+let spot = { key: '', top: 0 }
+
+function Line({ r, hover }: { r: Row; hover: (id: string | null) => void }) {
+  const { p, plan } = r
+  const said = useStore((s) => s.ratings.us[p.id])
+  const seen = useStore((s) => s.seen.includes(p.id))
+  return (
+    <li className={`line ${said === 'pass' ? 'ruled' : ''}`} onMouseEnter={() => hover(p.id)} onMouseLeave={() => hover(null)} onFocus={() => hover(p.id)} onBlur={() => hover(null)}>
+      <Link className="line-pic" to={`/stay/${p.id}`} tabIndex={-1} aria-hidden="true"><Photo p={p} w={480} /></Link>
+      <div>
+        <h3><Link to={`/stay/${p.id}`}>{p.name}</Link></h3>
+        <p className="small muted">{p.locality}{seen && !said ? '. Looked at' : ''}</p>
+        <p className="num line-figs"><b>{p.price.amount == null ? 'Ask' : gbp(plan.total)}</b> all in <b>{hm(plan.out.elapsedMin)}</b> away</p>
+        <p className="small muted">{featureLabels(p, 3).join(', ')}{review(p) ? `. Guests: ${review(p)}` : ''}</p>
+        <Verdict p={p} />
+      </div>
+    </li>
+  )
+}
+
 export default function Places() {
   const { rows } = useRows()
-  const { f, sort } = useFilters()
+  const { f, sort, tab } = useFilters()
+  const said = useStore((s) => s.ratings.us)
+  const [hot, setHot] = useState<string | null>(null)
+  const [inView, setInView] = useState<((r: Row) => boolean) | null>(null)
+  const onBounds = useCallback((fn: ((r: Row) => boolean) | null) => setInView(() => fn), [])
   const view = useStore((s) => s.view)
   const [open, setOpen] = useState(false)
   const [sp, setSp] = useSearchParams()
   const c = sp.get('c')
   useEffect(() => { if (c) resetFilters({ collection: c }) }, [c])
 
-  const list = useMemo(() => sortRows(rows.filter((r) => passes(r, f)), sort), [rows, f, sort])
+  const match = useMemo(() => sortRows(rows.filter((r) => passes(r, f)), sort), [rows, f, sort])
+  const list = useMemo(() => match.filter((r) => tab === 'all' || (tab === 'todo' ? !said[r.p.id] : said[r.p.id] === tab)), [match, tab, said])
+  const counts = { all: match.length, todo: 0, love: 0, maybe: 0, pass: 0 }
+  match.forEach((r) => { counts[said[r.p.id] ?? 'todo']++ })
+  const sorter = (
+    <label className="row small" style={{ gap: '.6rem' }}>Sort by
+      <select className="input" style={{ width: 'auto' }} value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
+        <option value="score">Our score</option><option value="total">Total trip cost</option><option value="journey">Journey time</option><option value="review">Guest reviews</option><option value="accommodation">Price of the stay</option><option value="distance">Road distance</option>
+      </select>
+    </label>
+  )
   const chips = activeChips(f)
   const coll = collections.find((x) => x.slug === f.collection)
   const clear = () => { setSp({}); resetFilters() }
@@ -39,52 +73,86 @@ export default function Places() {
     <label className="check" key={k}><input type="checkbox" checked={!!f[k]} onChange={(e) => setFilters({ [k]: e.target.checked })} />{label}</label>
   )
 
+  const tabs: [Tab, string][] = [['all', 'All'], ['todo', 'To decide'], ['love', 'Love'], ['maybe', 'Maybe'], ['pass', 'No']]
+  const fitKey = JSON.stringify([f, tab])
+  const title = coll ? coll.title : 'All the places'
+  useEffect(() => { document.title = `${title} | Somewhere for Two` }, [title])
+  const showAll = () => { clear(); setTab('all') }
+
+  const shown = inView && view === 'map' ? list.filter(inView) : list
+  const empty = (
+    <div className="empty stack">
+      {match.length ? <>
+        <h2>{tab === 'todo' ? "You've been through them all" : `Nothing under “${tabs.find(([k]) => k === tab)![1]}” yet`}</h2>
+        <p>{tab === 'todo' ? 'Every place here has an answer. See which ones you loved.' : 'Mark places Love, Maybe or No as you go and they collect here.'}</p>
+        <button className="btn solid" onClick={() => setTab(tab === 'todo' ? 'love' : 'all')}>{tab === 'todo' ? 'See the ones you loved' : 'Show all'}</button>
+      </> : <>
+        <h2>Nothing fits all of that</h2>
+        <p>{f.hotTub ? 'Private hot tubs were nearly all sold out for New Year. Try loosening something else, or look at shared ones.' : 'Try removing one filter, or stretching the budget or journey time a little.'}</p>
+        <div className="row">{chips.slice(0, 3).map((x) => <button key={x.label} className="btn quiet" onClick={() => drop(x.clear)}>Remove “{x.label}”</button>)}<button className="btn solid" onClick={showAll}>Show everything</button></div>
+      </>}
+    </div>
+  )
+
+  // The list scrolls on its own beside the map, so remember where it was.
+  const listEl = useRef<HTMLDivElement>(null)
+  useEffect(() => { if (listEl.current && spot.key === fitKey) listEl.current.scrollTop = spot.top; else listEl.current?.scrollTo(0, 0) }, [fitKey, view])
+
   return (
     <>
-      <PageHead title={coll ? coll.title : 'All the places'}>{coll ? coll.line : 'Every price is the whole trip: the stay, fuel, crossing, tolls and parking.'}</PageHead>
-      <div className="wrap toolbar">
-        <div className="row">
-          <button className="btn quiet" onClick={() => setOpen(true)}><SlidersHorizontal size={17} />Filters{chips.length ? ` (${chips.length})` : ''}</button>
-          <label className="row small" style={{ gap: '.6rem' }}>Sort by
-            <select className="input" style={{ width: 'auto' }} value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
-              <option value="score">Our score</option><option value="total">Total trip cost</option><option value="journey">Journey time</option><option value="review">Guest reviews</option><option value="accommodation">Price of the stay</option><option value="distance">Road distance</option>
-            </select>
-          </label>
+      <div className={view === 'map' ? 'map-page' : ''}>
+      <div className={`wrap bar ${view === 'map' ? 'wide' : ''}`}>
+        <h1>{title}</h1>
+        <div className="scroll-x marks" role="group" aria-label="Show">
+          {tabs.map(([k, l]) => <button key={k} className={`chip num ${k}`} aria-pressed={tab === k} onClick={() => setTab(k)}>{l} {counts[k]}</button>)}
         </div>
-        <Seg label="View" value={view} onChange={actions.setView} options={[{ value: 'grid', label: <><LayoutGrid size={16} />Photos</> }, { value: 'list', label: <><List size={16} />List</> }, { value: 'map', label: <><MapIcon size={16} />Map</> }]} />
-      </div>
-      <div className="wrap row results" aria-live="polite">
-        <strong className="num">{places(list.length)}</strong>
-        {chips.map((x) => <button key={x.label} className="chip" onClick={() => drop(x.clear)}>{x.label}<X size={14} aria-label="Remove" /></button>)}
-        {chips.length > 0 && <button className="link small" onClick={clear}>Clear all</button>}
+        <div className="row bar-end">
+          <button className="btn quiet" onClick={() => setOpen(true)}><SlidersHorizontal size={17} />Filters{chips.length ? ` (${chips.length})` : ''}</button>
+          <Seg label="View" value={view} onChange={actions.setView} options={[{ value: 'map', label: <><MapIcon size={16} />Map</> }, { value: 'grid', label: <><LayoutGrid size={16} />Photos</> }, { value: 'list', label: <><List size={16} />Table</> }]} />
+        </div>
+        {(coll || chips.length > 0) && <div className="row chips">
+          {coll && <span className="small muted">{coll.line}</span>}
+          {chips.map((x) => <button key={x.label} className="chip" onClick={() => drop(x.clear)}>{x.label}<X size={14} aria-label="Remove" /></button>)}
+          {chips.length > 0 && <button className="link small" onClick={clear}>Clear filters</button>}
+        </div>}
       </div>
 
-      <div className="wrap">
-        {!list.length ? (
-          <div className="empty stack">
-            <h2>Nothing fits all of that</h2>
-            <p>{f.hotTub ? 'Private hot tubs were nearly all sold out for New Year. Try loosening something else, or look at shared ones.' : 'Try removing one filter, or stretching the budget or journey time a little.'}</p>
-            <div className="row">{chips.slice(0, 3).map((x) => <button key={x.label} className="btn quiet" onClick={() => drop(x.clear)}>Remove “{x.label}”</button>)}<button className="btn solid" onClick={clear}>Show everything</button></div>
+      {view === 'map' ? (
+        <div className="finder">
+          <div className="finder-list" ref={listEl} onScroll={(e) => { spot = { key: fitKey, top: e.currentTarget.scrollTop } }}>
+            <div className="row between finder-top">
+              <p className="num" aria-live="polite"><b>{inView && shown.length < list.length ? `${shown.length} of ${list.length} in this part of the map` : places(list.length)}</b></p>
+              {sorter}
+            </div>
+            {!list.length ? empty : !shown.length ? <p className="muted">No places in this part of the map. Zoom out, or press “Show them all”.</p> : (
+              <ul>{shown.map((r) => <Line key={r.p.id} r={r} hover={setHot} />)}</ul>
+            )}
           </div>
-        ) : view === 'map' ? (
-          <Suspense fallback={<div className="map" aria-busy="true" />}><CollectionMap rows={list} /></Suspense>
-        ) : view === 'list' ? (
+          <Suspense fallback={<div className="map-hold" aria-busy="true"><div className="map" /></div>}><CollectionMap rows={list} fitKey={fitKey} hot={hot} onBounds={onBounds} /></Suspense>
+        </div>
+      ) : (
+      <div className="wrap">
+        <div className="row between results"><strong className="num" aria-live="polite">{places(list.length)}</strong>{sorter}</div>
+        {!list.length ? empty
+        : view === 'list' ? (
           <div className="table-x">
             <table className="list num">
-              <thead><tr><th><span className="sr">Photo</span></th><th>Place</th><th>Whole trip</th><th>Stay</th><th>Door to door</th><th>Driving</th><th>Road miles</th><th>Guests</th><th>Has</th><th><span className="sr">Save</span></th></tr></thead>
+              <thead><tr><th><span className="sr">Photo</span></th><th>Place</th><th>Whole trip</th><th>Stay</th><th>Door to door</th><th>Driving</th><th>Road miles</th><th>Guests</th><th>Has</th><th>Your verdict</th></tr></thead>
               <tbody>{list.map((r) => (
-                <tr key={r.p.id}>
+                <tr key={r.p.id} className={said[r.p.id] === 'pass' ? 'ruled' : ''}>
                   <td><div className="thumb photo"><Photo p={r.p} w={480} /></div></td>
                   <td style={{ minWidth: '13rem' }}><Link to={`/stay/${r.p.id}`}>{r.p.name}</Link><br /><span className="small muted">{r.p.locality}</span></td>
                   <td><b>{r.p.price.amount == null ? 'Ask' : gbp(r.plan.total)}</b></td><td>{r.p.price.amount == null ? '' : gbp(r.plan.accommodation)}</td>
                   <td>{hm(r.plan.out.elapsedMin)}</td><td>{hm(r.plan.out.driveMin)}</td><td>{miles(r.plan.out.roadKm)}{r.plan.crossing ? (r.plan.crossing.mode === 'ferry' ? ' + ferry' : ' + train') : ''}</td>
-                  <td>{review(r.p) ?? 'None'}</td><td className="small">{featureLabels(r.p, 2).join(', ')}</td><td><HeartButton p={r.p} className="icon-btn" /></td>
+                  <td>{review(r.p) ?? 'None'}</td><td className="small">{featureLabels(r.p, 2).join(', ')}</td><td><Verdict p={r.p} /></td>
                 </tr>))}</tbody>
             </table>
           </div>
         ) : (
           <div className="grid">{list.map((r, i) => <Card key={r.p.id} row={r} shape={i % 7 === 0 && list.length > 3 ? 'wide' : ''} eager={i < 3} />)}</div>
         )}
+      </div>
+      )}
       </div>
 
       <Sheet open={open} onClose={() => setOpen(false)} title="Filters" footer={<><button className="link" onClick={clear}>Reset all</button><button className="btn solid" onClick={() => setOpen(false)}>Show {places(list.length)}</button></>}>

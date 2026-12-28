@@ -53,7 +53,7 @@ export default function Home() {
   const where = (['GB', 'FR', 'BE', 'NL'] as const).map((c) => ({ c, list: live.filter((r) => r.p.country === c) }))
   const names = { GB: 'England and Wales', FR: 'Northern France', BE: 'Belgium', NL: 'The Netherlands' }
   useEffect(() => { document.title = 'Somewhere for Two' }, [])
-  const go = (patch: Parameters<typeof resetFilters>[0], view: 'grid' | 'list' | 'map' = 'grid') => { resetFilters(patch); actions.setView(view); nav('/places') }
+  const go = (patch: Parameters<typeof resetFilters>[0], view: 'grid' | 'list' | 'map' = 'map') => { resetFilters(patch); actions.setView(view); nav('/places') }
 
   return (
     <>
@@ -65,7 +65,7 @@ export default function Home() {
             Leave Islington on Thursday 31 December 2026, home on Saturday 2 January. {meta.counts.collection} places that were free for both nights when we checked, each with the full cost of getting there. Around {gbp(settings.budget)} for everything but dinner.
           </p>
           <div className="row">
-            <Link className="btn solid" to="/places" onClick={() => resetFilters()}>See all {meta.counts.collection} places</Link>
+            <Link className="btn solid" to="/places" onClick={() => { resetFilters(); actions.setView('map') }}>See all {meta.counts.collection} on the map</Link>
             <Link className="btn" to="/decide">Decide one by one</Link>
           </div>
         </div>

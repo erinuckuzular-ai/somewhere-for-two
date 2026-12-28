@@ -38,7 +38,7 @@ export default function Shortlist() {
     try {
       const j = JSON.parse(await f.text()) as Partial<State>
       if (!Array.isArray(j.favourites) || !j.ratings) throw new Error('shape')
-      actions.importAll({ ...initialState, ...j } as State)
+      actions.importAll({ ...initialState, ...j, v: j.v ?? 1 } as State)
       setMsg('Backup restored.')
     } catch { setMsg("That file isn't a backup from this site.") }
   }

@@ -34,6 +34,8 @@ export interface State {
   routeChoice: Record<string, string>
   edition: string
   view: 'grid' | 'list' | 'map'
+  seen: string[] // places opened at least once
+  v: number
 }
 
 export const initialState: State = {
@@ -52,7 +54,24 @@ export const initialState: State = {
   cut: [],
   routeChoice: {},
   edition: 'quarterly',
-  view: 'grid',
+  view: 'map',
+  seen: [],
+  v: 2,
+}
+
+/** A heart and "love it" are one thing, so favourites always follow the shared ratings. */
+function withUs(s: State, us: Record<string, Rating>, history: string[]): State {
+  const loved = Object.keys(us).filter((id) => us[id] === 'love')
+  const favourites = [...s.favourites.filter((id) => loved.includes(id)), ...loved.filter((id) => !s.favourites.includes(id))]
+  return { ...s, favourites, ratings: { ...s.ratings, us }, history: { ...s.history, us: history } }
+}
+
+/** Bring choices saved by the first version of the site up to date without losing any. */
+function upgrade(s: State, from?: number): State {
+  if (from === 2) return s
+  const us = { ...s.ratings.us }
+  s.favourites.forEach((id) => { us[id] = 'love' })
+  return { ...withUs(s, us, [...s.history.us, ...s.favourites.filter((id) => !s.history.us.includes(id))]), view: 'map', v: 2 }
 }
 
 function load(): State {
@@ -60,7 +79,7 @@ function load(): State {
     const raw = localStorage.getItem(KEY)
     if (!raw) return initialState
     const saved = JSON.parse(raw) as Partial<State>
-    return {
+    return upgrade({
       ...initialState,
       ...saved,
       settings: { ...defaultSettings, ...saved.settings, fuelEU: { ...defaultSettings.fuelEU, ...saved.settings?.fuelEU } },
@@ -70,7 +89,7 @@ function load(): State {
       names: { ...initialState.names, ...saved.names },
       done: { ...initialState.done, ...saved.done },
       imported: { ...initialState.imported, ...saved.imported },
-    }
+    }, saved.v)
   } catch {
     return initialState
   }
@@ -120,23 +139,28 @@ export function useStore<T>(selector: (s: State) => T): T {
 // ── Actions ──────────────────────────────────────────────────────────────────────────
 export const actions = {
   toggleFavourite(id: string) {
-    setState((s) => ({ ...s, favourites: s.favourites.includes(id) ? s.favourites.filter((x) => x !== id) : [...s.favourites, id] }))
+    if (state.favourites.includes(id)) actions.unrate('us', id)
+    else actions.rate('us', id, 'love')
   },
   addFavourite(id: string) {
-    setState((s) => (s.favourites.includes(id) ? s : { ...s, favourites: [...s.favourites, id] }))
+    if (!state.favourites.includes(id)) actions.rate('us', id, 'love')
+  },
+  see(id: string) {
+    if (!state.seen.includes(id)) setState((s) => ({ ...s, seen: [...s.seen, id] }))
   },
   rate(who: Who, id: string, rating: Rating) {
-    setState((s) => ({
-      ...s,
-      ratings: { ...s.ratings, [who]: { ...s.ratings[who], [id]: rating } },
-      history: { ...s.history, [who]: [...s.history[who].filter((x) => x !== id), id] },
-    }))
+    setState((s) => {
+      const next = { ...s.ratings[who], [id]: rating }
+      const history = [...s.history[who].filter((x) => x !== id), id]
+      return who === 'us' ? withUs(s, next, history) : { ...s, ratings: { ...s.ratings, [who]: next }, history: { ...s.history, [who]: history } }
+    })
   },
   unrate(who: Who, id: string) {
     setState((s) => {
       const next = { ...s.ratings[who] }
       delete next[id]
-      return { ...s, ratings: { ...s.ratings, [who]: next }, history: { ...s.history, [who]: s.history[who].filter((x) => x !== id) } }
+      const history = s.history[who].filter((x) => x !== id)
+      return who === 'us' ? withUs(s, next, history) : { ...s, ratings: { ...s.ratings, [who]: next }, history: { ...s.history, [who]: history } }
     })
   },
   undo(who: Who) {
@@ -145,12 +169,13 @@ export const actions = {
     return last
   },
   resetRatings(who: Who) {
+    if (who === 'us') return setState((s) => withUs(s, {}, []))
     setState((s) => ({
       ...s,
       ratings: { ...s.ratings, [who]: {} },
       history: { ...s.history, [who]: [] },
-      done: who === 'us' ? s.done : { ...s.done, [who]: false },
-      imported: who === 'us' ? s.imported : { ...s.imported, [who]: null },
+      done: { ...s.done, [who]: false },
+      imported: { ...s.imported, [who]: null },
     }))
   },
   setDone(who: 'a' | 'b', done: boolean) {
@@ -214,7 +239,7 @@ export const actions = {
     setState((s) => ({ ...s, view }))
   },
   importAll(next: State) {
-    setState(() => ({ ...initialState, ...next }))
+    setState(() => upgrade({ ...initialState, ...next }, next.v))
   },
   clearEverything() {
     setState(() => initialState)
@@ -289,6 +314,7 @@ export function decodeShare(code: string): Share | null {
 
 /** Store a partner's choices in the given slot and mark them complete. */
 export function applyShare(share: Share, slot: 'a' | 'b') {
+  share.favourites?.forEach((id) => actions.addFavourite(id))
   setState((s) => ({
     ...s,
     ratings: { ...s.ratings, [slot]: share.ratings },
@@ -296,7 +322,6 @@ export function applyShare(share: Share, slot: 'a' | 'b') {
     names: { ...s.names, [slot]: share.name || s.names[slot] },
     done: { ...s.done, [slot]: true },
     imported: { ...s.imported, [slot]: new Date().toISOString() },
-    favourites: share.favourites ? Array.from(new Set([...s.favourites, ...share.favourites])) : s.favourites,
     notes: share.notes ? { ...share.notes, ...s.notes } : s.notes,
   }))
 }

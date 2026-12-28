@@ -1,15 +1,13 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ArrowUpRight, ChevronLeft, ChevronRight, Heart } from 'lucide-react'
+import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react'
 import { categoryName, countryName, meta, useRows } from '../lib/data'
 import { checkedAt, gbp, hm, review, statusLabel } from '../lib/format'
 import { actions, useStore } from '../lib/store'
 import { transport } from '../lib/calc'
-import type { Rating } from '../lib/types'
 import Journey, { Costs } from '../components/Journey'
 import Itinerary from '../components/Itinerary'
-import { ratingWord } from '../components/Deck'
-import { CompareToggle, crossingWord, Photo, Status } from '../components/ui'
+import { CompareToggle, crossingWord, Photo, Status, Verdict } from '../components/ui'
 
 const RouteMap = lazy(() => import('../components/MapView').then((m) => ({ default: m.RouteMap })))
 const fwWord: Record<string, string> = { confirmed: 'Confirmed display', possible: 'Possible, not confirmed', restricted: 'Restricted here', unverified: 'Not verified', 'none-known': 'None found' }
@@ -21,9 +19,8 @@ export default function Stay() {
   const { map } = useRows()
   const row = map.get(id)
   const [i, setI] = useState(0)
-  const fav = useStore((s) => s.favourites.includes(id))
-  const rating = useStore((s) => s.ratings.us[id])
   const note = useStore((s) => s.notes[id] ?? '')
+  useEffect(() => { if (map.has(id)) actions.see(id) }, [id, map])
   useEffect(() => { setI(0); document.title = `${row?.p.name ?? 'Not found'} | Somewhere for Two` }, [id, row?.p.name])
   if (!row) return <div className="wrap empty stack"><h1>We can't find that place</h1><p>It may have been removed when the research was updated.</p><Link className="btn solid" to="/places">See all the places</Link></div>
   const { p, plan: pl, score } = row
@@ -112,8 +109,7 @@ export default function Stay() {
             <p className="small">{review(p) ? `${review(p)}${p.reviews.count ? ` from ${p.reviews.count} guests` : ''}${p.reviews.source ? `, ${p.reviews.source}` : ''}.` : 'No guest score found.'} Our own score: {score.total.toFixed(0)}/100.</p>
             <Status p={p} />
             <a className="btn solid" style={{ width: '100%' }} href={p.booking.url} target="_blank" rel="noreferrer">See it on {p.booking.platform}<ArrowUpRight size={17} /></a>
-            <button className="btn" style={{ width: '100%' }} aria-pressed={fav} onClick={() => actions.toggleFavourite(id)}><Heart size={17} fill={fav ? 'currentColor' : 'none'} />{fav ? 'In your favourites' : 'Save to favourites'}</button>
-            <div className="seg" role="group" aria-label="Your rating">{(['pass', 'maybe', 'love'] as Rating[]).map((r) => <button key={r} aria-pressed={rating === r} onClick={() => (rating === r ? actions.unrate('us', id) : actions.rate('us', id, r))}>{ratingWord[r]}</button>)}</div>
+            <Verdict p={p} />
             <CompareToggle p={p} />
             <label className="field"><span>Your notes</span><textarea rows={3} value={note} onChange={(e) => actions.setNote(id, e.target.value)} placeholder="Ask about late check-in…" /></label>
           </div>

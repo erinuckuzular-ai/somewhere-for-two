@@ -5,7 +5,7 @@ import type { Row } from '../lib/data'
 import { featureLabels, gbp, hm, miles, plural, review, statusLabel, flag } from '../lib/format'
 import { actions, useStore } from '../lib/store'
 import type { Plan } from '../lib/calc'
-import type { Property } from '../lib/types'
+import type { Property, Rating } from '../lib/types'
 
 /** Ask the listing's own image server for a sensible size instead of the full original. */
 export function sized(url: string, w: number) {
@@ -50,6 +50,20 @@ export function HeartButton({ p, className = 'heart' }: { p: Property; className
   )
 }
 
+/** The one place a verdict is given. Tapping the current answer clears it. */
+export function Verdict({ p }: { p: Property }) {
+  const said = useStore((s) => s.ratings.us[p.id])
+  return (
+    <div className="verdict" role="group" aria-label={`Your verdict on ${p.name}`}>
+      {(['love', 'maybe', 'pass'] as Rating[]).map((r) => (
+        <button key={r} className={r} aria-pressed={said === r} onClick={() => (said === r ? actions.unrate('us', p.id) : actions.rate('us', p.id, r))}>
+          {r === 'love' && <Heart size={15} strokeWidth={1.8} />}{{ love: 'Love', maybe: 'Maybe', pass: 'No' }[r]}
+        </button>
+      ))}
+    </div>
+  )
+}
+
 export function CompareToggle({ p }: { p: Property }) {
   const list = useStore((s) => s.compare)
   const on = list.includes(p.id)
@@ -75,8 +89,11 @@ export function Status({ p }: { p: Property }) {
 
 export function Card({ row, shape = '', eager = false }: { row: Row; shape?: '' | 'tall' | 'wide'; eager?: boolean }) {
   const { p, plan: pl } = row
+  const said = useStore((s) => s.ratings.us[p.id])
+  const seen = useStore((s) => s.seen.includes(p.id))
   return (
-    <article className={`card ${shape}`}>
+    <article className={`card ${shape} ${said === 'pass' ? 'ruled' : ''}`}>
+      {(said === 'maybe' || said === 'pass' || (seen && !said)) && <span className="said">{said === 'maybe' ? 'Maybe' : said === 'pass' ? 'Ruled out' : 'Looked at'}</span>}
       <HeartButton p={p} />
       <Link className="cover" to={`/stay/${p.id}`}>
         <Photo p={p} w={shape === 'wide' ? 1200 : 720} eager={eager} />

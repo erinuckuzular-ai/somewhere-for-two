@@ -1,6 +1,6 @@
-import { Component, lazy, Suspense, useEffect, type ReactNode } from 'react'
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
-import { Compass, Heart, Layers, Scale, Users } from 'lucide-react'
+import { Component, lazy, Suspense, useEffect, useRef, type ReactNode } from 'react'
+import { Link, NavLink, Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
+import { Heart, Layers, Map as MapIcon, Scale, Users } from 'lucide-react'
 import { actions, useStore } from './lib/store'
 import { meta } from './lib/data'
 import { checkedAt } from './lib/format'
@@ -16,7 +16,9 @@ const Budget = lazy(() => import('./pages/Budget'))
 const Shortlist = lazy(() => import('./pages/Shortlist'))
 const Guide = lazy(() => import('./pages/Guide'))
 
-const LINKS = [['/places', 'Places'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/head-to-head', 'Head to head'], ['/compare', 'Compare'], ['/budget', 'Budget'], ['/guide', 'Our picks'], ['/shortlist', 'Shortlist']]
+const MAIN = [['/places', 'Map'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/shortlist', 'Shortlist']]
+const EXTRA = [['/head-to-head', 'Head to head'], ['/compare', 'Compare'], ['/budget', 'Budget'], ['/guide', 'Our picks']]
+const LINKS = [...MAIN, ...EXTRA]
 const EDITIONS = [['quarterly', 'Quarterly'], ['almanac', 'Almanac'], ['lamplight', 'Lamplight']]
 
 /** If one page fails, say so and keep the rest of the site working. */
@@ -31,7 +33,7 @@ class Guard extends Component<{ children: ReactNode; at: string }, { failed: boo
 
 function More() {
   const { pathname } = useLocation()
-  return <details className="more" key={pathname}><summary>More</summary><div>{[['/head-to-head', 'Head to head'], ['/budget', 'Budget'], ['/guide', 'Our picks']].map(([to, l]) => <NavLink key={to} to={to}>{l}</NavLink>)}</div></details>
+  return <details className="more" key={pathname}><summary>More</summary><div>{EXTRA.map(([to, l]) => <NavLink key={to} to={to}>{l}</NavLink>)}</div></details>
 }
 
 function Tray() {
@@ -44,7 +46,17 @@ function Tray() {
 export default function App() {
   const { pathname } = useLocation()
   const edition = useStore((s) => s.edition)
-  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [pathname])
+  const saved = useStore((s) => s.favourites.length)
+  const how = useNavigationType()
+  // Going back puts you where you were; anything else starts at the top.
+  const spots = useRef<Record<string, number>>({})
+  useEffect(() => {
+    window.scrollTo({ top: how === 'POP' ? (spots.current[pathname] ?? 0) : 0, behavior: 'instant' })
+    const note = () => { spots.current[pathname] = window.scrollY }
+    window.addEventListener('scroll', note, { passive: true })
+    return () => window.removeEventListener('scroll', note)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathname])
   useEffect(() => {
     document.documentElement.dataset.edition = edition
     if (edition === 'almanac') import('./styles/almanac')
@@ -52,7 +64,7 @@ export default function App() {
   return (
     <>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Skip to content</a>
-      <header className="top"><div className="wrap top-in"><Link className="brand" to="/">Somewhere for Two</Link><nav className="nav" aria-label="Main">{LINKS.map(([to, l]) => <NavLink key={to} to={to}>{l}</NavLink>)}</nav><More /></div></header>
+      <header className="top"><div className="wrap top-in"><Link className="brand" to="/">Somewhere for Two</Link><nav className="nav" aria-label="Main">{MAIN.map(([to, l]) => <NavLink key={to} to={to}>{l}{to === '/shortlist' && saved > 0 ? ` (${saved})` : ''}</NavLink>)}<More /></nav><span className="more-sm"><More /></span></div></header>
       <main id="main" tabIndex={-1} style={{ outline: 'none' }}>
         <Guard at={pathname}><Suspense fallback={<div className="wrap empty" aria-busy="true"><p className="muted">Loading…</p></div>}>
           <Routes>
@@ -77,7 +89,7 @@ export default function App() {
         <div className="stack"><p>Look and feel</p><div className="seg" role="group" aria-label="Look and feel">{EDITIONS.map(([k, l]) => <button key={k} aria-pressed={edition === k} onClick={() => actions.setEdition(k)}>{l}</button>)}</div></div>
       </div></footer>
       <nav className="tabs" aria-label="Main, mobile">
-        <NavLink to="/places"><Compass size={20} />Places</NavLink><NavLink to="/decide"><Layers size={20} />Decide</NavLink><NavLink to="/couples"><Users size={20} />Couples</NavLink><NavLink to="/compare"><Scale size={20} />Compare</NavLink><NavLink to="/shortlist"><Heart size={20} />Shortlist</NavLink>
+        <NavLink to="/places"><MapIcon size={20} />Map</NavLink><NavLink to="/decide"><Layers size={20} />Decide</NavLink><NavLink to="/couples"><Users size={20} />Couples</NavLink><NavLink to="/compare"><Scale size={20} />Compare</NavLink><NavLink to="/shortlist"><Heart size={20} />Shortlist</NavLink>
       </nav>
     </>
   )
