@@ -1,25 +1,25 @@
 {
- "builtAt": "2026-12-28T17:31:51Z",
+ "builtAt": "2026-12-28T20:10:08Z",
  "counts": {
-  "collection": 50,
-  "main": 49,
+  "collection": 49,
+  "main": 48,
   "stretch": 1,
-  "beyond": 4,
+  "beyond": 3,
   "unverified": 4,
   "verifiedTotal": 71,
-  "held": 17,
-  "uk": 35,
-  "europe": 15,
-  "cat:hot-tub-retreats": 2,
-  "cat:spa-wellness": 4,
-  "cat:architectural-unusual": 5,
-  "cat:countryside-cottages": 6,
-  "cat:hidden-gems": 10,
+  "held": 19,
+  "uk": 32,
+  "europe": 17,
+  "cat:hot-tub-retreats": 1,
+  "cat:spa-wellness": 3,
+  "cat:architectural-unusual": 6,
+  "cat:countryside-cottages": 8,
   "cat:lakeside-waterfront": 5,
-  "cat:village-retreats": 13,
-  "cat:woodland-cabins": 1,
-  "cat:mountain-forest-chalets": 2,
-  "cat:chateaux-castles": 2
+  "cat:woodland-cabins": 2,
+  "cat:village-retreats": 12,
+  "cat:chateaux-castles": 3,
+  "cat:hidden-gems": 8,
+  "cat:mountain-forest-chalets": 1
  },
  "coverage": [
   {
@@ -92,8 +92,8 @@
   {
    "key": "retreat",
    "title": "Best private retreat",
-   "id": "mill-house-maescar",
-   "reason": "A whole Welsh farmhouse with a fire and a fire pit, deep in a dark-sky reserve."
+   "id": "cider-press-symonds-yat-west",
+   "reason": "A whole stone barn for two above the River Wye, with nobody else in it."
   },
   {
    "key": "spa",
@@ -104,8 +104,8 @@
   {
    "key": "bathroom",
    "title": "Best bathroom",
-   "id": "porters-helmsley",
-   "reason": "A freestanding bath in the room itself, plus a separate walk-in shower."
+   "id": "woodward-farm-house-appleton-le-moors",
+   "reason": "A bath in the room, on the edge of the North York Moors."
   },
   {
    "key": "cabin",
@@ -122,14 +122,14 @@
   {
    "key": "uk",
    "title": "Best UK getaway",
-   "id": "swan-inn-swinbrook",
-   "reason": "Dinner, log fires, the River Windrush and bed under one roof, two hours from Islington."
+   "id": "pheasant-field-cabin",
+   "reason": "A proper cabin beside ancient woodland, about two hours from Islington and still free when rechecked."
   },
   {
    "key": "europe",
    "title": "Best European getaway",
-   "id": "relais-de-la-baie-millencourt",
-   "reason": "A whole barn near the Somme bay for about £144, so even with the ferry it undercuts most of the UK list."
+   "id": "hoeve-chartreuse-bruges",
+   "reason": "A restored farmstead ten minutes from the middle of Bruges, with free parking."
   },
   {
    "key": "area",
@@ -140,8 +140,8 @@
   {
    "key": "value",
    "title": "Best value for money",
-   "id": "mendip-magic-cottage",
-   "reason": "A whole cottage with a log fire and a shared hot tub and sauna for £231, twenty-five minutes from Bath."
+   "id": "cottage-with-a-view-brabourne",
+   "reason": "A whole cottage on the Kent Downs for £214, with a 4.98 guest score."
   },
   {
    "key": "short",

@@ -727,341 +727,6 @@
   "tierReason": null
  },
  {
-  "id": "relais-de-la-baie-millencourt",
-  "name": "Relais de La Baie",
-  "unitName": "Entire gîte (renovated barn) for two",
-  "country": "FR",
-  "region": "Baie de Somme / Ponthieu, Picardy",
-  "locality": "Millencourt-en-Ponthieu, Somme",
-  "lat": 50.15203,
-  "lng": 1.90178,
-  "coordsNote": "Approximate: the platform hides the exact address",
-  "type": "Converted barn",
-  "category": "spa-wellness",
-  "tags": [
-   "kitchen",
-   "secluded",
-   "dog friendly",
-   "historic"
-  ],
-  "distinctive": "A whole brocante-chic barn for two with a bookable private sauna and whirlpool room, for about £72 a night over New Year.",
-  "summary": "A carefully renovated old barn behind farm walls in a quiet Ponthieu village, furnished with flea-market finds and good materials, all to yourselves. The hosts run a separate wellness room with a sauna and a balneo bath that you book privately by the hour, and will leave a breakfast basket if you ask. Saint-Riquier's abbey is six minutes away and the Somme bay about half an hour.",
-  "whyGo": [
-   "Entire place with its own kitchen, so New Year's Eve dinner can be exactly what you want",
-   "Private one-hour sauna and whirlpool sessions on site (optional extra)",
-   "Seals, huge skies and empty beaches of the Baie de Somme within 35 minutes"
-  ],
-  "drawbacks": [
-   "Only 15 Airbnb reviews so far (4.93, cleanliness 5.0): credible but a short track record",
-   "Sauna and balneo are in a separate wellness room booked by the hour at extra cost; the price is not shown on the listing",
-   "No real fire: the 'fireplace' is electric",
-   "Village has no restaurant; you drive 10 minutes to Abbeville",
-   "Listing says no parties or events"
-  ],
-  "booking": {
-   "platform": "Airbnb",
-   "url": "https://www.airbnb.co.uk/rooms/714505436308632236?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T17:31:00Z",
-   "evidence": "Airbnb listing page opened with check_in=2026-12-31&check_out=2027-01-02&adults=2: booking panel showed '£144 total' with a Reserve button.45 + £4.97 taxes = £143.87).",
-   "unitsLeft": 1
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 143.87,
-   "verified": true,
-   "includes": "Linen; garden access. Breakfast basket optional at €12 per person per day. Wellness room (sauna + balneo) optional, priced separately.",
-   "cancellation": null,
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 4.93,
-   "scale": 5,
-   "count": 15,
-   "source": "Airbnb"
-  },
-  "room": {
-   "bed": "double bed",
-   "bathroom": "Private bathroom inside the gîte",
-   "bathtub": null,
-   "shower": null,
-   "heating": "Heated; electric fireplace effect",
-   "kitchen": "Full kitchen",
-   "sizeSqm": null
-  },
-  "parking": "Free parking on the premises",
-  "privacy": "Whole place, just for the two of you",
-  "features": {
-   "hotTub": "shared",
-   "sauna": "shared",
-   "pool": null,
-   "spa": true,
-   "fireplace": null,
-   "bathtub": false,
-   "kitchen": true,
-   "entire": true,
-   "breakfast": false,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": "Shared",
-   "sauna": "Shared",
-   "pool": null,
-   "fireplace": "Electric fire effect only",
-   "spa": "Hosts' wellness room with sauna and balneotherapy (whirlpool) bath, booked for private one-hour slots",
-   "included": false,
-   "extraCharges": "Charged per one-hour slot; amount not stated on the listing",
-   "openOverNewYear": "unconfirmed",
-   "notes": "Used privately by one booking at a time, but it serves the hosts' two gîtes, hence 'shared'. Ask the host to reserve slots for 31 Dec and 1 Jan before booking."
-  },
-  "checkIn": null,
-  "checkOut": null,
-  "checkInFrom": "15:00",
-  "checkInUntil": null,
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/9c02fa0b-f12a-4f75-9859-7680ce913100.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NzE0NTA1NDM2MzA4NjMyMjM2/original/1da8b41e-b269-4496-8655-825d8357746c.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/7cada730-6a75-4041-a98c-dfc48b58b52c.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/81eb0f4a-07a4-4460-a177-39a2aa0e8b15.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/d65261bb-138d-41a1-b302-11b89c94d40d.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/4817aa3a-222f-43bc-8394-c1958bd0f890.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/4ad6ee04-4b6b-4b87-bd84-315447c1db59.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Abbaye de Saint-Riquier",
-    "type": "village",
-    "lat": 50.1333,
-    "lng": 1.948,
-    "driveMin": 6,
-    "distanceKm": 5,
-    "note": "Small town built round a flamboyant Gothic abbey church",
-    "newYear": "Town and abbey exterior fine for a stroll both days; interior hours not checked"
-   },
-   {
-    "name": "Abbeville",
-    "type": "town",
-    "lat": 50.1058,
-    "lng": 1.8338,
-    "driveMin": 10,
-    "distanceKm": 8,
-    "note": "Nearest shops, bakeries and restaurants; collegiate church of Saint-Vulfran",
-    "newYear": "Supermarkets open 31 Dec (often closing early), shut 1 Jan"
-   },
-   {
-    "name": "Forêt de Crécy",
-    "type": "walk",
-    "lat": 50.252,
-    "lng": 1.883,
-    "driveMin": 14,
-    "distanceKm": 12,
-    "note": "Big beech and oak forest with waymarked trails; the Crécy battlefield is nearby",
-    "newYear": "Open access; a good 1 January walk"
-   },
-   {
-    "name": "Saint-Valery-sur-Somme",
-    "type": "town",
-    "lat": 50.187,
-    "lng": 1.632,
-    "driveMin": 34,
-    "distanceKm": 26,
-    "note": "Medieval upper town, quayside promenade and views across the bay",
-    "newYear": "Walks and views work on both days; many shops and some restaurants closed 1 Jan"
-   },
-   {
-    "name": "Le Crotoy",
-    "type": "town",
-    "lat": 50.216,
-    "lng": 1.625,
-    "driveMin": 31,
-    "distanceKm": 28,
-    "note": "South-facing beach resort on the bay, known for sunsets",
-    "newYear": "Beach walk any day"
-   },
-   {
-    "name": "Amiens",
-    "type": "town",
-    "lat": 49.8947,
-    "lng": 2.302,
-    "driveMin": 45,
-    "distanceKm": 47,
-    "note": "Gothic cathedral (UNESCO) and the Saint-Leu canal quarter",
-    "newYear": "Cathedral normally open daily; Christmas market dates not checked"
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "L'Escale en Picardie, Abbeville",
-    "driveMin": 10,
-    "note": "Fish and seafood restaurant in Abbeville",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   },
-   {
-    "name": "Le Relais Guillaume de Normandy, Saint-Valery-sur-Somme",
-    "driveMin": 34,
-    "note": "Hotel-restaurant on the bay front",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   },
-   {
-    "name": "Self-catering at the gîte",
-    "driveMin": 0,
-    "note": "Full kitchen; shop in Abbeville on the morning of the 31st",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "A private, quiet midnight: cook in, book the sauna and whirlpool for the early evening, and walk the bay at Saint-Valery or the Crécy forest on New Year's Day. Nothing organised nearby was found.",
-   "fireworks": {
-    "status": "none-known",
-    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 7.5,
-   "romance": 8,
-   "wellness": 7,
-   "area": 7.5,
-   "nye": 6.5
-  },
-  "sources": [
-   "https://www.airbnb.co.uk/rooms/714505436308632236",
-   "https://www.clevacances.com/en/hebergement/43282-gite-le-relais-de-la-baie"
-  ],
-  "journey": {
-   "kind": "eu",
-   "legs": {
-    "calais": {
-     "out": {
-      "km": 119.6,
-      "miles": 74.3,
-      "min": 89,
-      "roads": [
-       "A 16",
-       "D 1001"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 120.7,
-      "miles": 75.0,
-      "min": 91,
-      "roads": [
-       "D 32",
-       "D 1001",
-       "A 16",
-       "A 216"
-      ],
-      "charged": []
-     }
-    },
-    "coquelles": {
-     "out": {
-      "km": 108.9,
-      "miles": 67.7,
-      "min": 80,
-      "roads": [
-       "A 16",
-       "D 1001"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 108.8,
-      "miles": 67.6,
-      "min": 84,
-      "roads": [
-       "D 32",
-       "D 1001",
-       "A 16"
-      ],
-      "charged": []
-     }
-    },
-    "dunkirk": {
-     "out": {
-      "km": 142.9,
-      "miles": 88.8,
-      "min": 103,
-      "roads": [
-       "A 16",
-       "D 1001"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 142.9,
-      "miles": 88.8,
-      "min": 103,
-      "roads": [
-       "D 32",
-       "D 1001",
-       "A 16"
-      ],
-      "charged": []
-     }
-    }
-   },
-   "notes": [],
-   "tolls": [
-    {
-     "name": "A16 Boulogne to Abbeville",
-     "eurOneWay": 9.3,
-     "verified": true,
-     "note": "Official Sanef class 1 tariff, in force since 1 Feb 2026.",
-     "alt": {
-      "extraMin": 50,
-      "extraKm": 4,
-      "description": "Free A16 to Boulogne, then the D901 through Montreuil.",
-      "worthIt": "No. Fifty minutes each way to save about £8."
-     }
-    }
-   ]
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
   "id": "the-windmill-blackthorn-hill",
   "name": "The Windmill Blackthorn Hill",
   "unitName": "Whole windmill (two en-suite doubles, exclusive use)",
@@ -1583,233 +1248,6 @@
   "tierReason": null
  },
  {
-  "id": "mendip-magic-cottage",
-  "name": "Mendip Magic",
-  "unitName": "Two-bedroom cottage",
-  "country": "GB",
-  "region": "Somerset",
-  "locality": "High Littleton, between Bath and Wells",
-  "lat": 51.32162,
-  "lng": -2.50905,
-  "coordsNote": "Approximate: the platform hides the exact address",
-  "type": "Country cottage",
-  "category": "hidden-gems",
-  "tags": [
-   "log fire",
-   "shared hot tub",
-   "shared sauna",
-   "bath",
-   "near Bath"
-  ],
-  "distinctive": "A cottage with a real log fire and an on-site hot tub and Finnish sauna, for £231.",
-  "summary": "A simple, cosy stone cottage in the countryside between Bath, Bristol and Wells. Real log fire, bath, full kitchen, and a hot tub and sauna shared with the neighbouring cottages. The cheapest stay in the collection with a fire and hot water to soak in.",
-  "whyGo": [
-   "Exceptional price for a whole cottage",
-   "Log fire, bath, hot tub and sauna",
-   "Bath is about 25 minutes away",
-   "Instant book"
-  ],
-  "drawbacks": [
-   "Hot tub and sauna are shared with other cottages",
-   "Interiors are homely, not designed",
-   "Main bedroom has a standard double; the second has twin beds",
-   "Cleanliness 4.9, a touch below the best here"
-  ],
-  "booking": {
-   "platform": "Airbnb",
-   "url": "https://www.airbnb.co.uk/rooms/674103?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T17:31:00Z",
-   "evidence": "Listing page with the dates applied showed \"£231 total\" and a Reserve button.",
-   "unitsLeft": null
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 231,
-   "verified": true,
-   "includes": "Airbnb total for the stay including cleaning and service fees",
-   "cancellation": "See listing",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 4.91,
-   "scale": 5,
-   "count": 67,
-   "source": "Airbnb"
-  },
-  "room": {
-   "bed": "Double (plus a twin room)",
-   "bathroom": "Two bathrooms, one with bath",
-   "bathtub": true,
-   "shower": "Shower",
-   "heating": "Heating plus log fire",
-   "kitchen": "Full kitchen",
-   "sizeSqm": null
-  },
-  "parking": "Free parking on site",
-  "privacy": "Entire cottage; shared grounds and spa",
-  "features": {
-   "hotTub": "shared",
-   "sauna": "shared",
-   "pool": null,
-   "spa": false,
-   "fireplace": "private",
-   "bathtub": true,
-   "kitchen": true,
-   "entire": true,
-   "breakfast": false,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": "Shared on-site hot tub",
-   "sauna": "Shared Finnish sauna",
-   "pool": null,
-   "fireplace": "Real log fire (private)",
-   "spa": null,
-   "included": true,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "Shared facilities. Booking slots and New Year hours not confirmed."
-  },
-  "checkIn": "After 16:00",
-  "checkOut": "10:00",
-  "checkInFrom": "16:00",
-  "checkInUntil": null,
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://a0.muscache.com/im/pictures/f20bf7d0-16ab-4f23-9630-ddf0f54193bc.jpg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/674103"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/c1c408d0-699f-45b9-922d-328dcc8a05f0.jpg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/674103"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/a4520dea-1e96-4f69-872e-1c0aac35905a.jpg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/674103"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/f9bc21f9-fccb-421c-ac3d-7535b950de9d.jpg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/674103"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/d8e93794-86ea-45ad-8903-1487989611c8.jpg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/674103"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Bath",
-    "type": "town",
-    "lat": 51.3814544,
-    "lng": -2.3588659,
-    "driveMin": 24,
-    "distanceKm": 15.1,
-    "note": "Georgian crescents, the Abbey and the Roman Baths.",
-    "newYear": null
-   },
-   {
-    "name": "Wells Cathedral",
-    "type": "historic",
-    "lat": 51.2103879,
-    "lng": -2.643538,
-    "driveMin": 19,
-    "distanceKm": 17.7,
-    "note": "England's smallest city and its moated Bishop's Palace.",
-    "newYear": null
-   },
-   {
-    "name": "Chew Valley Lake",
-    "type": "nature",
-    "lat": 51.3358836,
-    "lng": -2.6175467,
-    "driveMin": 16,
-    "distanceKm": 10.6,
-    "note": "Lakeside walks ten minutes away.",
-    "newYear": null
-   },
-   {
-    "name": "Cheddar Gorge",
-    "type": "nature",
-    "lat": 51.2825942,
-    "lng": -2.7656541,
-    "driveMin": 25,
-    "distanceKm": 24.6,
-    "note": "A dramatic drive through the gorge.",
-    "newYear": null
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "The Pony Chew Valley",
-    "driveMin": null,
-    "note": "Farm-to-table restaurant with valley views.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "Cook, light the fire and use the hot tub; or drive into Bath for dinner. No village display was found.",
-   "fireworks": {
-    "status": "unverified",
-    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 6.5,
-   "romance": 7,
-   "wellness": 7.5,
-   "area": 8.5,
-   "nye": 7
-  },
-  "sources": [
-   "https://www.airbnb.co.uk/rooms/674103?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  ],
-  "journey": {
-   "kind": "uk",
-   "out": {
-    "km": 201.7,
-    "miles": 125.3,
-    "min": 176,
-    "roads": [
-     "A40",
-     "M4",
-     "A39"
-    ],
-    "charged": []
-   },
-   "back": {
-    "km": 201.2,
-    "miles": 125.0,
-    "min": 177,
-    "roads": [
-     "A39",
-     "M4",
-     "A40"
-    ],
-    "charged": []
-   },
-   "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
   "id": "waterfield-house-dorset",
   "name": "Waterfield House",
   "unitName": "Suite with River View",
@@ -2036,511 +1474,6 @@
      "M25",
      "M4",
      "A40"
-    ],
-    "charged": []
-   },
-   "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
-  "id": "porters-helmsley",
-  "name": "Porters Coffee Shop and B&B",
-  "unitName": "Deluxe Double Room with Bath",
-  "country": "GB",
-  "region": "North York Moors",
-  "locality": "Helmsley, North Yorkshire",
-  "lat": 54.2457,
-  "lng": -1.06048,
-  "coordsNote": "Property location",
-  "type": "Bed and breakfast",
-  "category": "village-retreats",
-  "tags": [
-   "historic",
-   "village",
-   "breakfast included",
-   "design"
-  ],
-  "distinctive": "A big Georgian room with a freestanding bath standing in the bedroom, in the middle of Yorkshire's prettiest market town.",
-  "summary": "Rooms above a coffee shop on Bridge Street, a minute from Helmsley's market square. The Deluxe Double is a 39 sq m Georgian room with tall sash windows, wooden floors, a period fireplace, a freestanding roll-top bath in the room and a separate walk-in shower. Everything in Helmsley, including the castle, pubs and restaurants, is on foot.",
-  "whyGo": [
-   "The room itself: large, light, with a freestanding bath beside the window",
-   "No driving on New Year's Eve: Helmsley's pubs and hotel restaurants are a few minutes' walk",
-   "Rievaulx Abbey, Sutton Bank and the Michelin-starred Star at Harome are 5 to 10 minutes away",
-   "9.6 from 140 Booking.com reviews; breakfast included"
-  ],
-  "drawbacks": [
-   "Check-in window is 15:00 to 17:00 only: tight after a 4 h 35 drive (237 miles) on 31 Dec, so arrange arrival with the owners",
-   "On the main road through town: several reviews mention traffic noise",
-   "A town B&B above a cafe, not a secluded hideaway; no lounge, spa or garden to yourselves",
-   "Fireplaces look decorative in the photos"
-  ],
-  "booking": {
-   "platform": "Booking.com",
-   "url": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T16:46:00Z",
-   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Deluxe Double Room with Bath bookable at £300 (and £324 on a flexible rate)",
-   "unitsLeft": null
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 300,
-   "verified": true,
-   "includes": "Breakfast (rated exceptional), free parking, WiFi",
-   "cancellation": "The £300 rate is charged in full if cancelled; pay at the property. A £324 rate was fully refundable only until 29 Dec 2026.",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 9.6,
-   "scale": 10,
-   "count": 140,
-   "source": "Booking.com"
-  },
-  "room": {
-   "bed": "Large double (151 to 180 cm)",
-   "bathroom": "Private bathroom",
-   "bathtub": true,
-   "shower": "Walk-in shower",
-   "heating": "Heating listed (cast-iron radiators in photos)",
-   "kitchen": "none",
-   "sizeSqm": 39
-  },
-  "parking": "Free parking (listed as a facility; arrangement not detailed)",
-  "privacy": "A room in a small hotel, inn or B&B",
-  "features": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": null,
-   "bathtub": true,
-   "kitchen": false,
-   "entire": false,
-   "breakfast": true,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "fireplace": null,
-   "spa": null,
-   "included": null,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "Freestanding roll-top bath in the room plus a walk-in shower. Period fireplaces appear decorative. No spa."
-  },
-  "checkIn": "15:00 to 17:00",
-  "checkOut": "10:00 to 11:00",
-  "checkInFrom": "15:00",
-  "checkInUntil": "17:00",
-  "checkOutBy": "11:00",
-  "images": [
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/481034981.jpg?k=c26fe488df1733fedc80f14f3a807b671f3d45605bf13e017605aea8c5432a70",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480210874.jpg?k=5d702b706012cb24f9807321028b1f6e4d979c155c2d877231f01c87f571b792",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480171558.jpg?k=398b6deab7e770c808dccf3392faf886d67024e0fb777ce7d6ba9ecb789cecd9",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480210869.jpg?k=49d44b5780a8d5b6c313946d61500ef1095f0caae2ace7c3f307ed1d7d982a0c",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480171616.jpg?k=2f01abf1a64e87bb4de1887e0a66f1e1a1e13e2f26521d6f1db67aaeac6e014e",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480171532.jpg?k=22dc64cef394298d0ec907b7d23206f575e9b72e167b5e106fa7141cdae16df9",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592370766.jpg?k=b9436aba6f57eeb068c7c60c9bc8b2b5525aaf00dad7d74fc95a75143f7fb05d",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Rievaulx Abbey and Rye valley",
-    "type": "walk",
-    "lat": 54.2575,
-    "lng": -1.117,
-    "driveMin": 6,
-    "distanceKm": 4.4,
-    "note": "Cistercian ruins in a wooded valley; also reachable on foot from Helmsley along the Cleveland Way (about 5 km each way).",
-    "newYear": "The valley walk is fine both days; abbey opening over New Year not checked."
-   },
-   {
-    "name": "Sutton Bank",
-    "type": "viewpoint",
-    "lat": 54.24,
-    "lng": -1.212,
-    "driveMin": 10,
-    "distanceKm": 12.6,
-    "note": "Escarpment-edge path with one of the widest views in England.",
-    "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
-   },
-   {
-    "name": "Hutton-le-Hole",
-    "type": "village",
-    "lat": 54.3,
-    "lng": -0.918,
-    "driveMin": 16,
-    "distanceKm": 15.2,
-    "note": "Moorland village with a beck running through the green.",
-    "newYear": "Good for a stroll; museum and shops likely closed."
-   },
-   {
-    "name": "Byland Abbey",
-    "type": "attraction",
-    "lat": 54.203,
-    "lng": -1.159,
-    "driveMin": 13,
-    "distanceKm": 12.4,
-    "note": "Ruined abbey with a great west front, in quiet country near Coxwold.",
-    "newYear": "Visible from the road; opening not checked."
-   },
-   {
-    "name": "Castle Howard",
-    "type": "attraction",
-    "lat": 54.1215,
-    "lng": -0.906,
-    "driveMin": 29,
-    "distanceKm": 21.3,
-    "note": "The great baroque house of the Howardian Hills.",
-    "newYear": "Christmas opening dates for the house not checked; grounds and estate roads are worth the drive either way."
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "The Black Swan, Helmsley",
-    "driveMin": 0,
-    "note": "On the market square, two minutes' walk. The Inn Collection Group's New Year's Eve 2026 page lists The Black Swan among inns taking bookings for a set menu with live music, from £40 per person. Table availability not checked.",
-    "nyeStatus": "confirmed-open",
-    "source": "https://www.inncollectiongroup.com/christmas/new-years-eve"
-   },
-   {
-    "name": "The Star Inn at Harome",
-    "driveMin": 5,
-    "note": "Michelin-starred thatched inn. Its site was advertising a dinner, bed and breakfast offer for New Year's Day, so it is trading over the period; New Year's Eve tables not checked.",
-    "nyeStatus": "unconfirmed",
-    "source": "https://www.thestaratharome.co.uk/"
-   },
-   {
-    "name": "The Feathers Hotel, Helmsley",
-    "driveMin": 0,
-    "note": "On the market square. Its 2026 Christmas brochure lists a New Year's Eve gala dinner, sold with a two-night package; whether non-residents can book was not checked.",
-    "nyeStatus": "unconfirmed",
-    "source": "https://feathershotelhelmsley.co.uk/"
-   }
-  ],
-  "nye": {
-   "summary": "The easiest New Year's Eve of the northern set: walk to dinner and a pub on the market square, walk home. Midnight would be in a pub or back in the room; there is no private outdoor space.",
-   "fireworks": {
-    "status": "none-known",
-    "detail": "No public fireworks found for Helmsley for 31 Dec 2026.",
-    "source": null
-   },
-   "events": [
-    {
-     "name": "New Year's Eve dinner and live music at The Black Swan",
-     "status": "confirmed",
-     "detail": "Set menu with live music from £40 per person, listed for 31 Dec 2026; booking required, availability not checked.",
-     "source": "https://www.inncollectiongroup.com/christmas/new-years-eve"
-    }
-   ]
-  },
-  "assessment": {
-   "quality": 8,
-   "romance": 7.5,
-   "wellness": 6,
-   "area": 8.5,
-   "nye": 7
-  },
-  "sources": [
-   "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
-   "https://www.inncollectiongroup.com/christmas/new-years-eve",
-   "https://www.thestaratharome.co.uk/"
-  ],
-  "journey": {
-   "kind": "uk",
-   "out": {
-    "km": 380.7,
-    "miles": 236.6,
-    "min": 274,
-    "roads": [
-     "M1",
-     "M18",
-     "A1(M)",
-     "A168",
-     "A170"
-    ],
-    "charged": []
-   },
-   "back": {
-    "km": 381.0,
-    "miles": 236.8,
-    "min": 274,
-    "roads": [
-     "A170",
-     "A168",
-     "A1(M)",
-     "M18"
-    ],
-    "charged": []
-   },
-   "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
-  "id": "swan-inn-swinbrook",
-  "name": "The Swan Inn",
-  "unitName": "Double Room with bath (inn or stone barn)",
-  "country": "GB",
-  "region": "Cotswolds, Oxfordshire",
-  "locality": "Swinbrook, near Burford",
-  "lat": 51.80477,
-  "lng": -1.59216,
-  "coordsNote": "Property location",
-  "type": "Historic inn",
-  "category": "village-retreats",
-  "tags": [
-   "riverside",
-   "log fires",
-   "breakfast included",
-   "pub downstairs",
-   "bathtub",
-   "historic"
-  ],
-  "distinctive": "A Cotswold inn beside the River Windrush, with dinner and your bed under one roof.",
-  "summary": "A historic inn in the village of Swinbrook, close to Burford. Rooms are in the inn or its converted barn, and breakfast is included. You can eat downstairs, open the champagne and walk to bed.",
-  "whyGo": [
-   "Dinner, fireside and bed under one roof, so nobody drives on New Year's Eve",
-   "Riverside village setting five minutes from Burford",
-   "Room has a bath and an extra-large double bed",
-   "Booking.com score 9.3 from 740 reviews"
-  ],
-  "drawbacks": [
-   "Last room at this price when checked; non-refundable",
-   "A room above a busy pub, not a private hideaway",
-   "No hot tub or spa",
-   "The inn's own New Year's Eve dinner arrangements were not confirmed"
-  ],
-  "booking": {
-   "platform": "Booking.com",
-   "url": "https://www.booking.com/hotel/gb/swan-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T17:31:00Z",
-   "evidence": "Booking.com rooms table for 31 Dec to 2 Jan listed \"Double Room\" at £478 with \"We have 1 left\".",
-   "unitsLeft": 1
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 478,
-   "verified": true,
-   "includes": "Taxes and charges; breakfast included",
-   "cancellation": "Non-refundable, pay online",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 9.3,
-   "scale": 10,
-   "count": 740,
-   "source": "Booking.com"
-  },
-  "room": {
-   "bed": "Extra-large double (181 to 210 cm)",
-   "bathroom": "Ensuite bathroom with bath",
-   "bathtub": true,
-   "shower": "Not stated",
-   "heating": "Central heating (historic inn)",
-   "kitchen": "None (tea and coffee tray)",
-   "sizeSqm": 25
-  },
-  "parking": "Free parking at the inn",
-  "privacy": "Hotel room in a pub with rooms",
-  "features": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": "shared",
-   "bathtub": true,
-   "kitchen": false,
-   "entire": false,
-   "breakfast": true,
-   "scenic": true,
-   "restaurantOnSite": true
-  },
-  "wellness": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "fireplace": "Log fires in the bar and dining rooms (shared)",
-   "spa": null,
-   "included": null,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "No spa facilities."
-  },
-  "checkIn": "16:00-22:00",
-  "checkOut": "09:00-10:00",
-  "checkInFrom": "16:00",
-  "checkInUntil": "22:00",
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/15203997.jpg?k=d28ad60794d88f7919d5407d6d293ebc2100d82b4c47c4389e956f2e2bacc8f0",
-    "credit": "The Swan Inn Swinbrook via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/gb/swan-inn.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26102260.jpg?k=5a232d92439f3be6d1b792123cfe5086cb1aa45e29ff54cdc7e1482decfbd74d",
-    "credit": "The Swan Inn Swinbrook via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/gb/swan-inn.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26102240.jpg?k=61625c35b4b8a13ace37cf080371151628a7b8b4ae8a8b6a284c34abfec80f87",
-    "credit": "The Swan Inn Swinbrook via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/gb/swan-inn.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26102394.jpg?k=ec5b5417d5a232279179a65c0290d4115d98f6570f7607a4d6c262bb61f152a6",
-    "credit": "The Swan Inn Swinbrook via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/gb/swan-inn.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26102233.jpg?k=c038ba91d902b1a2d1de256a471e387a5d7b7af540f0fb542d4f812629abbd18",
-    "credit": "The Swan Inn Swinbrook via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/gb/swan-inn.en-gb.html"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Burford",
-    "type": "town",
-    "lat": 51.8081927,
-    "lng": -1.6358183,
-    "driveMin": 8,
-    "distanceKm": 5.0,
-    "note": "Steep medieval high street of antique shops and tearooms.",
-    "newYear": null
-   },
-   {
-    "name": "Minster Lovell Hall ruins",
-    "type": "historic",
-    "lat": 51.7997259,
-    "lng": -1.5311043,
-    "driveMin": 12,
-    "distanceKm": 8.0,
-    "note": "Riverside ruin of a 15th-century manor. Free and open any reasonable daylight hour.",
-    "newYear": null
-   },
-   {
-    "name": "Bourton-on-the-Water",
-    "type": "village",
-    "lat": 51.8840725,
-    "lng": -1.7573118,
-    "driveMin": 25,
-    "distanceKm": 20.1,
-    "note": "Low stone bridges over the Windrush; quieter in midwinter.",
-    "newYear": null
-   },
-   {
-    "name": "Blenheim Palace",
-    "type": "historic",
-    "lat": 51.8474289,
-    "lng": -1.3774288,
-    "driveMin": 40,
-    "distanceKm": 33.8,
-    "note": "Palace and park. Winter opening days need checking.",
-    "newYear": null
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "The Swan Inn restaurant",
-    "driveMin": 0,
-    "note": "On site. Listing describes award-winning cooking.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   },
-   {
-    "name": "The Lamb Inn, Burford",
-    "driveMin": 8,
-    "note": "Old coaching inn with fires and a dining room.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "A pub New Year: dinner downstairs, the bar until midnight and a short walk to the churchyard and river for a quiet toast. No public fireworks display was found for Swinbrook or Burford.",
-   "fireworks": {
-    "status": "unverified",
-    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 8.5,
-   "romance": 8,
-   "wellness": 4,
-   "area": 9,
-   "nye": 7.5
-  },
-  "sources": [
-   "https://www.booking.com/hotel/gb/swan-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
-  ],
-  "journey": {
-   "kind": "uk",
-   "out": {
-    "km": 118.4,
-    "miles": 73.6,
-    "min": 109,
-    "roads": [
-     "A40",
-     "M40"
-    ],
-    "charged": []
-   },
-   "back": {
-    "km": 118.3,
-    "miles": 73.5,
-    "min": 109,
-    "roads": [
-     "A40",
-     "M40"
     ],
     "charged": []
    },
@@ -3259,468 +2192,6 @@
     "charged": [
      "blackwall"
     ]
-   },
-   "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
-  "id": "mill-house-maescar",
-  "name": "The Mill House",
-  "unitName": "Whole three-bedroom farmhouse cottage",
-  "country": "GB",
-  "region": "Bannau Brycheiniog (Brecon Beacons), Powys",
-  "locality": "Maescar, near Sennybridge",
-  "lat": 51.98481,
-  "lng": -3.5901,
-  "coordsNote": "Approximate: the platform hides the exact address",
-  "type": "Welsh farmhouse cottage",
-  "category": "mountain-forest-chalets",
-  "tags": [
-   "mountain view",
-   "river view",
-   "wood fire",
-   "bath",
-   "dark sky reserve",
-   "fire pit"
-  ],
-  "distinctive": "A 200-year-old Welsh farmhouse in a remote hamlet inside an official dark-sky reserve.",
-  "summary": "A traditional stone cottage on two floors in half an acre of grounds, with mountain and river views, an indoor fire, a bath and a fire pit. Walks start at the door and the local pub is a mile away on foot.",
-  "whyGo": [
-   "Whole farmhouse with a fire, bath and big views",
-   "Proper remoteness and dark skies",
-   "Pub within a mile's walk",
-   "Pen y Fan within reach for New Year's Day"
-  ],
-  "drawbacks": [
-   "One of the longer drives in the UK list",
-   "Cleanliness rated 4.8, slightly below most places here",
-   "Three bedrooms is more house than you need",
-   "Host must accept the request; remote lanes in winter"
-  ],
-  "booking": {
-   "platform": "Airbnb",
-   "url": "https://www.airbnb.co.uk/rooms/35783243?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T17:31:00Z",
-   "evidence": "Listing page with the dates applied showed \"£377 total\" and a Reserve button.",
-   "unitsLeft": null
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 377,
-   "verified": true,
-   "includes": "Airbnb total for the stay including cleaning and service fees",
-   "cancellation": "Partial refund if cancelled before check-in",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 4.93,
-   "scale": 5,
-   "count": 61,
-   "source": "Airbnb"
-  },
-  "room": {
-   "bed": "Three bedrooms (bed sizes not stated)",
-   "bathroom": "One bathroom with bath",
-   "bathtub": true,
-   "shower": "Not stated",
-   "heating": "Central heating plus indoor fire",
-   "kitchen": "Full kitchen",
-   "sizeSqm": null
-  },
-  "parking": "Free parking on site",
-  "privacy": "Entire cottage with private fenced garden",
-  "features": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": "private",
-   "bathtub": true,
-   "kitchen": true,
-   "entire": true,
-   "breakfast": false,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "fireplace": "Indoor fireplace (private) and outdoor fire pit",
-   "spa": null,
-   "included": null,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "No hot tub."
-  },
-  "checkIn": "Request to book",
-  "checkOut": "See listing",
-  "checkInFrom": "15:00",
-  "checkInUntil": null,
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-35783243/original/c35f7ef6-e5fb-4c7c-9635-eadc970e6a11.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243",
-    "trim": true
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-35783243/original/8375f512-7701-4f46-bdd6-d303e5923e07.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-35783243/original/0d6bff91-c0e1-435c-88ec-2068d30bfb93.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/2aa74bb6-217e-4ed4-8546-0c18b9876c5f.jpg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/a38616c0-0d9a-46bb-bd90-44706a552fa5.jpg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Brecon",
-    "type": "town",
-    "lat": 51.950949,
-    "lng": -3.3922293,
-    "driveMin": 27,
-    "distanceKm": 18.9,
-    "note": "Market town with a cathedral and canal basin.",
-    "newYear": null
-   },
-   {
-    "name": "Pen y Fan (Pont ar Daf)",
-    "type": "nature",
-    "lat": 51.8686891,
-    "lng": -3.4713547,
-    "driveMin": 27,
-    "distanceKm": 21.2,
-    "note": "The main path up the highest peak in southern Britain. Check conditions.",
-    "newYear": null
-   },
-   {
-    "name": "Llandovery",
-    "type": "town",
-    "lat": 51.9954586,
-    "lng": -3.7977071,
-    "driveMin": 28,
-    "distanceKm": 22.6,
-    "note": "Drovers' town with cafés.",
-    "newYear": null
-   },
-   {
-    "name": "Usk Reservoir",
-    "type": "nature",
-    "lat": 51.942347,
-    "lng": -3.7191597,
-    "driveMin": 40,
-    "distanceKm": 15.9,
-    "note": "Quiet forest-ringed water with a level walk.",
-    "newYear": null
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "Village pub (per the listing)",
-    "driveMin": null,
-    "note": "About a mile on foot. Name and New Year hours not confirmed.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "Fire lit, supper cooked, then outside to the fire pit under a properly dark sky.",
-   "fireworks": {
-    "status": "unverified",
-    "detail": "No public display. Fireworks are inappropriate in a dark-sky reserve and farming country.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 7.5,
-   "romance": 8.5,
-   "wellness": 5,
-   "area": 8.5,
-   "nye": 7.5
-  },
-  "sources": [
-   "https://www.airbnb.co.uk/rooms/35783243?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  ],
-  "journey": {
-   "kind": "uk",
-   "out": {
-    "km": 291.5,
-    "miles": 181.2,
-    "min": 251,
-    "roads": [
-     "A40",
-     "M4",
-     "M48",
-     "B4293"
-    ],
-    "charged": []
-   },
-   "back": {
-    "km": 290.7,
-    "miles": 180.6,
-    "min": 250,
-    "roads": [
-     "A40",
-     "B4293",
-     "M48"
-    ],
-    "charged": []
-   },
-   "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
-  "id": "hermitage-sapperton",
-  "name": "The Hermitage",
-  "unitName": "Whole one-bedroom house",
-  "country": "GB",
-  "region": "Cotswolds, Gloucestershire",
-  "locality": "Sapperton, near Cirencester",
-  "lat": 51.72297,
-  "lng": -2.11299,
-  "coordsNote": "Approximate: the platform hides the exact address",
-  "type": "Cotswold cottage",
-  "category": "countryside-cottages",
-  "tags": [
-   "Cotswold village",
-   "whole house",
-   "full kitchen",
-   "two pubs nearby"
-  ],
-  "distinctive": "A private one-bedroom house in Sapperton, a quiet Cotswold village near Cirencester.",
-  "summary": "A whole house for two in one of the quieter, wooded corners of the Cotswolds, with a full kitchen, dishwasher, radiant heating and a private patio. Every review category is rated 5.0.",
-  "whyGo": [
-   "Entire private house in a real Cotswold village",
-   "Airbnb 5.0 across all six categories",
-   "Full kitchen for a private New Year dinner",
-   "Cirencester about a quarter of an hour away"
-  ],
-  "drawbacks": [
-   "Only 16 reviews so far",
-   "No fireplace or bath listed",
-   "About 2 h 30 from Islington"
-  ],
-  "booking": {
-   "platform": "Airbnb",
-   "url": "https://www.airbnb.co.uk/rooms/1684237926082831345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T16:30:00Z",
-   "evidence": "Listing page with the dates applied showed \"£360 total\" and a Reserve button.",
-   "unitsLeft": null
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 360,
-   "verified": true,
-   "includes": "Airbnb total for the stay including cleaning and service fees",
-   "cancellation": "See listing",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 5.0,
-   "scale": 5,
-   "count": 16,
-   "source": "Airbnb"
-  },
-  "room": {
-   "bed": "One bed (size not stated)",
-   "bathroom": "Private bathroom",
-   "bathtub": null,
-   "shower": "Not itemised on the listing",
-   "heating": "Radiant heating",
-   "kitchen": "Full kitchen with dishwasher",
-   "sizeSqm": null
-  },
-  "parking": "Free parking on site",
-  "privacy": "Entire house with private patio",
-  "features": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": null,
-   "bathtub": false,
-   "kitchen": true,
-   "entire": true,
-   "breakfast": false,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "fireplace": null,
-   "spa": null,
-   "included": null,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "No wellness facilities."
-  },
-  "checkIn": "See listing",
-  "checkOut": "See listing",
-  "checkInFrom": "15:00",
-  "checkInUntil": null,
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684237926082831345/original/cad86978-3910-4304-9edb-9820e41cc3e1.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/1684237926082831345"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684237926082831345/original/fdf69f53-6f80-4797-a051-3b81ca77bca4.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/1684237926082831345"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684237926082831345/original/d4e10871-ad93-434a-9818-668bafeccfcb.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/1684237926082831345"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684237926082831345/original/4f4f7fdc-aaea-42ad-be06-dd3863d767e7.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/1684237926082831345"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684237926082831345/original/52a1e124-3b5b-44be-8a3a-870d402a7551.jpeg?im_w=1200",
-    "credit": "Host photo via Airbnb",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/1684237926082831345"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Cirencester",
-    "type": "town",
-    "lat": 51.7171029,
-    "lng": -1.9661616,
-    "driveMin": 13,
-    "distanceKm": 12.2,
-    "note": "Roman town with a big market place and church.",
-    "newYear": null
-   },
-   {
-    "name": "Bibury",
-    "type": "village",
-    "lat": 51.7584968,
-    "lng": -1.8347987,
-    "driveMin": 24,
-    "distanceKm": 24.5,
-    "note": "Arlington Row and the trout stream.",
-    "newYear": null
-   },
-   {
-    "name": "Painswick",
-    "type": "village",
-    "lat": 51.7857347,
-    "lng": -2.1947188,
-    "driveMin": 21,
-    "distanceKm": 16.2,
-    "note": "Hilltop wool town with a yew-filled churchyard.",
-    "newYear": null
-   },
-   {
-    "name": "Westonbirt Arboretum",
-    "type": "nature",
-    "lat": 51.6058011,
-    "lng": -2.2237374,
-    "driveMin": 25,
-    "distanceKm": 20.1,
-    "note": "National arboretum. Winter light trail dates need checking.",
-    "newYear": null
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "The Bell at Sapperton",
-    "driveMin": null,
-    "note": "Village dining pub.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   },
-   {
-    "name": "The Daneway Inn",
-    "driveMin": null,
-    "note": "Canal-side pub in the valley below.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "Walk to the pub, then home through a dark, quiet village.",
-   "fireworks": {
-    "status": "unverified",
-    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 8,
-   "romance": 8,
-   "wellness": 3,
-   "area": 9,
-   "nye": 7
-  },
-  "sources": [
-   "https://www.airbnb.co.uk/rooms/1684237926082831345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  ],
-  "journey": {
-   "kind": "uk",
-   "out": {
-    "km": 168.5,
-    "miles": 104.7,
-    "min": 141,
-    "roads": [
-     "A40",
-     "M4",
-     "A419"
-    ],
-    "charged": []
-   },
-   "back": {
-    "km": 167.6,
-    "miles": 104.1,
-    "min": 141,
-    "roads": [
-     "A419",
-     "M4",
-     "A40"
-    ],
-    "charged": []
    },
    "notes": []
   },
@@ -8067,338 +6538,6 @@
   "tierReason": null
  },
  {
-  "id": "clos-saint-joseph-yvetot",
-  "name": "Le Clos Saint Joseph",
-  "unitName": "Superior Double Room (ground floor, own entrance)",
-  "country": "FR",
-  "region": "Pays de Caux, Normandy",
-  "locality": "Sainte-Marie-des-Champs (Yvetot), Seine-Maritime",
-  "lat": 49.629547,
-  "lng": 0.772771,
-  "coordsNote": "Property location",
-  "type": "Manor house",
-  "category": "spa-wellness",
-  "tags": [
-   "historic",
-   "village"
-  ],
-  "distinctive": "A 19th-century brick manor with a hot tub and sauna used at set times, and a beamed ground-floor room with its own door.",
-  "summary": "A B&B in a 19th-century brick house and outbuildings on the edge of Yvetot. The Superior Double is on the ground floor with its own entrance, timber beams and a terrace on the garden. The hot tub and sauna are used at fixed times, and the Seine abbeys, Rouen and the Alabaster Coast are all within easy reach.",
-  "whyGo": [
-   "Hot tub and sauna on site in midwinter",
-   "Independent ground-floor room, so you come and go as you please",
-   "9.2 on Booking (76) and 4.94 from 237 reviews on Airbnb",
-   "Central for Rouen (30 min), the Seine loops and the chalk coast"
-  ],
-  "drawbacks": [
-   "Spa is shared and run at fixed times, and Booking flags the hot tub as an extra charge: confirm cost and slots",
-   "Heated outdoor pool is closed in winter",
-   "Breakfast is extra (€13 per person)",
-   "Non-refundable",
-   "Edge-of-town setting rather than deep countryside"
-  ],
-  "booking": {
-   "platform": "Booking.com",
-   "url": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T16:34:17Z",
-   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Superior Double Room, €217 including taxes and charges. Also bookable on its own Airbnb page for the same dates (£179 total, Reserve button).",
-   "unitsLeft": 1
-  },
-  "price": {
-   "currency": "EUR",
-   "amount": 217,
-   "verified": true,
-   "includes": "Room only",
-   "cancellation": "Non-refundable, pay online",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 9.2,
-   "scale": 10,
-   "count": 76,
-   "source": "Booking.com"
-  },
-  "room": {
-   "bed": "Large double (queen)",
-   "bathroom": "Private attached bathroom",
-   "bathtub": null,
-   "shower": "Shower",
-   "heating": "Heated (type not stated)",
-   "kitchen": "none",
-   "sizeSqm": 27
-  },
-  "parking": "Free parking on site",
-  "privacy": "Self-contained suite",
-  "features": {
-   "hotTub": "shared",
-   "sauna": "shared",
-   "pool": null,
-   "spa": true,
-   "fireplace": null,
-   "bathtub": false,
-   "kitchen": false,
-   "entire": false,
-   "breakfast": false,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": "Shared",
-   "sauna": "Shared",
-   "pool": "Shared outdoor pool, closed in winter",
-   "fireplace": null,
-   "spa": "Hot tub and sauna open at set times; seasonal heated outdoor pool",
-   "included": false,
-   "extraCharges": "Booking lists the hot tub/spa as an additional charge (amount not shown)",
-   "openOverNewYear": "unconfirmed",
-   "notes": "Pool is seasonal and closed in winter. Ask the hosts for slot times and price for 31 Dec and 1 Jan."
-  },
-  "checkIn": "14:00–19:00 (tell the hosts your arrival time)",
-  "checkOut": "10:30–11:00",
-  "checkInFrom": "14:00",
-  "checkInUntil": "19:00",
-  "checkOutBy": "11:00",
-  "images": [
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/812749963.jpg?k=df9954638bc1c54107c9cefe879dfb914ddce365232a7854a9d891c3bb6a130f&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/841465332.jpg?k=05b7ce0be947c982b9868e9c6b468c0ad8d43a7827ad4bc866b8216d97ef0729&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838129070.jpg?k=fc0a795bcdf9857887a5a7adfbe558c02562e37db710d5a866ba26670046375b&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838129071.jpg?k=ac678e5ff00b1926c53f619426059a3c570e78c82784dbecf211a2161fe0eec3&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/544982471.jpg?k=08114dc9ba75fce123ebadc940b4ccab3e3a5583be8f318472cc41555d3c0819&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/812753952.jpg?k=4fb5910e3af1abe9cc5c7c4f812d3d1640b8d4f546f7eb115f6af619d8c37668&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/841466068.jpg?k=5115ed830d137a5e615447c933b639260131644ec6cda2c0f7b124eb0ca9df48&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Yvetot",
-    "type": "town",
-    "lat": 49.617,
-    "lng": 0.755,
-    "driveMin": 3,
-    "distanceKm": 2,
-    "note": "Market town with a striking round stained-glass church",
-    "newYear": "Shops shut 1 Jan"
-   },
-   {
-    "name": "Caudebec-en-Caux and Villequier",
-    "type": "village",
-    "lat": 49.525,
-    "lng": 0.726,
-    "driveMin": 17,
-    "distanceKm": 14,
-    "note": "Seine-side villages with river walks",
-    "newYear": "Riverside walks any day"
-   },
-   {
-    "name": "Abbaye de Jumièges",
-    "type": "attraction",
-    "lat": 49.432,
-    "lng": 0.819,
-    "driveMin": 36,
-    "distanceKm": 28,
-    "note": "One of the great abbey ruins of Normandy",
-    "newYear": "Site closed 1 Jan; 31 Dec hours not checked"
-   },
-   {
-    "name": "Rouen",
-    "type": "town",
-    "lat": 49.44,
-    "lng": 1.095,
-    "driveMin": 30,
-    "distanceKm": 35,
-    "note": "Cathedral, half-timbered streets and the Gros-Horloge",
-    "newYear": "Old town walk any day; museums closed 1 Jan"
-   },
-   {
-    "name": "Veules-les-Roses",
-    "type": "village",
-    "lat": 49.875,
-    "lng": 0.798,
-    "driveMin": 39,
-    "distanceKm": 31,
-    "note": "Thatched cottages along a tiny river ending at a chalk-cliff beach",
-    "newYear": "Village and beach any day"
-   },
-   {
-    "name": "Fécamp",
-    "type": "town",
-    "lat": 49.758,
-    "lng": 0.374,
-    "driveMin": 42,
-    "distanceKm": 44,
-    "note": "Fishing port under high chalk cliffs",
-    "newYear": "Clifftop walks any day"
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "Auberge du Val au Cesne, Croix-Mare",
-    "driveMin": 9,
-    "note": "Half-timbered Norman inn in a wooded valley",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   },
-   {
-    "name": "Manoir de Rétival, Caudebec-en-Caux",
-    "driveMin": 17,
-    "note": "Chef's-table restaurant above the Seine",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "An early-evening sauna and hot tub if slots are offered, dinner at a Norman inn (book immediately), and a quiet midnight in your own ground-floor room.",
-   "fireworks": {
-    "status": "none-known",
-    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 7.5,
-   "romance": 7,
-   "wellness": 7,
-   "area": 7.5,
-   "nye": 6
-  },
-  "sources": [
-   "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html",
-   "https://www.airbnb.co.uk/rooms/18185325"
-  ],
-  "journey": {
-   "kind": "eu",
-   "legs": {
-    "calais": {
-     "out": {
-      "km": 229.3,
-      "miles": 142.5,
-      "min": 149,
-      "roads": [
-       "A 16",
-       "A 28",
-       "A 29"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 230.5,
-      "miles": 143.3,
-      "min": 151,
-      "roads": [
-       "A 29",
-       "A 28",
-       "A 16",
-       "A 216"
-      ],
-      "charged": []
-     }
-    },
-    "coquelles": {
-     "out": {
-      "km": 218.6,
-      "miles": 135.8,
-      "min": 140,
-      "roads": [
-       "A 16",
-       "A 28",
-       "A 29"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 218.6,
-      "miles": 135.8,
-      "min": 144,
-      "roads": [
-       "A 29",
-       "A 28",
-       "A 16"
-      ],
-      "charged": []
-     }
-    },
-    "dunkirk": {
-     "out": {
-      "km": 252.5,
-      "miles": 156.9,
-      "min": 163,
-      "roads": [
-       "A 16",
-       "A 28",
-       "A 29"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 252.8,
-      "miles": 157.1,
-      "min": 163,
-      "roads": [
-       "A 29",
-       "A 28",
-       "A 16"
-      ],
-      "charged": []
-     }
-    }
-   },
-   "notes": [],
-   "tolls": [
-    {
-     "name": "A16 to Abbeville",
-     "eurOneWay": 9.3,
-     "verified": true,
-     "note": "Official Sanef class 1 tariff, in force since 1 Feb 2026.",
-     "alt": null
-    },
-    {
-     "name": "A29 Saint-Saëns towards Yvetot",
-     "eurOneWay": 9.5,
-     "verified": false,
-     "note": "Upper estimate: this is the full tariff to Le Havre; Yvetot is a shorter stretch.",
-     "alt": null
-    }
-   ]
-  },
-  "tier": "beyond",
-  "tierReason": "About 8 h 23 door to door by the cheapest ferry, past your eight-hour limit."
- },
- {
   "id": "woodward-farm-house-appleton-le-moors",
   "name": "Woodward Farm House",
   "unitName": "Deluxe Double Room with Bath",
@@ -8894,274 +7033,6 @@
      "M25",
      "M4",
      "A40"
-    ],
-    "charged": []
-   },
-   "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
-  "id": "green-grove-country-house-malhamdale",
-  "name": "Green Grove Country House",
-  "unitName": "Executive Suite",
-  "country": "GB",
-  "region": "Yorkshire Dales",
-  "locality": "Bell Busk (Malhamdale), near Skipton, North Yorkshire",
-  "lat": 54.00214,
-  "lng": -2.14741,
-  "coordsNote": "Property location",
-  "type": "Bed and breakfast",
-  "category": "hidden-gems",
-  "tags": [
-   "historic",
-   "river",
-   "breakfast included"
-  ],
-  "distinctive": "A beamed suite in the oldest part of a converted stone barn on the River Aire, ten minutes below Malham Cove, with a 9.8 guest score.",
-  "summary": "A small, very highly rated country B&B in a stone barn conversion at the quiet southern end of Malhamdale. The Executive Suite sits in the oldest part of the building under vaulted, beamed ceilings, with its own sitting area, a walk-in wardrobe and views to the river in front and the garden and Dales behind. Guests share a vaulted lounge with a fire, and breakfast is rated exceptional.",
-  "whyGo": [
-   "Malham Cove, Gordale Scar and Janet's Foss are 12 to 17 minutes away: the best short winter walks in the Dales",
-   "The suite is 35 sq m with a separate sitting area, super-king bed and wet-room shower, not just a B&B bedroom",
-   "9.8 from 246 Booking.com reviews, with breakfast included",
-   "Skipton (castle, canal, restaurants) is 14 minutes away for an easy afternoon"
-  ],
-  "drawbacks": [
-   "Shower only: no bath, no hot tub or spa",
-   "Rate is non-refundable and it is the last suite showing",
-   "No dinner on site as far as the listing shows; New Year's Eve dinner means a 7 to 14 minute drive and a booked table",
-   "Checkout is by 10:30"
-  ],
-  "booking": {
-   "platform": "Booking.com",
-   "url": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T16:46:00Z",
-   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Executive Suite bookable at £364, 'We have 1 left'",
-   "unitsLeft": 1
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 364,
-   "verified": true,
-   "includes": "Breakfast (rated exceptional), free parking, WiFi",
-   "cancellation": "Non-refundable",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 9.8,
-   "scale": 10,
-   "count": 246,
-   "source": "Booking.com"
-  },
-  "room": {
-   "bed": "Extra-large double (181 to 210 cm)",
-   "bathroom": "Private en-suite shower room",
-   "bathtub": false,
-   "shower": "Wet-room style walk-in shower",
-   "heating": "Heating listed (radiators visible in photos)",
-   "kitchen": "none (fridge, kettle)",
-   "sizeSqm": 35
-  },
-  "parking": "Free private parking on site",
-  "privacy": "Self-contained suite",
-  "features": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": "shared",
-   "bathtub": false,
-   "kitchen": false,
-   "entire": false,
-   "breakfast": true,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "fireplace": "In the shared lounge",
-   "spa": null,
-   "included": null,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "No spa facilities. The guest lounge has a fire (seen in listing photos); the suite has its own sitting area. Slippers and toiletries provided."
-  },
-  "checkIn": "16:00 to 23:30",
-  "checkOut": "Until 10:30",
-  "checkInFrom": "16:00",
-  "checkInUntil": "23:30",
-  "checkOutBy": "10:30",
-  "images": [
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73746309.jpg?k=a13032a37e17f9639856f931ffdf7b08e70ac4b73ebef60cef78427b581a894e",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838821543.jpg?k=7c9430c1b850c734a893000889a0171ab4139bc8d9793173f188a2155d587824",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73759887.jpg?k=562b34f95b4b1c9b67f42e10829f67318015e24e87b1082f843169cf315dd52f",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73759975.jpg?k=327995fae3881c40e7fe748a4f1dabf76702a52f758bbc9945bd324c5cd45fbb",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73759970.jpg?k=027a63487bc40d18a985a6e995e9fe59fa69f89377884df6dfea37b77b5ee475",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426007514.jpg?k=5a6f6ad5b34fb8a12f910270bd15810cf3b2c8cd4a8f49370de2ed75f5d396d4",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/743972204.jpg?k=a72c3d56a9b6b99f1c51e2b170514e08c64b78277387e76c3cab46d7c31f8427",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/63044050.jpg?k=282a9f8507c03e524e0def4b5ed3b5a846cddf4cf4a2b436facda3b7b72a6497",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Malham and Malham Cove",
-    "type": "walk",
-    "lat": 54.0613,
-    "lng": -2.1537,
-    "driveMin": 12,
-    "distanceKm": 7.3,
-    "note": "The great limestone amphitheatre, a flat 20-minute walk from the village; Janet's Foss waterfall is nearby.",
-    "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
-   },
-   {
-    "name": "Gordale Scar",
-    "type": "nature",
-    "lat": 54.072,
-    "lng": -2.131,
-    "driveMin": 17,
-    "distanceKm": 9.5,
-    "note": "A dramatic limestone gorge reached by a short level path.",
-    "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
-   },
-   {
-    "name": "Skipton",
-    "type": "town",
-    "lat": 53.962,
-    "lng": -2.0163,
-    "driveMin": 14,
-    "distanceKm": 11.6,
-    "note": "Market town with a medieval castle, canal basin and plenty of places to eat.",
-    "newYear": "Town and canal towpath fine both days; shops and the castle likely closed on 1 Jan (not checked)."
-   },
-   {
-    "name": "Settle",
-    "type": "town",
-    "lat": 54.0686,
-    "lng": -2.2777,
-    "driveMin": 17,
-    "distanceKm": 13.6,
-    "note": "Small Dales market town under limestone crags; start of the Settle to Carlisle line.",
-    "newYear": "Good for a wander; expect most shops shut on 1 Jan."
-   },
-   {
-    "name": "Bolton Abbey",
-    "type": "walk",
-    "lat": 53.9836,
-    "lng": -1.888,
-    "driveMin": 21,
-    "distanceKm": 21.6,
-    "note": "Priory ruins and riverside walks on the Wharfe.",
-    "newYear": "Estate walks are a New Year's Day classic; car park charges apply; opening not checked."
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "The Angel at Hetton",
-    "driveMin": 12,
-    "note": "Michelin-starred inn; would need booking well ahead. Nothing about New Year's Eve on its home page when checked.",
-    "nyeStatus": "unconfirmed",
-    "source": "https://angelhetton.co.uk/"
-   },
-   {
-    "name": "The Lister Arms, Malham",
-    "driveMin": 12,
-    "note": "Village-green inn with open fires. Its Christmas page runs a festive dining offer up to 1 January 2027 and advises booking over the festive period; no specific New Year's Eve event listed.",
-    "nyeStatus": "unconfirmed",
-    "source": "https://www.listerarms.co.uk/christmas"
-   },
-   {
-    "name": "Masons Arms, Gargrave",
-    "driveMin": 7,
-    "note": "Nearest village pub; opening not checked.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "A quiet one: an early dinner at a booked table in Malham, Hetton or Skipton, then back to the fire in the guest lounge or the suite's own sitting area for midnight. No public event found in the dale.",
-   "fireworks": {
-    "status": "none-known",
-    "detail": "No public New Year's Eve fireworks found for Malhamdale or Skipton for 31 Dec 2026.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 8,
-   "romance": 7.5,
-   "wellness": 4.5,
-   "area": 8.5,
-   "nye": 5.5
-  },
-  "sources": [
-   "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
-   "https://www.listerarms.co.uk/christmas",
-   "https://angelhetton.co.uk/"
-  ],
-  "journey": {
-   "kind": "uk",
-   "out": {
-    "km": 363.3,
-    "miles": 225.8,
-    "min": 277,
-    "roads": [
-     "M1",
-     "M62",
-     "A650",
-     "A65"
-    ],
-    "charged": []
-   },
-   "back": {
-    "km": 363.3,
-    "miles": 225.8,
-    "min": 276,
-    "roads": [
-     "A65",
-     "A650",
-     "M62",
-     "M1"
     ],
     "charged": []
    },
@@ -11096,296 +8967,6 @@
   "tierReason": null
  },
  {
-  "id": "wren-lodge-lingwood-norfolk",
-  "name": "Wren Lodge",
-  "unitName": "Entire log cabin (studio) with private hot tub",
-  "country": "GB",
-  "region": "Norfolk (Broads fringe)",
-  "locality": "Lingwood and Burlingham",
-  "lat": 52.6226,
-  "lng": 1.4911,
-  "coordsNote": "Approximate: the platform hides the exact address",
-  "type": "Log cabin",
-  "category": "hot-tub-retreats",
-  "tags": [
-   "private hot tub",
-   "log cabin",
-   "enclosed garden",
-   "self catering",
-   "Norfolk Broads"
-  ],
-  "distinctive": "The only private hot tub we found still bookable for New Year's Eve in the east of England at a sensible price: a simple pine cabin with its own tub on the deck and a fenced garden.",
-  "summary": "A small pine log cabin in a fenced garden plot between Norwich and the Broads, with a private hot tub on the deck, kitchenette, shower room and a welcome bottle of fizz mentioned in reviews. It is honest and homely rather than designer: orange-pine walls, a double bed tucked into a corner of the studio, a small table for two. What it offers is privacy, bubbles under a (hopefully) clear Norfolk sky at midnight and a price that leaves room for a good dinner out.",
-  "whyGo": [
-   "Private hot tub on your own deck, not shared",
-   "£296 all-in for both nights, and still free to cancel until 14:00 on 30 Dec",
-   "4.96 from 57 reviews, Guest favourite, Superhost",
-   "Norwich, the Broads and the Horsey seal colony all within 25 minutes",
-   "Free New Year's Day fireworks at Great Yarmouth (1 Jan, 5:30pm) 18 minutes away"
-  ],
-  "drawbacks": [
-   "Interior is plain varnished pine with basic furnishings; do not expect boutique styling",
-   "Studio layout: bed, table and kitchenette share one room",
-   "Bed size is not stated on the listing (photos show a double in an alcove)",
-   "No fireplace or wood burner",
-   "Village setting is ordinary commuter Norfolk rather than a beauty spot",
-   "Check-out is 10:00"
-  ],
-  "booking": {
-   "platform": "Airbnb",
-   "url": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T17:01:00Z",
-   "evidence": "Airbnb listing page opened with 31 Dec 2026 to 2 Jan 2027, 2 adults: booking panel showed '£296 total' with a Reserve button (checked four times between 16:20 and 17:01 UTC).",
-   "unitsLeft": null
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 296,
-   "verified": true,
-   "includes": "2 nights for 2 adults, all Airbnb fees and cleaning as shown in the panel total",
-   "cancellation": "Free cancellation before 14:00 on 30 December; partial refund if cancelled before check-in on 31 December",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 4.96,
-   "scale": 5,
-   "count": 57,
-   "source": "Airbnb"
-  },
-  "room": {
-   "bed": "Bed size not stated (listing: studio, 2 beds; photos show a double bed in an alcove)",
-   "bathroom": "Private shower room inside the cabin (basin, WC, shower cubicle)",
-   "bathtub": false,
-   "shower": true,
-   "heating": "Heating listed",
-   "kitchen": "Kitchenette: microwave, fridge, air fryer, toaster, kettle",
-   "sizeSqm": null
-  },
-  "parking": "Free parking on premises",
-  "privacy": "Whole place, just for the two of you",
-  "features": {
-   "hotTub": "private",
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": null,
-   "bathtub": false,
-   "kitchen": true,
-   "entire": true,
-   "breakfast": false,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": "Private hot tub",
-   "sauna": null,
-   "pool": null,
-   "fireplace": null,
-   "spa": null,
-   "included": true,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "Private hot tub on the deck, listed as an included amenity with no seasonal restriction stated; confirm with the host that it will be heated for arrival. Listing also mentions gym equipment and table tennis."
-  },
-  "checkIn": "After 14:00",
-  "checkOut": "Before 10:00",
-  "checkInFrom": "14:00",
-  "checkInUntil": null,
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/c2b5da11-b644-46d3-ad41-dbb14d90d7c6.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/862718dc-d009-436b-b8ff-0d3b5294b43c.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/c7c19d53-b7a7-49f1-86c3-1b7bf0e2deeb.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/cdf54792-58db-441f-a2a2-c0e2c870f5b3.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-   },
-   {
-    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/2d929722-59df-4e22-b30b-533f746207ca.jpeg",
-    "credit": "Airbnb listing",
-    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Ranworth Broad and St Helen's church",
-    "type": "nature",
-    "lat": 52.679,
-    "lng": 1.488,
-    "driveMin": 9,
-    "distanceKm": 8.0,
-    "note": "Boardwalk through wet woodland to the broad, and the 'cathedral of the Broads' with its tower view.",
-    "newYear": "Open-access staithe and boardwalk; visitor centre and church tower opening not checked for New Year."
-   },
-   {
-    "name": "Norwich (cathedral, Elm Hill, the Lanes)",
-    "type": "city",
-    "lat": 52.6309,
-    "lng": 1.2974,
-    "driveMin": 18,
-    "distanceKm": 17.5,
-    "note": "Medieval streets, market and a fine Norman cathedral.",
-    "newYear": "Open every day over Christmas and New Year with altered hours; a cathedral post gives 1 Jan as 10:00-16:00. New Year's Day organ recital 11am and Eucharist 12 noon. 31 Dec hours not confirmed."
-   },
-   {
-    "name": "Wroxham and Hoveton",
-    "type": "village",
-    "lat": 52.7147,
-    "lng": 1.4101,
-    "driveMin": 17,
-    "distanceKm": 16.3,
-    "note": "Riverside 'capital of the Broads'.",
-    "newYear": "Unconfirmed: no dated source found. The riverside and village are walkable any day, but assume boat trips and day-boat hire are not running in midwinter and check shops/cafes before going."
-   },
-   {
-    "name": "Horsey Gap grey seal colony",
-    "type": "wildlife",
-    "lat": 52.7556,
-    "lng": 1.6506,
-    "driveMin": 22,
-    "distanceKm": 23.1,
-    "note": "Hundreds of seal pups on the beach in midwinter, watched from the dunes.",
-    "newYear": "Doable both days, peak pupping season. Wardens on duty through the Christmas school holidays; view from dune viewing areas (beach closed). Horsey Gap car park is pay-and-display, fills early."
-   },
-   {
-    "name": "Great Yarmouth seafront and Britannia Pier",
-    "type": "coast",
-    "lat": 52.608,
-    "lng": 1.734,
-    "driveMin": 18,
-    "distanceKm": 18.9,
-    "note": "Old-school seaside front.",
-    "newYear": "Free New Year's Day fireworks from Britannia Pier at 5:30pm on Fri 1 Jan 2027 (pier open 12:00-20:00)."
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "The White Horse, Upton",
-    "driveMin": 6,
-    "note": "Community-owned Broads village pub. NYE: food 12-8pm, bar 12pm-1am, free-entry 80s party with live band The Avi80rs ('See out 2026'). NYD: bar 12-9pm, food 12-7pm.",
-    "nyeStatus": "confirmed-open",
-    "source": "https://www.whitehorseupton.com/"
-   },
-   {
-    "name": "The Fur & Feather Inn, Woodbastwick",
-    "driveMin": 11,
-    "note": "Thatched Woodforde's brewery tap. Social post: 'See out 2026' NYE with live music from Forged, food served until 9pm. Not listed on pub's own site; no ticket price given.",
-    "nyeStatus": "confirmed-open",
-    "source": "https://www.facebook.com/VisittheBroads/posts/good-food-great-beer-and-plenty-of-festive-cheer-theres-always-a-warm-welcome-at/1461931179429247/"
-   },
-   {
-    "name": "The Kings Head, Blofield",
-    "driveMin": 5,
-    "note": "Gastro pub ~5 min away. Facebook post advertises an NYE brunch 9-11:30am and a New Year's Day 2027 brunch; NYE evening service not established. Tel 01603 336095.",
-    "nyeStatus": "unconfirmed",
-    "source": "https://www.facebook.com/kingsheadblofield/posts/-new-years-day-brunch-start-2027-the-right-way-and-join-us-at-the-kings-head-blo/1072693359126528/"
-   }
-  ],
-  "nye": {
-   "summary": "Midnight here is the hot tub and a bottle on your own deck. Two nearby Broads pubs are confirmed open on the night (the White Horse at Upton has a free-entry party with a band; the Fur & Feather has live music). No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. The only midnight display found is a ticketed hotel party at Coltishall; the free fireworks are on New Year's Day evening at Great Yarmouth.",
-   "fireworks": {
-    "status": "confirmed",
-    "detail": "Ticketed NYE only: Norfolk Mead Hotel (Coltishall, ~30 min) party + fireworks, 31 Dec 2026, doors 8pm, £45pp. No free public NYE display found. Free fireworks are on 1 Jan (see events).",
-    "source": "https://www.visitnorwich.co.uk/event/new-years-eve-party-and-fireworks/"
-   },
-   "events": [
-    {
-     "name": "Free New Year's Day Fireworks Extravaganza, Britannia Pier, Great Yarmouth",
-     "status": "confirmed",
-     "detail": "Fri 1 Jan 2027, pier open 12:00-20:00, 'BIG BANG' fireworks from 5:30pm, free. About 25 min drive.",
-     "source": "https://www.visitgreatyarmouth.co.uk/whats-on/free-new-years-day-fireworks-extravaganza-p2707301"
-    },
-    {
-     "name": "80s vs 90s New Year's Eve Party, The Pier Tavern, Britannia Pier",
-     "status": "confirmed",
-     "detail": "Listed 31 Dec 2026 - 1 Jan 2027; pier site says tickets £10. Party, not fireworks.",
-     "source": "https://www.visitgreatyarmouth.co.uk/whats-on/80s-vs-90s-new-years-eve-party-the-pier-tavern-p2706001"
-    },
-    {
-     "name": "Horsey Gap grey seal colony viewing",
-     "status": "possible",
-     "detail": "Peak pupping season. Friends of Horsey Seals say wardens are on duty through the Christmas school holidays; view from dune areas via Horsey Gap car park, not the beach. Page undated.",
-     "source": "https://www.friendsofhorseyseals.co.uk/visit/"
-    },
-    {
-     "name": "New Year's Day Organ Recital and Eucharist, Norwich Cathedral",
-     "status": "confirmed",
-     "detail": "Fri 1 Jan 2027: organ recital 11am, Eucharist at the High Altar 12 noon. Cathedral open daily over New Year with altered hours.",
-     "source": "https://www.networknorwich.co.uk/Articles/753458/Network_Norwich_and_Norfolk/Events/Events/Norwich_Cathedral_filled_with_carols_and_song.aspx"
-    },
-    {
-     "name": "Cromer Pier New Year's Day Fireworks",
-     "status": "confirmed",
-     "detail": "1 Jan 2027, display 5pm, free, non-ticketed. Roughly 50 min drive, so outside the 35 min range.",
-     "source": "https://www.visitnorthnorfolk.com/whats-on/new-years-day-fireworks-at-cromer-pier-2027-p2482181"
-    }
-   ]
-  },
-  "assessment": {
-   "quality": 6,
-   "romance": 6.5,
-   "wellness": 7.5,
-   "area": 6,
-   "nye": 5.5
-  },
-  "sources": [
-   "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2",
-   "https://www.visitnorwich.co.uk/event/new-years-eve-party-and-fireworks/"
-  ],
-  "journey": {
-   "kind": "uk",
-   "out": {
-    "km": 198.9,
-    "miles": 123.6,
-    "min": 152,
-    "roads": [
-     "A12",
-     "M11",
-     "A11",
-     "A14",
-     "A47"
-    ],
-    "charged": []
-   },
-   "back": {
-    "km": 194.3,
-    "miles": 120.8,
-    "min": 149,
-    "roads": [
-     "A47",
-     "A11",
-     "A14",
-     "M11",
-     "A12"
-    ],
-    "charged": []
-   },
-   "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
   "id": "fleece-inn-dolphinholme",
   "name": "The Fleece Inn",
   "unitName": "Double Room 6",
@@ -13229,281 +10810,6 @@
   "tierReason": null
  },
  {
-  "id": "passe-partout-oedelem",
-  "name": "Passe-Partout",
-  "unitName": "Deluxe Family Room with kitchen and terrace",
-  "country": "BE",
-  "region": "West Flanders",
-  "locality": "Oedelem, near Bruges",
-  "lat": 51.18011,
-  "lng": 3.30057,
-  "coordsNote": "Property location",
-  "type": "Countryside B&B suite",
-  "category": "countryside-cottages",
-  "tags": [
-   "near Bruges",
-   "private kitchen",
-   "terrace",
-   "garden",
-   "free parking"
-  ],
-  "distinctive": "A self-contained garden suite with its own kitchen and patio in the polders east of Bruges.",
-  "summary": "A large room with private kitchen, bathroom, terrace and garden view at a small rural B&B seven kilometres from Bruges. Outdoor fireplace and bar in the garden.",
-  "whyGo": [
-   "Space and a kitchen, so you can eat in",
-   "Booking.com 9.5",
-   "Bruges and Damme within fifteen minutes",
-   "Free parking"
-  ],
-  "drawbacks": [
-   "Only 47 reviews",
-   "Breakfast not included",
-   "Two large double beds in a family room, so less intimate",
-   "You must drive into Bruges"
-  ],
-  "booking": {
-   "platform": "Booking.com",
-   "url": "https://www.booking.com/hotel/be/passe-partout.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T16:40:00Z",
-   "evidence": "Booking.com rooms table listed \"Deluxe Family Room\" at £316 for the dates.",
-   "unitsLeft": null
-  },
-  "price": {
-   "currency": "GBP",
-   "amount": 316,
-   "verified": true,
-   "includes": "Taxes and charges. Breakfast not included.",
-   "cancellation": "Partially refundable",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 9.5,
-   "scale": 10,
-   "count": 47,
-   "source": "Booking.com"
-  },
-  "room": {
-   "bed": "Two Large double (151 to 180 cm) beds",
-   "bathroom": "Private bathroom",
-   "bathtub": null,
-   "shower": "Not stated",
-   "heating": "Heating",
-   "kitchen": "Private kitchen",
-   "sizeSqm": 36
-  },
-  "parking": "Free parking",
-  "privacy": "Self-contained room with private patio",
-  "features": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": "outdoor",
-   "bathtub": false,
-   "kitchen": true,
-   "entire": false,
-   "breakfast": false,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "fireplace": "Outdoor fireplace (shared)",
-   "spa": null,
-   "included": null,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": "No spa facilities."
-  },
-  "checkIn": "16:00-20:00",
-  "checkOut": null,
-  "checkInFrom": "16:00",
-  "checkInUntil": "20:00",
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/95195041.jpg?k=5e79c6d89fed2f9b42a2ef15a5d45026a30f25200c755c8e9eba60d10316c966",
-    "credit": "Passe-Partout via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/205632642.jpg?k=578388eb275a108b87e7c85f5a89d16940fda30d2045470af87cb276827eeb3a",
-    "credit": "Passe-Partout via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/95195202.jpg?k=e788a7131d75d603c9f54f0e2420a8c41c043bb2ffa3214dad94f94ed86e7416",
-    "credit": "Passe-Partout via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/304317145.jpg?k=63ac0d8f971fedd40cf932c31d64341036b1d62d23ae846fae1c38aa5d70876c",
-    "credit": "Passe-Partout via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/68477521.jpg?k=9eae960daacbf790b92a4ca9f0b1ea11dad32cca1d9d8029c8341a626fb24b60",
-    "credit": "Passe-Partout via Booking.com",
-    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Bruges Markt and Belfry",
-    "type": "town",
-    "lat": 51.2087089,
-    "lng": 3.2243951,
-    "driveMin": 14,
-    "distanceKm": 7.9,
-    "note": "The medieval centre.",
-    "newYear": null
-   },
-   {
-    "name": "Damme",
-    "type": "village",
-    "lat": 51.2514978,
-    "lng": 3.281482,
-    "driveMin": 16,
-    "distanceKm": 10.8,
-    "note": "Canal-side village.",
-    "newYear": null
-   },
-   {
-    "name": "Sluis",
-    "type": "town",
-    "lat": 51.3256629,
-    "lng": 3.5166309,
-    "driveMin": 40,
-    "distanceKm": 31.8,
-    "note": "Dutch border town known for its restaurants.",
-    "newYear": null
-   },
-   {
-    "name": "Ghent",
-    "type": "town",
-    "lat": 51.0571809,
-    "lng": 3.7207652,
-    "driveMin": 41,
-    "distanceKm": 41.9,
-    "note": "Register the car for the low-emission zone first.",
-    "newYear": null
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "Bruges old town restaurants",
-    "driveMin": null,
-    "note": "Reserve a New Year's Eve table before you travel.",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "Cook in or drive to Bruges; return to a quiet garden for midnight.",
-   "fireworks": {
-    "status": "unverified",
-    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 7.5,
-   "romance": 7,
-   "wellness": 3,
-   "area": 9,
-   "nye": 8
-  },
-  "sources": [
-   "https://www.booking.com/hotel/be/passe-partout.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
-  ],
-  "journey": {
-   "kind": "eu",
-   "legs": {
-    "calais": {
-     "out": {
-      "km": 122.5,
-      "miles": 76.1,
-      "min": 91,
-      "roads": [
-       "A 16",
-       "E40"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 121.5,
-      "miles": 75.5,
-      "min": 90,
-      "roads": [
-       "E40",
-       "A 16",
-       "A 216"
-      ],
-      "charged": []
-     }
-    },
-    "coquelles": {
-     "out": {
-      "km": 123.6,
-      "miles": 76.8,
-      "min": 92,
-      "roads": [
-       "A 16",
-       "E40"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 123.5,
-      "miles": 76.8,
-      "min": 95,
-      "roads": [
-       "E40",
-       "A 16"
-      ],
-      "charged": []
-     }
-    },
-    "dunkirk": {
-     "out": {
-      "km": 98.5,
-      "miles": 61.2,
-      "min": 78,
-      "roads": [
-       "A 16",
-       "E40"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 96.9,
-      "miles": 60.2,
-      "min": 75,
-      "roads": [
-       "E40",
-       "A 16"
-      ],
-      "charged": []
-     }
-    }
-   },
-   "notes": [],
-   "tolls": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
   "id": "corner-beech-house-grange-over-sands",
   "name": "Corner Beech House",
   "unitName": "Deluxe Double Room",
@@ -13767,317 +11073,6 @@
     "charged": []
    },
    "notes": []
-  },
-  "tier": "main",
-  "tierReason": null
- },
- {
-  "id": "au-coin-de-paradis-samer",
-  "name": "Au Coin de Paradis",
-  "unitName": "Superior King Room (Suite Plume d'Ange)",
-  "country": "FR",
-  "region": "Boulonnais, Opal Coast",
-  "locality": "Samer, Pas-de-Calais",
-  "lat": 50.638741,
-  "lng": 1.741194,
-  "coordsNote": "Property location",
-  "type": "Bed and breakfast",
-  "category": "village-retreats",
-  "tags": [
-   "breakfast included",
-   "village"
-  ],
-  "distinctive": "An adults-only B&B suite in soft pinks with a king bed, a conservatory breakfast and free cancellation.",
-  "summary": "A small adults-only chambres d'hôtes in the market town of Samer with a freshly done room: blush walls, king-size bed, a pair of armchairs and a bright modern shower room. Breakfast is served in a conservatory on the garden. Boulogne's old town, Hardelot's dunes and Montreuil are all under half an hour.",
-  "whyGo": [
-   "Adults-only, 9.4 from 53 reviews",
-   "Free cancellation until 30 December: the most flexible rate in this set",
-   "Hardelot beach 14 minutes, Boulogne 21, Montreuil 25",
-   "Breakfast included"
-  ],
-  "drawbacks": [
-   "A pretty room rather than a destination: no fire, bath or spa",
-   "In a small town, not secluded countryside",
-   "Check-in only 18:00–20:00 and check-out by 10:00",
-   "No kitchen, so New Year's Eve dinner is out"
-  ],
-  "booking": {
-   "platform": "Booking.com",
-   "url": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
-  },
-  "availability": {
-   "status": "verified",
-   "checkedAt": "2026-12-28T16:34:17Z",
-   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Superior King Room, €216 including taxes and charges, breakfast included, free cancellation before 30 Dec.",
-   "unitsLeft": 1
-  },
-  "price": {
-   "currency": "EUR",
-   "amount": 216,
-   "verified": true,
-   "includes": "Continental breakfast",
-   "cancellation": "Free cancellation before 30 December 2026; pay online",
-   "notes": null,
-   "cleaning": 0,
-   "touristTax": 0,
-   "parking": 0,
-   "extras": []
-  },
-  "reviews": {
-   "score": 9.4,
-   "scale": 10,
-   "count": 53,
-   "source": "Booking.com"
-  },
-  "room": {
-   "bed": "Extra-large double (181 to 210 cm) (king)",
-   "bathroom": "Private bathroom",
-   "bathtub": null,
-   "shower": "Walk-in shower",
-   "heating": "Heated (type not stated)",
-   "kitchen": "none",
-   "sizeSqm": null
-  },
-  "parking": "Free private parking on site",
-  "privacy": "Self-contained suite",
-  "features": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "spa": false,
-   "fireplace": null,
-   "bathtub": false,
-   "kitchen": false,
-   "entire": false,
-   "breakfast": true,
-   "scenic": true,
-   "restaurantOnSite": false
-  },
-  "wellness": {
-   "hotTub": null,
-   "sauna": null,
-   "pool": null,
-   "fireplace": null,
-   "spa": null,
-   "included": null,
-   "extraCharges": null,
-   "openOverNewYear": "unconfirmed",
-   "notes": null
-  },
-  "checkIn": "18:00–20:00",
-  "checkOut": "06:00–10:00",
-  "checkInFrom": "18:00",
-  "checkInUntil": "20:00",
-  "checkOutBy": "10:00",
-  "images": [
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222296.jpg?k=29324cefb0bc1b78fa43d0a43348a3992300d033bd2b95ab62e5f3fff3681c7a&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222186.jpg?k=34a26e79d27038cb493ebe88c51aff68c1d5cc13f0c9a0cd18b1a37928789c32&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222231.jpg?k=5fc64a7dfd78b9c770712dcfe0d38995a5d5e64f24c26c621d85d9baabcb8479&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/875890727.jpg?k=42a36ccbcecaad7c94e844ac582432a36e54f5e8d4414740736f0c9eb6b72668&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222260.jpg?k=0c93a894ae21448b006738ffaa29f826ad38d3d60c7a277ded29d749eba641f9&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/875892302.jpg?k=a88de8976dcb074058aeb63e975d5605236c1262c64e963f23b5062ad493040a&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-   },
-   {
-    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222249.jpg?k=978a2b5b4a2479a4bf5927b28be884970b5306504e9d0002d58e3f919d9bde1a&o=&hp=1",
-    "credit": "Booking.com listing",
-    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-   }
-  ],
-  "nearby": [
-   {
-    "name": "Desvres",
-    "type": "town",
-    "lat": 50.669,
-    "lng": 1.834,
-    "driveMin": 12,
-    "distanceKm": 10,
-    "note": "Pottery town and forest",
-    "newYear": "Forest walks any day"
-   },
-   {
-    "name": "Hardelot château and beach",
-    "type": "castle",
-    "lat": 50.64,
-    "lng": 1.623,
-    "driveMin": 14,
-    "distanceKm": 12,
-    "note": "Neo-Tudor château in the dunes and a wide sandy beach",
-    "newYear": "Beach and dunes any day; château interior closed 1 Jan"
-   },
-   {
-    "name": "Boulogne-sur-Mer old town",
-    "type": "town",
-    "lat": 50.726,
-    "lng": 1.614,
-    "driveMin": 21,
-    "distanceKm": 18,
-    "note": "Walled upper town with basilica dome, belfry and rampart walk",
-    "newYear": "Rampart walk any day; Nausicaá hours not checked"
-   },
-   {
-    "name": "Montreuil-sur-Mer",
-    "type": "town",
-    "lat": 50.464,
-    "lng": 1.763,
-    "driveMin": 25,
-    "distanceKm": 24,
-    "note": "Hilltop walled town with cobbled lanes",
-    "newYear": "Rampart walk any day"
-   },
-   {
-    "name": "Cap Gris-Nez",
-    "type": "viewpoint",
-    "lat": 50.869,
-    "lng": 1.583,
-    "driveMin": 38,
-    "distanceKm": 40,
-    "note": "Cliff headland facing Dover",
-    "newYear": "Open access; bracing on 1 January"
-   }
-  ],
-  "restaurants": [
-   {
-    "name": "La Matelote, Boulogne-sur-Mer",
-    "driveMin": 21,
-    "note": "Boulogne's best-known seafood restaurant",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   },
-   {
-    "name": "Auberge d'Inxent, Inxent",
-    "driveMin": 18,
-    "note": "Old inn in the Course valley",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   },
-   {
-    "name": "Froggy's Tavern, Montreuil-sur-Mer",
-    "driveMin": 25,
-    "note": "Rotisserie run by the La Grenouillère team",
-    "nyeStatus": "unconfirmed",
-    "source": null
-   }
-  ],
-  "nye": {
-   "summary": "Dinner out in Boulogne or Montreuil (book now) and back to a quiet, pretty room. Low-key; the coast walks on New Year's Day are the highlight.",
-   "fireworks": {
-    "status": "none-known",
-    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
-    "source": null
-   },
-   "events": []
-  },
-  "assessment": {
-   "quality": 7.5,
-   "romance": 7,
-   "wellness": 2,
-   "area": 8,
-   "nye": 5.5
-  },
-  "sources": [
-   "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
-  ],
-  "journey": {
-   "kind": "eu",
-   "legs": {
-    "calais": {
-     "out": {
-      "km": 58.1,
-      "miles": 36.1,
-      "min": 48,
-      "roads": [
-       "A 16",
-       "D 901"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 59.2,
-      "miles": 36.8,
-      "min": 51,
-      "roads": [
-       "A 16",
-       "A 216"
-      ],
-      "charged": []
-     }
-    },
-    "coquelles": {
-     "out": {
-      "km": 47.4,
-      "miles": 29.5,
-      "min": 40,
-      "roads": [
-       "A 16",
-       "D 901"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 47.2,
-      "miles": 29.3,
-      "min": 44,
-      "roads": [
-       "A 16"
-      ],
-      "charged": []
-     }
-    },
-    "dunkirk": {
-     "out": {
-      "km": 81.3,
-      "miles": 50.5,
-      "min": 63,
-      "roads": [
-       "A 16",
-       "D 901"
-      ],
-      "charged": []
-     },
-     "back": {
-      "km": 81.4,
-      "miles": 50.6,
-      "min": 63,
-      "roads": [
-       "A 16"
-      ],
-      "charged": []
-     }
-    }
-   },
-   "notes": [],
-   "tolls": [
-    {
-     "name": "A16 exit 28, Boulogne Sud",
-     "eurOneWay": 1.1,
-     "verified": true,
-     "note": "Official Sanef class 1 tariff, in force since 1 Feb 2026. Leaving one exit earlier is free.",
-     "alt": null
-    }
-   ]
   },
   "tier": "main",
   "tierReason": null
@@ -14404,6 +11399,1130 @@
      }
     }
    ]
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
+  "id": "chateau-de-saint-pierre-brouck",
+  "name": "Château de Saint-Pierre-Brouck",
+  "unitName": "Family Room (extra-large double bed plus a bunk)",
+  "country": "FR",
+  "region": "Flemish plain between Calais and Saint-Omer",
+  "locality": "Saint-Pierre-Brouck, Nord",
+  "lat": 50.894988,
+  "lng": 2.184497,
+  "coordsNote": "Property location",
+  "type": "Château",
+  "category": "chateaux-castles",
+  "tags": [
+   "historic",
+   "village"
+  ],
+  "distinctive": "A turreted brick château in a wooded park, barely half an hour from the ferry.",
+  "summary": "A late-19th-century brick château in about 1.4 hectares of wooded garden, run as a chambres d'hôtes by Fanny, who gets as many mentions in reviews as the house. Rooms are old-fashioned in the right way: tall windows, antique furniture, a bay-windowed salon and a veranda. It is the shortest drive of anything here, which buys you a long New Year's Eve afternoon.",
+  "whyGo": [
+   "Real château atmosphere at B&B prices",
+   "9.5 from 315 Booking reviews; cleanliness 9.7",
+   "Saint-Omer, the Audomarois marshes, Bergues and Cassel all within about half an hour",
+   "Free on-site parking with an EV charging point"
+  ],
+  "drawbacks": [
+   "Only the Family Room is left: a 30 m² room with a king-size bed and an unused bunk",
+   "Breakfast is not included in this non-refundable rate",
+   "Decor is traditional and a little dated in places",
+   "Flat polder countryside",
+   "No spa, and no dinner on site",
+   "Check-in only 17:00–20:00"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Family Room, 'We have 1 left', €261 including taxes and charges.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 261,
+   "verified": true,
+   "includes": "Room only",
+   "cancellation": "Non-refundable, pay online",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 315,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm) (plus a bunk bed in the room)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Bath or shower",
+   "heating": "Central heating (radiators visible in photos)",
+   "kitchen": "none",
+   "sizeSqm": 30
+  },
+  "parking": "Free private parking on site; EV charging point",
+  "privacy": "A room in a small hotel, inn or B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": "shared",
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": false,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "In the shared lounge",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Period fireplaces in the salons; whether any is lit is not confirmed."
+  },
+  "checkIn": "17:00–20:00 (tell the host your arrival time)",
+  "checkOut": "08:00–10:00",
+  "checkInFrom": "17:00",
+  "checkInUntil": "20:00",
+  "checkOutBy": "10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482869165.jpg?k=5ef78a768a35af6a6f8cb576e69585fd9057b3d5e10915fbe0b6f900ee99fee9&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482881683.jpg?k=d3457af0b9d305f40a93c1583c28fbc4e193c27833c91c70b7316d85a6fed6a7&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482869008.jpg?k=8ae3fcd808bb04ecd9aa988930731b52bfd6d7bbafb74c7561b5a94b1e54473b&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/537474207.jpg?k=c6a121639776ee5ddc1826c99ff5a750c0d2ce4f47c385c2e6dc13f93967522d&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/794224128.jpg?k=f1b216ae17b5c95a84571f05699ac2b103942160b3ea51465195b28c4c613b53&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482868989.jpg?k=bf5b21c3d3a328b381e7fa9574fc3dc110d7ae718ae82e9600408ca5f846d6bf&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482868856.jpg?k=f90f272a32ff5f04324de4dd2892a0ea0b35e215ad688213d662f7b409620ff8&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Gravelines",
+    "type": "town",
+    "lat": 50.987,
+    "lng": 2.127,
+    "driveMin": 20,
+    "distanceKm": 13,
+    "note": "Star-shaped Vauban fortress town with moats you can walk round",
+    "newYear": "Rampart walk any day"
+   },
+   {
+    "name": "Saint-Omer",
+    "type": "town",
+    "lat": 50.75,
+    "lng": 2.252,
+    "driveMin": 22,
+    "distanceKm": 21,
+    "note": "Handsome old town with a Gothic cathedral and good restaurants",
+    "newYear": "Town walk; shops shut 1 Jan"
+   },
+   {
+    "name": "Marais audomarois (Clairmarais)",
+    "type": "nature",
+    "lat": 50.773,
+    "lng": 2.302,
+    "driveMin": 30,
+    "distanceKm": 29,
+    "note": "Watery market-garden marshes with trails",
+    "newYear": "Trails open; boat trips do not run in winter"
+   },
+   {
+    "name": "Bergues",
+    "type": "town",
+    "lat": 50.969,
+    "lng": 2.433,
+    "driveMin": 27,
+    "distanceKm": 23,
+    "note": "Walled Flemish town with belfry and canals",
+    "newYear": "Walk the walls any day"
+   },
+   {
+    "name": "Cassel",
+    "type": "village",
+    "lat": 50.8,
+    "lng": 2.486,
+    "driveMin": 31,
+    "distanceKm": 29,
+    "note": "Hilltop Flemish village with a windmill and wide views; estaminets",
+    "newYear": "Village and views any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Turbot, Gravelines",
+    "driveMin": 20,
+    "note": "Seafood restaurant in the old town",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Cygne, Saint-Omer",
+    "driveMin": 22,
+    "note": "Classic French cooking near the cathedral",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Bruegel, Bergues",
+    "driveMin": 27,
+    "note": "Flemish estaminet in an old brick house",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Arrive early, dress up and drive to Saint-Omer or Gravelines for dinner (book now), then back to the château. More a gracious night away than a party.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 7,
+   "nye": 5.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 36.7,
+      "miles": 22.8,
+      "min": 34,
+      "roads": [
+       "A 16"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 37.0,
+      "miles": 23.0,
+      "min": 34,
+      "roads": [
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 37.8,
+      "miles": 23.5,
+      "min": 34,
+      "roads": [
+       "A 16"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 39.0,
+      "miles": 24.2,
+      "min": 39,
+      "roads": [
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 17.1,
+      "miles": 10.7,
+      "min": 23,
+      "roads": [],
+      "charged": []
+     },
+     "back": {
+      "km": 19.8,
+      "miles": 12.3,
+      "min": 23,
+      "roads": [],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
+  "id": "martinushoeve-oudenaarde",
+  "name": "B&B Martinushoeve",
+  "unitName": "Double Room with Private Bathroom",
+  "country": "BE",
+  "region": "Flemish Ardennes, East Flanders",
+  "locality": "Melden, Oudenaarde",
+  "lat": 50.81575,
+  "lng": 3.56414,
+  "coordsNote": "Property location",
+  "type": "Historic farmstead B&B",
+  "category": "countryside-cottages",
+  "tags": [
+   "Flemish Ardennes",
+   "historic farm",
+   "garden",
+   "bar",
+   "free cancellation"
+  ],
+  "distinctive": "A historic square farm at the foot of the Koppenberg, in the cobbled hills of the Tour of Flanders.",
+  "summary": "A B&B in a historic farmstead in the Scheldt valley below the Flemish Ardennes, with garden and river views, a bar and a terrace. Free cancellation until 30 Dec.",
+  "whyGo": [
+   "Booking.com 9.5",
+   "Free cancellation until 30 Dec",
+   "Free parking",
+   "Oudenaarde ten minutes away"
+  ],
+  "drawbacks": [
+   "Breakfast not included",
+   "Check-in from 17:00",
+   "Only 72 reviews",
+   "No bath, fire or spa"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Double Room with Private Bathroom\" at £283 with \"We have 1 left\".",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 283,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included.",
+   "cancellation": "Free cancellation before 30 Dec 2026",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 72,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 25
+  },
+  "parking": "Free parking",
+  "privacy": "Room in a small B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "17:00-22:00",
+  "checkOut": null,
+  "checkInFrom": "17:00",
+  "checkInUntil": "22:00",
+  "checkOutBy": "10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/415738094.jpg?k=d4331642cd970c4fa72aa0efde5692b23bcf45787cdc3c46df203bd4b3da0aaa",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480005862.jpg?k=04493fb5b3684bb2523dfe4ac8afba5cb526251ff1166af6243978e3cac7027f",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480005859.jpg?k=31761264d8507b7e5155810089cde95a1cb9e071ea6e4658fd6b97dfec622d8f",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480005778.jpg?k=3c1f72bbeba3d2965d973f25de6bd598d2db7f4b65ab454b9c93f2829a7e5af7",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/454682646.jpg?k=e0b84751d987dddcd85e996457441c1a5880a30f14b5875ed7d717760c16d845",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8432093,
+    "lng": 3.6047055,
+    "driveMin": 7,
+    "distanceKm": 5.5,
+    "note": "Town hall, tapestry museum and cafés.",
+    "newYear": null
+   },
+   {
+    "name": "Oude Kwaremont",
+    "type": "viewpoint",
+    "lat": 50.7819489,
+    "lng": 3.5260403,
+    "driveMin": 8,
+    "distanceKm": 5.9,
+    "note": "The famous cobbled climb and its village.",
+    "newYear": null
+   },
+   {
+    "name": "Ghent",
+    "type": "town",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "driveMin": 33,
+    "distanceKm": 33.3,
+    "note": "Register the car for the low-emission zone first.",
+    "newYear": null
+   },
+   {
+    "name": "Tournai",
+    "type": "town",
+    "lat": 50.6064788,
+    "lng": 3.3888574,
+    "driveMin": 40,
+    "distanceKm": 34.1,
+    "note": "Cathedral city across the language border.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Oudenaarde Markt brasseries",
+    "driveMin": null,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A quiet farmhouse New Year, with Oudenaarde's square for dinner.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 7.5,
+   "nye": 6.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 151.5,
+      "miles": 94.2,
+      "min": 122,
+      "roads": [
+       "A 16",
+       "N 225",
+       "A 25",
+       "N38",
+       "A19",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 163.0,
+      "miles": 101.3,
+      "min": 122,
+      "roads": [
+       "E17",
+       "A 22",
+       "M 652",
+       "A 25",
+       "N 225",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 152.6,
+      "miles": 94.8,
+      "min": 122,
+      "roads": [
+       "A 16",
+       "N 225",
+       "A 25",
+       "N38",
+       "A19",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 165.0,
+      "miles": 102.5,
+      "min": 127,
+      "roads": [
+       "E17",
+       "A 22",
+       "M 652",
+       "A 25",
+       "N 225",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 127.5,
+      "miles": 79.2,
+      "min": 108,
+      "roads": [
+       "A 16",
+       "N 225",
+       "A 25",
+       "N38",
+       "A19",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 138.4,
+      "miles": 86.0,
+      "min": 107,
+      "roads": [
+       "E17",
+       "A 22",
+       "M 652",
+       "A 25",
+       "N 225",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
+  "id": "the-stables-at-early-autumn-sevenoaks",
+  "name": "The Stables at Early Autumn",
+  "unitName": "The Stables (ref UK39233), one-bedroom stable conversion for two",
+  "country": "GB",
+  "region": "Kent Downs",
+  "locality": "Near Otford and Sevenoaks, Kent",
+  "lat": 51.329733,
+  "lng": 0.233731,
+  "coordsNote": "Approximate: the platform hides the exact address",
+  "type": "Converted barn",
+  "category": "countryside-cottages",
+  "tags": [
+   "wood burner",
+   "kitchen",
+   "secluded"
+  ],
+  "distinctive": "A single-storey stable conversion for two with a wood burner and veranda, behind electric gates in the Kent Downs, an hour from Islington.",
+  "summary": "A tidy little ground-floor conversion in the grounds of the owners' house: living room with a wood burner, kitchen with breakfast bar, double bedroom and a large walk-in shower. The lanes around it are quiet North Downs country, with Otford, Shoreham and Knole all close by. Nothing flashy, but it is cosy, private enough and very near.",
+  "whyGo": [
+   "Closest verified option: 29 miles, about an hour, so almost no fuel cost (about £332 all-in)",
+   "Real wood burner for the evening",
+   "Rated 5 out of 5 by guests and in the agency's Luxury collection",
+   "The Bull at Otford, 8 minutes away, has a ticketed New Year's Eve dinner"
+  ],
+  "drawbacks": [
+   "Standard double (4ft 6in) bed, not a king",
+   "In the owners' grounds with a shared garden, so not fully secluded",
+   "No hot tub, bath or view to speak of; a comfortable cottage rather than an occasion",
+   "Number of guest reviews behind the 5/5 rating was not shown",
+   "10:00 check-out",
+   "Agency booking: any booking fee or extras added at checkout were not seen"
+  ],
+  "booking": {
+   "platform": "Cottages.com",
+   "url": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:46:03Z",
+   "evidence": "Cottages.com property page for 31 Dec, 2 nights, 2 adults showed '31 Dec, 2 nights, £323', 'Good news - your exact dates are available!' and a 'Book it' button.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 323,
+   "verified": true,
+   "includes": "LPG central heating, electricity, bed linen, towels, WiFi, welcome pack",
+   "cancellation": null,
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 5,
+   "scale": 5,
+   "count": null,
+   "source": "Cottages.com guest rating"
+  },
+  "room": {
+   "bed": "Double (4ft 6in)",
+   "bathroom": "Private shower room",
+   "bathtub": false,
+   "shower": "Large walk-in shower",
+   "heating": "LPG central heating plus wood burner",
+   "kitchen": "Full kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Private off-road parking for one car in front of The Stables, behind electric gates",
+  "privacy": "Whole place, just for the two of you",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": "private",
+   "bathtub": false,
+   "kitchen": true,
+   "entire": true,
+   "breakfast": false,
+   "scenic": false,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood burner",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities. Whether logs are supplied is not stated."
+  },
+  "checkIn": "After 15:00",
+  "checkOut": "Before 10:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "10:00",
+  "images": [
+   {
+    "url": "https://img.chooseacottage.co.uk/property/110/1200/11095750.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/110/1200/11095751.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/110/1200/11095752.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/110/1200/11095753.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/110/1200/11095754.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Knole (National Trust)",
+    "type": "attraction",
+    "lat": 51.266,
+    "lng": 0.205,
+    "driveMin": 20,
+    "distanceKm": 10.6,
+    "note": "Medieval deer park and vast Tudor house on the edge of Sevenoaks",
+    "newYear": "The deer park is the draw in winter; house and New Year opening not checked"
+   },
+   {
+    "name": "Shoreham village",
+    "type": "village",
+    "lat": 51.333,
+    "lng": 0.179,
+    "driveMin": 12,
+    "distanceKm": 5.7,
+    "note": "Darent Valley village with river walks and old pubs",
+    "newYear": "Good for a New Year's Day walk; pub hours not checked"
+   },
+   {
+    "name": "Eynsford and Lullingstone",
+    "type": "walk",
+    "lat": 51.364,
+    "lng": 0.196,
+    "driveMin": 17,
+    "distanceKm": 7.3,
+    "note": "Ford, viaduct, Roman villa and country park",
+    "newYear": "Country park paths open; villa and castle likely closed"
+   },
+   {
+    "name": "Ightham Mote (National Trust)",
+    "type": "attraction",
+    "lat": 51.2585,
+    "lng": 0.27,
+    "driveMin": 22,
+    "distanceKm": 13.0,
+    "note": "Moated medieval manor in a wooded valley",
+    "newYear": "New Year opening not checked; estate walks are open"
+   },
+   {
+    "name": "Chartwell (National Trust)",
+    "type": "attraction",
+    "lat": 51.244,
+    "lng": 0.083,
+    "driveMin": 26,
+    "distanceKm": 18.0,
+    "note": "Churchill's home, with Weald views from the garden",
+    "newYear": "House closed in winter; garden opening over New Year not checked"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Bull, Otford",
+    "driveMin": 8,
+    "note": "Village pub holding 'New Year's Eve: The Bull Goes Wild', a three-course set menu at £59 per person, booking required; availability not checked",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.thebull-otford.co.uk/events/nye-2026-the-bull-goes-wild"
+   },
+   {
+    "name": "Pubs in Shoreham village",
+    "driveMin": 12,
+    "note": "Several traditional pubs in the Darent Valley; New Year's Eve arrangements not checked",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Either a taxi or a designated driver to the Bull's themed dinner in Otford, or a quiet night in with the wood burner and something good to cook. Easy, low-stress and close to home.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public display found nearby. Do not assume fireworks are allowed in the owners' grounds.",
+    "source": null
+   },
+   "events": [
+    {
+     "name": "New Year's Eve: The Bull Goes Wild (The Bull, Otford)",
+     "status": "confirmed",
+     "detail": "Western-themed evening with a three-course set menu, £59 per person, booking required.",
+     "source": "https://www.thebull-otford.co.uk/events/nye-2026-the-bull-goes-wild"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 6.5,
+   "wellness": 2,
+   "area": 7,
+   "nye": 5.5
+  },
+  "sources": [
+   "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+  ],
+  "journey": {
+   "kind": "uk",
+   "out": {
+    "km": 46.0,
+    "miles": 28.6,
+    "min": 61,
+    "roads": [
+     "A12",
+     "A20"
+    ],
+    "charged": [
+     "blackwall"
+    ]
+   },
+   "back": {
+    "km": 45.9,
+    "miles": 28.5,
+    "min": 62,
+    "roads": [
+     "A20",
+     "A2",
+     "A102"
+    ],
+    "charged": [
+     "blackwall"
+    ]
+   },
+   "notes": []
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
+  "id": "elm-tree-cottage-thirsk",
+  "name": "Elm Tree Cottage",
+  "unitName": "Holiday Home (entire one-bedroom cottage)",
+  "country": "GB",
+  "region": "Vale of Mowbray / edge of the North York Moors",
+  "locality": "Near Thirsk (YO7 3HY), North Yorkshire",
+  "lat": 54.18077,
+  "lng": -1.34083,
+  "coordsNote": "Property location",
+  "type": "Cottage",
+  "category": "countryside-cottages",
+  "tags": [
+   "kitchen",
+   "secluded"
+  ],
+  "distinctive": "The only whole place to yourselves in the northern set: a spotless brick cottage with its own kitchen, in open country south of Thirsk.",
+  "summary": "A 90 sq m one-bedroom brick cottage in open farmland, fresh-looking inside with a blue Shaker-style kitchen, a comfortable sitting room and a large walk-in shower. It is plain rather than characterful, but it is entirely private, which means your own dinner, your own midnight and no checkout scramble with other guests. Sutton Bank and the Hambleton Hills are 15 minutes east.",
+  "whyGo": [
+   "Entire cottage with a full kitchen: cook a proper New Year's Eve dinner and stay in",
+   "10/10 from its first 16 reviewers, with the bed rated 10 for comfort",
+   "Sutton Bank, Kilburn, Coxwold, Ripon and Fountains Abbey all within 30 minutes"
+  ],
+  "drawbacks": [
+   "Only 16 reviews",
+   "No fire, wood burner, bath or hot tub: comfortable but not atmospheric",
+   "Flat farmland setting; the pretty country starts 15 minutes away",
+   "Non-refundable, and checkout is by 10:00",
+   "Self-catering: bring food, as shops are shut on 1 Jan"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:46:00Z",
+   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Holiday Home (entire cottage) bookable at £375",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 375,
+   "verified": true,
+   "includes": "Entire cottage, free parking, WiFi; no breakfast",
+   "cancellation": "Non-refundable; pay online",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 10,
+   "scale": 10,
+   "count": 16,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": false,
+   "shower": "Walk-in shower",
+   "heating": "Heating listed",
+   "kitchen": "Full kitchen",
+   "sizeSqm": 90
+  },
+  "parking": "Free parking on site (listed as a facility)",
+  "privacy": "Whole place, just for the two of you",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": true,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa features. Private garden seating."
+  },
+  "checkIn": "From 15:00",
+  "checkOut": "Until 10:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376996.jpg?k=184501e7c801c720b02951d2e31ffb10662236a67ae7fec5e3d6bc20adad07c9",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376965.jpg?k=4c7577fc820d875f73c85bc2359fe63f0c7cc12eca784b735af41cd2a1d3f55b",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376967.jpg?k=28242ff2f6de7961627cd7ee4f22be57c5511c70d6c5471da75eac8527f45c23",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376966.jpg?k=e13a665ccb5791db950a6005e0f1550440ae62f6e60b50e270895382636f48c5",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655377002.jpg?k=0bfb9c3218eba50791f8462b6b32aa075d080ecb864663c54c897f5433bd11b1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376982.jpg?k=09d9a4dc71b1ebc540576ad162b4056781ec4145d1debda02c09eb3a02f624a7",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655377025.jpg?k=766fbe8d7ef05ab0e3f535c379f7e059515a918144f343b81e4e48adfe0bd30e",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655377028.jpg?k=1e74f164e728268b3e5f06db7561677e459ee33819b945f3da46c9797a07139a",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Thirsk",
+    "type": "town",
+    "lat": 54.233,
+    "lng": -1.342,
+    "driveMin": 10,
+    "distanceKm": 9.1,
+    "note": "Cobbled market square; James Herriot's town. Supermarkets for supplies.",
+    "newYear": "Stock up on 31 Dec; most shops shut on 1 Jan."
+   },
+   {
+    "name": "Sutton Bank",
+    "type": "viewpoint",
+    "lat": 54.24,
+    "lng": -1.212,
+    "driveMin": 17,
+    "distanceKm": 14.6,
+    "note": "Cliff-top path with a huge westward view, best at sunset.",
+    "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+   },
+   {
+    "name": "Kilburn and the White Horse",
+    "type": "walk",
+    "lat": 54.206,
+    "lng": -1.213,
+    "driveMin": 16,
+    "distanceKm": 15.4,
+    "note": "Hill figure above a pretty village; woodland loop along the escarpment.",
+    "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+   },
+   {
+    "name": "Coxwold and Byland Abbey",
+    "type": "village",
+    "lat": 54.187,
+    "lng": -1.181,
+    "driveMin": 13,
+    "distanceKm": 13.7,
+    "note": "Handsome estate village with the abbey ruins a mile beyond.",
+    "newYear": "Village walk fine; abbey and pub opening not checked."
+   },
+   {
+    "name": "Ripon",
+    "type": "town",
+    "lat": 54.136,
+    "lng": -1.523,
+    "driveMin": 17,
+    "distanceKm": 15.6,
+    "note": "Small cathedral city; the hornblower sets the watch in the market square at 21:00 every night.",
+    "newYear": "Cathedral service times and New Year's Eve events not checked."
+   },
+   {
+    "name": "Fountains Abbey and Studley Royal",
+    "type": "attraction",
+    "lat": 54.1097,
+    "lng": -1.581,
+    "driveMin": 27,
+    "distanceKm": 23.2,
+    "note": "Vast abbey ruins and water garden (National Trust, World Heritage Site).",
+    "newYear": "Opening on 31 Dec and 1 Jan not checked; confirm with the National Trust before going."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Crab & Lobster, Asenby",
+    "driveMin": 9,
+    "note": "Thatched restaurant with two AA rosettes; New Year's Eve arrangements not shown on its home page.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://crabandlobster.co.uk/"
+   },
+   {
+    "name": "Carpenters Arms, Felixkirk",
+    "driveMin": 14,
+    "note": "Dining pub under the Hambleton Hills; opening not checked.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Thirsk pubs and restaurants",
+    "driveMin": 10,
+    "note": "Individual openings not checked.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A stay-in New Year's Eve: cook, open something good and have midnight to yourselves. The most private option here, if the least glamorous.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public fireworks found for Thirsk or Ripon for 31 Dec 2026. Do not assume private fireworks are allowed at the cottage.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 7,
+   "wellness": 3.5,
+   "area": 6.5,
+   "nye": 6.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+  ],
+  "journey": {
+   "kind": "uk",
+   "out": {
+    "km": 354.5,
+    "miles": 220.3,
+    "min": 255,
+    "roads": [
+     "M1",
+     "M18",
+     "A1(M)"
+    ],
+    "charged": []
+   },
+   "back": {
+    "km": 354.8,
+    "miles": 220.5,
+    "min": 255,
+    "roads": [
+     "A168",
+     "A1(M)",
+     "M18"
+    ],
+    "charged": []
+   },
+   "notes": []
   },
   "tier": "main",
   "tierReason": null
@@ -14764,6 +12883,565 @@
   "tierReason": null
  },
  {
+  "id": "paardenhof-esquelbecq",
+  "name": "Paardenhof Guesthouse",
+  "unitName": "Double or Twin Room with Garden View",
+  "country": "FR",
+  "region": "French Flanders (Flanders hills)",
+  "locality": "Esquelbecq, Nord",
+  "lat": 50.876772,
+  "lng": 2.430626,
+  "coordsNote": "Property location",
+  "type": "Farmhouse",
+  "category": "countryside-cottages",
+  "tags": [
+   "secluded",
+   "village"
+  ],
+  "distinctive": "An adults-only Flemish farm guesthouse with a duck pond, a beamed lounge and Cassel's hilltop twelve minutes away.",
+  "summary": "An adults-only guesthouse on a brick farmstead outside the Flemish 'book village' of Esquelbecq. Rooms are calm and modern with garden views and a terrace; there is a big beamed lounge and a pond in the grounds. Cassel, Bergues and the Flanders hills are all within 25 minutes.",
+  "whyGo": [
+   "Adults-only and quiet; 9.6 from 97 reviews, comfort 9.8",
+   "No prepayment: pay at the property",
+   "Cassel 12 minutes, Bergues 16, Mont des Cats 25, Dunkirk's beach 29",
+   "Estaminet country: Flemish inns are the right food for a winter night"
+  ],
+  "drawbacks": [
+   "Room is small (about 16 m²)",
+   "Breakfast not included in this rate",
+   "No spa, fire in the room or kitchen",
+   "Free cancellation ends on 29 December",
+   "Rooms are set as doubles by default; confirm the double bed"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Double or Twin Room with Garden View, 'We have 1 left', €205 including taxes and charges, pay at the property.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 205,
+   "verified": true,
+   "includes": "Room only",
+   "cancellation": "Free cancellation before 29 December 2026; no prepayment, pay at the property",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": 97,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm) (or 2 singles on request)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Bath or shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "none",
+   "sizeSqm": 16
+  },
+  "parking": "Free private parking on site",
+  "privacy": "A room in a small hotel, inn or B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Shared lounge; no spa."
+  },
+  "checkIn": "17:00–20:00 (tell the hosts your arrival time)",
+  "checkOut": "07:00–11:00",
+  "checkInFrom": "17:00",
+  "checkInUntil": "20:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/71296933.jpg?k=029ad2e49372f736f2ea9e3fe72c00a4f263a518937c67e15aa32ff4aa730949&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181706761.jpg?k=745906d49e5e6c51553cb43afc34fa12e5bbc237caa3158a4fd7d58dde72b408&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181706956.jpg?k=caf3a911d662cf25abf6af7e88a03cfe56f94a9bf45abccf675a934e35de4258&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181706596.jpg?k=3e2985445122618a3170255cc637dd2ec0e062055089c514beaed6ae4f9715df&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/71296919.jpg?k=3bda825302b9ba33c6ca185dfadcade82191f7e18711de3692f883f5c8044997&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92382110.jpg?k=b45a585d3c93b0606954230f694f4259bddcc165767ec96ac81e1a83d8e99fef&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/363561635.jpg?k=0584e356d6cdb03d33a624871addef17e6fc922c562a8fda92dcc5d505d1b088&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Cassel",
+    "type": "village",
+    "lat": 50.8,
+    "lng": 2.486,
+    "driveMin": 12,
+    "distanceKm": 11,
+    "note": "Hilltop Flemish village with a windmill and wide views; estaminets",
+    "newYear": "Village and views any day"
+   },
+   {
+    "name": "Bergues",
+    "type": "town",
+    "lat": 50.969,
+    "lng": 2.433,
+    "driveMin": 16,
+    "distanceKm": 13,
+    "note": "Walled Flemish town with belfry and canals",
+    "newYear": "Walk the walls any day"
+   },
+   {
+    "name": "Mont des Cats",
+    "type": "viewpoint",
+    "lat": 50.785,
+    "lng": 2.667,
+    "driveMin": 25,
+    "distanceKm": 25,
+    "note": "Abbey-topped hill in the Flanders hills",
+    "newYear": "Open access"
+   },
+   {
+    "name": "Saint-Omer",
+    "type": "town",
+    "lat": 50.75,
+    "lng": 2.252,
+    "driveMin": 27,
+    "distanceKm": 23,
+    "note": "Handsome old town with a Gothic cathedral",
+    "newYear": "Town walk; shops shut 1 Jan"
+   },
+   {
+    "name": "Dunkirk, Malo-les-Bains beach",
+    "type": "nature",
+    "lat": 51.05,
+    "lng": 2.4,
+    "driveMin": 29,
+    "distanceKm": 27,
+    "note": "Long sandy beach and seafront promenade",
+    "newYear": "Beach walk any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Estaminets in Cassel",
+    "driveMin": 12,
+    "note": "Several traditional Flemish inns on and around the Grand'Place; none checked for 31 December",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Bruegel, Bergues",
+    "driveMin": 16,
+    "note": "Flemish estaminet in an old brick house",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A Flemish estaminet dinner in Cassel or Bergues if one is open (book now), then a quiet night on the farm. Hill walks on New Year's Day.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 6.5,
+   "wellness": 2,
+   "area": 7.5,
+   "nye": 5.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 59.2,
+      "miles": 36.8,
+      "min": 49,
+      "roads": [
+       "A 16",
+       "N 225"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 55.6,
+      "miles": 34.6,
+      "min": 50,
+      "roads": [
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 60.3,
+      "miles": 37.5,
+      "min": 49,
+      "roads": [
+       "A 16",
+       "N 225"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 57.7,
+      "miles": 35.8,
+      "min": 54,
+      "roads": [
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 35.1,
+      "miles": 21.8,
+      "min": 35,
+      "roads": [
+       "A 16",
+       "N 225"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 31.0,
+      "miles": 19.3,
+      "min": 34,
+      "roads": [],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
+  "id": "the-silo-cosy-camping-suffolk",
+  "name": "The Silo at Cosy Camping Suffolk",
+  "unitName": "The Silo (converted grain silo, sleeps 2)",
+  "country": "GB",
+  "region": "Suffolk coast and Deben estuary",
+  "locality": "Bucklesham, near Ipswich and Woodbridge, Suffolk",
+  "lat": 52.029,
+  "lng": 1.264,
+  "coordsNote": "Approximate: the platform hides the exact address",
+  "type": "Unusual stay",
+  "category": "architectural-unusual",
+  "tags": [
+   "kitchen",
+   "firepit",
+   "unusual building"
+  ],
+  "distinctive": "A round two-storey grain silo turned into a den for two, with a curved staircase up to a king-size bed under the conical roof.",
+  "summary": "A genuinely odd little building: kitchenette, table and en-suite shower on the ground floor, then a steep curved stair to a circular bedroom with a king bed and smart TV. Underfloor heating keeps it warm and there is a private firepit outside with logs supplied. It stands on a small, tidy glamping site rather than in splendid isolation, which is why it costs what it does.",
+  "whyGo": [
+   "By far the best value found on the specialist platforms: £270 all-in for both nights, about £295 with fuel",
+   "Only 78 miles / about 1h45 from Islington",
+   "Proper en-suite shower room, underfloor heating and king bed inside the silo itself",
+   "Woodbridge, Sutton Hoo, Pin Mill and the Deben pubs are all 10 to 20 minutes away"
+  ],
+  "drawbacks": [
+   "It is on a campsite with camping pods and tent pitches (17 pitches were also on sale for the dates), so not secluded and not a luxury setting",
+   "Steep curved staircase to the bedroom; no bath, no hot tub, no indoor fire",
+   "Non-refundable rate",
+   "The 5.0 review score is for the whole site on its booking engine, not the Silo alone",
+   "Interior is neat and comfortable rather than designer"
+  ],
+  "booking": {
+   "platform": "Direct (Cosy Camping Suffolk, hotels.uk.com booking engine)",
+   "url": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:47Z",
+   "evidence": "Operator's own booking engine (opened from the Silo page date picker) with 31 Dec 2026 to 2 Jan 2027, 2 adults: 'The Silo, 2 nights £280.00 £270.00, 2 Adults, En-suite Shower, Non-Refundable, Only One Left!' with a BOOK button. The rates grid on the Silo page also showed Thu 31 Dec £130 and Fri 1 Jan £140 as available.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 270,
+   "verified": true,
+   "includes": "Bed made up, towels, two nets of logs plus kindling for the private firepit",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 349,
+   "source": "Verified reviews on the operator's booking engine (whole site, not the Silo alone)"
+  },
+  "room": {
+   "bed": "King (upstairs)",
+   "bathroom": "Private en-suite shower room on the ground floor",
+   "bathtub": false,
+   "shower": "En-suite shower with underfloor heating and heated towel rail",
+   "heating": "Underfloor heating",
+   "kitchen": "kitchenette (sink, fridge, microwave, air fryer, kettle, toaster; no hob listed)",
+   "sizeSqm": null
+  },
+  "parking": "Not stated for the Silo. It is a drive-in campsite (tent guests drive to their pitch), so on-site parking is expected but unconfirmed",
+  "privacy": "Whole place, just for the two of you",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": true,
+   "breakfast": false,
+   "scenic": false,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Private outdoor firepit and seating area only; no hot tub or sauna."
+  },
+  "checkIn": null,
+  "checkOut": null,
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "10:00",
+  "images": [
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/07/Outside-Area-of-Silo.jpg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   },
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/07/Outside-Silo.jpg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   },
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Up-the-stairs.jpeg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   },
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Curved-Staircase.jpeg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   },
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Dining-Area.jpg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   },
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Silo-Kitchen-Area.jpg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   },
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Silo-en-suite-with-shower.jpg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   },
+   {
+    "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Entrance-to-Silo.jpeg",
+    "credit": "Cosy Camping Suffolk",
+    "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Woodbridge",
+    "type": "town",
+    "lat": 52.0917,
+    "lng": 1.3186,
+    "driveMin": 11,
+    "distanceKm": 11.6,
+    "note": "Riverside market town with the Tide Mill, independent shops and good pubs",
+    "newYear": "Shops shut early on 31 Dec and most are closed 1 Jan; the quayside walk is always open"
+   },
+   {
+    "name": "Sutton Hoo (National Trust)",
+    "type": "attraction",
+    "lat": 52.0893,
+    "lng": 1.3385,
+    "driveMin": 20,
+    "distanceKm": 16.6,
+    "note": "Anglo-Saxon ship burial site with estate walks above the Deben",
+    "newYear": "New Year opening not checked; the National Trust usually opens grounds on 1 Jan but confirm before going"
+   },
+   {
+    "name": "Waldringfield and the River Deben",
+    "type": "walk",
+    "lat": 52.0518,
+    "lng": 1.329,
+    "driveMin": 8,
+    "distanceKm": 8.4,
+    "note": "Quiet estuary village for a river-wall walk ending at the Maybush",
+    "newYear": "Good New Year's Day walk; pub hours unconfirmed"
+   },
+   {
+    "name": "Pin Mill",
+    "type": "village",
+    "lat": 51.9966,
+    "lng": 1.211,
+    "driveMin": 19,
+    "distanceKm": 19.0,
+    "note": "Barges on the Orwell foreshore and the Butt and Oyster pub",
+    "newYear": "Walks unaffected; pub advertises food every day but New Year hours were not confirmed"
+   },
+   {
+    "name": "Felixstowe seafront",
+    "type": "nature",
+    "lat": 51.959,
+    "lng": 1.351,
+    "driveMin": 11,
+    "distanceKm": 11.6,
+    "note": "Winter promenade and beach huts for a blowy sea walk",
+    "newYear": "Open-air, fine on 1 Jan; cafes may be shut"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Maybush Inn, Waldringfield",
+    "driveMin": 8,
+    "note": "Riverside Deben Inns pub, linked from the site's own 'nearby' list",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.debeninns.co.uk/maybush/"
+   },
+   {
+    "name": "The Butt and Oyster, Pin Mill",
+    "driveMin": 19,
+    "note": "Classic Orwell-side pub; its site says food is served all day, every day, but nothing specific for 31 Dec",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.debeninns.co.uk/buttandoyster/"
+   },
+   {
+    "name": "The Shannon, Bucklesham",
+    "driveMin": 2,
+    "note": "Village pub named in the site's 'nearby' list; position approximate",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A low-key New Year: book an early pub dinner by the Deben, then back to the Silo for a fire in your own firepit and midnight under a big Suffolk sky. No event on site that I could find.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public display found near Bucklesham or Woodbridge in a quick search.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 6.5,
+   "romance": 6.5,
+   "wellness": 2,
+   "area": 6.5,
+   "nye": 4
+  },
+  "sources": [
+   "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/",
+   "https://hostunusual.com/property/the-silo-at-cosy-camping/"
+  ],
+  "journey": {
+   "kind": "uk",
+   "out": {
+    "km": 124.9,
+    "miles": 77.6,
+    "min": 104,
+    "roads": [
+     "A12",
+     "A14"
+    ],
+    "charged": []
+   },
+   "back": {
+    "km": 124.8,
+    "miles": 77.6,
+    "min": 105,
+    "roads": [
+     "A14",
+     "A12"
+    ],
+    "charged": []
+   },
+   "notes": []
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
   "id": "kerkhotel-biervliet",
   "name": "KerkHotel Biervliet",
   "unitName": "Double Room with Garden View",
@@ -15114,6 +13792,932 @@
   },
   "tier": "stretch",
   "tierReason": "About £598 all in, above your £550 maximum."
+ },
+ {
+  "id": "hotel-philippe-suites-philippine",
+  "name": "Hotel Philippe Suites (Kloeg Collection)",
+  "unitName": "Deluxe Suite",
+  "country": "NL",
+  "region": "Zeeland (Zeeuws-Vlaanderen)",
+  "locality": "Philippine",
+  "lat": 51.2804441,
+  "lng": 3.7594983,
+  "coordsNote": "Property location",
+  "type": "Apartment",
+  "category": "village-retreats",
+  "tags": [
+   "design led",
+   "suite",
+   "balcony",
+   "self check in",
+   "mussel village"
+  ],
+  "distinctive": "A new-build suite hotel on the square of Philippine, the Dutch mussel village: 42 m2 of walnut, brass and bouclé with a balcony, checked into at a kiosk.",
+  "summary": "A sleek 42 m2 hotel suite with separate sitting area and balcony in a recently built four-star on the village square of Philippine, famous for its mussel restaurants. The most polished interior in this area inside the ceiling, and self check-in from 15:00 removes any ferry-timing worry. It is a hotel, not a hideaway: impersonal, no wellness, and breakfast is extra and served at a sister restaurant. 128 min free-flow from Calais ferry port.",
+  "whyGo": [
+   "Self check-in kiosk from 15:00 with no cut-off, so a late ferry is not a problem",
+   "Mussel restaurants and cafes a short walk away; Ghent 38 min, Terneuzen sea dike 13 min"
+  ],
+  "drawbacks": [
+   "A modern suite hotel with digital check-in: comfortable but impersonal, low on romance and atmosphere",
+   "Room only at £279 (£343 with breakfast, which is served at a separate restaurant nearby and which some find overpriced)",
+   "Parking is not stated on the listing (only an EV charger); the hotel fronts the village square, so expect public spaces rather than a private car park, and confirm",
+   "No wellness; whether this suite has a bathtub is not confirmed (photos show a freestanding bath in at least one suite type)",
+   "8.9/10 is solid but below the 9+ preferred; Philippine is very quiet in winter and restaurant opening on 31 Dec is unconfirmed"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:42:30Z",
+   "evidence": "Own dated Booking.com page for 31 Dec-2 Jan, 2 adults: 'Deluxe Suite, 1 large double bed, 452 ft2, balcony, We have 1 left, £279, includes taxes and charges, free cancellation before 30 December 2026' (£343 with breakfast). Second automated reading total £279.37.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 279,
+   "verified": true,
+   "includes": "Room only for 2 nights; Booking.com price includes taxes and charges.",
+   "cancellation": "Free cancellation before 30 December 2026 (until the end of 29 Dec). Pay the property before arrival.",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.9,
+   "scale": 10,
+   "count": 253,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Ensuite, in the suite",
+   "bathtub": null,
+   "shower": "Walk-in shower (listing)",
+   "heating": "Heating and air conditioning listed",
+   "kitchen": "No full kitchen confirmed; coffee machine and kettle (photos show a bar counter with sink)",
+   "sizeSqm": 42
+  },
+  "parking": "Not stated on the listing (EV charging station only). Village-square and street parking around Philipsplein; confirm with the hotel.",
+  "privacy": "Self-contained suite",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No shared wellness. A sauna cabin appears in photos of another suite type, not established for the Deluxe Suite."
+  },
+  "checkIn": "From 15:00, self check-in kiosk",
+  "checkOut": "Until 11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187946.jpg?k=25c597ea26cbee059fa93b72650f84067e91b5619fdfa364bc5ffd5826fa4402&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/672168665.jpg?k=1449b69a0c6889b569973448750b31a330633d7a53b5139ea1a19894887b4b5c&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187945.jpg?k=12da251cae2cbf9ef93f0129a941863cdf11ae9d6e103fe75886ea4491b0bacd&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671193262.jpg?k=62be23f32f001b41f23dffedc483ae80519ef11c786254200d89b81f08dda0f6&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671188241.jpg?k=21b96fe3b59e1b35a19d38316ffc935c0c32ce5703cc7744e0ce4e7c8f598e85&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187943.jpg?k=5f7ba66b6d47807c94fbe09cf846d5b7a8fb6e942eaca791383535e958dd42b5&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187948.jpg?k=1cf9287699d1e15d7dbe3f577f684f071a7d0ad24d8239bf13b3b1bed4971419&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187884.jpg?k=6d364bfa9ed95ccff71279f14157c1d18aa0c817933c59d95821da0f9e5f04cb&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Terneuzen Scheldeboulevard",
+    "type": "viewpoint",
+    "lat": 51.337,
+    "lng": 3.826,
+    "driveMin": 13,
+    "distanceKm": 9.2,
+    "note": "Sea-dike promenade for watching ocean-going ships.",
+    "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+   },
+   {
+    "name": "Ghent",
+    "type": "town",
+    "lat": 51.0565,
+    "lng": 3.7335,
+    "driveMin": 38,
+    "distanceKm": 30.8,
+    "note": "Medieval canal city in Belgium, castle, quays, good restaurants; confirmed New Year fireworks.",
+    "newYear": "31 Dec: lively, book dinner. 1 Jan: museums and most shops closed, centre still good for walking."
+   },
+   {
+    "name": "Hulst",
+    "type": "town",
+    "lat": 51.2805,
+    "lng": 4.0535,
+    "driveMin": 29,
+    "distanceKm": 29.8,
+    "note": "Fully walled fortress town with a walkable rampart circuit.",
+    "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+   },
+   {
+    "name": "Breskens harbour and beach",
+    "type": "town",
+    "lat": 51.396,
+    "lng": 3.556,
+    "driveMin": 27,
+    "distanceKm": 25.4,
+    "note": "Fishing harbour and Westerschelde beach.",
+    "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+   },
+   {
+    "name": "Sluis",
+    "type": "town",
+    "lat": 51.3085,
+    "lng": 3.386,
+    "driveMin": 35,
+    "distanceKm": 33.1,
+    "note": "Small fortified town with ramparts and a belfry.",
+    "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Auberge des Moules, Philippine",
+    "driveMin": null,
+    "note": "Michelin-listed mussel restaurant at Visserslaan 3, walkable. Regular hours Friday to Sunday; 31 Dec 2026 is a Thursday, so only open if they run a special evening.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://guide.michelin.com/nl/nl/zeeland/philippine/restaurant/auberge-des-moules"
+   },
+   {
+    "name": "Mosselrestaurant De Oude Haven, Philippine",
+    "driveMin": null,
+    "note": "Mussel restaurant at Waterpoortstraat 3, walkable; holiday hours not found.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://au.trip.com/restaurant/netherlands/philippine/detail/De%20Oude%20Haven%20Mussel%20Restaurant-19580253"
+   },
+   {
+    "name": "In den Vlaemschen Pot, Philippine",
+    "driveMin": null,
+    "note": "Village restaurant listed on eet.nu; holiday hours not found.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://en.eet.nu/philippine/in-den-vlaemschen-pot"
+   }
+  ],
+  "nye": {
+   "summary": "Mussels in the village if a restaurant opens, then either a quiet midnight on the balcony or the 38-minute drive to Ghent for the confirmed city fireworks. No private fireworks in the Netherlands this year and no local display found.",
+   "fireworks": {
+    "status": "restricted",
+    "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+    "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+   },
+   "events": [
+    {
+     "name": "Ghent New Year countdown and fireworks, Portus Ganda",
+     "status": "confirmed",
+     "detail": "City of Ghent event on 31 Dec 2026 at Portus Ganda, from 23:00, fireworks at midnight. About 38 min drive each way (Belgium); expect road closures and park-and-walk, and a late drive back.",
+     "source": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 6.5,
+   "wellness": 3,
+   "area": 6,
+   "nye": 5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+   "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht",
+   "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk",
+   "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk",
+   "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 166.1,
+      "miles": 103.2,
+      "min": 128,
+      "roads": [
+       "A 16",
+       "E40",
+       "N44",
+       "N49",
+       "N458"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 175.0,
+      "miles": 108.7,
+      "min": 129,
+      "roads": [
+       "N458",
+       "N49",
+       "N44",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 167.1,
+      "miles": 103.9,
+      "min": 128,
+      "roads": [
+       "A 16",
+       "E40",
+       "N44",
+       "N49",
+       "N458"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 177.0,
+      "miles": 110.0,
+      "min": 134,
+      "roads": [
+       "N458",
+       "N49",
+       "N44",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 142.0,
+      "miles": 88.2,
+      "min": 114,
+      "roads": [
+       "A 16",
+       "E40",
+       "N44",
+       "N49",
+       "N458"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 150.4,
+      "miles": 93.4,
+      "min": 114,
+      "roads": [
+       "N458",
+       "N49",
+       "N44",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
+  "id": "le-clos-hucqueliers",
+  "name": "Le Clos",
+  "unitName": "Double Room",
+  "country": "FR",
+  "region": "Haut-Pays / Montreuil hinterland, Opal Coast",
+  "locality": "Hucqueliers, Pas-de-Calais",
+  "lat": 50.566686,
+  "lng": 1.905252,
+  "coordsNote": "Property location",
+  "type": "Bed and breakfast",
+  "category": "village-retreats",
+  "tags": [
+   "breakfast included",
+   "village",
+   "historic"
+  ],
+  "distinctive": "A white 19th-century house round a courtyard in a Haut-Pays village, with a breakfast guests call exceptional.",
+  "summary": "A well-kept chambres d'hôtes in a handsome white townhouse and its outbuildings in the centre of a Haut-Pays village. Rooms are simple, light and spotless with good bathrooms; there is a shared kitchen, a garden and a courtyard. Montreuil's ramparts and the Course valley villages are close.",
+  "whyGo": [
+   "€196 for two nights with breakfast: the best-value hosted stay near Calais",
+   "9.5 from 329 reviews, cleanliness 9.7",
+   "Montreuil-sur-Mer 24 minutes, Le Touquet 37",
+   "Shared kitchen means you can put together your own New Year's Eve supper"
+  ],
+  "drawbacks": [
+   "Pleasant rather than special: plain white rooms, no fire, no spa",
+   "Standard double bed",
+   "Check-in only 18:00–20:00",
+   "Little in the village itself in the evening"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Double Room, 'We have 2 left', €196 including taxes and charges, breakfast included.",
+   "unitsLeft": 2
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 196,
+   "verified": true,
+   "includes": "Exceptional breakfast",
+   "cancellation": "Partially refundable, pay online",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 329,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Bath or shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "Shared kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking on site",
+  "privacy": "A room in a small hotel, inn or B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": false,
+   "breakfast": true,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": null
+  },
+  "checkIn": "18:00–20:00",
+  "checkOut": "08:00–11:00",
+  "checkInFrom": "18:00",
+  "checkInUntil": "20:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/580203321.jpg?k=23f273d9e7d2031c5c0f4080e86a364c968886d9045aa8fbcefe698d9dce8d13&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525366482.jpg?k=fc4662a3015692579ed9d019fbc5280d6973933149b50e60883a2e2bf1b4b612&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/168243046.jpg?k=b03d7c7d7d02f5944d50f450df7b360661e75f678ebb98e16b92933c21e168b9&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525350660.jpg?k=56c2f09aa21162819d79c84e0abd985555d9d20d6002a14caba1eea830077e5f&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525356262.jpg?k=3af7bb6e299ba10d0829081e4c99db6074899f757c7a08a40e28a2c12c993907&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131638417.jpg?k=a3be05bc48410ee0663629595f07534c3e9fdd091a2739a85ad53750a563ee50&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780569000.jpg?k=c2a39f188d0215f322c6e76f47984b6e9ca0135150f4b3d8611d2a0d64e71793&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Vallée de la Course (Beussent, Inxent)",
+    "type": "village",
+    "lat": 50.547,
+    "lng": 1.793,
+    "driveMin": 12,
+    "distanceKm": 11,
+    "note": "Chalk-stream valley of watercress beds, mills and whitewashed farms",
+    "newYear": "Lanes and footpaths any day"
+   },
+   {
+    "name": "Desvres",
+    "type": "town",
+    "lat": 50.669,
+    "lng": 1.834,
+    "driveMin": 18,
+    "distanceKm": 15,
+    "note": "Faience pottery town with a forest on its edge",
+    "newYear": "Forest walks; shops shut 1 Jan"
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "town",
+    "lat": 50.464,
+    "lng": 1.763,
+    "driveMin": 24,
+    "distanceKm": 21,
+    "note": "Hilltop walled town with cobbled lanes and a full rampart circuit",
+    "newYear": "Rampart walk any day; several restaurants, book ahead"
+   },
+   {
+    "name": "Azincourt",
+    "type": "attraction",
+    "lat": 50.463,
+    "lng": 2.129,
+    "driveMin": 32,
+    "distanceKm": 27,
+    "note": "The Agincourt battlefield and its museum",
+    "newYear": "Battlefield lanes open; museum hours not checked"
+   },
+   {
+    "name": "Le Touquet-Paris-Plage",
+    "type": "town",
+    "lat": 50.521,
+    "lng": 1.591,
+    "driveMin": 37,
+    "distanceKm": 30,
+    "note": "Elegant resort with a vast beach and pine-forest villas",
+    "newYear": "Beach walk any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Auberge d'Inxent, Inxent",
+    "driveMin": 16,
+    "note": "Old inn in the Course valley",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Froggy's Tavern, Montreuil-sur-Mer",
+    "driveMin": 24,
+    "note": "Rotisserie run by the La Grenouillère team",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Anecdote, Montreuil-sur-Mer",
+    "driveMin": 24,
+    "note": "Bistro cooking in the Hermitage hotel",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Montreuil if you can get a table, otherwise a supper from the shared kitchen and a bottle in the room. New Year's Day on the ramparts or the beach at Le Touquet.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 6.5,
+   "romance": 6,
+   "wellness": 2,
+   "area": 8,
+   "nye": 5.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 68.3,
+      "miles": 42.5,
+      "min": 60,
+      "roads": [
+       "A 26",
+       "N 42",
+       "D 131",
+       "D 341",
+       "D 128"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 69.3,
+      "miles": 43.1,
+      "min": 62,
+      "roads": [
+       "D 128",
+       "D 341",
+       "D 131",
+       "N 42",
+       "A 26",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 62.2,
+      "miles": 38.6,
+      "min": 59,
+      "roads": [
+       "A 16",
+       "D 341",
+       "D 343"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 61.3,
+      "miles": 38.1,
+      "min": 63,
+      "roads": [
+       "D 343",
+       "D 341",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 68.0,
+      "miles": 42.2,
+      "min": 72,
+      "roads": [
+       "D 300",
+       "N 42",
+       "D 131",
+       "D 341",
+       "D 128"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 67.6,
+      "miles": 42.0,
+      "min": 69,
+      "roads": [
+       "D 128",
+       "D 341",
+       "D 131",
+       "N 42",
+       "D 300"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": [
+    {
+     "name": "A26 Calais to Saint-Omer",
+     "eurOneWay": 2.8,
+     "verified": true,
+     "note": "Official Sanef class 1 tariff, in force since 1 Feb 2026.",
+     "alt": {
+      "extraMin": 9,
+      "extraKm": 12,
+      "description": "Free A16 and D-roads to Saint-Omer instead of the A26.",
+      "worthIt": "Either is fine: a few minutes for a few euros."
+     }
+    }
+   ]
+  },
+  "tier": "main",
+  "tierReason": null
+ },
+ {
+  "id": "hares-rest-shepherds-hut-ellesmere",
+  "name": "Hare's Rest",
+  "unitName": "Hare's Rest shepherd's hut (ref UK49522), sleeps 2",
+  "country": "GB",
+  "region": "Shropshire lakeland and Welsh border",
+  "locality": "Near Ellesmere, Shropshire",
+  "lat": 52.90655,
+  "lng": -2.817019,
+  "coordsNote": "Approximate: the platform hides the exact address",
+  "type": "Unusual stay",
+  "category": "woodland-cabins",
+  "tags": [
+   "secluded",
+   "river",
+   "kitchen"
+  ],
+  "distinctive": "A shepherd's hut for two in its own enclosed garden beside the Llangollen Canal, with an en-suite shower room and a firepit.",
+  "summary": "A proper little hut on a working farm, set in a private lawned garden with long views and narrowboats sliding past on the canal. Inside is a double bed, a small kitchen area and its own shower room, with electric central heating. Outside there is a courtyard, wrought-iron furniture and a firepit with wood provided.",
+  "whyGo": [
+   "Private garden with canal towpath walks from the gate",
+   "En-suite shower and toilet inside the hut, and central heating, so it works in winter",
+   "£301 for both nights; about £356 with fuel",
+   "Llangollen, Pontcysyllte Aqueduct and Chirk Castle are half an hour west"
+  ],
+  "drawbacks": [
+   "172 miles and about 3.5 hours each way, a long drive for a small hut",
+   "Compact: kitchen area has a microwave and fridge only, no hob or oven",
+   "Standard double bed; no indoor fire, bath or hot tub",
+   "On a working farm; number of guest reviews behind the 5/5 rating was not shown",
+   "Quiet area with little happening on New Year's Eve",
+   "10:00 check-out; any agency booking fee at checkout was not seen"
+  ],
+  "booking": {
+   "platform": "Cottages.com",
+   "url": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:45:56Z",
+   "evidence": "Cottages.com property page for 31 Dec, 2 nights, 2 adults showed '31 Dec, 2 nights, £301', 'Good news - your exact dates are available!' and a 'Book it' button.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 301,
+   "verified": true,
+   "includes": "Electric central heating, electricity, bed linen, towels, WiFi, welcome pack, wood for the firepit",
+   "cancellation": null,
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 5,
+   "scale": 5,
+   "count": null,
+   "source": "Cottages.com guest rating"
+  },
+  "room": {
+   "bed": "Double (4ft 6in)",
+   "bathroom": "Private shower room inside the hut",
+   "bathtub": false,
+   "shower": "Cubicle shower",
+   "heating": "Electric central heating",
+   "kitchen": "kitchenette (microwave and fridge)",
+   "sizeSqm": null
+  },
+  "parking": "Private parking for one car on site",
+  "privacy": "Whole place, just for the two of you",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": true,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Outdoor firepit with wood provided; no spa facilities."
+  },
+  "checkIn": "After 15:00",
+  "checkOut": "Before 10:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "10:00",
+  "images": [
+   {
+    "url": "https://img.chooseacottage.co.uk/property/115/1200/11524839.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/115/1200/11524841.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/115/1200/11524842.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/115/1200/11524843.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   },
+   {
+    "url": "https://img.chooseacottage.co.uk/property/115/1200/11524844.jpg",
+    "credit": "Cottages.com listing",
+    "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ellesmere and The Mere",
+    "type": "town",
+    "lat": 52.908,
+    "lng": -2.89,
+    "driveMin": 8,
+    "distanceKm": 6.3,
+    "note": "Small market town beside a large glacial lake with a waterside promenade",
+    "newYear": "Lakeside walk is always open; shops closed 1 Jan"
+   },
+   {
+    "name": "Pontcysyllte Aqueduct",
+    "type": "attraction",
+    "lat": 52.9705,
+    "lng": -3.0878,
+    "driveMin": 32,
+    "distanceKm": 26.2,
+    "note": "Telford's World Heritage aqueduct, walkable 38 metres above the Dee",
+    "newYear": "Open to walk across at any time; cafes may be shut"
+   },
+   {
+    "name": "Llangollen",
+    "type": "town",
+    "lat": 52.97,
+    "lng": -3.17,
+    "driveMin": 36,
+    "distanceKm": 31.5,
+    "note": "Dee valley town with riverside walks and Castell Dinas Bran above",
+    "newYear": "Lively over New Year, though opening hours vary"
+   },
+   {
+    "name": "Chirk Castle (National Trust)",
+    "type": "castle",
+    "lat": 52.935,
+    "lng": -3.089,
+    "driveMin": 37,
+    "distanceKm": 26.5,
+    "note": "Marcher fortress with parkland",
+    "newYear": "New Year opening not checked"
+   },
+   {
+    "name": "Shrewsbury",
+    "type": "town",
+    "lat": 52.7073,
+    "lng": -2.7553,
+    "driveMin": 30,
+    "distanceKm": 27.2,
+    "note": "Tudor streets inside a loop of the Severn",
+    "newYear": "Shops closed 1 Jan; good for a wander and lunch if booked"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Pubs and restaurants in Ellesmere",
+    "driveMin": 8,
+    "note": "Nearest choice of places to eat; none checked for 31 Dec",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "The Highwayman, Oswestry",
+    "driveMin": 23,
+    "note": "Advertises New Year's Eve dinner and New Year's Day lunch for 2026; table availability not checked. Drive time is to Oswestry, pub position approximate",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.highwaymanpub.co.uk/new-year"
+   }
+  ],
+  "nye": {
+   "summary": "A very private, quiet New Year: firepit, stars and the canal. Bring supper with you, since the hut has only a microwave, or book dinner in Ellesmere or Oswestry and drive back.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public display found nearby; working farm, so do not plan your own.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 6.5,
+   "romance": 7,
+   "wellness": 2,
+   "area": 6.5,
+   "nye": 3.5
+  },
+  "sources": [
+   "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+  ],
+  "journey": {
+   "kind": "uk",
+   "out": {
+    "km": 276.8,
+    "miles": 172.0,
+    "min": 209,
+    "roads": [
+     "M1",
+     "M6",
+     "M54",
+     "A5",
+     "A49",
+     "B5063"
+    ],
+    "charged": []
+   },
+   "back": {
+    "km": 277.1,
+    "miles": 172.2,
+    "min": 209,
+    "roads": [
+     "B5063",
+     "A49",
+     "A5",
+     "M54",
+     "M6",
+     "M1"
+    ],
+    "charged": []
+   },
+   "notes": []
+  },
+  "tier": "main",
+  "tierReason": null
  },
  {
   "id": "rowden-mill-station-parcel-office",
