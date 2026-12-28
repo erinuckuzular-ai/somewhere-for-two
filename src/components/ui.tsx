@@ -29,6 +29,7 @@ export function Photo({ p, i = 0, w = 720, eager = false, alt }: { p: Property; 
           alt={alt ?? (i ? `${p.name}, photo ${i + 1}` : `${p.name}, ${p.locality}`)}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
+          fetchPriority={eager ? 'high' : 'auto'}
           referrerPolicy="no-referrer"
           className={state === 'in' ? 'in' : ''}
           style={im.trim ? { scale: '1.05' } : undefined}

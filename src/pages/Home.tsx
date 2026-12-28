@@ -70,7 +70,7 @@ export default function Home() {
           </div>
         </div>
         <Link to={`/stay/${lead.p.id}`} className="hero-pic">
-          <Photo p={lead.p} w={1200} eager />
+          <Photo p={lead.p} w={window.innerWidth < 700 ? 720 : 1200} eager />
           <span className="cap-line num">{lead.p.name}, {lead.p.locality}. {gbp(lead.plan.total)} for the whole trip, {hm(lead.plan.out.elapsedMin)} away.</span>
         </Link>
       </section>

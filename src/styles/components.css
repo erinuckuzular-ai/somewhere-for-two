@@ -85,7 +85,7 @@ input[type='range'] { width: 100%; accent-color: var(--forest); min-height: 1.8r
 .list .thumb { width: 5.5rem; height: 4rem; }
 .list td:first-child { width: 6.4rem; }
 .list tr:hover td { background: var(--paper-2); }
-.table-x { overflow-x: auto; }
+.table-x { overflow-x: auto; position: relative; }
 
 /* Journey timeline: widths are true to time */
 .tl { display: flex; height: 3.1rem; gap: 2px; }
