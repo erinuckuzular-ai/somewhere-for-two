@@ -1,0 +1,4966 @@
+[
+ {
+  "id": "grand-appart-amiens",
+  "name": "Amiens City Apartment",
+  "unitName": "Whole 60 m² apartment",
+  "country": "FR",
+  "region": "Picardy",
+  "locality": "Amiens",
+  "lat": 49.8971,
+  "lng": 2.2877,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "City apartment",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "city",
+   "free parking",
+   "modern",
+   "walk to dinner"
+  ],
+  "distinctive": "A big, warmly lit flat within walking distance of Amiens Cathedral",
+  "summary": "A roomy flat with soft lighting, a big sofa and a sleek black kitchen, on foot from the cathedral and the canals. The free parking space in the building is rare this central.",
+  "whyGo": [
+   "Warm, modern rooms with space to spread out",
+   "Free parking space in the building",
+   "Walk to the cathedral and Saint-Leu",
+   "Airbnb score 4.92 from 25 reviews"
+  ],
+  "drawbacks": [
+   "A city flat, not a country hideaway",
+   "No fire or hot tub"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/54242082?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £168 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 168,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 168,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.92,
+   "scale": 5,
+   "count": 25,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": 60
+  },
+  "parking": "Free space in the building",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/aa0a7c16-7181-4c84-91c1-96a71d119707.jpg?im_w=1200",
+    "credit": "Amiens City Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/54242082"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/a0b5ce51-8bfc-43c2-bd7b-b953d3a31dde.jpg?im_w=1200",
+    "credit": "Amiens City Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/54242082"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/cf41166a-2e14-4cab-b0bc-16d76964340a.jpg?im_w=1200",
+    "credit": "Amiens City Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/54242082"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/a8b64711-88df-4659-af42-cbaf7134079d.jpg?im_w=1200",
+    "credit": "Amiens City Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/54242082"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/9e2e978f-6b8f-444a-8be2-f86469671376.jpg?im_w=1200",
+    "credit": "Amiens City Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/54242082"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Amiens Cathedral",
+    "type": "historic",
+    "lat": 49.894622,
+    "lng": 2.3020286,
+    "note": "France's largest Gothic cathedral.",
+    "newYear": null,
+    "driveMin": 4,
+    "distanceKm": 1.4
+   },
+   {
+    "name": "Saint-Leu quarter",
+    "type": "town",
+    "lat": 49.8975,
+    "lng": 2.3035,
+    "driveMin": 5,
+    "distanceKm": 1.8,
+    "note": "Canalside houses, bars and restaurants.",
+    "newYear": null
+   },
+   {
+    "name": "Les Hortillonnages",
+    "type": "nature",
+    "lat": 49.8925959,
+    "lng": 2.3321897,
+    "note": "Floating gardens between the canals. Boat trips stop in winter; the towpath stays open.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 3.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saint-Leu, Amiens restaurants",
+    "driveMin": 5,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner by the canals in Saint-Leu, a look at the cathedral at night, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/54242082?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "gem-of-arras",
+  "name": "The Gem of Arras",
+  "unitName": "Whole studio",
+  "country": "FR",
+  "region": "Artois",
+  "locality": "Arras",
+  "lat": 50.2853,
+  "lng": 2.7965,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "City studio",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "city",
+   "free parking",
+   "modern",
+   "good for the price"
+  ],
+  "distinctive": "A spotless little studio with parking, minutes from the squares of Arras",
+  "summary": "A neat, newly finished studio with a proper kitchen and its own parking space, a short hop from the squares of Arras.",
+  "whyGo": [
+   "Private parking space",
+   "Freshly done studio with a dark tiled kitchen",
+   "Airbnb score 4.97 from 36 reviews"
+  ],
+  "drawbacks": [
+   "One room, so it is compact",
+   "A drive or longer walk to the main squares"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1693443565507098105?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £157 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 157,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 157,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.97,
+   "scale": 5,
+   "count": 36,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "One free space on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1693443565507098105/original/9972b60b-d691-4d62-83ba-bfed1fe9a3f8.jpeg?im_w=1200",
+    "credit": "The Gem of Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1693443565507098105"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1693443565507098105/original/46e57a1a-96dc-4a9f-9b45-d9265ffce0b7.jpeg?im_w=1200",
+    "credit": "The Gem of Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1693443565507098105"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1693443565507098105/original/37bdff52-af61-404a-a7cf-381dd6b8bd00.jpeg?im_w=1200",
+    "credit": "The Gem of Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1693443565507098105"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1693443565507098105/original/2f727246-0227-4237-af50-ef3b7f60c824.jpeg?im_w=1200",
+    "credit": "The Gem of Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1693443565507098105"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1693443565507098105/original/1ab6146b-a5df-474b-846a-dfb650cc6d0b.jpeg?im_w=1200",
+    "credit": "The Gem of Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1693443565507098105"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Arras squares and belfry",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled Flemish-baroque squares, lit up after dark.",
+    "newYear": null,
+    "driveMin": 4,
+    "distanceKm": 1.8
+   },
+   {
+    "name": "Vimy Ridge memorial",
+    "type": "historic",
+    "lat": 50.3796601,
+    "lng": 2.7739073,
+    "note": "Preserved trenches and a hilltop monument.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 14.1
+   },
+   {
+    "name": "Louvre-Lens",
+    "type": "museum",
+    "lat": 50.430517,
+    "lng": 2.8062997,
+    "note": "The Louvre in a glass pavilion. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 20.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Arras restaurants",
+    "driveMin": 27,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 23.2
+   }
+  ],
+  "nye": {
+   "summary": "Dinner under the gables in Arras, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1693443565507098105?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "ma-spa-gondecourt",
+  "name": "MA Bed & Breakfast",
+  "unitName": "Private suite with terrace",
+  "country": "FR",
+  "region": "Lille countryside",
+  "locality": "Gondecourt",
+  "lat": 50.5432,
+  "lng": 2.9829,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Bed and breakfast suite",
+  "primaryCategory": "hot-tub-retreats",
+  "tags": [
+   "private hot tub",
+   "sauna",
+   "breakfast included",
+   "terrace"
+  ],
+  "distinctive": "A moody village suite where you can book the hot tub and sauna just for two",
+  "summary": "A dark, moody suite in a village outside Lille with its own entrance and terrace. You can add a private hot tub and sauna session, and breakfast can come to your room.",
+  "whyGo": [
+   "Hot tub and sauna for your use only",
+   "Own entrance and terrace",
+   "Breakfast included",
+   "Airbnb score 4.95 from 43 reviews"
+  ],
+  "drawbacks": [
+   "The hot tub and sauna cost extra: ask the price before booking",
+   "Next to the hosts' house"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/654703562627438692?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £307 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 307,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 307,
+   "verified": true,
+   "includes": "Airbnb total including breakfast. The spa costs extra.",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.95,
+   "scale": 5,
+   "count": 43,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Queen (160 x 200 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free street parking",
+  "privacy": "Self-contained suite",
+  "wellness": {
+   "hotTub": "Private, for an extra charge",
+   "sauna": "Private, for an extra charge",
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": false,
+   "extraCharges": "Hot tub and sauna cost extra; the price was not shown.",
+   "openOverNewYear": null,
+   "notes": "Listing says the hot tub runs all year."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/6ec6a6b9-3043-4c5f-926b-76f531979cc7.jpg?im_w=1200",
+    "credit": "MA Bed & Breakfast via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/654703562627438692"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/7159934a-c1fe-4156-a521-6bdb1dfc9641.jpg?im_w=1200",
+    "credit": "MA Bed & Breakfast via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/654703562627438692"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/519d0f32-9866-4284-8f24-a9ec7891e9c1.jpg?im_w=1200",
+    "credit": "MA Bed & Breakfast via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/654703562627438692"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/f471163f-60b2-41b8-9285-0f7c8918c13a.jpg?im_w=1200",
+    "credit": "MA Bed & Breakfast via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/654703562627438692"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/fbd9037e-9a33-4f11-974a-ed39b5981b16.jpg?im_w=1200",
+    "credit": "MA Bed & Breakfast via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/654703562627438692"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/b289c27a-d636-4236-b5a9-73be82e3a5c5.jpg?im_w=1200",
+    "credit": "MA Bed & Breakfast via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/654703562627438692"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Vieux-Lille",
+    "type": "town",
+    "lat": 50.6441472,
+    "lng": 3.0603388,
+    "note": "Cobbles, bakeries and late bars. Central Lille needs a Crit'Air sticker on restricted days, so park outside and take the metro.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 15.0
+   },
+   {
+    "name": "La Piscine, Roubaix",
+    "type": "museum",
+    "lat": 50.6925142,
+    "lng": 3.1679469,
+    "note": "Art museum in an art deco swimming pool. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 35,
+    "distanceKm": 28.7
+   },
+   {
+    "name": "Villa Cavrois",
+    "type": "historic",
+    "lat": 50.6666958,
+    "lng": 3.1640135,
+    "note": "Modernist mansion from 1932. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 32,
+    "distanceKm": 25.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lille restaurants",
+    "driveMin": 36,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 30.6
+   }
+  ],
+  "nye": {
+   "summary": "Breakfast in bed, an evening in the hot tub, and Lille 12 km away for dinner.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 8.5,
+   "area": 7,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/654703562627438692?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "la-chouette-nuit",
+  "name": "La Chouette Nuit",
+  "unitName": "Lodge 4",
+  "country": "FR",
+  "region": "Green Picardy",
+  "locality": "Ernemont-Boutavent",
+  "lat": 49.5921,
+  "lng": 1.803,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Modern lodge",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "countryside",
+   "new",
+   "lodge",
+   "free parking"
+  ],
+  "distinctive": "A brand-new timber lodge near one of the prettiest villages in France",
+  "summary": "One of four new timber lodges on a fenced two-hectare plot, painted in deep blues and terracotta. Gerberoy, one of the prettiest villages in France, is a short drive away.",
+  "whyGo": [
+   "New timber lodge on two hectares of land",
+   "Ten kilometres from Gerberoy",
+   "One of the lowest prices on the map",
+   "Airbnb score 5.0 from 3 reviews"
+  ],
+  "drawbacks": [
+   "Only three reviews so far",
+   "Three other lodges on the land",
+   "A long day: over seven and a half hours door to door"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1517359494548844049?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £149 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 149,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 149,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 3,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1517359494548844049/original/d4225363-20f3-4152-9636-fcc39f7fcb6a.jpeg?im_w=1200",
+    "credit": "La Chouette Nuit via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1517359494548844049"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806683359309329223/original/116ae53c-aa89-478c-bc84-a36d93e9b232.jpeg?im_w=1200",
+    "credit": "La Chouette Nuit via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1517359494548844049"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1517359494548844049/original/ca63b86c-0d29-4227-add7-8808221e6b44.jpeg?im_w=1200",
+    "credit": "La Chouette Nuit via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1517359494548844049"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1517359494548844049/original/e36d900a-f41d-4971-a9d3-ec0ddda6398d.jpeg?im_w=1200",
+    "credit": "La Chouette Nuit via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1517359494548844049"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1517359494548844049/original/cbc545c4-265f-4f5d-a0f2-42f1db1e91e2.jpeg?im_w=1200",
+    "credit": "La Chouette Nuit via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1517359494548844049"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1517359494548844049/original/e2d7a527-0c57-473c-8bec-da72a887a02a.jpeg?im_w=1200",
+    "credit": "La Chouette Nuit via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1517359494548844049"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Gerberoy",
+    "type": "village",
+    "lat": 49.5359126,
+    "lng": 1.8493913,
+    "note": "Tiny half-timbered village, one of the prettiest in France.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 9.1
+   },
+   {
+    "name": "Beauvais Cathedral",
+    "type": "historic",
+    "lat": 49.432606,
+    "lng": 2.0815666,
+    "note": "The tallest Gothic choir ever built.",
+    "newYear": null,
+    "driveMin": 35,
+    "distanceKm": 31.6
+   },
+   {
+    "name": "Lyons-la-Forêt",
+    "type": "village",
+    "lat": 49.3989972,
+    "lng": 1.4768236,
+    "note": "Timbered market village inside a beech forest.",
+    "newYear": null,
+    "driveMin": 48,
+    "distanceKm": 45.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Beauvais restaurants",
+    "driveMin": 36,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 32.3
+   }
+  ],
+  "nye": {
+   "summary": "A quiet dinner, then champagne with nobody else around.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1517359494548844049?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "coeur-de-ferme-attiches",
+  "name": "Coeur de Ferme",
+  "unitName": "Private suite",
+  "country": "FR",
+  "region": "Pévèle, south of Lille",
+  "locality": "Attiches",
+  "lat": 50.5204,
+  "lng": 3.0532,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Farmhouse suite",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "farmhouse",
+   "patio",
+   "village",
+   "cosy"
+  ],
+  "distinctive": "A softly lit farmhouse suite with its own brick courtyard",
+  "summary": "A suite in a farmhouse with sage walls, wooden panelling and a brick courtyard of its own. Breakfast is optional.",
+  "whyGo": [
+   "Beautiful low-lit room with timber panelling",
+   "Private patio and garden",
+   "Airbnb score 5.0 from 16 reviews"
+  ],
+  "drawbacks": [
+   "No kitchen",
+   "Breakfast costs extra",
+   "Towels and bed linen are not listed as included, so ask the host"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/990459645499890667?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £155 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 155,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 155,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 16,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None (coffee machine)",
+   "sizeSqm": null
+  },
+  "parking": "Free street parking",
+  "privacy": "Self-contained suite",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-990459645499890667/original/440843c2-dcd9-4286-a346-29b633655e86.jpeg?im_w=1200",
+    "credit": "Coeur de Ferme via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/990459645499890667"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-990459645499890667/original/98fbf263-cf6e-4f6b-a2f4-0b07a0b2da28.jpeg?im_w=1200",
+    "credit": "Coeur de Ferme via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/990459645499890667"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-990459645499890667/original/37ddd2f6-a754-4300-a2a1-7f3d5c9d276f.jpeg?im_w=1200",
+    "credit": "Coeur de Ferme via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/990459645499890667"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/300abddc-1d1e-4d85-b0ad-aa901bd6084b.jpg?im_w=1200",
+    "credit": "Coeur de Ferme via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/990459645499890667"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/2166f4d1-24a5-434e-905d-12e7dbcd8662.jpg?im_w=1200",
+    "credit": "Coeur de Ferme via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/990459645499890667"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Vieux-Lille",
+    "type": "town",
+    "lat": 50.6441472,
+    "lng": 3.0603388,
+    "note": "Cobbles, bakeries and late bars. Central Lille needs a Crit'Air sticker on restricted days, so park outside and take the metro.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 18.7
+   },
+   {
+    "name": "La Piscine, Roubaix",
+    "type": "museum",
+    "lat": 50.6925142,
+    "lng": 3.1679469,
+    "note": "Art museum in an art deco swimming pool. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 25.9
+   },
+   {
+    "name": "Villa Cavrois",
+    "type": "historic",
+    "lat": 50.6666958,
+    "lng": 3.1640135,
+    "note": "Modernist mansion from 1932. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 23.0
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lille restaurants",
+    "driveMin": 31,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 27.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Lille or something good from the market, then midnight somewhere quieter.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/990459645499890667?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "cosy-break-arras",
+  "name": "A Cosy Break in Arras",
+  "unitName": "Whole apartment",
+  "country": "FR",
+  "region": "Artois",
+  "locality": "Arras",
+  "lat": 50.2865,
+  "lng": 2.7693,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "City apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "city",
+   "design",
+   "walk to dinner"
+  ],
+  "distinctive": "A stylish townhouse flat with a deep green bedroom, walkable to dinner",
+  "summary": "A characterful flat in a brick townhouse, with a deep green bedroom, retro furniture and a proper kitchen. The squares are close enough to walk to dinner.",
+  "whyGo": [
+   "Styled like a magazine: pink, teal and brass",
+   "Full kitchen",
+   "Walk to the squares",
+   "Airbnb score 5.0 from 8 reviews"
+  ],
+  "drawbacks": [
+   "Street parking",
+   "No fire or hot tub"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1446435008685733661?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £243 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 243,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 243,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 8,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free street parking",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1446435008685733661/original/4c3402b3-8e07-4886-b9e2-51282f007e99.png?im_w=1200",
+    "credit": "A Cosy Break in Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1446435008685733661"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1446435008685733661/original/4bc913d1-ee6c-4aa6-9378-fd04fd6fdc23.png?im_w=1200",
+    "credit": "A Cosy Break in Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1446435008685733661"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1446435008685733661/original/c6e5cd77-60e4-4d01-9872-e2e887fadc3e.png?im_w=1200",
+    "credit": "A Cosy Break in Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1446435008685733661"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1446435008685733661/original/6b75a093-0d87-4cba-8db2-4a79debe2af7.png?im_w=1200",
+    "credit": "A Cosy Break in Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1446435008685733661"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1446435008685733661/original/83f1c9c3-45f8-414a-8302-9bf51a5d9317.png?im_w=1200",
+    "credit": "A Cosy Break in Arras via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1446435008685733661"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Arras squares and belfry",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled Flemish-baroque squares, lit up after dark.",
+    "newYear": null,
+    "driveMin": 3,
+    "distanceKm": 1.3
+   },
+   {
+    "name": "Vimy Ridge memorial",
+    "type": "historic",
+    "lat": 50.3796601,
+    "lng": 2.7739073,
+    "note": "Preserved trenches and a hilltop monument.",
+    "newYear": null,
+    "driveMin": 28,
+    "distanceKm": 13.8
+   },
+   {
+    "name": "Louvre-Lens",
+    "type": "museum",
+    "lat": 50.430517,
+    "lng": 2.8062997,
+    "note": "The Louvre in a glass pavilion. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 19.8
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Arras restaurants",
+    "driveMin": 31,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 25.6
+   }
+  ],
+  "nye": {
+   "summary": "Dinner under the gables in Arras, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1446435008685733661?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "jungle-studio-roubaix",
+  "name": "Jungle Studio",
+  "unitName": "Whole studio",
+  "country": "FR",
+  "region": "Lille",
+  "locality": "Roubaix",
+  "lat": 50.6983,
+  "lng": 3.1631,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "City studio",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "city",
+   "colourful",
+   "metro",
+   "good for the price"
+  ],
+  "distinctive": "A playful jungle-themed studio on the metro to Lille",
+  "summary": "A colourful 25 m² studio with jungle wallpaper and good bedding. Leave the car and take the metro into Lille for dinner.",
+  "whyGo": [
+   "Bold jungle murals and hotel-quality bedding",
+   "Metro to Lille nearby",
+   "Airbnb score 4.99 from 149 reviews"
+  ],
+  "drawbacks": [
+   "Second floor with no lift",
+   "City business district, not countryside",
+   "Compact at 25 m²"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1057127507171716916?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £156 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 156,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 156,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.99,
+   "scale": 5,
+   "count": 149,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": 25
+  },
+  "parking": "Free street parking",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA1NzEyNzUwNzE3MTcxNjkxNg%3D%3D/original/7fc07517-e8fb-48d3-be89-65404b5e502d.jpeg?im_w=1200",
+    "credit": "Jungle Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1057127507171716916"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA1NzEyNzUwNzE3MTcxNjkxNg%3D%3D/original/7e87fd06-2158-4741-af4c-44f0ae9bdea2.jpeg?im_w=1200",
+    "credit": "Jungle Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1057127507171716916"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA1NzEyNzUwNzE3MTcxNjkxNg%3D%3D/original/c358404f-dd65-44b9-8127-bd255c9e37c3.jpeg?im_w=1200",
+    "credit": "Jungle Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1057127507171716916"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA1NzEyNzUwNzE3MTcxNjkxNg%3D%3D/original/997e2aae-6be7-42e2-9b22-0b5ec31de436.jpeg?im_w=1200",
+    "credit": "Jungle Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1057127507171716916"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA1NzEyNzUwNzE3MTcxNjkxNg%3D%3D/original/b8677362-455c-4bf1-b679-b68af928a225.jpeg?im_w=1200",
+    "credit": "Jungle Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1057127507171716916"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Vieux-Lille",
+    "type": "town",
+    "lat": 50.6441472,
+    "lng": 3.0603388,
+    "note": "Cobbles, bakeries and late bars. Central Lille needs a Crit'Air sticker on restricted days, so park outside and take the metro.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 13.4
+   },
+   {
+    "name": "La Piscine, Roubaix",
+    "type": "museum",
+    "lat": 50.6925142,
+    "lng": 3.1679469,
+    "note": "Art museum in an art deco swimming pool. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 3,
+    "distanceKm": 1.4
+   },
+   {
+    "name": "Villa Cavrois",
+    "type": "historic",
+    "lat": 50.6666958,
+    "lng": 3.1640135,
+    "note": "Modernist mansion from 1932. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 5.5
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lille restaurants",
+    "driveMin": 6,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 3.2
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Lille or something good from the market, then midnight somewhere quieter.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 3,
+   "area": 7,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1057127507171716916?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "instant-nature-beaulencourt",
+  "name": "L'Instant Nature",
+  "unitName": "Whole chalet",
+  "country": "FR",
+  "region": "Somme countryside",
+  "locality": "Beaulencourt",
+  "lat": 50.0783,
+  "lng": 2.879,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Chalet",
+  "primaryCategory": "mountain-forest-chalets",
+  "tags": [
+   "chalet",
+   "garden",
+   "whole place",
+   "free parking"
+  ],
+  "distinctive": "A roomy chalet under tall conifers, all to yourselves",
+  "summary": "A single-storey chalet backed by tall conifers, with beams, a big sofa and garden on two sides. Parking is right outside.",
+  "whyGo": [
+   "A whole chalet with a garden and terrace",
+   "Exposed beams and lots of room",
+   "Airbnb score 4.89 from 55 reviews"
+  ],
+  "drawbacks": [
+   "Village just off the motorway",
+   "The fire is electric",
+   "Another building shares the drive"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1694433286662243706?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £250 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 250,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 250,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.89,
+   "scale": 5,
+   "count": 55,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "electric",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1694433286662243706/original/ed3b7dd2-ad59-4c53-818e-106dc84a94a5.jpeg?im_w=1200",
+    "credit": "L'Instant Nature via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1694433286662243706"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1694433286662243706/original/096d2b77-89d8-4022-9079-7c9fe78627d3.jpeg?im_w=1200",
+    "credit": "L'Instant Nature via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1694433286662243706"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1694433286662243706/original/42067567-8ab7-40ff-8d95-af2e6f165a34.jpeg?im_w=1200",
+    "credit": "L'Instant Nature via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1694433286662243706"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1694433286662243706/original/df47bdbd-cb51-4c5d-a79b-218e6ab7e929.jpeg?im_w=1200",
+    "credit": "L'Instant Nature via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1694433286662243706"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1694433286662243706/original/af888e52-04c1-45d3-adf1-0b0d2262a30c.jpeg?im_w=1200",
+    "credit": "L'Instant Nature via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1694433286662243706"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Historial, Péronne",
+    "type": "museum",
+    "lat": 49.929138,
+    "lng": 2.9306,
+    "note": "First World War museum in a château. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 18.1
+   },
+   {
+    "name": "Thiepval memorial",
+    "type": "historic",
+    "lat": 50.0505667,
+    "lng": 2.6856694,
+    "note": "Monument above the Somme battlefields.",
+    "newYear": null,
+    "driveMin": 28,
+    "distanceKm": 20.9
+   },
+   {
+    "name": "Arras squares",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled squares full of restaurants.",
+    "newYear": null,
+    "driveMin": 31,
+    "distanceKm": 32.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Péronne restaurants",
+    "driveMin": 22,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 18.1
+   }
+  ],
+  "nye": {
+   "summary": "Cook in, open the champagne and hear nothing but the countryside.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3.5,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1694433286662243706?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "cucq-beach-flat",
+  "name": "The Cucq Apartment",
+  "unitName": "Whole apartment",
+  "country": "FR",
+  "region": "Côte d'Opale",
+  "locality": "Cucq, near Le Touquet",
+  "lat": 50.4819,
+  "lng": 1.5947,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Coastal apartment",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "beach",
+   "garden",
+   "modern",
+   "free parking"
+  ],
+  "distinctive": "A smart new flat a short walk from the beach at Le Touquet",
+  "summary": "A light, newly finished flat with a black-framed glass partition and a rust-coloured sofa, a short walk from the beach.",
+  "whyGo": [
+   "Short walk to the beach",
+   "New black-framed interior and fenced garden",
+   "Le Touquet next door",
+   "Airbnb score 5.0 from 6 reviews"
+  ],
+  "drawbacks": [
+   "One of the dearer flats",
+   "Only six reviews so far",
+   "Towels and bed linen are not listed as included, so ask the host"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1719517495070950550?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £328 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 328,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 328,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 6,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1719517495070950550/original/09d6b9ae-f5b9-4015-82b8-dc101f31f829.jpeg?im_w=1200",
+    "credit": "The Cucq Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1719517495070950550"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1719517495070950550/original/530d1d50-3d5e-4928-9578-c7eb3c5ea415.jpeg?im_w=1200",
+    "credit": "The Cucq Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1719517495070950550"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1719517495070950550/original/e39216db-2d7c-474b-a4e6-86b1f96f3e3d.jpeg?im_w=1200",
+    "credit": "The Cucq Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1719517495070950550"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1719517495070950550/original/e15cb2cb-062b-4460-8417-5b0fac652b84.jpeg?im_w=1200",
+    "credit": "The Cucq Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1719517495070950550"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1719517495070950550/original/080f5319-7eca-4f21-9200-16db489d4543.jpeg?im_w=1200",
+    "credit": "The Cucq Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1719517495070950550"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Le Touquet beach",
+    "type": "coast",
+    "lat": 50.5200083,
+    "lng": 1.5864532,
+    "note": "A huge sandy beach and a smart little resort behind it.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 6.2
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "historic",
+    "lat": 50.4638918,
+    "lng": 1.7631125,
+    "note": "Ramparts, cobbled lanes and good restaurants.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 15.7
+   },
+   {
+    "name": "Boulogne old town",
+    "type": "town",
+    "lat": 50.7259985,
+    "lng": 1.6118771,
+    "note": "Walled upper town above the harbour.",
+    "newYear": null,
+    "driveMin": 38,
+    "distanceKm": 40.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Touquet restaurants",
+    "driveMin": 9,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 6.2
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Le Touquet or Montreuil, then a beach walk on New Year's morning.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1719517495070950550?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "casa-costa-rica-bethune",
+  "name": "Casa Costa Rica",
+  "unitName": "Whole house",
+  "country": "FR",
+  "region": "Artois",
+  "locality": "Béthune",
+  "lat": 50.5328,
+  "lng": 2.647,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Town house",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "whole house",
+   "king-size bed",
+   "home cinema",
+   "terrace"
+  ],
+  "distinctive": "A plant-filled house with a king-size bed and its own home cinema",
+  "summary": "A whole house done as a Costa Rican hideaway: plants, rattan, a king-size bed and a projector for films. There is a small lit terrace, and the main square is five minutes on foot.",
+  "whyGo": [
+   "King-size bed and hotel bedding",
+   "Projector for film nights",
+   "Five-minute walk to the Grand-Place",
+   "Airbnb score 5.0 from 24 reviews"
+  ],
+  "drawbacks": [
+   "Two bedrooms, more space than you need",
+   "Town setting"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1753043843143123092?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £216 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 216,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 216,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 24,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "King (180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1753043843143123092/original/2c7db394-749f-4ef5-aff1-7163fba0dbe0.jpeg?im_w=1200",
+    "credit": "Casa Costa Rica via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1753043843143123092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1753043843143123092/original/981cfcfd-1359-4095-b064-46a441d62688.jpeg?im_w=1200",
+    "credit": "Casa Costa Rica via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1753043843143123092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1753043843143123092/original/6ce2f7c3-4a4d-4979-9065-b85f7901a5b9.jpeg?im_w=1200",
+    "credit": "Casa Costa Rica via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1753043843143123092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1753043843143123092/original/29be71f3-1c86-4fde-a237-7d5390fbab81.jpeg?im_w=1200",
+    "credit": "Casa Costa Rica via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1753043843143123092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1753043843143123092/original/23675563-6955-4df8-9bc5-9cd7a5476d1c.jpeg?im_w=1200",
+    "credit": "Casa Costa Rica via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1753043843143123092"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Béthune Grand-Place",
+    "type": "town",
+    "lat": 50.5307427,
+    "lng": 2.6390983,
+    "note": "Art deco square around a medieval belfry.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.8
+   },
+   {
+    "name": "Louvre-Lens",
+    "type": "museum",
+    "lat": 50.430517,
+    "lng": 2.8062997,
+    "note": "The Louvre in a glass pavilion. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 26.4
+   },
+   {
+    "name": "Arras squares",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled Flemish-baroque squares.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 36.2
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Béthune restaurants",
+    "driveMin": 2,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 0.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner on the Grand-Place, then home for midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 4,
+   "area": 7,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1753043843143123092?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "belfry-view-arras",
+  "name": "Belfry View",
+  "unitName": "Whole apartment",
+  "country": "FR",
+  "region": "Artois",
+  "locality": "Arras",
+  "lat": 50.2883,
+  "lng": 2.7797,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "City apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "city",
+   "view",
+   "walk to dinner",
+   "modern"
+  ],
+  "distinctive": "Wake up to the Arras belfry through the bedroom window",
+  "summary": "A bright flat with wood floors, sage walls and a view of the Arras belfry from bed. Dinner is a walk away.",
+  "whyGo": [
+   "See the belfry from the bedroom",
+   "Fresh sage-green rooms and a full kitchen",
+   "Airbnb score 5.0 from 5 reviews"
+  ],
+  "drawbacks": [
+   "Park in a free car park nearby, not at the door",
+   "Only five reviews so far",
+   "Towels and bed linen are not listed as included, so ask the host"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1810362975531873398?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £254 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 254,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 254,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 5,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free car park nearby; street parking is paid",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1810362975531873398/original/4a4d4144-428e-4785-bae2-41a8cfb051b9.png?im_w=1200",
+    "credit": "Belfry View via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1810362975531873398"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1810362975531873398/original/06f0cede-e45d-4844-b17b-411a5132e43e.png?im_w=1200",
+    "credit": "Belfry View via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1810362975531873398"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1810362975531873398/original/c408340e-83d5-4258-82bb-99627c69cfd4.png?im_w=1200",
+    "credit": "Belfry View via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1810362975531873398"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1810362975531873398/original/ef017cf6-a030-40a4-ac54-53924e273569.png?im_w=1200",
+    "credit": "Belfry View via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1810362975531873398"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1810362975531873398/original/928dcad9-20ca-436c-9862-c03c54bebaeb.png?im_w=1200",
+    "credit": "Belfry View via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1810362975531873398"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Arras squares and belfry",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled Flemish-baroque squares, lit up after dark.",
+    "newYear": null,
+    "driveMin": 1,
+    "distanceKm": 0.5
+   },
+   {
+    "name": "Vimy Ridge memorial",
+    "type": "historic",
+    "lat": 50.3796601,
+    "lng": 2.7739073,
+    "note": "Preserved trenches and a hilltop monument.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 13.0
+   },
+   {
+    "name": "Louvre-Lens",
+    "type": "museum",
+    "lat": 50.430517,
+    "lng": 2.8062997,
+    "note": "The Louvre in a glass pavilion. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 19.0
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Arras restaurants",
+    "driveMin": 29,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 24.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner under the gables in Arras, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1810362975531873398?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "orchard-flat-autheux",
+  "name": "The Orchard at Autheux",
+  "unitName": "Whole apartment",
+  "country": "FR",
+  "region": "Picardy countryside",
+  "locality": "Autheux, near Doullens",
+  "lat": 50.1411,
+  "lng": 2.2306,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Converted farm apartment",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "countryside",
+   "orchard",
+   "beams",
+   "free parking"
+  ],
+  "distinctive": "Beamed attic rooms between a garden and an orchard",
+  "summary": "A beamed attic flat with leather armchairs and a red range, between a garden and an orchard. Quiet, rural and well under budget.",
+  "whyGo": [
+   "Attic rooms with beams between a garden and an orchard",
+   "Full kitchen",
+   "Airbnb score 4.97 from 2 reviews"
+  ],
+  "drawbacks": [
+   "Only two reviews on this listing",
+   "You will need to drive to dinner"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/670121140343866561?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £176 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 176,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 176,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.97,
+   "scale": 5,
+   "count": 2,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-670121140343866561/original/daa14cd0-39a1-4b19-b452-a70b16ba2487.jpeg?im_w=1200",
+    "credit": "The Orchard at Autheux via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/670121140343866561"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-670121140343866561/original/a35b3162-8150-4d16-ae03-de6897285b9e.png?im_w=1200",
+    "credit": "The Orchard at Autheux via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/670121140343866561"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-670121140343866561/original/1a54aea1-bec5-4010-87d5-5dbfb6eb9367.png?im_w=1200",
+    "credit": "The Orchard at Autheux via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/670121140343866561"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-670121140343866561/original/6bba189e-580f-4e58-be64-2708286f062f.png?im_w=1200",
+    "credit": "The Orchard at Autheux via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/670121140343866561"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-670121140343866561/original/32d370a7-9f3a-49b4-9b6e-a028c5bc383b.png?im_w=1200",
+    "credit": "The Orchard at Autheux via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/670121140343866561"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-670121140343866561/original/816146c9-0a22-43f6-a578-baaa1853f40b.png?im_w=1200",
+    "credit": "The Orchard at Autheux via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/670121140343866561"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Amiens Cathedral",
+    "type": "historic",
+    "lat": 49.894622,
+    "lng": 2.3020286,
+    "note": "France's largest Gothic cathedral.",
+    "newYear": null,
+    "driveMin": 41,
+    "distanceKm": 32.8
+   },
+   {
+    "name": "Saint-Leu quarter",
+    "type": "town",
+    "lat": 49.8975,
+    "lng": 2.3035,
+    "driveMin": 40,
+    "distanceKm": 32.5,
+    "note": "Canalside houses, bars and restaurants.",
+    "newYear": null
+   },
+   {
+    "name": "Les Hortillonnages",
+    "type": "nature",
+    "lat": 49.8925959,
+    "lng": 2.3321897,
+    "note": "Floating gardens between the canals. Boat trips stop in winter; the towpath stays open.",
+    "newYear": null,
+    "driveMin": 45,
+    "distanceKm": 34.5
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saint-Leu, Amiens restaurants",
+    "driveMin": 40,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 32.5
+   }
+  ],
+  "nye": {
+   "summary": "Cook on the big range, light some candles and see the year in with the orchard outside.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 3,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/670121140343866561?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "swan-hut-peronne",
+  "name": "The Swan Hut",
+  "unitName": "Whole lakeside cabin",
+  "country": "FR",
+  "region": "Haute Somme",
+  "locality": "Péronne",
+  "lat": 49.9245,
+  "lng": 2.9208,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Lakeside cabin",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "lake",
+   "cabin",
+   "nature",
+   "free parking"
+  ],
+  "distinctive": "A little cabin on a lake, with swans for neighbours",
+  "summary": "A wooden cabin on the edge of a lake at Péronne, with a velvet sofa facing the water and a deck for coffee. No wifi or TV, which may be the point.",
+  "whyGo": [
+   "A cabin right on the water",
+   "Swans outside and a covered deck",
+   "Central heating",
+   "Airbnb score 4.96 from 25 reviews"
+  ],
+  "drawbacks": [
+   "No wifi or TV listed",
+   "Rustic rather than luxurious"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/771412842221653787?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £233 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 233,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 233,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.96,
+   "scale": 5,
+   "count": 25,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Central heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NzcxNDEyODQyMjIxNjUzNzg3/original/03c0616b-72f1-4639-879e-dfb9a25c33c4.jpeg?im_w=1200",
+    "credit": "The Swan Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/771412842221653787"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-771412842221653787/original/58a126e7-0ed3-4603-9ef5-beb6f5cb5eb2.jpeg?im_w=1200",
+    "credit": "The Swan Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/771412842221653787"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NzcxNDEyODQyMjIxNjUzNzg3/original/acc84591-8832-4fa6-b04c-2f5708fdd981.jpeg?im_w=1200",
+    "credit": "The Swan Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/771412842221653787"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-771412842221653787/original/ca48f33b-dcda-4b2b-b6c1-ce6ce75bc500.jpeg?im_w=1200",
+    "credit": "The Swan Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/771412842221653787"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-771412842221653787/original/ba48ad37-5871-424c-bb73-fb17e53d7103.jpeg?im_w=1200",
+    "credit": "The Swan Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/771412842221653787"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-771412842221653787/original/ad1bc2f2-8bdc-4025-8860-5b48bc81dedd.jpeg?im_w=1200",
+    "credit": "The Swan Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/771412842221653787"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-771412842221653787/original/a58dae84-5189-49ce-9c7e-3e9422e65f8a.jpeg?im_w=1200",
+    "credit": "The Swan Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/771412842221653787"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Historial, Péronne",
+    "type": "museum",
+    "lat": 49.929138,
+    "lng": 2.9306,
+    "note": "First World War museum in a château. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 3,
+    "distanceKm": 1.6
+   },
+   {
+    "name": "Thiepval memorial",
+    "type": "historic",
+    "lat": 50.0505667,
+    "lng": 2.6856694,
+    "note": "Monument above the Somme battlefields.",
+    "newYear": null,
+    "driveMin": 40,
+    "distanceKm": 32.0
+   },
+   {
+    "name": "Arras squares",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled squares full of restaurants.",
+    "newYear": null,
+    "driveMin": 43,
+    "distanceKm": 50.2
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Péronne restaurants",
+    "driveMin": 3,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.3
+   }
+  ],
+  "nye": {
+   "summary": "Champagne on the deck with the lake in front of you.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 9,
+   "wellness": 4,
+   "area": 7.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/771412842221653787?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "gites-clarence",
+  "name": "Les Gîtes de la Clarence",
+  "unitName": "Apartment",
+  "country": "FR",
+  "region": "Artois",
+  "locality": "Camblain-Châtelain",
+  "lat": 50.4829,
+  "lng": 2.466,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Village apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "village",
+   "modern",
+   "quiet"
+  ],
+  "distinctive": "A calm, modern village flat with a painted-landscape bedroom",
+  "summary": "A clean, modern flat in a converted village building, with a mural behind the bed and a small balcony.",
+  "whyGo": [
+   "Mural bedroom and a tidy modern kitchen",
+   "Quiet village centre",
+   "Airbnb score 4.93 from 19 reviews"
+  ],
+  "drawbacks": [
+   "Not much to do on foot",
+   "Street parking"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1426781089436691216?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £230 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 230,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 230,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.93,
+   "scale": 5,
+   "count": 19,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free street parking",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-1426781089436691216/original/c4c1969d-f1ac-491c-9c9c-0fb77e473173.jpeg?im_w=1200",
+    "credit": "Les Gîtes de la Clarence via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1426781089436691216"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-1426781089436691216/original/dc043846-1c8d-4ce0-bf78-d08914270cfc.jpeg?im_w=1200",
+    "credit": "Les Gîtes de la Clarence via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1426781089436691216"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQyNjc4MTA4OTQzNjY5MTIxNg==/original/366bb24e-b79a-4ffd-9274-044e4fd12054.jpeg?im_w=1200",
+    "credit": "Les Gîtes de la Clarence via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1426781089436691216"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806683620530582107/original/053ab859-bfcb-425e-9bd9-a0df2819f6af.png?im_w=1200",
+    "credit": "Les Gîtes de la Clarence via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1426781089436691216"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-1426781089436691216/original/5183147d-0d2f-4046-be05-2a19e6eba6e5.jpeg?im_w=1200",
+    "credit": "Les Gîtes de la Clarence via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1426781089436691216"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1426781089436691216/original/69df7aef-006d-41db-950b-d6419bdb5b24.jpeg?im_w=1200",
+    "credit": "Les Gîtes de la Clarence via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1426781089436691216"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Béthune Grand-Place",
+    "type": "town",
+    "lat": 50.5307427,
+    "lng": 2.6390983,
+    "note": "Art deco square around a medieval belfry.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 17.5
+   },
+   {
+    "name": "Louvre-Lens",
+    "type": "museum",
+    "lat": 50.430517,
+    "lng": 2.8062997,
+    "note": "The Louvre in a glass pavilion. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 29.6
+   },
+   {
+    "name": "Arras squares",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled Flemish-baroque squares.",
+    "newYear": null,
+    "driveMin": 37,
+    "distanceKm": 42.5
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Béthune restaurants",
+    "driveMin": 25,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 17.5
+   }
+  ],
+  "nye": {
+   "summary": "Dinner on the Grand-Place, then home for midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 3,
+   "area": 6.5,
+   "nye": 6.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1426781089436691216?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "loge-en-or-lens",
+  "name": "Loge en Or",
+  "unitName": "Whole three-storey apartment",
+  "country": "FR",
+  "region": "Artois",
+  "locality": "Lens",
+  "lat": 50.44,
+  "lng": 2.8061,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Three-storey apartment",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "modern",
+   "colourful",
+   "free parking",
+   "museum nearby"
+  ],
+  "distinctive": "Velvet, brass and mustard yellow, a few minutes from the Louvre-Lens",
+  "summary": "A bright new apartment over three floors with a mustard sofa and a soft-lit bedroom under the roof. The Louvre-Lens is a few minutes away.",
+  "whyGo": [
+   "Mustard, teal and velvet, all brand new",
+   "Close to the Louvre-Lens",
+   "Free parking",
+   "Airbnb score 4.91 from 74 reviews"
+  ],
+  "drawbacks": [
+   "Town setting",
+   "Stairs between floors"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/630326813441111162?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £259 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 259,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 259,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.91,
+   "scale": 5,
+   "count": 74,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-630326813441111162/original/c4acea91-dcf6-450f-8f9f-157175fab33f.jpeg?im_w=1200",
+    "credit": "Loge en Or via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/630326813441111162"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-630326813441111162/original/04346610-b695-49c0-aa4f-f9de6ca6606c.jpeg?im_w=1200",
+    "credit": "Loge en Or via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/630326813441111162"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-630326813441111162/original/97aff502-3e2e-4ef4-9c44-691d3e3e0084.jpeg?im_w=1200",
+    "credit": "Loge en Or via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/630326813441111162"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-630326813441111162/original/381830e9-647f-4c55-bbe0-6db7b0c19099.jpeg?im_w=1200",
+    "credit": "Loge en Or via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/630326813441111162"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-630326813441111162/original/b10e6102-8ae9-4d56-a538-4ae418c194bb.jpeg?im_w=1200",
+    "credit": "Loge en Or via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/630326813441111162"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Béthune Grand-Place",
+    "type": "town",
+    "lat": 50.5307427,
+    "lng": 2.6390983,
+    "note": "Art deco square around a medieval belfry.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 23.8
+   },
+   {
+    "name": "Louvre-Lens",
+    "type": "museum",
+    "lat": 50.430517,
+    "lng": 2.8062997,
+    "note": "The Louvre in a glass pavilion. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 6,
+    "distanceKm": 2.5
+   },
+   {
+    "name": "Arras squares",
+    "type": "historic",
+    "lat": 50.2906265,
+    "lng": 2.7786164,
+    "note": "Two gabled Flemish-baroque squares.",
+    "newYear": null,
+    "driveMin": 20,
+    "distanceKm": 19.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Béthune restaurants",
+    "driveMin": 22,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 23.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner on the Grand-Place, then home for midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/630326813441111162?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "maison-iris-saint-omer",
+  "name": "Maison IRIS",
+  "unitName": "Cathedral apartment",
+  "country": "FR",
+  "region": "Pas-de-Calais",
+  "locality": "Saint-Omer",
+  "lat": 50.7467,
+  "lng": 2.2545,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Historic town apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "beams",
+   "historic town",
+   "walk to dinner",
+   "short drive"
+  ],
+  "distinctive": "Great timber beams and a pink velvet sofa in old Saint-Omer",
+  "summary": "A dramatic attic flat with great timber trusses, a pink sofa and a marble fireplace, in the old centre of Saint-Omer. Everything is on foot, and Calais is close.",
+  "whyGo": [
+   "Huge exposed beams and a pink velvet sofa",
+   "Restaurants on foot",
+   "One of the shortest trips to France",
+   "Airbnb score 4.9"
+  ],
+  "drawbacks": [
+   "Park opposite, not on site",
+   "Top floor under the roof"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1476160594656558715?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £234 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 234,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 234,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.9,
+   "scale": 5,
+   "count": null,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free public parking opposite",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806683329194225783/original/eaf358a5-9050-46ac-b7ea-9be9367abe65.jpeg?im_w=1200",
+    "credit": "Maison IRIS via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1476160594656558715"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1476160594656558715/original/19779eeb-3467-4f09-925e-37832335b84c.jpeg?im_w=1200",
+    "credit": "Maison IRIS via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1476160594656558715"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1476160594656558715/original/92115c88-3825-46d4-a553-1604c474d0dc.jpeg?im_w=1200",
+    "credit": "Maison IRIS via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1476160594656558715"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1476160594656558715/original/7292ec62-133f-4338-8422-d7f96636a0d0.jpeg?im_w=1200",
+    "credit": "Maison IRIS via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1476160594656558715"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806683329194225783/original/c3c73b49-a82b-4de9-9f92-4bd810ad63c6.jpeg?im_w=1200",
+    "credit": "Maison IRIS via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1476160594656558715"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Saint-Omer old town",
+    "type": "town",
+    "lat": 50.7498432,
+    "lng": 2.2507857,
+    "note": "Cathedral, cafés and tall townhouses.",
+    "newYear": null,
+    "driveMin": 3,
+    "distanceKm": 1.2
+   },
+   {
+    "name": "Audomarois marshes",
+    "type": "nature",
+    "lat": 50.7559022,
+    "lng": 2.2479834,
+    "note": "Canals and market gardens just outside town.",
+    "newYear": null,
+    "driveMin": 3,
+    "distanceKm": 1.6
+   },
+   {
+    "name": "Cassel",
+    "type": "village",
+    "lat": 50.8000011,
+    "lng": 2.4868314,
+    "note": "Hilltop Flemish village with taverns.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 20.5
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saint-Omer restaurants",
+    "driveMin": 3,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.2
+   }
+  ],
+  "nye": {
+   "summary": "Walk to dinner in the old town, then back up to the beams for midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1476160594656558715?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "purgatory-shed",
+  "name": "The Purgatory Shed",
+  "unitName": "Whole studio barn",
+  "country": "FR",
+  "region": "Lille countryside",
+  "locality": "Neuville-en-Ferrain",
+  "lat": 50.7565,
+  "lng": 3.177,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Converted barn studio",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "barn",
+   "indoor garden",
+   "countryside",
+   "free parking"
+  ],
+  "distinctive": "A barn studio with its own fairy-lit indoor garden",
+  "summary": "A beamed studio in the fields north of Lille with its own covered indoor garden, olive tree and festoon lights. Odd in the best way.",
+  "whyGo": [
+   "An indoor garden strung with lights",
+   "Surrounded by fields",
+   "Airbnb score 4.9 from 71 reviews"
+  ],
+  "drawbacks": [
+   "Quirky rather than polished",
+   "Hens and frogs, as the hosts say"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/960179405917539224?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £172 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 172,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 172,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.9,
+   "scale": 5,
+   "count": 71,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-960179405917539224/original/5aa6ea4b-32a5-40be-ac88-58b750910d92.jpeg?im_w=1200",
+    "credit": "The Purgatory Shed via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/960179405917539224"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-960179405917539224/original/6e310463-9819-416e-8067-0b92b34707e0.jpeg?im_w=1200",
+    "credit": "The Purgatory Shed via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/960179405917539224"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-960179405917539224/original/abede835-d396-43c0-a0eb-006d3f5d68e7.jpeg?im_w=1200",
+    "credit": "The Purgatory Shed via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/960179405917539224"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-960179405917539224/original/3b25bdf2-07d2-4c81-8696-d9a3ec6fab89.jpeg?im_w=1200",
+    "credit": "The Purgatory Shed via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/960179405917539224"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-960179405917539224/original/265a50cc-83a9-480e-8fd5-4e5a6b1d2b18.jpeg?im_w=1200",
+    "credit": "The Purgatory Shed via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/960179405917539224"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Vieux-Lille",
+    "type": "town",
+    "lat": 50.6441472,
+    "lng": 3.0603388,
+    "note": "Cobbles, bakeries and late bars. Central Lille needs a Crit'Air sticker on restricted days, so park outside and take the metro.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 18.6
+   },
+   {
+    "name": "La Piscine, Roubaix",
+    "type": "museum",
+    "lat": 50.6925142,
+    "lng": 3.1679469,
+    "note": "Art museum in an art deco swimming pool. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 9.7
+   },
+   {
+    "name": "Villa Cavrois",
+    "type": "historic",
+    "lat": 50.6666958,
+    "lng": 3.1640135,
+    "note": "Modernist mansion from 1932. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 18.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lille restaurants",
+    "driveMin": 9,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 5.5
+   }
+  ],
+  "nye": {
+   "summary": "String lights, an olive tree and champagne in your own indoor garden.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 3.5,
+   "area": 7,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/960179405917539224?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "chalet-hortillonnages",
+  "name": "The Chalet des Hortillonnages",
+  "unitName": "Whole chalet on an island plot",
+  "country": "FR",
+  "region": "Amiens water gardens",
+  "locality": "Rivery, Amiens",
+  "lat": 49.8976,
+  "lng": 2.3162,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Island chalet",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "island",
+   "canals",
+   "chalet",
+   "garden"
+  ],
+  "distinctive": "Your own island among the canals of Amiens, over a little bridge",
+  "summary": "A wooden chalet out among the canals and gardens of the Hortillonnages, reached by a little bridge. The setting is the draw. The bathroom is private but in its own small annexe beside the chalet, which matters in January.",
+  "whyGo": [
+   "On an island plot in the Amiens water gardens",
+   "Private pond and covered terrace",
+   "Full kitchen",
+   "Airbnb score 4.81 from 88 reviews"
+  ],
+  "drawbacks": [
+   "The shower, basin and toilet are in a separate small chalet next door, so you go outside to reach them",
+   "You carry bags over a small stepped bridge",
+   "Park in front of the plot"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/50993602?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £182 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 182,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 182,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.81,
+   "scale": 5,
+   "count": 88,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Queen (160 x 200 cm)",
+   "bathroom": "Private, in a separate annexe beside the chalet",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free, in front of the plot",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-50993602/original/7c74f6b7-b3c5-44dc-9695-4f6fd86f71db.jpeg?im_w=1200",
+    "credit": "The Chalet des Hortillonnages via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/50993602"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-50993602/original/df4a3b52-bc50-42be-87ea-8dc3ab338cce.jpeg?im_w=1200",
+    "credit": "The Chalet des Hortillonnages via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/50993602"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-50993602/original/c132860e-7e29-401a-9ba2-0798a792259b.jpeg?im_w=1200",
+    "credit": "The Chalet des Hortillonnages via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/50993602"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-50993602/original/d79a88a6-ce8c-47a8-b2e1-0dd61369343b.jpeg?im_w=1200",
+    "credit": "The Chalet des Hortillonnages via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/50993602"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-50993602/original/0ecb9695-8aa7-447e-93d5-eb4037fe1e1e.jpeg?im_w=1200",
+    "credit": "The Chalet des Hortillonnages via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/50993602"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-50993602/original/a8506201-9862-4f0c-be21-2c1006606dd2.jpeg?im_w=1200",
+    "credit": "The Chalet des Hortillonnages via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/50993602"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-50993602/original/482854d2-6ded-43df-ad83-9d960aea9af5.jpeg?im_w=1200",
+    "credit": "The Chalet des Hortillonnages via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/50993602"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Amiens Cathedral",
+    "type": "historic",
+    "lat": 49.894622,
+    "lng": 2.3020286,
+    "note": "France's largest Gothic cathedral.",
+    "newYear": null,
+    "driveMin": 6,
+    "distanceKm": 2.1
+   },
+   {
+    "name": "Saint-Leu quarter",
+    "type": "town",
+    "lat": 49.8975,
+    "lng": 2.3035,
+    "driveMin": 6,
+    "distanceKm": 2.1,
+    "note": "Canalside houses, bars and restaurants.",
+    "newYear": null
+   },
+   {
+    "name": "Les Hortillonnages",
+    "type": "nature",
+    "lat": 49.8925959,
+    "lng": 2.3321897,
+    "note": "Floating gardens between the canals. Boat trips stop in winter; the towpath stays open.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 3.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saint-Leu, Amiens restaurants",
+    "driveMin": 6,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.1
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Saint-Leu, then back over the bridge to your island for midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 8.5,
+   "wellness": 3.5,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/50993602?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "cabane-therain",
+  "name": "La Cabane au Bout du Thérain",
+  "unitName": "King Room with Garden View",
+  "country": "FR",
+  "region": "Oise countryside",
+  "locality": "Herchies, near Beauvais",
+  "lat": 49.4888,
+  "lng": 2.0154,
+  "coordsPrecision": "property pin",
+  "type": "Riverside cabin",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "cabin",
+   "river",
+   "nature",
+   "good for the price"
+  ],
+  "distinctive": "A tiny black cabin at the end of a riverside garden",
+  "summary": "A small dark-timber cabin at the end of a riverside garden, with a mint kitchenette and a beautifully lit bed under the beams.",
+  "whyGo": [
+   "A little black cabin by the river Thérain",
+   "Trees and swans outside",
+   "Very low price",
+   "Booking.com score 9.4 from 10 reviews"
+  ],
+  "drawbacks": [
+   "About eight hours door to door",
+   "Only ten reviews so far",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/la-cabane-au-bout-du-therain.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £142 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 142,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 142,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.4,
+   "scale": 10,
+   "count": "10",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette",
+   "sizeSqm": null
+  },
+  "parking": "Free parking",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852051971.jpg?k=10523f7173b56a39d42b1de53dee7a5c33acdea9ac363ff026321790ece49e56",
+    "credit": "La Cabane au Bout du Thérain via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-cabane-au-bout-du-therain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852051954.jpg?k=63dfcd02436ae30c5e32e21a113c5b5ea7b39a828e71d7f8c9f947dd60cb815a",
+    "credit": "La Cabane au Bout du Thérain via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-cabane-au-bout-du-therain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852051934.jpg?k=dac7a1a03ccf92cd3fd2ec04f40adf02dda3e80c4fad2eeee46c31d7c7b4115b",
+    "credit": "La Cabane au Bout du Thérain via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-cabane-au-bout-du-therain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852051712.jpg?k=8ffb074e274278860db05c4a88f866acb3970a2ea6a434f422963addf25811d6",
+    "credit": "La Cabane au Bout du Thérain via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-cabane-au-bout-du-therain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852051981.jpg?k=9aae2e1e01bddf4f44840cf6fef6a6b4536b9f910e1d661d8801d57d181ae0c4",
+    "credit": "La Cabane au Bout du Thérain via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-cabane-au-bout-du-therain.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Gerberoy",
+    "type": "village",
+    "lat": 49.5359126,
+    "lng": 1.8493913,
+    "note": "Tiny half-timbered village, one of the prettiest in France.",
+    "newYear": null,
+    "driveMin": 18,
+    "distanceKm": 15.4
+   },
+   {
+    "name": "Beauvais Cathedral",
+    "type": "historic",
+    "lat": 49.432606,
+    "lng": 2.0815666,
+    "note": "The tallest Gothic choir ever built.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 11.5
+   },
+   {
+    "name": "Lyons-la-Forêt",
+    "type": "village",
+    "lat": 49.3989972,
+    "lng": 1.4768236,
+    "note": "Timbered market village inside a beech forest.",
+    "newYear": null,
+    "driveMin": 55,
+    "distanceKm": 51.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Beauvais restaurants",
+    "driveMin": 14,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 12.3
+   }
+  ],
+  "nye": {
+   "summary": "A quiet dinner, then champagne with nobody else around.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 9,
+   "wellness": 3.5,
+   "area": 7.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/la-cabane-au-bout-du-therain.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "lit-de-la-saane",
+  "name": "Le Lit de la Saâne",
+  "unitName": "Double Room",
+  "country": "FR",
+  "region": "Normandy",
+  "locality": "Auzouville-sur-Saâne",
+  "lat": 49.7503,
+  "lng": 0.9303,
+  "coordsPrecision": "property pin",
+  "type": "Thatched-valley B&B",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "normandy",
+   "countryside",
+   "near the coast"
+  ],
+  "distinctive": "A quiet Norman valley house with dark, crisp rooms",
+  "summary": "A long, low Norman house in the Saâne valley with crisp dark-green rooms and a garden. The cliffs and Dieppe are a short drive north.",
+  "whyGo": [
+   "Dark green rooms under old beams",
+   "Normandy coast within reach",
+   "Booking.com score 9.6 from 218 reviews"
+  ],
+  "drawbacks": [
+   "A room, not a whole place",
+   "Breakfast costs extra",
+   "A long drive: over seven and a half hours in all"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/l-39-etang.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £137 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 137,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 137,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": "218",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480408436.jpg?k=11bb46e6bc0bf0327c59fe36b581436068d752d5287633a86acc3df337997188",
+    "credit": "Le Lit de la Saâne via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/l-39-etang.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/209680030.jpg?k=0a7421777b9f61869b6f5303116b1f3db699e97256dcbfb77c630589c8dd079f",
+    "credit": "Le Lit de la Saâne via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/l-39-etang.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/215400093.jpg?k=4c43c6651720be4fa71908d2dda3249f14e93fea6153ccbc4d941cde40aae367",
+    "credit": "Le Lit de la Saâne via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/l-39-etang.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/215400090.jpg?k=24f04b7d78cdbe2849be6dbdcadea70f68a493035a4d55aba49d437bf83c45df",
+    "credit": "Le Lit de la Saâne via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/l-39-etang.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262825225.jpg?k=7488fdd06673fd55ce509ed7e35a725558b577f79ac905643043a2e19e975cd6",
+    "credit": "Le Lit de la Saâne via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/l-39-etang.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Veules-les-Roses",
+    "type": "coast",
+    "lat": 49.8722029,
+    "lng": 0.7990652,
+    "note": "Thatched mills on a tiny river that runs to the sea.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 20.5
+   },
+   {
+    "name": "Dieppe seafront",
+    "type": "coast",
+    "lat": 49.9246182,
+    "lng": 1.0791444,
+    "note": "Harbour town with seafood and a long shingle beach.",
+    "newYear": null,
+    "driveMin": 33,
+    "distanceKm": 30.8
+   },
+   {
+    "name": "Varengeville church",
+    "type": "coast",
+    "lat": 49.9046335,
+    "lng": 1.0021825,
+    "note": "Clifftop church with Braque windows.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 21.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Dieppe restaurants",
+    "driveMin": 33,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 30.8
+   }
+  ],
+  "nye": {
+   "summary": "Seafood in Dieppe, then the cliffs on New Year's morning.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/l-39-etang.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "farmhouse-saint-georges",
+  "name": "Farmhouse Saint-Georges",
+  "unitName": "Double Room with Private Bathroom",
+  "country": "FR",
+  "region": "Seven Valleys",
+  "locality": "Saint-Georges, near Hesdin",
+  "lat": 50.3588,
+  "lng": 2.0878,
+  "coordsPrecision": "property pin",
+  "type": "Farmhouse B&B",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "farmhouse",
+   "breakfast included",
+   "countryside"
+  ],
+  "distinctive": "A moody green bedroom in a brick farmhouse, breakfast included",
+  "summary": "A brick farmhouse in the rolling Seven Valleys with a moody green bedroom, terracotta walls and breakfast included.",
+  "whyGo": [
+   "Deep green room with beams and a rug",
+   "Breakfast included",
+   "Quiet garden",
+   "Booking.com score 9.6 from 49 reviews"
+  ],
+  "drawbacks": [
+   "A standard double bed",
+   "Room in a shared house",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/farmhouse-saint-georges.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £181 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 181,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 181,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": "49",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free street parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426801520.jpg?k=1ad82396278c3d71e4ff643d712eb2e86a1efd7fac629626f3dc6708caa6eb1e",
+    "credit": "Farmhouse Saint-Georges via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/farmhouse-saint-georges.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/367142792.jpg?k=53f20ec4585cd524bec5c6121ea3c3b7a31fde65e4a7cfad78697b738e07fedf",
+    "credit": "Farmhouse Saint-Georges via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/farmhouse-saint-georges.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426801511.jpg?k=a48915e0e018caac1460e5a22976193790c17befab935dc8a84328306f01a5c4",
+    "credit": "Farmhouse Saint-Georges via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/farmhouse-saint-georges.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426801514.jpg?k=2cf0d8ab484c5d525dffe9bc59f9eb7a8f514d5356cae4ea11be108b07a1722b",
+    "credit": "Farmhouse Saint-Georges via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/farmhouse-saint-georges.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/367132391.jpg?k=b43ab91153436f74e46e4db1aebd184505940cae5db6c70ce256b47eb2110c3d",
+    "credit": "Farmhouse Saint-Georges via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/farmhouse-saint-georges.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Le Touquet beach",
+    "type": "coast",
+    "lat": 50.5200083,
+    "lng": 1.5864532,
+    "note": "A huge sandy beach and a smart little resort behind it.",
+    "newYear": null,
+    "driveMin": 44,
+    "distanceKm": 45.8
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "historic",
+    "lat": 50.4638918,
+    "lng": 1.7631125,
+    "note": "Ramparts, cobbled lanes and good restaurants.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 32.2
+   },
+   {
+    "name": "Boulogne old town",
+    "type": "town",
+    "lat": 50.7259985,
+    "lng": 1.6118771,
+    "note": "Walled upper town above the harbour.",
+    "newYear": null,
+    "driveMin": 58,
+    "distanceKm": 75.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Touquet restaurants",
+    "driveMin": 44,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 45.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Le Touquet or Montreuil, then a beach walk on New Year's morning.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 3,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/farmhouse-saint-georges.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "jardin-sur-l-eau-amiens",
+  "name": "Au Jardin sur l'Eau",
+  "unitName": "Double Room with Garden View",
+  "country": "FR",
+  "region": "Amiens water gardens",
+  "locality": "Amiens",
+  "lat": 49.8867,
+  "lng": 2.3352,
+  "coordsPrecision": "property pin",
+  "type": "Waterside B&B",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "waterside",
+   "canals",
+   "breakfast included",
+   "free parking"
+  ],
+  "distinctive": "The comfortable way to stay on the Amiens water gardens",
+  "summary": "A waterside B&B on the edge of the Hortillonnages with bright rooms under the beams, floral walls and a very well-reviewed breakfast. The comfortable way to stay by the islands.",
+  "whyGo": [
+   "On the water gardens, with a bathroom indoors",
+   "Breakfast included",
+   "Free private parking",
+   "Booking.com score 9.5 from 302 reviews"
+  ],
+  "drawbacks": [
+   "A room, not a whole place",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £212 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 212,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 212,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": "302",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/276301627.jpg?k=3257ec63c46b7b993487263f91563652ee3902de71f865c81ee2c90ff19532c2",
+    "credit": "Au Jardin sur l'Eau via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/537385164.jpg?k=8b1348399c2433aaf07f14ba76c7df4d1d4d906cde3567e431867498f7cd8d4a",
+    "credit": "Au Jardin sur l'Eau via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/537384936.jpg?k=f18e63ca1675da17519a5d3b14746a4e32a4c7af711d0fa3d8141e384dc50e3b",
+    "credit": "Au Jardin sur l'Eau via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240761572.jpg?k=af5c23bf717b499e8cbc7a0c3d8abd9f6541bae55cd2cb6ab5c93fbc22169a3f",
+    "credit": "Au Jardin sur l'Eau via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240767055.jpg?k=7b6f05a93f889e76f25a1b9b4d0704d37506f16ea7929e0041228578beda8104",
+    "credit": "Au Jardin sur l'Eau via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/214802143.jpg?k=3e682fd7d91d5e835c9d625d98c571b7d6fee4c82c2e8ac40dc741dfb1f23521",
+    "credit": "Au Jardin sur l'Eau via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Amiens Cathedral",
+    "type": "historic",
+    "lat": 49.894622,
+    "lng": 2.3020286,
+    "note": "France's largest Gothic cathedral.",
+    "newYear": null,
+    "driveMin": 6,
+    "distanceKm": 2.9
+   },
+   {
+    "name": "Saint-Leu quarter",
+    "type": "town",
+    "lat": 49.8975,
+    "lng": 2.3035,
+    "driveMin": 7,
+    "distanceKm": 2.9,
+    "note": "Canalside houses, bars and restaurants.",
+    "newYear": null
+   },
+   {
+    "name": "Les Hortillonnages",
+    "type": "nature",
+    "lat": 49.8925959,
+    "lng": 2.3321897,
+    "note": "Floating gardens between the canals. Boat trips stop in winter; the towpath stays open.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 3.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saint-Leu, Amiens restaurants",
+    "driveMin": 7,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.9
+   }
+  ],
+  "nye": {
+   "summary": "Dinner by the canals in Saint-Leu, a look at the cathedral at night, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/au-jardin-sur-l-39-eau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "la-bergerie-recques",
+  "name": "La Bergerie",
+  "unitName": "Double Room with Private Bathroom",
+  "country": "FR",
+  "region": "Côte d'Opale",
+  "locality": "Recques-sur-Course",
+  "lat": 50.5197,
+  "lng": 1.7842,
+  "coordsPrecision": "property pin",
+  "type": "Country B&B",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "countryside",
+   "near the coast",
+   "can cancel"
+  ],
+  "distinctive": "A white-walled former sheepfold between Montreuil and the sea",
+  "summary": "A whitewashed former sheepfold in the Course valley, with plum and crimson rooms. Montreuil and the beach are both close, and you can still cancel free until the 30th.",
+  "whyGo": [
+   "Bold, warm rooms under beams",
+   "Free cancellation until 30 December",
+   "Close to Montreuil-sur-Mer",
+   "Booking.com score 9.4 from 12 reviews"
+  ],
+  "drawbacks": [
+   "Only twelve reviews so far",
+   "Breakfast costs extra"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/la-bergerie-chambres-d-hotes-entre-terre-et-mer.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £210 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 210,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 210,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 30 December 2026",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.4,
+   "scale": 10,
+   "count": "12",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/747313309.jpg?k=5ff6672871ac0aefc75f84bf6ea9571a1c4579b8b351d7fdfa7ae6fa6c2ec98c",
+    "credit": "La Bergerie via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-bergerie-chambres-d-hotes-entre-terre-et-mer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/747313487.jpg?k=6384798d1b93a22ff27e41ebb4b8566382acd52d9fa34b3c5569c48076f97eba",
+    "credit": "La Bergerie via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-bergerie-chambres-d-hotes-entre-terre-et-mer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/747313476.jpg?k=e0bfcc0569989870de66dd121e94e8d6896284d2381146c60be1bb04c09c796f",
+    "credit": "La Bergerie via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-bergerie-chambres-d-hotes-entre-terre-et-mer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/747313493.jpg?k=3d838fbfac94f1c1e17f9f06ea543a4cb036d21da9d83ef642f34cfb838d00d1",
+    "credit": "La Bergerie via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-bergerie-chambres-d-hotes-entre-terre-et-mer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/782369045.jpg?k=9a586726cd91b96a8f2e0df39e60edecb442d95cf047f9e16d30d7a9a93c00cc",
+    "credit": "La Bergerie via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-bergerie-chambres-d-hotes-entre-terre-et-mer.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Le Touquet beach",
+    "type": "coast",
+    "lat": 50.5200083,
+    "lng": 1.5864532,
+    "note": "A huge sandy beach and a smart little resort behind it.",
+    "newYear": null,
+    "driveMin": 23,
+    "distanceKm": 18.3
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "historic",
+    "lat": 50.4638918,
+    "lng": 1.7631125,
+    "note": "Ramparts, cobbled lanes and good restaurants.",
+    "newYear": null,
+    "driveMin": 12,
+    "distanceKm": 10.2
+   },
+   {
+    "name": "Boulogne old town",
+    "type": "town",
+    "lat": 50.7259985,
+    "lng": 1.6118771,
+    "note": "Walled upper town above the harbour.",
+    "newYear": null,
+    "driveMin": 36,
+    "distanceKm": 41.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Touquet restaurants",
+    "driveMin": 23,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 18.3
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Le Touquet or Montreuil, then a beach walk on New Year's morning.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/la-bergerie-chambres-d-hotes-entre-terre-et-mer.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "la-leontine-abbeville",
+  "name": "La Léontine",
+  "unitName": "Double Room with Garden View",
+  "country": "FR",
+  "region": "Baie de Somme",
+  "locality": "Abbeville",
+  "lat": 50.1065,
+  "lng": 1.8388,
+  "coordsPrecision": "property pin",
+  "type": "Town house B&B",
+  "primaryCategory": "chateaux-castles",
+  "tags": [
+   "townhouse",
+   "design",
+   "garden view"
+  ],
+  "distinctive": "High ceilings and berry-red walls near the Baie de Somme",
+  "summary": "A grand townhouse with high ceilings and rooms painted in berry and forest green. The Baie de Somme is a short drive away.",
+  "whyGo": [
+   "Tall painted rooms in a grand townhouse",
+   "Free private parking",
+   "Gateway to the Baie de Somme",
+   "Booking.com score 9.4 from 142 reviews"
+  ],
+  "drawbacks": [
+   "Breakfast costs extra",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/la-leontine.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £287 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 287,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 287,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.4,
+   "scale": 10,
+   "count": "142",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/801748315.jpg?k=bd13a3cc9e2e5da8e33dc8d9d8ef6d560f5f76c3359e5e92903c6bb7f81f9825",
+    "credit": "La Léontine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-leontine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/801749752.jpg?k=b7775144bfff5fe025c448edc98622a9b0d12b669ede7b3ee7b8696569f53085",
+    "credit": "La Léontine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-leontine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891729984.jpg?k=21a136de76bd9ccb8167e3717eb634ecd3352676d78170e206af3c9bfabc3e2e",
+    "credit": "La Léontine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-leontine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891736117.jpg?k=c01755766dbc2a42eace2fc1b36fe29a17c4ef5ad19f0a5c8d2e472b198f84c9",
+    "credit": "La Léontine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-leontine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/801750085.jpg?k=4e76619f738d7fc1583fa1ffa987373345a652ee5aacd221d0b7d0b31595e560",
+    "credit": "La Léontine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-leontine.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Thiepval memorial",
+    "type": "historic",
+    "lat": 50.0505667,
+    "lng": 2.6856694,
+    "note": "Monument above the Somme battlefields.",
+    "newYear": null,
+    "driveMin": 72,
+    "distanceKm": 79.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Péronne restaurants",
+    "driveMin": null,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Abbeville or by the bay at Saint-Valery, then back to a very good bed.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/la-leontine.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "cocoon-inn-cucq",
+  "name": "Cocoon Inn",
+  "unitName": "Deluxe Double Room",
+  "country": "FR",
+  "region": "Côte d'Opale",
+  "locality": "Cucq, near Le Touquet",
+  "lat": 50.4809,
+  "lng": 1.6238,
+  "coordsPrecision": "property pin",
+  "type": "Small hotel",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "near the beach",
+   "extra-large bed",
+   "cosy",
+   "hotel"
+  ],
+  "distinctive": "Timber-lined rooms with an extra-large bed, minutes from Le Touquet",
+  "summary": "A small hotel in timber-clad cabins behind an old inn, with leather armchairs, gold bedding and an extra-large bed. Le Touquet is minutes away.",
+  "whyGo": [
+   "Extra-large bed and a stone-lined bathroom",
+   "Timber-clad rooms with warm lighting",
+   "Le Touquet next door",
+   "Booking.com score 9.3 from 735 reviews"
+  ],
+  "drawbacks": [
+   "Last-minute deal, non-refundable",
+   "Breakfast £10 extra each"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £267 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 267,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 267,
+   "verified": true,
+   "includes": "Taxes and charges. Last-minute price.",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.3,
+   "scale": 10,
+   "count": "735",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small hotel, inn or B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668727539.jpg?k=29e15eccf65292e6312b3fd0fdeb3d912754a01ec2efe03ee0f78bd348dae581",
+    "credit": "Cocoon Inn via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668727580.jpg?k=6ead5d5af131d5b9bbd8d671541c7ab9129983b3d164e46db33683a5be9c450e",
+    "credit": "Cocoon Inn via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668727499.jpg?k=7c0ac60e4d2c9cfb364ebc559c9ef984bbfeb92eb0b8d71ba467e4c30354ae3b",
+    "credit": "Cocoon Inn via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668727560.jpg?k=bd038c9fe78fece8598318a02b9f683975fb0ad61c22147082de68a681c2fd6d",
+    "credit": "Cocoon Inn via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668727606.jpg?k=51220ccc9f1e04639ba55466468036bef3033d2139bcd81c4b1f541fd08255af",
+    "credit": "Cocoon Inn via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/263703968.jpg?k=02ea56a9ebc24b2e175c33ea75dbc268f50ca200102a3a4bb362395a771a491d",
+    "credit": "Cocoon Inn via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Le Touquet beach",
+    "type": "coast",
+    "lat": 50.5200083,
+    "lng": 1.5864532,
+    "note": "A huge sandy beach and a smart little resort behind it.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 6.4
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "historic",
+    "lat": 50.4638918,
+    "lng": 1.7631125,
+    "note": "Ramparts, cobbled lanes and good restaurants.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 13.1
+   },
+   {
+    "name": "Boulogne old town",
+    "type": "town",
+    "lat": 50.7259985,
+    "lng": 1.6118771,
+    "note": "Walled upper town above the harbour.",
+    "newYear": null,
+    "driveMin": 35,
+    "distanceKm": 38.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Touquet restaurants",
+    "driveMin": 9,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 6.4
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Le Touquet or Montreuil, then a beach walk on New Year's morning.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3.5,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/auberge-de-la-renaissance.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "maison-grandsire",
+  "name": "Maison Grandsire",
+  "unitName": "Deluxe Double Room",
+  "country": "FR",
+  "region": "Côte d'Opale",
+  "locality": "Saint-Léonard, near Boulogne",
+  "lat": 50.6936,
+  "lng": 1.6168,
+  "coordsPrecision": "property pin",
+  "type": "Manor house B&B",
+  "primaryCategory": "chateaux-castles",
+  "tags": [
+   "manor house",
+   "freestanding bath",
+   "breakfast included",
+   "short drive"
+  ],
+  "distinctive": "A slate-roofed manor with a freestanding bath, close to Calais",
+  "summary": "A slate-roofed manor outside Boulogne with bold green and grey rooms. One bathroom has a freestanding bath under tall windows. Breakfast is included and Calais is close.",
+  "whyGo": [
+   "Freestanding bath in a green-panelled bathroom",
+   "Breakfast included",
+   "Under six hours door to door",
+   "Booking.com score 9.3 from 161 reviews"
+  ],
+  "drawbacks": [
+   "Non-refundable",
+   "The two rooms left differ, so check which has the freestanding bath"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £331 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 331,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 331,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.3,
+   "scale": 10,
+   "count": "161",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": true,
+   "shower": "Not stated",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/465054208.jpg?k=46080c69366cda9ddb52f300f1b3a4fbcd336c9fb40d97797f705e15fa509c99",
+    "credit": "Maison Grandsire via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/465054209.jpg?k=e108014249e2614a5ab291013ca39c287f600343ee579c1210c91af54b164287",
+    "credit": "Maison Grandsire via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/465054206.jpg?k=f830d3728473cfd737cf428afcfbaeda297b2f6547a8227be1925b4877e4025f",
+    "credit": "Maison Grandsire via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464714623.jpg?k=ef5e712e983290d189af245fb0b18eb26d368b8447125f4aa70eb2daccbef54a",
+    "credit": "Maison Grandsire via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/264751984.jpg?k=a8b6c03ffb8b89bdb70ac76630b15fad7fe7ebd590faef60c85d8ef362e3119f",
+    "credit": "Maison Grandsire via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464714621.jpg?k=1c137df489b2990beb9cc2266f981bccb734a8fc66c66791af007b7a413274cd",
+    "credit": "Maison Grandsire via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Le Touquet beach",
+    "type": "coast",
+    "lat": 50.5200083,
+    "lng": 1.5864532,
+    "note": "A huge sandy beach and a smart little resort behind it.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 36.0
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "historic",
+    "lat": 50.4638918,
+    "lng": 1.7631125,
+    "note": "Ramparts, cobbled lanes and good restaurants.",
+    "newYear": null,
+    "driveMin": 34,
+    "distanceKm": 38.8
+   },
+   {
+    "name": "Boulogne old town",
+    "type": "town",
+    "lat": 50.7259985,
+    "lng": 1.6118771,
+    "note": "Walled upper town above the harbour.",
+    "newYear": null,
+    "driveMin": 7,
+    "distanceKm": 4.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Touquet restaurants",
+    "driveMin": 30,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 36.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Le Touquet or Montreuil, then a beach walk on New Year's morning.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 9,
+   "wellness": 4.5,
+   "area": 8,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/maison-grandsire.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "nuits-pastel-saint-quentin",
+  "name": "Les Nuits Pastel",
+  "unitName": "Deluxe Double Room",
+  "country": "FR",
+  "region": "Aisne",
+  "locality": "Saint-Quentin",
+  "lat": 49.8528,
+  "lng": 3.2981,
+  "coordsPrecision": "property pin",
+  "type": "Town B&B with spa",
+  "primaryCategory": "spa-wellness",
+  "tags": [
+   "hot tub",
+   "sauna",
+   "good for the price",
+   "courtyard"
+  ],
+  "distinctive": "Hot tub, sauna and a leafy courtyard for £108",
+  "summary": "A pale, pretty B&B in Saint-Quentin with an indoor hot tub, a sauna and a leafy courtyard, for a very low price.",
+  "whyGo": [
+   "Hot tub and sauna in the house",
+   "The lowest price in the collection",
+   "Courtyard garden",
+   "Booking.com score 9.0 from 140 reviews"
+  ],
+  "drawbacks": [
+   "About eight hours door to door",
+   "Spa price and hours are not shown, so ask",
+   "A town rather than countryside"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £108 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 108,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 108,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 29 December 2026",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.0,
+   "scale": 10,
+   "count": "140",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": "Shared",
+   "sauna": "Shared",
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": "Price and booking for the spa were not shown. Ask first.",
+   "openOverNewYear": null,
+   "notes": "Hot tub and sauna are listed as facilities of the house."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/229732077.jpg?k=723b892dda0aa01500d3289dded7f95ec140b8b179977a8d810874298db9f0c8",
+    "credit": "Les Nuits Pastel via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/279997638.jpg?k=52741bac8bdf4469616419545382ceb5effcc21197cecb9151126fd9dd71d186",
+    "credit": "Les Nuits Pastel via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/279998059.jpg?k=bbe1a890f37a606786646bc0de872763616439a954a7a7710ef3cb54e96e0b7c",
+    "credit": "Les Nuits Pastel via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/279997588.jpg?k=e3778e374676a8c3b1c0cf82e7954e5cb591939ffaa0e91de9f4abdf6cac08fb",
+    "credit": "Les Nuits Pastel via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/279997618.jpg?k=faa4999c562c8cafc1d48e0bae0dab59bb768e578c0cb3728016842f9f47e15e",
+    "credit": "Les Nuits Pastel via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/279997662.jpg?k=4922cb0ecbd94990c21e83646ac081924e2f6c10d864deb59d08cd26f9ed2aa4",
+    "credit": "Les Nuits Pastel via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Saint-Quentin centre",
+    "type": "town",
+    "lat": 49.8778606,
+    "lng": 3.1500598,
+    "note": "Art deco streets and a flamboyant Gothic town hall.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 13.0
+   },
+   {
+    "name": "Riqueval canal tunnel",
+    "type": "historic",
+    "lat": 49.9513476,
+    "lng": 3.2361656,
+    "note": "Canal bridge and tunnel from Napoleon's time.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 12.8
+   },
+   {
+    "name": "Péronne",
+    "type": "town",
+    "lat": 49.9290847,
+    "lng": 2.9323535,
+    "note": "Ramparts and lakes on the Somme.",
+    "newYear": null,
+    "driveMin": 35,
+    "distanceKm": 30.8
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saint-Quentin restaurants",
+    "driveMin": 17,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 13.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the art deco centre, a short walk or drive home.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 8,
+   "area": 6.5,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/les-nuits-pastel.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ },
+ {
+  "id": "le-chat-spa",
+  "name": "Le Chat Chez Qui J'Habite",
+  "unitName": "Suite with Garden View",
+  "country": "FR",
+  "region": "Alabaster Coast, Normandy",
+  "locality": "Saint-Aubin-sur-Mer",
+  "lat": 49.8869,
+  "lng": 0.8859,
+  "coordsPrecision": "property pin",
+  "type": "Coastal B&B with spa",
+  "primaryCategory": "spa-wellness",
+  "tags": [
+   "spa",
+   "near the coast",
+   "breakfast included",
+   "bold"
+  ],
+  "distinctive": "A flamboyant little spa B&B near the Normandy cliffs",
+  "summary": "Peacock colours, painted walls and a spa, in a B&B near the Normandy cliffs. Not for minimalists, and full of personality.",
+  "whyGo": [
+   "Flamboyant rooms you will not find anywhere else",
+   "Spa on site and breakfast included",
+   "Near the Normandy cliffs",
+   "Booking.com score 9.2 from 230 reviews"
+  ],
+  "drawbacks": [
+   "Very bold decor: check the photos first",
+   "Spa price and hours are not shown, so ask",
+   "Over seven and a half hours door to door"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/le-chat-chez-qui-j-habite.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £268 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 268,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 268,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": "230",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": "Spa on site",
+   "included": null,
+   "extraCharges": "Price and booking for the spa were not shown. Ask first.",
+   "openOverNewYear": null,
+   "notes": "Listed as a spa and wellness centre."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545610427.jpg?k=58b5ab6366166ec6870872c2ce349e1478b4c3b1bfbc76fe1278e2e61eaf0cff",
+    "credit": "Le Chat Chez Qui J'Habite via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-chat-chez-qui-j-habite.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545610430.jpg?k=a2761750d18e26a6f14ff58b2c410632878ac7caef330f4481a486961527fdd9",
+    "credit": "Le Chat Chez Qui J'Habite via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-chat-chez-qui-j-habite.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545610417.jpg?k=43c3059719e45a018acf8bbf39d2b2de2c93a417a703a5f297fce8162ece3faf",
+    "credit": "Le Chat Chez Qui J'Habite via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-chat-chez-qui-j-habite.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545610423.jpg?k=787e204bc901d7a79550abefcb1d2bc8b0a3bdd59933ed8c32df13a11e265a42",
+    "credit": "Le Chat Chez Qui J'Habite via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-chat-chez-qui-j-habite.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545610418.jpg?k=9f575856efda454a340cbad7753ac61ddb2002a0df7998d6a29fe9a9eb0cf1f7",
+    "credit": "Le Chat Chez Qui J'Habite via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-chat-chez-qui-j-habite.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Veules-les-Roses",
+    "type": "coast",
+    "lat": 49.8722029,
+    "lng": 0.7990652,
+    "note": "Thatched mills on a tiny river that runs to the sea.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 7.6
+   },
+   {
+    "name": "Dieppe seafront",
+    "type": "coast",
+    "lat": 49.9246182,
+    "lng": 1.0791444,
+    "note": "Harbour town with seafood and a long shingle beach.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 21.0
+   },
+   {
+    "name": "Varengeville church",
+    "type": "coast",
+    "lat": 49.9046335,
+    "lng": 1.0021825,
+    "note": "Clifftop church with Braque windows.",
+    "newYear": null,
+    "driveMin": 16,
+    "distanceKm": 14.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Dieppe restaurants",
+    "driveMin": 25,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 21.0
+   }
+  ],
+  "nye": {
+   "summary": "Seafood in Dieppe, then the cliffs on New Year's morning.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Many French towns ban private fireworks over New Year. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 7,
+   "area": 8.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/fr/le-chat-chez-qui-j-habite.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-france"
+ }
+]

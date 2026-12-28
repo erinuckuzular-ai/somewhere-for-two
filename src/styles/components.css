@@ -226,3 +226,5 @@ body:has(.map-page) .foot { display: none; }
 .more a { display: block; padding: 0.8rem 0; text-decoration: none; color: inherit; }
 .more a + a { border-top: 1px solid var(--rule); }
 @media (max-width: 60rem) { .more-sm { display: block; } }
+
+.share-line { padding: 0 0 0.6rem; }

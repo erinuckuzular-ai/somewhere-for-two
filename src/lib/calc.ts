@@ -319,7 +319,7 @@ export function plan(p: Property, s: Settings, choice?: string | null): Plan {
       slack < 0
         ? `You would need to leave ${Math.abs(slack)} min before the latest check-out to make this sailing.`
         : slack >= 60
-          ? `Check-out is by ${p.checkOutBy}, which leaves about ${Math.floor(slack / 60)} h ${slack % 60} min free before you need to set off.`
+          ? `${/not stated/i.test(p.checkOut ?? '') || !p.checkOut ? `We assumed check-out by ${p.checkOutBy}` : `Check-out is by ${p.checkOutBy}`}, which leaves about ${Math.floor(slack / 60)} h ${slack % 60} min free before you need to set off.`
           : null,
     )
     ukKm = oUk.km! + bUk.km!

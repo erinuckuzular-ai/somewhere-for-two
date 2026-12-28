@@ -1,0 +1,4409 @@
+[
+ {
+  "id": "gayton-dome",
+  "name": "Gayton Farm Dome",
+  "unitName": "Whole dome",
+  "country": "GB",
+  "region": "Cambridgeshire",
+  "locality": "Horningsea, near Cambridge",
+  "lat": 52.244,
+  "lng": 0.1898,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Geodesic dome",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "dome",
+   "wood burner",
+   "open fields"
+  ],
+  "distinctive": "A firelit dome in the fields outside Cambridge",
+  "summary": "A big white dome in open fields outside Cambridge with a solid wooden bed, tub chairs and a wood burner.",
+  "whyGo": [
+   "Wood burner, leather chairs and a proper bed",
+   "Under two hours away",
+   "Village pubs nearby",
+   "Airbnb score 5.0 from 32 reviews"
+  ],
+  "drawbacks": [
+   "A dome is cooler than a house in January, so keep the stove going",
+   "The kitchen is outside",
+   "No wifi or TV listed"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/37747214?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £326 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 326,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 326,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 32,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Wood burner and heating",
+   "kitchen": "Outdoor kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/34d914e5-1e8b-439a-829d-48060c987e79.jpg?im_w=1200",
+    "credit": "Gayton Farm Dome via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/37747214"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/bf1ceb3f-32c2-485d-86ef-cad865344b78.jpg?im_w=1200",
+    "credit": "Gayton Farm Dome via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/37747214"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/286afb54-8c93-4da7-b264-369a770e73ab.jpg?im_w=1200",
+    "credit": "Gayton Farm Dome via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/37747214"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/23c9a0f5-8e03-4b04-973c-8e47d131ab8d.jpg?im_w=1200",
+    "credit": "Gayton Farm Dome via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/37747214"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/3de26dc2-3422-4e2a-8fcf-e578bbf2e67c.jpg?im_w=1200",
+    "credit": "Gayton Farm Dome via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/37747214"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Cambridge colleges",
+    "type": "historic",
+    "lat": 52.2040826,
+    "lng": 0.1148388,
+    "note": "Walk the Backs in winter light.",
+    "newYear": null,
+    "driveMin": 14,
+    "distanceKm": 8.5
+   },
+   {
+    "name": "Ely Cathedral",
+    "type": "historic",
+    "lat": 52.3986555,
+    "lng": 0.2637479,
+    "note": "Huge Norman cathedral above the fens.",
+    "newYear": null,
+    "driveMin": 24,
+    "distanceKm": 22.6
+   },
+   {
+    "name": "Wicken Fen",
+    "type": "nature",
+    "lat": 52.306969,
+    "lng": 0.2771551,
+    "note": "Boardwalks and big skies.",
+    "newYear": null,
+    "driveMin": 40,
+    "distanceKm": 22.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Cambridge restaurants",
+    "driveMin": 13,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 7.8
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Cambridge, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/37747214?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "lazy-mare",
+  "name": "The Lazy Mare",
+  "unitName": "Whole converted horse truck",
+  "country": "GB",
+  "region": "North Devon",
+  "locality": "Berrynarbor",
+  "lat": 51.1862,
+  "lng": -4.0776,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Converted horse truck",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "log burner",
+   "sea view",
+   "king-size bed",
+   "quirky"
+  ],
+  "distinctive": "A vintage horse truck with a log burner and a view of the sea",
+  "summary": "A vintage horse truck turned hideaway, with a king-size bed, woollen throws and a log burner, looking down a valley to the sea.",
+  "whyGo": [
+   "King-size bed and log burner in a vintage truck",
+   "Sea and valley views",
+   "Private fenced garden",
+   "Airbnb score 4.99 from 187 reviews"
+  ],
+  "drawbacks": [
+   "Small inside",
+   "Nearly six hours each way"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/41291070?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £250 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 250,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 250,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.99,
+   "scale": 5,
+   "count": 187,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "King",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Electric heating and log burner",
+   "kitchen": "Kitchenette",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Log burner (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-41291070/original/44c7f0d4-42d0-4623-bd8d-b1fec62ba794.jpeg?im_w=1200",
+    "credit": "The Lazy Mare via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/41291070"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-41291070/original/4b2be963-37f1-4bc0-a9f6-13b438550949.jpeg?im_w=1200",
+    "credit": "The Lazy Mare via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/41291070"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-41291070/original/243bcc8b-c913-4613-9211-e4735075c6a5.jpeg?im_w=1200",
+    "credit": "The Lazy Mare via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/41291070"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/c733d966-ab57-4002-92ec-49cdaff20465.jpg?im_w=1200",
+    "credit": "The Lazy Mare via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/41291070"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/76805792-08b3-4b4b-85a1-16a894be2e1f.jpg?im_w=1200",
+    "credit": "The Lazy Mare via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/41291070"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/fcc829d3-d495-485f-a522-24653326932c.jpg?im_w=1200",
+    "credit": "The Lazy Mare via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/41291070"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ilfracombe harbour",
+    "type": "coast",
+    "lat": 51.1971439,
+    "lng": -4.1389557,
+    "note": "Harbour, galleries and Damien Hirst's Verity.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 11.2
+   },
+   {
+    "name": "Woolacombe beach",
+    "type": "coast",
+    "lat": 51.1728168,
+    "lng": -4.2051461,
+    "note": "Three miles of sand.",
+    "newYear": null,
+    "driveMin": 14,
+    "distanceKm": 11.3
+   },
+   {
+    "name": "Lynmouth",
+    "type": "coast",
+    "lat": 51.229864,
+    "lng": -3.8290651,
+    "note": "Cliff railway and wooded gorges.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 27.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ilfracombe restaurants",
+    "driveMin": 19,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 11.2
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Ilfracombe, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 9.5,
+   "wellness": 4,
+   "area": 9,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/41291070?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "cheddar-stables",
+  "name": "The Converted Stables",
+  "unitName": "Whole stable conversion",
+  "country": "GB",
+  "region": "Somerset",
+  "locality": "Crickham, near Wedmore",
+  "lat": 51.2453,
+  "lng": -2.8154,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Converted stables",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "barn",
+   "wood burner",
+   "countryside"
+  ],
+  "distinctive": "Freshly converted stables with a wood burner near Cheddar Gorge",
+  "summary": "A freshly converted stable block in a sleepy hamlet, with a wood burner, a neat kitchen and its own patio. Cheddar Gorge and Wells are close.",
+  "whyGo": [
+   "Newly converted, detached and private",
+   "Wood burner and patio",
+   "Between Cheddar and Wells",
+   "Airbnb score 5.0 from 11 reviews"
+  ],
+  "drawbacks": [
+   "Opens on to the hosts' courtyard",
+   "No hot tub"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/42032988?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £258 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 258,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 258,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 11,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/9375e73a-9ead-45e8-83ff-cd8ef8d10d2f.jpg?im_w=1200",
+    "credit": "The Converted Stables via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42032988"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/f59dc3c7-9447-42d0-957f-a459654a6cea.jpg?im_w=1200",
+    "credit": "The Converted Stables via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42032988"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/4138f12c-8fb7-4a28-a7e1-b54d6f601d32.jpg?im_w=1200",
+    "credit": "The Converted Stables via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42032988"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/cf1fe3c1-f334-4be4-8003-599558c86a24.jpg?im_w=1200",
+    "credit": "The Converted Stables via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42032988"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/41e5f365-9c7c-4ba7-918e-d10d0f091190.jpg?im_w=1200",
+    "credit": "The Converted Stables via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42032988"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Cheddar Gorge",
+    "type": "nature",
+    "lat": 51.2825942,
+    "lng": -2.7656541,
+    "note": "England's largest gorge.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 7.1
+   },
+   {
+    "name": "Wells Cathedral",
+    "type": "historic",
+    "lat": 51.2103879,
+    "lng": -2.643538,
+    "note": "England's smallest city, with a moated palace.",
+    "newYear": null,
+    "driveMin": 23,
+    "distanceKm": 16.1
+   },
+   {
+    "name": "Glastonbury Tor",
+    "type": "nature",
+    "lat": 51.1441926,
+    "lng": -2.7000374,
+    "note": "Climb it on New Year's morning.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 18.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Wells, Somerset restaurants",
+    "driveMin": 22,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 15.8
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Wells, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/42032988?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "ansty-annexe",
+  "name": "The Ansty Annexe",
+  "unitName": "Whole annexe",
+  "country": "GB",
+  "region": "West Sussex",
+  "locality": "Ansty, near Cuckfield",
+  "lat": 50.9953,
+  "lng": -0.1617,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Boutique annexe",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "log burner",
+   "design",
+   "short drive",
+   "garden"
+  ],
+  "distinctive": "Dark florals, velvet and a log burner in a Sussex village",
+  "summary": "A stylish, roomy annexe with dark florals, mustard sofas and a log burner. Cuckfield and its four pubs are around the corner.",
+  "whyGo": [
+   "Bold florals, velvet and a log burner",
+   "Under two hours from home",
+   "Four pubs in Cuckfield",
+   "Airbnb score 4.95 from 134 reviews"
+  ],
+  "drawbacks": [
+   "Attached to the hosts' house",
+   "No hot tub"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/42501023?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £330 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 330,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 330,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.95,
+   "scale": 5,
+   "count": 134,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Log burner (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-42501023/original/842fe8be-1889-4a6f-9775-6d60e6efb00c.jpeg?im_w=1200",
+    "credit": "The Ansty Annexe via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42501023"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-42501023/original/46639d67-9a83-4f76-8eab-a8ee2541e2a0.jpeg?im_w=1200",
+    "credit": "The Ansty Annexe via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42501023"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-42501023/original/22ce46d1-be88-4d1f-8c0e-1c0641e1eac9.jpeg?im_w=1200",
+    "credit": "The Ansty Annexe via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42501023"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-42501023/original/a60e3512-9e72-4899-9f89-d3657cc414f7.jpeg?im_w=1200",
+    "credit": "The Ansty Annexe via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42501023"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-42501023/original/053dcb39-110d-4e35-ae58-0d5fe7e9d7f4.jpeg?im_w=1200",
+    "credit": "The Ansty Annexe via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42501023"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-42501023/original/817fb6e5-2e50-482b-a3e7-647d1baadc25.jpeg?im_w=1200",
+    "credit": "The Ansty Annexe via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/42501023"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Nymans",
+    "type": "nature",
+    "lat": 51.0525077,
+    "lng": -0.1998281,
+    "note": "National Trust garden and ruins.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 11.0
+   },
+   {
+    "name": "Ditchling Beacon",
+    "type": "nature",
+    "lat": 50.9017214,
+    "lng": -0.1075846,
+    "note": "High point of the South Downs.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 14.5
+   },
+   {
+    "name": "Brighton",
+    "type": "town",
+    "lat": 50.8180253,
+    "lng": -0.1366389,
+    "note": "Lanes, sea and restaurants.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 23.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Cuckfield, West Sussex restaurants",
+    "driveMin": 4,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.7
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Cuckfield, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 8,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/42501023?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "fionns-hut",
+  "name": "Fionn's Hut",
+  "unitName": "Whole shepherd's hut",
+  "country": "GB",
+  "region": "West Sussex",
+  "locality": "Kirdford",
+  "lat": 51.0299,
+  "lng": -0.5246,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Shepherd's hut",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "shepherd's hut",
+   "wood burner",
+   "breakfast included",
+   "short drive"
+  ],
+  "distinctive": "A smart green hut and a wood burner in a country garden",
+  "summary": "A smart green hut in the corner of a country garden, with a curved white interior, wood burner and breakfast included.",
+  "whyGo": [
+   "Contemporary hut with a wood burner",
+   "Corner of an English country garden",
+   "Breakfast included",
+   "Airbnb score 4.97 from 36 reviews"
+  ],
+  "drawbacks": [
+   "No proper kitchen",
+   "In the hosts' garden"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/43530650?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £332 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 332,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 332,
+   "verified": true,
+   "includes": "Airbnb total including breakfast",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.97,
+   "scale": 5,
+   "count": 36,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None (coffee machine)",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/79c2f2db-5eaf-4368-985e-cd34cd91c952.jpg?im_w=1200",
+    "credit": "Fionn's Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/43530650"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/ec7dc7a6-6e54-4ca9-aeb5-847d162323c8.jpg?im_w=1200",
+    "credit": "Fionn's Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/43530650"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/2865531d-d462-4bec-8050-10042504bbe8.jpg?im_w=1200",
+    "credit": "Fionn's Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/43530650"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/a58c9c7f-2b11-4cfc-a659-8f69baeb0f33.jpg?im_w=1200",
+    "credit": "Fionn's Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/43530650"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/b8b619ef-579f-4909-bad0-6f717f3ca8af.jpg?im_w=1200",
+    "credit": "Fionn's Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/43530650"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Petworth",
+    "type": "town",
+    "lat": 50.9862857,
+    "lng": -0.6101088,
+    "note": "Antique shops around a grand house.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 11.9
+   },
+   {
+    "name": "Arundel Castle",
+    "type": "historic",
+    "lat": 50.8545384,
+    "lng": -0.5648163,
+    "note": "Hilltop castle town. The castle itself closes in winter.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 26.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Petworth restaurants",
+    "driveMin": 13,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 11.9
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Petworth, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 9,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/43530650?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "pavilion-willington",
+  "name": "The Pavilion",
+  "unitName": "Whole annexe",
+  "country": "GB",
+  "region": "Bedfordshire",
+  "locality": "Willington",
+  "lat": 52.1391,
+  "lng": -0.3871,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Garden annexe",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "wood burner",
+   "super king-size bed",
+   "short drive"
+  ],
+  "distinctive": "A black-boarded pavilion with a super king-size bed and wood burner",
+  "summary": "A black-boarded annexe with a double-height window, wood burner and super king-size bed, looking over an old bowling green to a Tudor dovecote.",
+  "whyGo": [
+   "Super king-size bed and a wood burner",
+   "Tall windows over the garden",
+   "Ninety minutes from home",
+   "Airbnb score 4.98 from 187 reviews"
+  ],
+  "drawbacks": [
+   "Shares a garden with the hosts",
+   "Gentle countryside rather than dramatic"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/49339780?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £356 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 356,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 356,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.98,
+   "scale": 5,
+   "count": 187,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Super king, or two singles: ask for the super king",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire annexe",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/267f7b8f-f8ce-4d77-933a-ae74e05f63f8.jpg?im_w=1200",
+    "credit": "The Pavilion via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/49339780"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/f4012232-f089-4b7e-88f5-529db83c01ea.jpg?im_w=1200",
+    "credit": "The Pavilion via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/49339780"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/37d46596-4f58-4980-82f1-333bd93141e1.jpg?im_w=1200",
+    "credit": "The Pavilion via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/49339780"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-49339780/original/3f88970a-e666-4f8d-be7d-2f2f14da44bf.jpeg?im_w=1200",
+    "credit": "The Pavilion via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/49339780"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/ed6d8f55-9e55-4172-9f66-c7720a90bcac.jpg?im_w=1200",
+    "credit": "The Pavilion via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/49339780"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/804975ca-79dc-4239-92e0-da530e3e0120.jpg?im_w=1200",
+    "credit": "The Pavilion via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/49339780"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Shuttleworth",
+    "type": "historic",
+    "lat": 52.0854487,
+    "lng": -0.3198304,
+    "note": "Historic aircraft and a Swiss-style garden.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 12.2
+   },
+   {
+    "name": "The Lodge nature reserve",
+    "type": "nature",
+    "lat": 52.1183578,
+    "lng": -0.2618726,
+    "note": "Heath and woodland walks.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 10.2
+   },
+   {
+    "name": "Cambridge",
+    "type": "town",
+    "lat": 52.2040826,
+    "lng": 0.1148388,
+    "note": "Colleges and good restaurants.",
+    "newYear": null,
+    "driveMin": 49,
+    "distanceKm": 42.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Bedford restaurants",
+    "driveMin": 12,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 8.8
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Bedford, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 4,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/49339780?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "seashell-lodge",
+  "name": "Seashell Lodge",
+  "unitName": "Whole lodge",
+  "country": "GB",
+  "region": "West Sussex coast",
+  "locality": "West Wittering",
+  "lat": 50.7782,
+  "lng": -0.8697,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Coastal lodge",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "log burner",
+   "near the beach",
+   "patio"
+  ],
+  "distinctive": "A log burner and a leather sofa, close to the dunes",
+  "summary": "A stylish lodge with a leather sofa, log burner and enclosed patio, close to the dunes at West Wittering.",
+  "whyGo": [
+   "Log burner and private patio",
+   "Near one of the best beaches in the south",
+   "Bikes to hire",
+   "Airbnb score 4.95 from 124 reviews"
+  ],
+  "drawbacks": [
+   "A standard double bed",
+   "No sea view from the lodge"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/52210844?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £344 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 344,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 344,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.95,
+   "scale": 5,
+   "count": 124,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Log burner (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-52210844/original/0828017b-ee5b-4d6d-9f66-048d2cf53450.jpeg?im_w=1200",
+    "credit": "Seashell Lodge via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/52210844"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-52210844/original/95fe5275-0208-4001-98ba-a96511275143.jpeg?im_w=1200",
+    "credit": "Seashell Lodge via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/52210844"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-52210844/original/79f9afeb-924d-4df9-9662-1133b847c9a8.jpeg?im_w=1200",
+    "credit": "Seashell Lodge via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/52210844"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-52210844/original/4d4c06d3-7430-4a34-a3f1-314d1ce6a546.jpeg?im_w=1200",
+    "credit": "Seashell Lodge via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/52210844"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/93e54f8b-d801-47c5-b126-941f17006ad0.jpg?im_w=1200",
+    "credit": "Seashell Lodge via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/52210844"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-52210844/original/1c7559e5-4ed4-4b8a-9c27-5a313146fc47.jpeg?im_w=1200",
+    "credit": "Seashell Lodge via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/52210844"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "West Wittering beach",
+    "type": "coast",
+    "lat": 50.7833912,
+    "lng": -0.8919931,
+    "note": "Wide sand and dunes, best in winter.",
+    "newYear": null,
+    "driveMin": 4,
+    "distanceKm": 3.2
+   },
+   {
+    "name": "Chichester",
+    "type": "town",
+    "lat": 50.8362599,
+    "lng": -0.7808274,
+    "note": "Cathedral city with plenty of dinner options.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 10.4
+   },
+   {
+    "name": "Bosham",
+    "type": "village",
+    "lat": 50.8261139,
+    "lng": -0.8390211,
+    "note": "Waterside village on Chichester Harbour.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 12.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Chichester restaurants",
+    "driveMin": 12,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 10.3
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Chichester, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 9,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/52210844?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "acer-cabin-alton",
+  "name": "Acer Cabin",
+  "unitName": "Whole woodland cabin",
+  "country": "GB",
+  "region": "Hampshire",
+  "locality": "Chawton Park Woods, Alton",
+  "lat": 51.1245,
+  "lng": -1.019,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Woodland cabin",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "woodland",
+   "cabin",
+   "hot tub",
+   "short drive"
+  ],
+  "distinctive": "A woodland cabin with a year-round hot tub on site",
+  "summary": "A green-painted cabin beside Chawton Park Woods with a kitchen, shower room and use of a year-round hot tub.",
+  "whyGo": [
+   "Hot tub open all year",
+   "Right beside the woods",
+   "Under two hours away",
+   "Airbnb score 5.0 from 4 reviews"
+  ],
+  "drawbacks": [
+   "The hot tub is shared with other cabins",
+   "The bed is a double bunk",
+   "The pool is closed in winter",
+   "Towels and bed linen are not listed as included, so ask the host"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1652409178197466152?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £332 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 332,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 332,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 4,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double, with a second bunk above it",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": "Shared, open all year",
+   "sauna": null,
+   "pool": "shared-outdoor, may to september",
+   "fireplace": null,
+   "spa": null,
+   "included": true,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Hot tub is shared between the cabins. The pool is seasonal."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1652409178197466152/original/14ff5167-da2b-4049-ab27-773e3eb92c5e.jpeg?im_w=1200",
+    "credit": "Acer Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1652409178197466152"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1652409178197466152/original/28dda46c-0d92-4e0c-ba42-4830d34e9aee.jpeg?im_w=1200",
+    "credit": "Acer Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1652409178197466152"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1652409178197466152/original/ef056121-a8b2-4e9f-b260-c774e4f240ba.jpeg?im_w=1200",
+    "credit": "Acer Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1652409178197466152"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1652409178197466152/original/4f0e4e53-300c-4dd6-a1dd-cfdce0b6dda6.jpeg?im_w=1200",
+    "credit": "Acer Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1652409178197466152"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1652409178197466152/original/1da45dcd-99ed-41f8-b1eb-5bbe06243314.jpeg?im_w=1200",
+    "credit": "Acer Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1652409178197466152"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Winchester",
+    "type": "town",
+    "lat": 51.0607326,
+    "lng": -1.3132458,
+    "note": "Cathedral city with Christmas lights.",
+    "newYear": null,
+    "driveMin": 23,
+    "distanceKm": 23.8
+   },
+   {
+    "name": "Selborne",
+    "type": "nature",
+    "lat": 51.1003062,
+    "lng": -0.9212429,
+    "note": "Zigzag path up to beech woods.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 11.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Alton, Hampshire restaurants",
+    "driveMin": 7,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 5.7
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Alton, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 7.5,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1652409178197466152?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "foxglove-hut",
+  "name": "Foxglove Hut",
+  "unitName": "Whole shepherd's hut",
+  "country": "GB",
+  "region": "North Devon",
+  "locality": "Chittlehampton",
+  "lat": 51.0057,
+  "lng": -3.9695,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Shepherd's hut",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "shepherd's hut",
+   "wood burner",
+   "fire bowl",
+   "farm"
+  ],
+  "distinctive": "A porthole by the bed, a wood burner and Devon skies",
+  "summary": "A creamy, beautifully finished hut on a family farm, with a wood burner, round porthole window by the bed and a fire bowl outside.",
+  "whyGo": [
+   "Wood burner, Belfast sink and marble-style shower",
+   "Fire bowl and huge skies",
+   "Airbnb score 5.0 from 30 reviews"
+  ],
+  "drawbacks": [
+   "No wifi or TV",
+   "About five and a half hours each way",
+   "One other hut on the site"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1209388405692290299?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £241 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 241,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 241,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 30,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1209388405692290299/original/a82cd7b5-bb79-4f31-9ae7-8b4172b58f38.jpeg?im_w=1200",
+    "credit": "Foxglove Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1209388405692290299"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1209388405692290299/original/e73553b3-891e-4084-b65b-f571501d173f.jpeg?im_w=1200",
+    "credit": "Foxglove Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1209388405692290299"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1209388405692290299/original/32c767e6-26fe-4783-a869-95c699f5b6e1.jpeg?im_w=1200",
+    "credit": "Foxglove Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1209388405692290299"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1209388405692290299/original/f77219ca-35db-441c-8016-26d14ce3fe5b.jpeg?im_w=1200",
+    "credit": "Foxglove Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1209388405692290299"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1209388405692290299/original/fef296f9-36c2-4a0b-a553-cd8d03a04c27.jpeg?im_w=1200",
+    "credit": "Foxglove Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1209388405692290299"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1209388405692290299/original/ef9ae6ac-0c55-43e4-8578-7d82b106587a.jpeg?im_w=1200",
+    "credit": "Foxglove Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1209388405692290299"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Exmoor",
+    "type": "nature",
+    "lat": 51.1389297,
+    "lng": -3.7558302,
+    "note": "High moor and dark skies.",
+    "newYear": null,
+    "driveMin": 36,
+    "distanceKm": 27.5
+   },
+   {
+    "name": "Saunton Sands",
+    "type": "coast",
+    "lat": 51.0918996,
+    "lng": -4.2271359,
+    "note": "Long beach backed by dunes.",
+    "newYear": null,
+    "driveMin": 48,
+    "distanceKm": 29.3
+   },
+   {
+    "name": "Barnstaple",
+    "type": "town",
+    "lat": 51.0804057,
+    "lng": -4.0600467,
+    "note": "Market town with a covered pannier market.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 15.8
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Barnstaple restaurants",
+    "driveMin": 19,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 15.8
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Barnstaple, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 9.5,
+   "wellness": 4,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1209388405692290299?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "bury-st-edmunds-house",
+  "name": "The Bury House",
+  "unitName": "Whole house",
+  "country": "GB",
+  "region": "Suffolk",
+  "locality": "Bury St Edmunds",
+  "lat": 52.2402,
+  "lng": 0.7011,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Town house",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "whole house",
+   "walk to dinner",
+   "bathtub",
+   "historic town"
+  ],
+  "distinctive": "A velvet-and-lamplight house you can walk to dinner from",
+  "summary": "A dark, characterful little house with velvet, prints and lamps, a short walk from the middle of one of Suffolk's nicest towns.",
+  "whyGo": [
+   "Rich velvet sitting room",
+   "Ten to fifteen minutes' walk to dinner",
+   "Bath as well as shower",
+   "Airbnb score 4.97 from 113 reviews"
+  ],
+  "drawbacks": [
+   "Two bedrooms, more space than you need",
+   "The fire is electric"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/978281728824782171?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £346 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 346,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 346,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.97,
+   "scale": 5,
+   "count": 113,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": true,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free driveway parking",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "electric",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/3627d576-599b-4162-ada9-6898beb10bd9.jpg?im_w=1200",
+    "credit": "The Bury House via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/978281728824782171"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/beb2aa2f-86e8-4303-ba86-e49152e71a00.jpg?im_w=1200",
+    "credit": "The Bury House via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/978281728824782171"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-978281728824782171/original/8fba9137-ccb1-4e71-a3d8-e90842c95abe.jpeg?im_w=1200",
+    "credit": "The Bury House via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/978281728824782171"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-978281728824782171/original/9dcdc56c-5e23-4151-baf5-7e208c2b44ed.jpeg?im_w=1200",
+    "credit": "The Bury House via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/978281728824782171"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-978281728824782171/original/5ce7b3bd-7101-4e91-9830-590b6ea99242.jpeg?im_w=1200",
+    "credit": "The Bury House via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/978281728824782171"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Abbey Gardens",
+    "type": "historic",
+    "lat": 52.2447298,
+    "lng": 0.7184569,
+    "note": "Abbey ruins beside the cathedral.",
+    "newYear": null,
+    "driveMin": 3,
+    "distanceKm": 1.7
+   },
+   {
+    "name": "Lavenham",
+    "type": "village",
+    "lat": 52.1100356,
+    "lng": 0.7978942,
+    "note": "Crooked timbered houses.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 18.7
+   },
+   {
+    "name": "Ickworth",
+    "type": "historic",
+    "lat": 52.2202815,
+    "lng": 0.6568784,
+    "note": "Italianate rotunda and parkland.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 4.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Bury St Edmunds restaurants",
+    "driveMin": 4,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.0
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Bury St Edmunds, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/978281728824782171?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "riverside-apartment-bramber",
+  "name": "The River Apartment",
+  "unitName": "Whole apartment",
+  "country": "GB",
+  "region": "South Downs",
+  "locality": "Upper Beeding, Bramber",
+  "lat": 50.8827,
+  "lng": -0.3065,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Riverside apartment",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "riverside",
+   "design",
+   "South Downs",
+   "short drive"
+  ],
+  "distinctive": "Inky walls, a chandelier and the river outside",
+  "summary": "A theatrical apartment on the river bank with inky walls, a chandelier and a marble fireplace beside the bed. The South Downs Way passes close by.",
+  "whyGo": [
+   "Dramatic blue room with a chandelier and marble fireplace",
+   "On the bank of the River Adur",
+   "Just refurbished",
+   "Airbnb score 5.0 from 16 reviews"
+  ],
+  "drawbacks": [
+   "The dearest of the new UK places",
+   "Check whether the fireplace can be lit",
+   "Street parking",
+   "Towels and bed linen are not listed as included, so ask the host"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1640653423581071014?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £450 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 450,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 450,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 16,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free street parking",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Fireplace (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640653423581071014/original/07955158-a385-4169-9196-098b2ed8aa26.jpeg?im_w=1200",
+    "credit": "The River Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1640653423581071014"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640653423581071014/original/84210e4e-53f6-48be-a0a9-6b9a7bac978c.jpeg?im_w=1200",
+    "credit": "The River Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1640653423581071014"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640653423581071014/original/ba9abcb3-7a30-4435-bd01-f1a137dbd96a.jpeg?im_w=1200",
+    "credit": "The River Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1640653423581071014"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640653423581071014/original/b1a522ca-dd45-4826-b58b-f39e95f2cde7.jpeg?im_w=1200",
+    "credit": "The River Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1640653423581071014"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640653423581071014/original/d5f1d9a3-1f44-431b-9ee2-f1c7bd3bb297.jpeg?im_w=1200",
+    "credit": "The River Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1640653423581071014"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1640653423581071014/original/f2af5466-05f9-41cd-833f-52beba092492.jpeg?im_w=1200",
+    "credit": "The River Apartment via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1640653423581071014"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Bramber Castle",
+    "type": "historic",
+    "lat": 50.8831699,
+    "lng": -0.3157461,
+    "note": "Norman ruin a short walk away.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.7
+   },
+   {
+    "name": "Devil's Dyke",
+    "type": "nature",
+    "lat": 50.8841713,
+    "lng": -0.2059817,
+    "note": "Deep dry valley with sea views.",
+    "newYear": null,
+    "driveMin": 18,
+    "distanceKm": 18.5
+   },
+   {
+    "name": "Brighton",
+    "type": "town",
+    "lat": 50.8180253,
+    "lng": -0.1366389,
+    "note": "Lanes, sea and restaurants.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 17.0
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Steyning restaurants",
+    "driveMin": 5,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.6
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Steyning, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 9.5,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1640653423581071014?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "barn-studio-sulhamstead",
+  "name": "The Barn Studio",
+  "unitName": "Whole barn",
+  "country": "GB",
+  "region": "West Berkshire",
+  "locality": "Sulhamstead",
+  "lat": 51.4118,
+  "lng": -1.0902,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Converted barn",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "barn",
+   "beams",
+   "short drive",
+   "garden"
+  ],
+  "distinctive": "A light vaulted barn with an enormous film-night screen",
+  "summary": "A light, restored barn with a vaulted ceiling, sage kitchen and private garden. There is an enormous screen for a film night.",
+  "whyGo": [
+   "Vaulted ceiling and pale beams",
+   "85-inch screen for films",
+   "About ninety minutes away",
+   "Airbnb score 5.0 from 38 reviews"
+  ],
+  "drawbacks": [
+   "No fire",
+   "Gentle countryside"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1665103328268107092?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £374 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 374,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 374,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 38,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1665103328268107092/original/195b32bd-592f-4c21-b2e1-059e390b2a70.jpeg?im_w=1200",
+    "credit": "The Barn Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1665103328268107092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1665103328268107092/original/b817261a-4ee5-4239-9652-5aa5ffcba36b.jpeg?im_w=1200",
+    "credit": "The Barn Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1665103328268107092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1665103328268107092/original/6f6c3318-64d4-4292-a584-6d77b7dc485e.jpeg?im_w=1200",
+    "credit": "The Barn Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1665103328268107092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1665103328268107092/original/2ecc6829-f84c-4f0d-9dc5-1cac871dd9d0.jpeg?im_w=1200",
+    "credit": "The Barn Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1665103328268107092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1665103328268107092/original/bf45e888-3147-477f-83f9-e70a2d2d68ea.jpeg?im_w=1200",
+    "credit": "The Barn Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1665103328268107092"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1665103328268107092/original/ac52a8a3-9115-4a02-84a3-a19db3e01e03.jpeg?im_w=1200",
+    "credit": "The Barn Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1665103328268107092"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Kennet and Avon Canal",
+    "type": "nature",
+    "lat": 51.4009082,
+    "lng": -1.1376416,
+    "note": "Towpath walks from the wharf.",
+    "newYear": null,
+    "driveMin": 6,
+    "distanceKm": 5.3
+   },
+   {
+    "name": "Basildon Park",
+    "type": "historic",
+    "lat": 51.4990827,
+    "lng": -1.1214314,
+    "note": "Palladian house and parkland. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 12.5
+   },
+   {
+    "name": "Highclere Castle",
+    "type": "historic",
+    "lat": 51.3266026,
+    "lng": -1.3605135,
+    "note": "The real Downton Abbey. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 27.2
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Theale restaurants",
+    "driveMin": 6,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 5.4
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Theale, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 8,
+   "wellness": 3.5,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1665103328268107092?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "readers-cabin",
+  "name": "Readers Cabin",
+  "unitName": "Whole studio cabin",
+  "country": "GB",
+  "region": "Essex countryside",
+  "locality": "Great Sampford",
+  "lat": 52.0017,
+  "lng": 0.3935,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Garden cabin",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "cabin",
+   "books",
+   "short drive",
+   "good for the price"
+  ],
+  "distinctive": "A book-lined cabin barely eighty minutes from Islington",
+  "summary": "A wood-lined studio cabin with shelves of books and a navy sofa, in a quiet village near Thaxted. One of the easiest drives here.",
+  "whyGo": [
+   "Book-lined wooden cabin",
+   "Only about eighty minutes away",
+   "Low total cost",
+   "Airbnb score 5.0 from 8 reviews"
+  ],
+  "drawbacks": [
+   "In the grounds of a private house",
+   "No fire",
+   "Towels and bed linen are not listed as included, so ask the host"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1610746677434694025?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £230 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 230,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 230,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 8,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1610746677434694025/original/a64d415b-69ee-479f-8d84-38fcbcb39d4c.jpeg?im_w=1200",
+    "credit": "Readers Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610746677434694025"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1610746677434694025/original/f7bacf55-04a7-4355-9743-d5859389133f.jpeg?im_w=1200",
+    "credit": "Readers Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610746677434694025"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1610746677434694025/original/4fd62c23-59ee-42c4-a551-e550ff6e2b01.jpeg?im_w=1200",
+    "credit": "Readers Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610746677434694025"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1610746677434694025/original/16ddf927-7fcf-4f69-9b34-ca43c90914ad.jpeg?im_w=1200",
+    "credit": "Readers Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610746677434694025"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1610746677434694025/original/92c03659-4a4e-4af4-86c8-a808b24f0c54.jpeg?im_w=1200",
+    "credit": "Readers Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610746677434694025"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Thaxted",
+    "type": "village",
+    "lat": 51.9525324,
+    "lng": 0.3438239,
+    "note": "Windmill, almshouses and a medieval guildhall.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 7.5
+   },
+   {
+    "name": "Saffron Walden",
+    "type": "town",
+    "lat": 52.021569,
+    "lng": 0.2411256,
+    "note": "Timbered market town.",
+    "newYear": null,
+    "driveMin": 16,
+    "distanceKm": 13.1
+   },
+   {
+    "name": "Audley End",
+    "type": "historic",
+    "lat": 52.0208569,
+    "lng": 0.22062,
+    "note": "Jacobean mansion. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 18,
+    "distanceKm": 14.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Saffron Walden restaurants",
+    "driveMin": 16,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 13.1
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Saffron Walden, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 3,
+   "area": 7.5,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1610746677434694025?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "sevenoaks-view-studio",
+  "name": "The Weald Studio",
+  "unitName": "Whole studio",
+  "country": "GB",
+  "region": "Kent",
+  "locality": "Sevenoaks Weald",
+  "lat": 51.2363,
+  "lng": 0.1848,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Garden studio",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "view",
+   "design",
+   "short drive",
+   "terrace"
+  ],
+  "distinctive": "Folding glass doors and the whole Weald in front of you",
+  "summary": "A terracotta-walled studio with folding glass doors and a long view across the Weald, about an hour from Islington.",
+  "whyGo": [
+   "Folding glass doors over the whole valley",
+   "Terracotta walls and velvet",
+   "An hour from home",
+   "Airbnb score 4.99 from 92 reviews"
+  ],
+  "drawbacks": [
+   "No full kitchen",
+   "Costs more than many whole cottages"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1346240340871118002?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £401 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 401,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 401,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.99,
+   "scale": 5,
+   "count": 92,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1346240340871118002/original/d622a31e-5113-4289-a490-7588103367ac.jpeg?im_w=1200",
+    "credit": "The Weald Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1346240340871118002"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTM0NjI0MDM0MDg3MTExODAwMg%3D%3D/original/c64e965f-e6f1-4eb3-b8bb-bf259d20f9a9.jpeg?im_w=1200",
+    "credit": "The Weald Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1346240340871118002"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTM0NjI0MDM0MDg3MTExODAwMg%3D%3D/original/bb2a2b53-7fc1-4882-9b74-c08a530220f8.jpeg?im_w=1200",
+    "credit": "The Weald Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1346240340871118002"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1346240340871118002/original/c3e6293c-0400-4532-9ad1-4ec819da4ade.jpeg?im_w=1200",
+    "credit": "The Weald Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1346240340871118002"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTM0NjI0MDM0MDg3MTExODAwMg%3D%3D/original/d79e37fe-0673-47c6-bcde-d89f3800e56c.jpeg?im_w=1200",
+    "credit": "The Weald Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1346240340871118002"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTM0NjI0MDM0MDg3MTExODAwMg%3D%3D/original/c0e7fb7b-ff17-49f9-be74-37938926c675.jpeg?im_w=1200",
+    "credit": "The Weald Studio via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1346240340871118002"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Knole Park",
+    "type": "historic",
+    "lat": 51.2663657,
+    "lng": 0.2053719,
+    "note": "Deer park around a vast house.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 4.9
+   },
+   {
+    "name": "Ightham Mote",
+    "type": "historic",
+    "lat": 51.2584764,
+    "lng": 0.2698244,
+    "note": "Moated medieval manor.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 13.5
+   },
+   {
+    "name": "Chartwell",
+    "type": "historic",
+    "lat": 51.2443661,
+    "lng": 0.083299,
+    "note": "Churchill's home and gardens.",
+    "newYear": null,
+    "driveMin": 18,
+    "distanceKm": 16.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Sevenoaks restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 4.9
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Sevenoaks, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 9,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1346240340871118002?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "farmhouse-loft-west-end",
+  "name": "Farmhouse Loft",
+  "unitName": "Whole loft studio",
+  "country": "GB",
+  "region": "Hampshire",
+  "locality": "West End, near Winchester",
+  "lat": 50.9399,
+  "lng": -1.3202,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Loft studio",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "loft",
+   "field views",
+   "short drive"
+  ],
+  "distinctive": "A bright loft over the fields near Winchester",
+  "summary": "A bright loft with a big rug, sloping ceilings and field views, between Winchester and the New Forest.",
+  "whyGo": [
+   "Bright blue-and-white loft over the fields",
+   "Winchester and the New Forest both close",
+   "Airbnb score 4.97 from 34 reviews"
+  ],
+  "drawbacks": [
+   "Close to Southampton rather than deep countryside",
+   "No fire"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/754774736900799430?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £255 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 255,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 255,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.97,
+   "scale": 5,
+   "count": 34,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire suite",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/airflow/Hosting-754774736900799430/original/c8ad8882-edbb-42e0-93f4-d9f7308fa1a5.jpg?im_w=1200",
+    "credit": "Farmhouse Loft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/754774736900799430"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/airflow/Hosting-754774736900799430/original/434083c9-d1a1-4a82-9c27-184156de04de.jpg?im_w=1200",
+    "credit": "Farmhouse Loft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/754774736900799430"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/airflow/Hosting-754774736900799430/original/2155fc88-6722-47db-8ebb-76b9f28ac9f7.jpg?im_w=1200",
+    "credit": "Farmhouse Loft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/754774736900799430"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/airflow/Hosting-754774736900799430/original/70b67453-201f-4959-ad32-6bf10b701b41.jpg?im_w=1200",
+    "credit": "Farmhouse Loft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/754774736900799430"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Winchester",
+    "type": "town",
+    "lat": 51.0607326,
+    "lng": -1.3132458,
+    "note": "Cathedral city with Christmas lights.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 17.2
+   },
+   {
+    "name": "Lyndhurst, New Forest",
+    "type": "nature",
+    "lat": 50.8727657,
+    "lng": -1.5748436,
+    "note": "Ponies, heath and old woodland.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 33.7
+   },
+   {
+    "name": "Bishop's Waltham Palace",
+    "type": "historic",
+    "lat": 50.9623824,
+    "lng": -1.2099161,
+    "note": "Ruined medieval palace.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 9.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Winchester restaurants",
+    "driveMin": 25,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 17.3
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Winchester, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 3,
+   "area": 7.5,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/754774736900799430?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "hayloft-mendips",
+  "name": "The Hayloft",
+  "unitName": "Whole stone barn",
+  "country": "GB",
+  "region": "Mendip Hills",
+  "locality": "East Harptree",
+  "lat": 51.3084,
+  "lng": -2.6042,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Converted barn",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "barn",
+   "wood burner",
+   "dark skies"
+  ],
+  "distinctive": "A stone hayloft with a wood burner under dark skies",
+  "summary": "A stone hayloft with navy cushions and a wood burner, in farmland under some of the darkest skies in the south-west.",
+  "whyGo": [
+   "Wood burner in a dark-sky area",
+   "Stone barn with a calm grey bedroom",
+   "Bath, Wells and Bristol all close",
+   "Airbnb score 4.95 from 21 reviews"
+  ],
+  "drawbacks": [
+   "Part of a working stable block",
+   "No hot tub"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/674387635908623929?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £363 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 363,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 363,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.95,
+   "scale": 5,
+   "count": 21,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-674387635908623929/original/4f38e9f1-8d69-4e23-9de7-5fc1b293f5f1.jpeg?im_w=1200",
+    "credit": "The Hayloft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/674387635908623929"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-674387635908623929/original/de36c86f-a664-4588-a566-657afcfe37c7.jpeg?im_w=1200",
+    "credit": "The Hayloft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/674387635908623929"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-674387635908623929/original/3c57b913-09d8-4c4f-8fe3-a5dbd241c636.jpeg?im_w=1200",
+    "credit": "The Hayloft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/674387635908623929"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-674387635908623929/original/d2cf7ee1-4f13-43f9-a807-84976a669e97.jpeg?im_w=1200",
+    "credit": "The Hayloft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/674387635908623929"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-674387635908623929/original/701a060c-2ffb-4bb5-a817-1ce313a99217.jpeg?im_w=1200",
+    "credit": "The Hayloft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/674387635908623929"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-674387635908623929/original/101d8875-6f8e-4ffd-abe1-74e5d3d9560a.jpeg?im_w=1200",
+    "credit": "The Hayloft via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/674387635908623929"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Chew Valley Lake",
+    "type": "nature",
+    "lat": 51.3358836,
+    "lng": -2.6175467,
+    "note": "Lakeside paths and wildfowl.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 5.3
+   },
+   {
+    "name": "Wells Cathedral",
+    "type": "historic",
+    "lat": 51.2103879,
+    "lng": -2.643538,
+    "note": "England's smallest city.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 16.1
+   },
+   {
+    "name": "Bath",
+    "type": "town",
+    "lat": 51.3814544,
+    "lng": -2.3588659,
+    "note": "Georgian streets and the thermal spa.",
+    "newYear": null,
+    "driveMin": 34,
+    "distanceKm": 27.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Wells, Somerset restaurants",
+    "driveMin": 18,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 15.8
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Wells, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 9,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/674387635908623929?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "cornish-cabin-tamar",
+  "name": "The Cornish Cabin",
+  "unitName": "Whole cabin",
+  "country": "GB",
+  "region": "Tamar Valley, Cornwall",
+  "locality": "Calstock",
+  "lat": 50.5193,
+  "lng": -4.2261,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Modern cabin",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "cabin",
+   "log burner",
+   "valley view"
+  ],
+  "distinctive": "A crisp modern cabin with a log burner above the Tamar",
+  "summary": "A crisp white cabin with timber beams, a red sofa and a log burner, looking across the Tamar Valley towards Dartmoor.",
+  "whyGo": [
+   "Bright modern cabin with a log burner",
+   "Views over the Tamar Valley",
+   "Between Dartmoor and the coast",
+   "Airbnb score 4.94 from 67 reviews"
+  ],
+  "drawbacks": [
+   "About six hours each way",
+   "Better if you can leave early"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/899788592381768600?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £260 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 260,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 260,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.94,
+   "scale": 5,
+   "count": 67,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Log burner (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-899788592381768600/original/22e3c259-df46-4a07-9fc7-e49615efb8b8.jpeg?im_w=1200",
+    "credit": "The Cornish Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/899788592381768600"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-899788592381768600/original/05a35529-e3f8-4b8e-ba6e-31cb52f4c9de.jpeg?im_w=1200",
+    "credit": "The Cornish Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/899788592381768600"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-899788592381768600/original/b401b90f-9351-4eed-9771-2abe54a65ff4.jpeg?im_w=1200",
+    "credit": "The Cornish Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/899788592381768600"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-899788592381768600/original/e7c04d2d-b3b4-471c-b3c5-01d36ba3526b.jpeg?im_w=1200",
+    "credit": "The Cornish Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/899788592381768600"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-899788592381768600/original/cee5ab80-4a38-4ce8-9407-bf9506adcb09.jpeg?im_w=1200",
+    "credit": "The Cornish Cabin via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/899788592381768600"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Cotehele",
+    "type": "historic",
+    "lat": 50.495973,
+    "lng": -4.2255515,
+    "note": "Tudor house above the river. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 5.5
+   },
+   {
+    "name": "Tavistock",
+    "type": "town",
+    "lat": 50.5496154,
+    "lng": -4.1446358,
+    "note": "Market town on the edge of Dartmoor.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 9.2
+   },
+   {
+    "name": "Burrator Reservoir",
+    "type": "nature",
+    "lat": 50.499046,
+    "lng": -4.0404769,
+    "note": "Woods and moorland around the water.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 21.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Tavistock restaurants",
+    "driveMin": 11,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 9.2
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Tavistock, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 9,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/899788592381768600?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "dartmouth-goat-farm",
+  "name": "The Goat Farm Cottage",
+  "unitName": "Whole cottage",
+  "country": "GB",
+  "region": "South Hams, Devon",
+  "locality": "Dartmouth",
+  "lat": 50.3396,
+  "lng": -3.5862,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Farm cottage",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "farm",
+   "sea view",
+   "wood burner",
+   "bathtub"
+  ],
+  "distinctive": "A stone cottage on a goat farm above the sea",
+  "summary": "A stone cottage on a working goat farm above Dartmouth, with a beamed bedroom, wood burner and walled courtyard.",
+  "whyGo": [
+   "Sea and farm views",
+   "On a goat farm and cheese dairy",
+   "Walled courtyard with a fire pit",
+   "Airbnb score 5.0 from 8 reviews"
+  ],
+  "drawbacks": [
+   "Five and a half hours each way",
+   "Dartmouth is a 25-minute walk"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1761493280114234603?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £240 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 240,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 240,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 8,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": true,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1761493280114234603/original/e958b63c-4942-4144-b5a7-f674a27feda8.jpeg?im_w=1200",
+    "credit": "The Goat Farm Cottage via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1761493280114234603"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1761493280114234603/original/7ac94c1c-aa49-4ffe-b72b-b12040f89f68.jpeg?im_w=1200",
+    "credit": "The Goat Farm Cottage via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1761493280114234603"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1761493280114234603/original/e0e51054-dbe2-46f7-9774-2ee8e59c6468.jpeg?im_w=1200",
+    "credit": "The Goat Farm Cottage via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1761493280114234603"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1761493280114234603/original/0b4bb5ad-e2c4-4a31-9b4b-70ee7b263546.jpeg?im_w=1200",
+    "credit": "The Goat Farm Cottage via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1761493280114234603"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1761493280114234603/original/49501575-b203-4fd3-a0be-f05d93ad2491.jpeg?im_w=1200",
+    "credit": "The Goat Farm Cottage via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1761493280114234603"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Dartmouth",
+    "type": "town",
+    "lat": 50.3514839,
+    "lng": -3.583844,
+    "note": "Harbour town below wooded hills.",
+    "newYear": null,
+    "driveMin": 4,
+    "distanceKm": 2.8
+   },
+   {
+    "name": "Blackpool Sands",
+    "type": "coast",
+    "lat": 50.3187981,
+    "lng": -3.6116373,
+    "note": "Sheltered cove between pines.",
+    "newYear": null,
+    "driveMin": 6,
+    "distanceKm": 3.6
+   },
+   {
+    "name": "Slapton Ley",
+    "type": "nature",
+    "lat": 50.2822076,
+    "lng": -3.6503063,
+    "note": "Freshwater lake beside the sea.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 9.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Dartmouth, Devon restaurants",
+    "driveMin": 4,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner down in Dartmouth, then up the hill for midnight above the sea.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 9.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1761493280114234603?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "sidlesham-hut",
+  "name": "The Sidlesham Hut",
+  "unitName": "Whole shepherd's hut",
+  "country": "GB",
+  "region": "West Sussex coast",
+  "locality": "Sidlesham",
+  "lat": 50.7678,
+  "lng": -0.7943,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Shepherd's hut",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "shepherd's hut",
+   "wood burner",
+   "nature reserve",
+   "short drive"
+  ],
+  "distinctive": "A big silver hut beside Pagham Harbour, with a walk to the pub",
+  "summary": "A large silvery hut with a wood burner, shower room and enclosed garden beside Pagham Harbour. The pub is a twenty-minute walk through the reserve.",
+  "whyGo": [
+   "Large hut with a wood burner and its own garden",
+   "Walk through a nature reserve to the pub",
+   "Two hours away",
+   "Airbnb score 5.0 from 5 reviews"
+  ],
+  "drawbacks": [
+   "Only five reviews so far",
+   "No TV",
+   "Towels and bed linen are not listed as included, so ask the host"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1766880013161499556?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £240 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 240,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 240,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 5,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1766880013161499556/original/8ef4385d-e3f6-4bb8-874c-fef171d0f988.jpeg?im_w=1200",
+    "credit": "The Sidlesham Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1766880013161499556"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1766880013161499556/original/69f5890c-cea0-441a-9a3c-109dffa5a2b4.jpeg?im_w=1200",
+    "credit": "The Sidlesham Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1766880013161499556"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1766880013161499556/original/24b9ecb9-05ba-494f-badd-6f061a7d55a4.jpeg?im_w=1200",
+    "credit": "The Sidlesham Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1766880013161499556"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1766880013161499556/original/47354681-3213-46d2-bc0e-03b4f2cf1b52.jpeg?im_w=1200",
+    "credit": "The Sidlesham Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1766880013161499556"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1766880013161499556/original/4e35c2b5-dac5-4f86-8c13-9809d87abb9e.jpeg?im_w=1200",
+    "credit": "The Sidlesham Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1766880013161499556"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "West Wittering beach",
+    "type": "coast",
+    "lat": 50.7833912,
+    "lng": -0.8919931,
+    "note": "Wide sand and dunes, best in winter.",
+    "newYear": null,
+    "driveMin": 14,
+    "distanceKm": 10.0
+   },
+   {
+    "name": "Chichester",
+    "type": "town",
+    "lat": 50.8362599,
+    "lng": -0.7808274,
+    "note": "Cathedral city with plenty of dinner options.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 9.1
+   },
+   {
+    "name": "Bosham",
+    "type": "village",
+    "lat": 50.8261139,
+    "lng": -0.8390211,
+    "note": "Waterside village on Chichester Harbour.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 12.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Chichester restaurants",
+    "driveMin": 12,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 9.1
+   }
+  ],
+  "nye": {
+   "summary": "Walk through the reserve to the pub, then light the stove for midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 9,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1766880013161499556?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "lorton-hut",
+  "name": "Lorton Hut",
+  "unitName": "Whole hut",
+  "country": "GB",
+  "region": "Jurassic Coast, Dorset",
+  "locality": "Weymouth",
+  "lat": 50.6539,
+  "lng": -2.4575,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Shepherd's hut",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "hut",
+   "meadow",
+   "near the coast"
+  ],
+  "distinctive": "A polished hut on a meadow near the Jurassic Coast",
+  "summary": "A polished grey hut on the edge of a six-acre meadow, close to Weymouth and the Jurassic Coast.",
+  "whyGo": [
+   "Smart grey interior with a full kitchen",
+   "Meadow setting near the Jurassic Coast",
+   "Airbnb score 4.98 from 40 reviews"
+  ],
+  "drawbacks": [
+   "One of four huts",
+   "The fire is electric"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/921748250316444024?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £320 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 320,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 320,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.98,
+   "scale": 5,
+   "count": 40,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "electric",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/b79a34e9-2dae-464b-8310-92dc7d29450f.jpg?im_w=1200",
+    "credit": "Lorton Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/921748250316444024"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/1396a50f-0c54-4864-91c1-da408a69df69.jpg?im_w=1200",
+    "credit": "Lorton Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/921748250316444024"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-921748250316444024/original/9665b452-f365-47d0-b3f5-cc4a3b524b08.jpeg?im_w=1200",
+    "credit": "Lorton Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/921748250316444024"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/e310459e-af3d-44dd-823c-0b6fa8b74e7e.jpg?im_w=1200",
+    "credit": "Lorton Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/921748250316444024"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/2d7ca1b3-0b82-4142-ad70-9094024051de.jpg?im_w=1200",
+    "credit": "Lorton Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/921748250316444024"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Weymouth harbour",
+    "type": "coast",
+    "lat": 50.6096257,
+    "lng": -2.4543424,
+    "note": "Georgian harbour and a long beach.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 6.7
+   },
+   {
+    "name": "Portland Bill",
+    "type": "coast",
+    "lat": 50.5135263,
+    "lng": -2.456755,
+    "note": "Lighthouse at the end of the island.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 20.3
+   },
+   {
+    "name": "Durdle Door",
+    "type": "coast",
+    "lat": 50.62119,
+    "lng": -2.2769164,
+    "note": "The arch on the Jurassic Coast.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 21.8
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Weymouth restaurants",
+    "driveMin": 10,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 6.7
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Weymouth, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 3.5,
+   "area": 9,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/921748250316444024?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "skylark-hut",
+  "name": "Skylark Hut",
+  "unitName": "Whole shepherd's hut",
+  "country": "GB",
+  "region": "South Devon",
+  "locality": "Abbotskerswell",
+  "lat": 50.5044,
+  "lng": -3.6202,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Shepherd's hut",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "shepherd's hut",
+   "wood burner",
+   "farm",
+   "good for the price"
+  ],
+  "distinctive": "A deep blue hut with a wood burner in a Devon field",
+  "summary": "A blue-painted hut in a wildlife-rich field on a family farm, with a wood burner and open shelves. Dartmoor and the coast are both close.",
+  "whyGo": [
+   "Deep blue walls and a tiled wood burner",
+   "Village pub nearby",
+   "Low price",
+   "Airbnb score 4.97 from 106 reviews"
+  ],
+  "drawbacks": [
+   "No wifi or TV",
+   "Over five hours each way"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1068947676850750735?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Airbnb showed £194 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 194,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 194,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.97,
+   "scale": 5,
+   "count": 106,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Wood-burning stove (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2ODk0NzY3Njg1MDc1MDczNQ%3D%3D/original/beda52eb-0439-4055-afb6-80b1d8e3ddbb.jpeg?im_w=1200",
+    "credit": "Skylark Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1068947676850750735"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-1068947676850750735/original/b05b11a0-665b-49a4-a465-fc683abe510a.jpeg?im_w=1200",
+    "credit": "Skylark Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1068947676850750735"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2ODk0NzY3Njg1MDc1MDczNQ%3D%3D/original/2776fe89-d93a-4243-902c-e2f61cb910a7.jpeg?im_w=1200",
+    "credit": "Skylark Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1068947676850750735"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2ODk0NzY3Njg1MDc1MDczNQ%3D%3D/original/c2d53ce6-77c8-4bf7-9a89-36aecf07add7.jpeg?im_w=1200",
+    "credit": "Skylark Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1068947676850750735"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTA2ODk0NzY3Njg1MDc1MDczNQ%3D%3D/original/66839f62-ba35-4e5d-bdbd-cdd9f4431f58.jpeg?im_w=1200",
+    "credit": "Skylark Hut via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1068947676850750735"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Totnes",
+    "type": "town",
+    "lat": 50.4322816,
+    "lng": -3.6871525,
+    "note": "Independent shops and a hilltop castle.",
+    "newYear": null,
+    "driveMin": 12,
+    "distanceKm": 10.8
+   },
+   {
+    "name": "Haytor",
+    "type": "nature",
+    "lat": 50.579843,
+    "lng": -3.756779,
+    "note": "Granite tor with views to the sea.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 20.0
+   },
+   {
+    "name": "Cockington",
+    "type": "village",
+    "lat": 50.463453,
+    "lng": -3.559329,
+    "note": "Thatched village in a wooded valley.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 10.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Totnes restaurants",
+    "driveMin": 12,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 10.8
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Totnes, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 9,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1068947676850750735?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "breathing-space-hickling",
+  "name": "Breathing Space",
+  "unitName": "Whole shepherd's hut",
+  "country": "GB",
+  "region": "Norfolk Broads",
+  "locality": "Hickling",
+  "lat": 52.7475,
+  "lng": 1.579,
+  "coordsPrecision": "property pin",
+  "type": "Shepherd's hut",
+  "primaryCategory": "woodland-cabins",
+  "tags": [
+   "shepherd's hut",
+   "log burner",
+   "near water",
+   "good for the price"
+  ],
+  "distinctive": "A log burner, pink cabinets and the Broads three minutes away",
+  "summary": "A beautifully finished hut on three acres in the Norfolk Broads, with a log burner, soft pink cabinets and a proper shower room. Therapies can be booked on site.",
+  "whyGo": [
+   "Log burner, pink kitchen and a deep armchair",
+   "Three-minute walk to Hickling Broad",
+   "Seals on the nearby beach in midwinter",
+   "Vrbo score 10 from 17 reviews"
+  ],
+  "drawbacks": [
+   "The bed is high, one guest noted",
+   "Part of a small wellness retreat"
+  ],
+  "booking": {
+   "platform": "Vrbo",
+   "url": "https://www.vrbo.com/en-gb/p11055507?chkin=2026-12-31&chkout=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Vrbo showed £227 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 227,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 227,
+   "verified": true,
+   "includes": "Vrbo total for the stay, including taxes and fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 10,
+   "scale": 10,
+   "count": 17,
+   "source": "Vrbo"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Log burner (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://media.vrbo.com/lodging/79000000/78150000/78146100/78146063/aa8057e9.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Breathing Space via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11055507"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/79000000/78150000/78146100/78146063/4b88007b.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Breathing Space via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11055507"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/79000000/78150000/78146100/78146063/b9a3f628.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Breathing Space via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11055507"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/79000000/78150000/78146100/78146063/e2b965c9.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Breathing Space via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11055507"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Hickling Broad",
+    "type": "nature",
+    "lat": 52.7389239,
+    "lng": 1.5763728,
+    "note": "A three-minute walk away, according to the owners.",
+    "newYear": null,
+    "driveMin": 1,
+    "distanceKm": 0.2
+   },
+   {
+    "name": "Horsey Gap seals",
+    "type": "coast",
+    "lat": 52.7555289,
+    "lng": 1.6458176,
+    "note": "Grey seals and pups on the beach in midwinter.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 11.7
+   },
+   {
+    "name": "Norwich",
+    "type": "town",
+    "lat": 52.6319818,
+    "lng": 1.3011455,
+    "note": "Medieval lanes and a cathedral.",
+    "newYear": null,
+    "driveMin": 36,
+    "distanceKm": 37.0
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Hickling, Norfolk restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.4
+   }
+  ],
+  "nye": {
+   "summary": "Log burner on, champagne poured, and the seals at Horsey on New Year's Day.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 9.5,
+   "wellness": 5,
+   "area": 9,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.vrbo.com/en-gb/p11055507?chkin=2026-12-31&chkout=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "shoreline-hideaway",
+  "name": "Shoreline Hideaway",
+  "unitName": "Whole annexe",
+  "country": "GB",
+  "region": "West Sussex coast",
+  "locality": "Lancing",
+  "lat": 50.8235,
+  "lng": -0.317,
+  "coordsPrecision": "property pin",
+  "type": "Coastal annexe",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "beach",
+   "king-size bed",
+   "short drive",
+   "modern"
+  ],
+  "distinctive": "A king-size bed and teal velvet, across the road from the sea",
+  "summary": "A bright annexe with a vaulted ceiling, teal velvet sofa and king-size bed, directly across the street from the sea.",
+  "whyGo": [
+   "Across the road from the beach",
+   "King-size bed and a vaulted living room",
+   "Self check-in",
+   "Vrbo score 10 from 6 reviews"
+  ],
+  "drawbacks": [
+   "Only six reviews so far",
+   "A residential seaside street"
+  ],
+  "booking": {
+   "platform": "Vrbo",
+   "url": "https://www.vrbo.com/en-gb/p11783974?chkin=2026-12-31&chkout=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Vrbo showed £293 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 293,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 293,
+   "verified": true,
+   "includes": "Vrbo total for the stay, including taxes and fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 10,
+   "scale": 10,
+   "count": 6,
+   "source": "Vrbo"
+  },
+  "room": {
+   "bed": "King",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire annexe",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://media.vrbo.com/lodging/114000000/113520000/113513900/113513807/6e82d338.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Shoreline Hideaway via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11783974"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/114000000/113520000/113513900/113513807/4995534d.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Shoreline Hideaway via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11783974"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/114000000/113520000/113513900/113513807/040c2018.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Shoreline Hideaway via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11783974"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/114000000/113520000/113513900/113513807/0d7d43ee.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Shoreline Hideaway via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11783974"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/114000000/113520000/113513900/113513807/f2a170f6.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Shoreline Hideaway via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p11783974"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Worthing",
+    "type": "coast",
+    "lat": 50.8081313,
+    "lng": -0.3691966,
+    "note": "Pier and a growing food scene.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 4.5
+   },
+   {
+    "name": "Devil's Dyke",
+    "type": "nature",
+    "lat": 50.8841713,
+    "lng": -0.2059817,
+    "note": "Deep dry valley with sea views.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 17.8
+   },
+   {
+    "name": "Brighton",
+    "type": "town",
+    "lat": 50.8180253,
+    "lng": -0.1366389,
+    "note": "Lanes, sea and restaurants.",
+    "newYear": null,
+    "driveMin": 23,
+    "distanceKm": 16.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Worthing restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 4.8
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Worthing, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 3.5,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.vrbo.com/en-gb/p11783974?chkin=2026-12-31&chkout=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "gatekeepers-lodge-dyrham",
+  "name": "Gatekeeper's Lodge",
+  "unitName": "Whole lodge",
+  "country": "GB",
+  "region": "Southern Cotswolds",
+  "locality": "Dyrham, near Bath",
+  "lat": 51.48,
+  "lng": -2.373,
+  "coordsPrecision": "property pin",
+  "type": "Converted toll house",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "log burner",
+   "historic",
+   "near Bath",
+   "garden"
+  ],
+  "distinctive": "A tiny arched toll house with a log burner, near Bath",
+  "summary": "A former toll house beside Dyrham Park, renovated in 2020, with arched doors, a log burner and private gardens. Bath is about twenty minutes away.",
+  "whyGo": [
+   "An old toll house with arched doors",
+   "Log burner lit and ready",
+   "Two pubs within a walk",
+   "Vrbo score 9.8 from 20 reviews"
+  ],
+  "drawbacks": [
+   "Tiny inside, guests say",
+   "A standard double bed",
+   "Parking was not listed: confirm it before you book"
+  ],
+  "booking": {
+   "platform": "Vrbo",
+   "url": "https://www.vrbo.com/en-gb/p10667642?chkin=2026-12-31&chkout=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Vrbo showed £449 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 449,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 449,
+   "verified": true,
+   "includes": "Vrbo total for the stay, including taxes and fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.8,
+   "scale": 10,
+   "count": 20,
+   "source": "Vrbo"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette",
+   "sizeSqm": null
+  },
+  "parking": "Not listed. Confirm with the owner before booking.",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Log burner (private)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://media.vrbo.com/lodging/54000000/53230000/53225100/53225019/93f72261.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Gatekeeper's Lodge via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p10667642"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/54000000/53230000/53225100/53225019/962a9d89.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Gatekeeper's Lodge via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p10667642"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/54000000/53230000/53225100/53225019/1f2526d8.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Gatekeeper's Lodge via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p10667642"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/54000000/53230000/53225100/53225019/0180bc48.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Gatekeeper's Lodge via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p10667642"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Dyrham Park",
+    "type": "historic",
+    "lat": 51.4800686,
+    "lng": -2.3693426,
+    "note": "Deer park next door. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 0,
+    "distanceKm": 0.0
+   },
+   {
+    "name": "Bath",
+    "type": "town",
+    "lat": 51.3814544,
+    "lng": -2.3588659,
+    "note": "Georgian streets and the thermal spa.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 13.3
+   },
+   {
+    "name": "Castle Combe",
+    "type": "village",
+    "lat": 51.4933703,
+    "lng": -2.2289671,
+    "note": "Honey-stone village.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 16.8
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Bath restaurants",
+    "driveMin": 21,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 13.4
+   }
+  ],
+  "nye": {
+   "summary": "Walk to the pub for dinner, then back to the fire. Bath is close if you want a crowd.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 9.5,
+   "wellness": 4,
+   "area": 9.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.vrbo.com/en-gb/p10667642?chkin=2026-12-31&chkout=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ },
+ {
+  "id": "alpaca-cottage-dorset",
+  "name": "Alpaca Cottage",
+  "unitName": "Whole cottage",
+  "country": "GB",
+  "region": "West Dorset",
+  "locality": "Near Dorchester",
+  "lat": 50.756,
+  "lng": -2.518,
+  "coordsPrecision": "property pin",
+  "type": "Country cottage",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "alpacas",
+   "king-size bed",
+   "parkland view"
+  ],
+  "distinctive": "A bright cottage with a herd of alpacas in the park outside",
+  "summary": "A light cottage looking over parkland laid out by Capability Brown, where a small herd of alpacas lives. Inside are white beams, blue sofas and a king-size bed.",
+  "whyGo": [
+   "Alpacas outside, and you can help feed them",
+   "King-size bed and views over parkland",
+   "Designer shower room",
+   "Vrbo score 10 from 167 reviews"
+  ],
+  "drawbacks": [
+   "Joined to the hosts' house on one side",
+   "No fire"
+  ],
+  "booking": {
+   "platform": "Vrbo",
+   "url": "https://www.vrbo.com/en-gb/p8150478?chkin=2026-12-31&chkout=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Vrbo showed £354 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 354,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 354,
+   "verified": true,
+   "includes": "Vrbo total for the stay, including taxes and fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 10,
+   "scale": 10,
+   "count": 167,
+   "source": "Vrbo"
+  },
+  "room": {
+   "bed": "King",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://media.vrbo.com/lodging/34000000/33590000/33582000/33581987/fac96e65.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Alpaca Cottage via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8150478"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/34000000/33590000/33582000/33581987/771c5159.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Alpaca Cottage via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8150478"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/34000000/33590000/33582000/33581987/v2/fc4c5a40.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Alpaca Cottage via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8150478"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/34000000/33590000/33582000/33581987/19fb6703.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Alpaca Cottage via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8150478"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/34000000/33590000/33582000/33581987/e3d3cd8d.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Alpaca Cottage via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8150478"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Cerne Abbas",
+    "type": "village",
+    "lat": 50.8079558,
+    "lng": -2.4793386,
+    "note": "Chalk giant and old pubs.",
+    "newYear": null,
+    "driveMin": 13,
+    "distanceKm": 10.9
+   },
+   {
+    "name": "Maiden Castle",
+    "type": "historic",
+    "lat": 50.6948067,
+    "lng": -2.4701655,
+    "note": "Vast Iron Age hill fort.",
+    "newYear": null,
+    "driveMin": 16,
+    "distanceKm": 10.1
+   },
+   {
+    "name": "West Bay",
+    "type": "coast",
+    "lat": 50.7113313,
+    "lng": -2.761289,
+    "note": "Golden cliffs from Broadchurch.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 24.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Dorchester, Dorset restaurants",
+    "driveMin": 10,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 8.9
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or book a table in Dorchester, then champagne back at yours.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3.5,
+   "area": 9,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.vrbo.com/en-gb/p8150478?chkin=2026-12-31&chkout=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "more-uk"
+ }
+]

@@ -5,6 +5,7 @@ import { activeChips, categoryName, collections, countryName, passes, sortRows, 
 import { resetFilters, setFilters, setSort, setTab, useFilters, type Tab } from '../lib/filters'
 import { featureLabels, gbp, hm, miles, review } from '../lib/format'
 import { actions, useStore } from '../lib/store'
+import { useSync } from '../lib/sync'
 import { Card, Photo, places, Seg, Sheet, Verdict } from '../components/ui'
 
 const CollectionMap = lazy(() => import('../components/MapView').then((m) => ({ default: m.CollectionMap })))
@@ -42,6 +43,7 @@ export default function Places() {
   const { rows } = useRows()
   const { f, sort, tab } = useFilters()
   const said = useStore((s) => s.ratings.us)
+  const shared = useSync().code
   const [hot, setHot] = useState<string | null>(null)
   const [inView, setInView] = useState<((r: Row) => boolean) | null>(null)
   const onBounds = useCallback((fn: ((r: Row) => boolean) | null) => setInView(() => fn), [])
@@ -124,6 +126,7 @@ export default function Places() {
               <p className="num" aria-live="polite"><b>{inView && shown.length < list.length ? `${shown.length} of ${list.length} in this part of the map` : places(list.length)}</b></p>
               {sorter}
             </div>
+            <p className="small muted share-line">{shared ? 'Shared list: marks appear on both phones.' : 'Choosing with someone?'} <Link to="/shortlist#share">{shared ? 'Manage' : 'Share one list'}</Link></p>
             {!list.length ? empty : !shown.length ? <p className="muted">No places in this part of the map. Zoom out, or press “Show them all”.</p> : (
               <ul>{shown.map((r) => <Line key={r.p.id} r={r} hover={setHot} />)}</ul>
             )}
@@ -175,7 +178,7 @@ export default function Places() {
         <div><h4>What it has</h4><div className="two">{box('hotTub', 'Private hot tub')}{box('sauna', 'Sauna')}{box('pool', 'Pool')}{box('fireplace', 'Fire or stove')}{box('bathtub', 'Bathtub')}{box('entire', 'Whole place')}{box('scenic', 'Scenic setting')}{box('restaurants', 'Restaurant within 15 min')}{box('activities', 'Plenty to do nearby')}{box('fireworks', 'Fireworks possible')}{box('tollFree', 'Toll-free route')}</div></div>
         <div className="stack"><h4>Kind of place</h4><div className="row" style={{ gap: '.5rem' }}>{cats.map((x) => <button key={x} className="chip" aria-pressed={f.categories.includes(x)} onClick={() => flip('categories', x)}>{categoryName[x]}</button>)}</div></div>
         <div><h4>Also show</h4>{box('includeStretch', 'Stretch budget, just over £550')}{box('includeBeyond', 'Beyond the eight-hour limit')}
-          <label className="check"><input type="checkbox" checked={!f.verifiedOnly} onChange={(e) => setFilters({ verifiedOnly: !e.target.checked })} />Places we could not confirm</label></div>
+          {rows.some((r) => r.p.tier === 'unverified') && <label className="check"><input type="checkbox" checked={!f.verifiedOnly} onChange={(e) => setFilters({ verifiedOnly: !e.target.checked })} />Places we could not confirm</label>}</div>
       </Sheet>
     </>
   )

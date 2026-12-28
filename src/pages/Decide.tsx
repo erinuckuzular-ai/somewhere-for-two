@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { byId } from '../lib/data'
 import { actions, useStore } from '../lib/store'
 import type { Rating } from '../lib/types'
+import { useSync } from '../lib/sync'
 import Deck, { ratingWord } from '../components/Deck'
 import { PageHead } from '../components/ui'
 
@@ -34,16 +35,17 @@ export function RatedList({ who }: { who: 'us' | 'a' | 'b' }) {
 
 export default function Decide() {
   const ratings = useStore((s) => s.ratings.us)
+  const shared = useSync().code
   const loved = Object.values(ratings).filter((r) => r !== 'pass').length
   return (
     <>
-      <PageHead title="One at a time">{Object.keys(ratings).length ? '' : 'Go with your gut. Your answers are kept on this device, so you can stop and come back.'}</PageHead>
+      <PageHead title="One at a time">{Object.keys(ratings).length ? '' : 'Go with your gut. Your answers are kept, so you can stop and come back.'}</PageHead>
       <div className="wrap">
         <Deck who="us" onEmpty={
           <div className="empty stack"><h2>That's all of them</h2><p>{loved} still in the running. Next, set them against each other.</p>
             <div className="row"><Link className="btn solid" to="/head-to-head">Go head to head</Link><Link className="btn" to="/shortlist">See the shortlist</Link></div></div>} />
         <section className="section"><h2>What you've said so far</h2>
-          {Object.keys(ratings).length ? <><RatedList who="us" /><button className="link" onClick={() => actions.resetRatings('us')}>Clear all answers and start again</button></> : <p className="muted">Nothing yet.</p>}
+          {Object.keys(ratings).length ? <><RatedList who="us" /><button className="link" onClick={() => actions.resetRatings('us')}>Clear all answers{shared ? ' on both phones' : ''} and start again</button></> : <p className="muted">Nothing yet.</p>}
         </section>
       </div>
     </>

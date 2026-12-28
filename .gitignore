@@ -27,3 +27,5 @@ dist-ssr
 research/raw
 research/properties/_*
 .claude
+
+.wrangler

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { collection, useRows } from '../lib/data'
 import { actions, applyShare, decodeShare, encodeShare, shareUrl, useStore, type Share } from '../lib/store'
+import Sharing from '../components/Sharing'
 import Deck from '../components/Deck'
 import { RatedList } from './Decide'
 import { Card, copy, download, PageHead } from '../components/ui'
@@ -133,7 +134,8 @@ export default function Couples() {
                 </div>)
             })}
           </div>
-          <p className="small muted">There is no account and no server. Your answers live in this browser, and travel only in the link or file you choose to send.</p>
+          <p className="small muted">These answers live in this browser, and travel only in the link or file you choose to send.</p>
+          <Sharing />
         </div>
       </>
     )
@@ -162,7 +164,8 @@ export default function Couples() {
             <details style={{ marginTop: '2.5rem' }}><summary>Change an earlier answer</summary><RatedList who={me} /></details></>
         )}
         <div className="modes section">{(done[me] || reveal) && <Send who={me} />}<Receive me={me} onGot={(s) => setGot(s.name)} /></div>
-        {reveal && <p className="small muted">If either of you changes an answer, send a fresh link. Nothing updates by itself between phones.</p>}
+        <Sharing />
+        {reveal && <p className="small muted">If either of you changes an answer here, send a fresh link. Sealed answers never update by themselves.</p>}
       </div>
     </>
   )

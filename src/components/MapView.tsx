@@ -70,6 +70,7 @@ function arrange(m: L.Map, pins: Pinned[], order: (p: Pinned) => number) {
   const taken: Box[] = []
   const dots: Pinned[] = []
   const size = m.getSize()
+  const half = size.x < 600 ? 6 : 8 // dots sit closer together on a phone
   for (const p of [...pins].sort((x, y) => order(x) - order(y))) {
     const at = m.latLngToContainerPoint(p.marker.getLatLng())
     const w = p.el.dataset.w ? +p.el.dataset.w : 52
@@ -87,7 +88,7 @@ function arrange(m: L.Map, pins: Pinned[], order: (p: Pinned) => number) {
     for (let k = 0; k < 90; k++) {
       const r = k ? 3 * Math.sqrt(k) * 1.6 : 0, t = k * 2.4
       const x = r * Math.cos(t), y = r * Math.sin(t)
-      const box: Box = [at.x + x - 8, at.y + y - 8, at.x + x + 8, at.y + y + 8]
+      const box: Box = [at.x + x - half, at.y + y - half, at.x + x + half, at.y + y + half]
       if (!taken.some((q) => hits(q, box))) { dx = x; dy = y; taken.push(box); break }
     }
     p.el.style.translate = `${dx.toFixed(1)}px ${dy.toFixed(1)}px`

@@ -12,6 +12,8 @@ sys.path.insert(0, os.path.join(ROOT, 'research'))
 sys.dont_write_bytecode = True
 from corrections import CORRECTIONS, NOT_CAPTURED_CHECKOUT, SUSPECT_NEARBY  # noqa: E402
 
+PHOTOS = load(R('tools', 'photo-order.json'))
+
 def correct(x):
     for path, v in CORRECTIONS.get(x['id'], {}).items():
         d, *rest = path.split('.')
@@ -30,10 +32,16 @@ def correct(x):
         x[k] = re.sub(r'^UNCONFIRMED ALTERNATE\.?:? *', '', x[k]).replace('on this patch', 'in this area').replace('in this patch', 'in this area')
     h = HERO.get(x['id'], 0)
     x['images'] = x['images'][h:h + 1] + x['images'][:h] + x['images'][h + 1:]
+    if x['id'] in PHOTOS['urls']:
+        i0 = x['images'][0]
+        x['images'] = [dict(i0, url='https://a0.muscache.com/im/pictures/' + u + '?im_w=1200') for u in PHOTOS['urls'][x['id']]]
+    h = PHOTOS['lead'].get(x['id'], 0)
+    x['images'] = x['images'][h:h + 1] + x['images'][:h] + x['images'][h + 1:]
+    x['images'] = [im for n, im in enumerate(x['images']) if n not in PHOTOS['skip'].get(x['id'], [])]
     x['whyGo'] = [w.replace('on this patch', 'in this area') for w in x['whyGo']]
     return x
 
-TARGET = 50
+TARGET = 120
 SOFT_MAX = 550            # above this = stretch
 MAX_DOOR_MIN = 8 * 60 + 15  # above this = beyond the limit
 KEEP = {'wren-lodge-lingwood-norfolk', 'kerkhotel-biervliet', 'bb-petit-chateau-biervliet'}
@@ -46,10 +54,12 @@ HERO = {  # which listing photo opens each place (index into the research file's
     'passe-partout-oedelem': 1, 'au-coin-de-paradis-samer': 1, 'bb-petit-chateau-biervliet': 1, 'the-windmill-blackthorn-hill': 2,
 }
 GONE = 'Booked by someone else: no longer free for these nights when rechecked on 28 December.'
+DATED = 'Verified, but the interiors felt dated.'
 DROP = {  # verified, but left out of the collection: id -> reason
     'swan-inn-swinbrook': GONE,
     'au-coin-de-paradis-samer': GONE,
     'porters-helmsley': GONE,
+    'hotel-philippe-suites-philippine': GONE,
     'passe-partout-oedelem': GONE,
     'green-grove-country-house-malhamdale': GONE,
     'mendip-magic-cottage': GONE,
@@ -58,12 +68,18 @@ DROP = {  # verified, but left out of the collection: id -> reason
     'wren-lodge-lingwood-norfolk': GONE,
     'relais-de-la-baie-millencourt': GONE,
     'clos-saint-joseph-yvetot': GONE,
+    **{i: DATED for i in ('maison-elincourt-spa-emily', 'chateau-des-eglantines', 'winsley-park-farm-leominster', 'hostellerie-du-chateau-mesnil-saint-nicaise',
+        'villa-vauban-ypres', 'fleece-inn-dolphinholme', 'la-coulonniere-wismes', 'chateau-de-saint-pierre-brouck', 'mill-at-glynhir', 'old-white-hart-lyddington',
+        'hares-rest-shepherds-hut-ellesmere', 'het-houten-paard-ypres', 'elm-tree-cottage-thirsk', 'villa-h-garden-cramant')},
+    **{i: 'The photographs on the listing are too weak to judge it by.' for i in ('cottage-with-a-view-brabourne', 'hundred-acre-studio', 'the-silo-cosy-camping-suffolk')},
+    **{i: 'These exact nights could not be confirmed at a final price.' for i in ('the-windmill-blackthorn-hill', 'nether-farm-roundhouses-ashbourne',
+        'rowden-mill-station-parcel-office', 'axelse-hof-natuurhuisje-axel')},
     'plough-inn-finstock': "The listing's own photos show camping pods, and the exact unit is unclear.",
     'the-playhouse-rye': 'No parking stated on the listing and a single review.',
     'maroon-fairground-wagon-coppins-farm': 'No guest reviews could be found.',
     'red-lion-inn-partney': 'Held back: weakest atmosphere score.',
 }
-BEYOND_SHOWN = {'villa-h-garden-cramant', 'chateau-des-eglantines', 'clos-saint-joseph-yvetot', 't-voske-zundert'}
+BEYOND_SHOWN = {'la-chouette-nuit', 'cabane-therain', 'lit-de-la-saane', 'le-chat-spa', 'villa-h-garden-cramant', 'chateau-des-eglantines', 'clos-saint-joseph-yvetot', 't-voske-zundert'}
 RECAT = {
     'bb-petit-chateau-biervliet': 'spa-wellness', 'relais-de-la-baie-millencourt': 'spa-wellness',
     'de-stuifduinen-wetteren': 'hidden-gems', '42-church-street-ashbourne': 'architectural-unusual',
@@ -85,6 +101,28 @@ TOLLS = {
     'hostellerie-du-chateau-mesnil-saint-nicaise': [('A26 and A1 to exit 13, Haute Picardie', 12.4, True, SANEF, None)],
     'maison-elincourt-spa-emily': [('A26 and A1 to Ressons', 17.7, True, SANEF + ' The A1 varies its price on peak return days.', None)],
     'clos-saint-joseph-yvetot': [('A16 to Abbeville', 9.3, True, SANEF, None), ('A29 Saint-Saëns towards Yvetot', 9.5, False, 'Upper estimate: this is the full tariff to Le Havre; Yvetot is a shorter stretch.', None)],
+    # Second search, 28 December
+    **{i: [('A26 to exit 7, Arras', 9.3, True, SANEF, ALT(28, 39, 'Toll-free A16 and A25, then D-roads.', 'No. Half an hour each way to save about £8.'))]
+       for i in ('gem-of-arras', 'cosy-break-arras', 'belfry-view-arras')},
+    **{i: [('A16 to Amiens', 13.6, True, SANEF, ALT(80, 0, 'Free A16 to Boulogne, then D-roads.', 'No. Eighty minutes each way to save about £11.'))]
+       for i in ('grand-appart-amiens', 'chalet-hortillonnages', 'jardin-sur-l-eau-amiens')},
+    **{i: [('A16 to exit 26, Étaples', 3.5, True, SANEF, ALT(11, -3, 'Free A16 to Boulogne, then the D940 coast road.', 'Marginal. A nice drive in daylight.'))]
+       for i in ('cucq-beach-flat', 'cocoon-inn-cucq')},
+    'la-bergerie-recques': [('A16 to exit 26, Étaples', 3.5, True, SANEF, None)],
+    'farmhouse-saint-georges': [('A16 to exit 25, Berck', 4.7, True, SANEF, None)],
+    'la-leontine-abbeville': [('A16 Boulogne to Abbeville', 9.3, True, SANEF, ABB)],
+    'la-chouette-nuit': [('A16 Boulogne to Abbeville', 9.3, True, SANEF, ABB)],
+    'le-chat-spa': [('A16 Boulogne to Abbeville', 9.3, True, SANEF, ABB)],
+    'lit-de-la-saane': [('A16 Boulogne to Abbeville', 9.3, True, SANEF, ABB), ('A29 from Saint-Saëns', 9.5, False, 'Upper estimate: this is the full tariff to Le Havre; you leave much sooner.', None)],
+    'cabane-therain': [('A16 to Beauvais', 21.0, False, 'Our estimate, scaled from the official fare to Amiens Sud.', None)],
+    'orchard-flat-autheux': [('A26 to Lillers', 5.5, True, SANEF, None)],
+    'gites-clarence': [('A26 to Lillers', 5.5, True, SANEF, None)],
+    'casa-costa-rica-bethune': [('A26 to Béthune', 7.1, True, SANEF, None)],
+    'loge-en-or-lens': [('A26 towards Arras', 9.3, False, 'Upper estimate: this is the fare to Arras, one exit further on.', None)],
+    'instant-nature-beaulencourt': [('A26 and A1 to Bapaume', 12.4, False, 'Upper estimate: this is the fare to Haute Picardie, further south.', None)],
+    'swan-hut-peronne': [('A26 and A1 to Péronne', 12.4, False, 'Upper estimate: this is the fare to Haute Picardie, further south.', None)],
+    'maison-iris-saint-omer': [('A26 Calais to Saint-Omer', 2.8, True, SANEF, STO)],
+    'nuits-pastel-saint-quentin': [('A26 to Saint-Quentin Nord', 15.4, True, SANEF, None)],
     'villa-h-garden-cramant': [('A26 Calais to Reims', 26.6, True, SANEF, None)],
 }
 
@@ -297,24 +335,24 @@ for p in list(props):
     if p['id'] in DROP: held.append((p, DROP[p['id']])); props.remove(p)
     elif p['tier'] == 'beyond' and p['id'] not in BEYOND_SHOWN: held.append((p, 'Beyond the eight-hour journey limit.')); props.remove(p)
 pick = sorted([p for p in props if p['tier'] in ('main', 'stretch')], key=lambda p: (p['id'] not in KEEP, -p['_s']))
-for p in pick[TARGET:]: held.append((p, 'Verified, but outside the best fifty on our scoring.')); props.remove(p)
+for p in pick[TARGET:]: held.append((p, 'Verified, but outside the best on our scoring.')); props.remove(p)
 props.sort(key=lambda p: -p['_s'])
 
 # ── Meta ───────────────────────────────────────────────────────────────────────────────
 AWARDS = [
     ('overall', 'Best overall getaway', 'ellasfield-shepherd-hut', 'A private outdoor tub and your own infrared sauna, still free for New Year, under two hours away and comfortably inside budget. Nothing else combined all four.'),
     ('romantic', 'Most romantic', 'plumcot-halt-canterbury', 'A railway carriage with an indoor fireplace, a king-size bed and its own orchard garden, and a cathedral city you can walk to for dinner.'),
-    ('retreat', 'Best private retreat', 'cider-press-symonds-yat-west', 'A whole stone barn for two above the River Wye, with nobody else in it.'),
-    ('spa', 'Best spa experience', 'maison-elincourt-spa-emily', 'An hour of private spa each evening is included in the price. Everywhere else in France charges extra or could not say.'),
-    ('bathroom', 'Best bathroom', 'woodward-farm-house-appleton-le-moors', 'A bath in the room, on the edge of the North York Moors.'),
+    ('retreat', 'Best private retreat', 'breathing-space-hickling', 'A log burner, a perfect guest score and the Norfolk Broads three minutes away, for £227.'),
+    ('spa', 'Best spa experience', 'reveries-roeselare', 'The Deluxe room has its own sauna, included in the price, with Bruges and Ypres close by.'),
+    ('bathroom', 'Best bathroom', 'maison-grandsire', 'A freestanding bath under tall windows, in one of the two rooms left. Ask for that one.'),
     ('cabin', 'Best woodland cabin', 'pheasant-field-cabin', 'A proper cabin at the edge of ancient woodland, with a covered verandah and no wifi.'),
-    ('chateau', 'Best château', 'hostellerie-du-chateau-mesnil-saint-nicaise', 'Three rooms behind wrought-iron gates, breakfast included and hosts who cook. Ask whether they are serving on the 31st.'),
-    ('uk', 'Best UK getaway', 'pheasant-field-cabin', 'A proper cabin beside ancient woodland, about two hours from Islington and still free when rechecked.'),
+    ('chateau', 'Best grand house', 'maes-y-neuadd', 'A country house in the hills above Harlech, with Portmeirion and the mountains of Eryri close by.'),
+    ('uk', 'Best UK getaway', 'lazy-mare', 'A king-size bed and a log burner in a vintage horse truck, looking down a valley to the sea.'),
     ('europe', 'Best European getaway', 'hoeve-chartreuse-bruges', 'A restored farmstead ten minutes from the middle of Bruges, with free parking.'),
-    ('area', 'Best surrounding area', 'maes-y-neuadd', 'Harlech, Portmeirion and the mountains of Eryri, all within about twenty minutes.'),
-    ('value', 'Best value for money', 'cottage-with-a-view-brabourne', 'A whole cottage on the Kent Downs for £214, with a 4.98 guest score.'),
-    ('short', 'Best short journey', 'shingle-shack-dungeness', 'About two hours to a landscape that feels nothing like the south-east.'),
-    ('road', 'Best road trip', 'hoeve-chartreuse-bruges', 'A morning ferry, an easy toll-free run up the coast and Bruges after dark, with free parking waiting.'),
+    ('area', 'Best surrounding area', 'gatekeepers-lodge-dyrham', 'Dyrham Park next door, Bath twenty minutes away and Castle Combe just up the road.'),
+    ('value', 'Best value for money', 'readers-cabin', 'A book-lined cabin for £230, close enough that the petrol hardly counts.'),
+    ('short', 'Best short journey', 'sevenoaks-view-studio', 'About an hour from Islington, with the whole Weald spread out below folding glass doors.'),
+    ('road', 'Best road trip', 'jardin-sur-l-eau-amiens', 'A morning ferry, an easy run down the coast and a waterside room beside the island gardens of Amiens.'),
     ('nye', 'Best New Year\'s Eve atmosphere', 'englefield-guesthouse-goathland', 'The one stay with a published party and fireworks within walking distance. It is a separate ticket, and weather permitting.'),
     ('stretch', 'Best stretch-budget option', 'kerkhotel-biervliet', 'You sleep inside a converted village church, with stained glass and the organ loft still in place.'),
 ]
@@ -323,7 +361,8 @@ for a in AWARDS:
     if a[2] not in ids: problems.append('award points at missing ' + a[2])
 n = lambda *t: sum(p['tier'] in t for p in props)
 LABEL = {'uk-south': 'Southern England', 'uk-wales-west': 'Wales and the Wye', 'uk-north': 'Northern England', 'uk-east-mid': 'East and Midlands',
-         'belgium-lux': 'Belgium', 'france': 'Northern France', 'nl-de': 'Netherlands and western Germany', 'unusual-direct': 'Unusual and direct-booking'}
+         'belgium-lux': 'Belgium', 'france': 'Northern France', 'nl-de': 'Netherlands and western Germany', 'unusual-direct': 'Unusual and direct-booking',
+         'more-uk': 'Second search: UK', 'more-france': 'Second search: northern France', 'more-belgium': 'Second search: Belgium'}
 allv = [p for p in props] + [h[0] for h in held]
 cats = {}
 for p in props:
@@ -335,8 +374,9 @@ meta = dict(
                 uk=sum(p['country'] == 'GB' and p['tier'] in ('main', 'stretch') for p in props), europe=sum(p['country'] != 'GB' and p['tier'] in ('main', 'stretch') for p in props), **{'cat:' + k: v for k, v in cats.items()}),
     coverage=[dict(workstream=k, label=v, verified=sum(p['_ws'] == k and p['availability']['status'] == 'verified' for p in allv), notes='') for k, v in LABEL.items()],
     shortfall=[
-        'Private hot tubs were almost entirely sold out: we could verify two for these nights.',
-        'Woodland cabins and chalets were mostly booked or needed a three-night stay, so village inns and cottages make up more of the list than planned.',
+        'Private hot tubs were almost entirely sold out. Only a handful of places here have one, and some charge extra for it.',
+        'Woodland cabins with a hot tub were mostly booked or needed a three-night stay.',
+        'Sixteen cabins on the official Belgian Ardennes list came out at almost nine hours or more, door to door.',
         'The Ardennes, Limburg, the Eifel and Luxembourg fall outside eight hours once a ferry is included, and LeShuttle was £415 return.'],
     awards=[dict(key=a, title=b, id=c, reason=d) for a, b, c, d in AWARDS], itineraries=[],
     limitations=[
@@ -372,10 +412,11 @@ PHRASES = [
 
 for p in props:
     if p['id'] == 'mill-house-maescar': p['images'][0]['trim'] = True  # the original has thin black bars
+    if any(p['id'] == h[0]['id'] for h in held): problems.append('held place still shown ' + p['id'])
 
-RECHECKED = ('2026-12-28T17:31:00Z', ['ellasfield-shepherd-hut', 'plumcot-halt-canterbury', 'mill-house-maescar', 'relais-de-la-baie-millencourt', 'pheasant-field-cabin', 'mendip-magic-cottage', 'kerkhotel-biervliet', 'swan-inn-swinbrook', 'maes-y-neuadd'])  # seen again on the live booking page, same price
+RECHECKED = '2026-12-28T20:35:00Z'  # every place seen again on its live booking page, same price
 for p in props:
-    if p['id'] in RECHECKED[1]: p['availability']['checkedAt'] = RECHECKED[0]
+    if p['booking']['platform'] != 'Vrbo': p['availability']['checkedAt'] = RECHECKED
 
 def tidy(o, key=None):
     if isinstance(o, dict): return {k: tidy(v, k) for k, v in o.items()}

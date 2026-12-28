@@ -1,7 +1,7 @@
 // One persisted store for everything the two of you decide: settings, favourites, ratings,
 // notes, comparisons and head-to-head results. It lives in this browser's localStorage.
-// localStorage does not travel between devices, so partner choices are exchanged with a
-// share link or a file (see encodeShare / decodeShare).
+// The shared marks and notes can follow a second phone too (see sync.ts). The separate answers in
+// Couples mode never do: those are exchanged with a link or a file (see encodeShare / decodeShare).
 import { useSyncExternalStore } from 'react'
 import { defaultSettings, defaultWeights } from './calc'
 import type { Rating, Settings, Weights } from './types'
@@ -60,7 +60,7 @@ export const initialState: State = {
 }
 
 /** A heart and "love it" are one thing, so favourites always follow the shared ratings. */
-function withUs(s: State, us: Record<string, Rating>, history: string[]): State {
+export function withUs(s: State, us: Record<string, Rating>, history: string[]): State {
   const loved = Object.keys(us).filter((id) => us[id] === 'love')
   const favourites = [...s.favourites.filter((id) => loved.includes(id)), ...loved.filter((id) => !s.favourites.includes(id))]
   return { ...s, favourites, ratings: { ...s.ratings, us }, history: { ...s.history, us: history } }
@@ -110,6 +110,11 @@ function emit() {
 export function setState(update: (s: State) => State) {
   state = update(state)
   emit()
+}
+
+/** Run something after every change made on this device or in another tab. */
+export function onChange(f: () => void) {
+  listeners.add(f)
 }
 
 export function getState() {

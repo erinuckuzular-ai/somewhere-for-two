@@ -1,25 +1,25 @@
 {
- "builtAt": "2026-12-28T20:10:08Z",
+ "builtAt": "2026-12-28T20:45:19Z",
  "counts": {
-  "collection": 49,
-  "main": 48,
+  "collection": 87,
+  "main": 86,
   "stretch": 1,
-  "beyond": 3,
-  "unverified": 4,
-  "verifiedTotal": 71,
-  "held": 19,
-  "uk": 32,
-  "europe": 17,
-  "cat:hot-tub-retreats": 1,
-  "cat:spa-wellness": 3,
-  "cat:architectural-unusual": 6,
-  "cat:countryside-cottages": 8,
-  "cat:lakeside-waterfront": 5,
-  "cat:woodland-cabins": 2,
-  "cat:village-retreats": 12,
+  "beyond": 5,
+  "unverified": 0,
+  "verifiedTotal": 129,
+  "held": 41,
+  "uk": 48,
+  "europe": 39,
+  "cat:hot-tub-retreats": 2,
+  "cat:woodland-cabins": 10,
+  "cat:countryside-cottages": 16,
+  "cat:architectural-unusual": 10,
+  "cat:spa-wellness": 4,
+  "cat:lakeside-waterfront": 11,
+  "cat:village-retreats": 19,
   "cat:chateaux-castles": 3,
-  "cat:hidden-gems": 8,
-  "cat:mountain-forest-chalets": 1
+  "cat:hidden-gems": 10,
+  "cat:mountain-forest-chalets": 2
  },
  "coverage": [
   {
@@ -69,11 +69,30 @@
    "label": "Unusual and direct-booking",
    "verified": 6,
    "notes": ""
+  },
+  {
+   "workstream": "more-uk",
+   "label": "Second search: UK",
+   "verified": 25,
+   "notes": ""
+  },
+  {
+   "workstream": "more-france",
+   "label": "Second search: northern France",
+   "verified": 28,
+   "notes": ""
+  },
+  {
+   "workstream": "more-belgium",
+   "label": "Second search: Belgium",
+   "verified": 5,
+   "notes": ""
   }
  ],
  "shortfall": [
-  "Private hot tubs were almost entirely sold out: we could verify two for these nights.",
-  "Woodland cabins and chalets were mostly booked or needed a three-night stay, so village inns and cottages make up more of the list than planned.",
+  "Private hot tubs were almost entirely sold out. Only a handful of places here have one, and some charge extra for it.",
+  "Woodland cabins with a hot tub were mostly booked or needed a three-night stay.",
+  "Sixteen cabins on the official Belgian Ardennes list came out at almost nine hours or more, door to door.",
   "The Ardennes, Limburg, the Eifel and Luxembourg fall outside eight hours once a ferry is included, and LeShuttle was £415 return."
  ],
  "awards": [
@@ -92,20 +111,20 @@
   {
    "key": "retreat",
    "title": "Best private retreat",
-   "id": "cider-press-symonds-yat-west",
-   "reason": "A whole stone barn for two above the River Wye, with nobody else in it."
+   "id": "breathing-space-hickling",
+   "reason": "A log burner, a perfect guest score and the Norfolk Broads three minutes away, for £227."
   },
   {
    "key": "spa",
    "title": "Best spa experience",
-   "id": "maison-elincourt-spa-emily",
-   "reason": "An hour of private spa each evening is included in the price. Everywhere else in France charges extra or could not say."
+   "id": "reveries-roeselare",
+   "reason": "The Deluxe room has its own sauna, included in the price, with Bruges and Ypres close by."
   },
   {
    "key": "bathroom",
    "title": "Best bathroom",
-   "id": "woodward-farm-house-appleton-le-moors",
-   "reason": "A bath in the room, on the edge of the North York Moors."
+   "id": "maison-grandsire",
+   "reason": "A freestanding bath under tall windows, in one of the two rooms left. Ask for that one."
   },
   {
    "key": "cabin",
@@ -115,15 +134,15 @@
   },
   {
    "key": "chateau",
-   "title": "Best château",
-   "id": "hostellerie-du-chateau-mesnil-saint-nicaise",
-   "reason": "Three rooms behind wrought-iron gates, breakfast included and hosts who cook. Ask whether they are serving on the 31st."
+   "title": "Best grand house",
+   "id": "maes-y-neuadd",
+   "reason": "A country house in the hills above Harlech, with Portmeirion and the mountains of Eryri close by."
   },
   {
    "key": "uk",
    "title": "Best UK getaway",
-   "id": "pheasant-field-cabin",
-   "reason": "A proper cabin beside ancient woodland, about two hours from Islington and still free when rechecked."
+   "id": "lazy-mare",
+   "reason": "A king-size bed and a log burner in a vintage horse truck, looking down a valley to the sea."
   },
   {
    "key": "europe",
@@ -134,26 +153,26 @@
   {
    "key": "area",
    "title": "Best surrounding area",
-   "id": "maes-y-neuadd",
-   "reason": "Harlech, Portmeirion and the mountains of Eryri, all within about twenty minutes."
+   "id": "gatekeepers-lodge-dyrham",
+   "reason": "Dyrham Park next door, Bath twenty minutes away and Castle Combe just up the road."
   },
   {
    "key": "value",
    "title": "Best value for money",
-   "id": "cottage-with-a-view-brabourne",
-   "reason": "A whole cottage on the Kent Downs for £214, with a 4.98 guest score."
+   "id": "readers-cabin",
+   "reason": "A book-lined cabin for £230, close enough that the petrol hardly counts."
   },
   {
    "key": "short",
    "title": "Best short journey",
-   "id": "shingle-shack-dungeness",
-   "reason": "About two hours to a landscape that feels nothing like the south-east."
+   "id": "sevenoaks-view-studio",
+   "reason": "About an hour from Islington, with the whole Weald spread out below folding glass doors."
   },
   {
    "key": "road",
    "title": "Best road trip",
-   "id": "hoeve-chartreuse-bruges",
-   "reason": "A morning ferry, an easy toll-free run up the coast and Bruges after dark, with free parking waiting."
+   "id": "jardin-sur-l-eau-amiens",
+   "reason": "A morning ferry, an easy run down the coast and a waterside room beside the island gardens of Amiens."
   },
   {
    "key": "nye",

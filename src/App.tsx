@@ -14,6 +14,7 @@ const HeadToHead = lazy(() => import('./pages/HeadToHead'))
 const Compare = lazy(() => import('./pages/Compare'))
 const Budget = lazy(() => import('./pages/Budget'))
 const Shortlist = lazy(() => import('./pages/Shortlist'))
+const Join = lazy(() => import('./pages/Join'))
 const Guide = lazy(() => import('./pages/Guide'))
 
 const MAIN = [['/places', 'Map'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/shortlist', 'Shortlist']]
@@ -78,6 +79,7 @@ export default function App() {
             <Route path="/budget" element={<Budget />} />
             <Route path="/shortlist" element={<Shortlist />} />
             <Route path="/guide" element={<Guide />} />
+            <Route path="/join/:code" element={<Join />} />
             <Route path="*" element={<div className="wrap empty stack"><h1>Wrong turning</h1><p>There's nothing at this address.</p><Link className="btn solid" to="/">Back to the start</Link></div>} />
           </Routes>
         </Suspense></Guard>

@@ -31,7 +31,7 @@ export function itinerary({ p, plan: pl }: Row): Day[] {
   const early = arrive < checkIn - 20 && near[0]
   if (early) d1.push({ time: pl.out.arriveClock, title: `First stop: ${near[0].name}`, detail: note(near[0], '31') })
   const settle = Math.max(arrive, checkIn)
-  d1.push({ time: at(settle), title: `Check in at ${p.name}`, detail: `${p.checkIn ? `Listed check-in: ${p.checkIn}.` : 'Check-in time was not on the listing, so agree it with the host.'}${pl.out.note ? ' ' + pl.out.note : ''}` })
+  d1.push({ time: at(settle), title: `Check in at ${p.name}`, detail: `${p.checkIn && !/not stated/i.test(p.checkIn) ? `Listed check-in: ${p.checkIn}.` : 'Check-in time was not on the listing, so agree it with the host.'}${pl.out.note ? ' ' + pl.out.note : ''}` })
   if (settle < 18 * 60) d1.push({ time: at(settle + 45), title: f.hotTub === 'private' ? 'Into the hot tub' : f.sauna ? 'Sauna before dinner' : f.fireplace === 'private' ? 'Light the fire' : 'Unpack and slow down', detail: f.hotTub || f.sauna || f.spa ? p.wellness.notes || 'Confirm New Year hours with the host.' : 'It will be dark by about five, so enjoy the room.' })
   d1.push(
     table
@@ -49,7 +49,7 @@ export function itinerary({ p, plan: pl }: Row): Day[] {
   d2.push({ time: '17:30', title: f.hotTub || f.sauna || f.spa ? 'Back for a soak' : f.fireplace ? 'Back to the fire' : 'Back to the room', detail: f.hotTub || f.sauna || f.spa ? p.wellness.extraCharges || 'Confirm the hours with the host.' : 'Second night, nowhere to be.' })
 
   const d3: Step[] = [
-    { time: '08:45', title: 'Breakfast and pack', detail: p.checkOut ? `Listed check-out: ${p.checkOut}.` : 'Check-out time was not on the listing. Ask the host.' },
+    { time: '08:45', title: 'Breakfast and pack', detail: p.checkOut && !/not stated/i.test(p.checkOut) ? `Listed check-out: ${p.checkOut}.` : 'Check-out time was not on the listing. Ask the host.' },
   ]
   const leave = mins(pl.back.departClock)
   const gap = leave - mins(p.checkOutBy)

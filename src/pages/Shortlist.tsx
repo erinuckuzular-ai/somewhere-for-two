@@ -4,6 +4,7 @@ import { useRows, type Row } from '../lib/data'
 import { pool, rating } from '../lib/duels'
 import { gbp, hm, statusLabel } from '../lib/format'
 import { actions, initialState, useStore, type State } from '../lib/store'
+import Sharing from '../components/Sharing'
 import Itinerary from '../components/Itinerary'
 import { ratingWord } from '../components/Deck'
 import { copy, download, HeartButton, PageHead, Photo } from '../components/ui'
@@ -48,7 +49,7 @@ export default function Shortlist() {
       <PageHead title="The shortlist">{list.length ? 'Ordered by your head-to-head choices, then by our score.' : ''}</PageHead>
       <div className="wrap">
         {!list.length ? <div className="empty stack"><h2>Nothing saved yet</h2><p>Tap a heart anywhere, or say “love it” or “maybe” in decision mode, and it lands here.</p><div className="row"><Link className="btn solid" to="/decide">Decide one by one</Link><Link className="btn" to="/places">Browse the places</Link></div></div> : <>
-          <div className="row" style={{ marginBottom: '2rem' }}><button className="btn solid" onClick={share}>Share the list</button><button className="btn quiet" onClick={() => download('our-shortlist.txt', text(), 'text/plain')}>Save as text</button>{list.length > 1 && <Link className="btn quiet" to="/head-to-head">Rank head to head</Link>}</div>
+          <div className="row" style={{ marginBottom: '2rem' }}><button className="btn solid" onClick={share}>Send as a message</button><button className="btn quiet" onClick={() => download('our-shortlist.txt', text(), 'text/plain')}>Save as text</button>{list.length > 1 && <Link className="btn quiet" to="/head-to-head">Rank head to head</Link>}</div>
           <ol className="short">{list.map((r, i) => (
             <li key={r.p.id}>
               <Link to={`/stay/${r.p.id}`} className="short-pic"><Photo p={r.p} w={480} /></Link>
@@ -64,7 +65,8 @@ export default function Shortlist() {
             {list.slice(0, 3).map((r, i) => <details key={r.p.id} open={i === 0} className="plan"><summary>{r.p.name}</summary><Itinerary row={r} /></details>)}</section>
         </>}
         {msg && <p className="notice" role="status" style={{ marginTop: '1.5rem' }}>{msg}</p>}
-        <section className="section prose"><h3>Keep a backup</h3><p className="small muted">Everything you choose is stored in this browser only. Clearing your browsing data clears it too.</p><div className="row"><button className="btn quiet" onClick={() => download('somewhere-for-two-backup.json', JSON.stringify(s))}>Save a backup</button><button className="btn quiet" onClick={() => file.current?.click()}>Restore one</button></div>
+        <Sharing />
+        <section className="section prose"><h3>Keep a backup</h3><p className="small muted">Your choices are stored in this browser, and on the shared list if you have one. Clearing your browsing data clears them here.</p><div className="row"><button className="btn quiet" onClick={() => download('somewhere-for-two-backup.json', JSON.stringify(s))}>Save a backup</button><button className="btn quiet" onClick={() => file.current?.click()}>Restore one</button></div>
           <input ref={file} hidden type="file" accept="application/json,.json" onChange={(e) => { const f = e.target.files?.[0]; if (f) restore(f); e.target.value = '' }} /></section>
       </div>
     </>

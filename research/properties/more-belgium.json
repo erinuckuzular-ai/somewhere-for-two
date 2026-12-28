@@ -1,0 +1,881 @@
+[
+ {
+  "id": "manteka-ypres",
+  "name": "Manteka",
+  "unitName": "Double Room",
+  "country": "BE",
+  "region": "West Flanders",
+  "locality": "Ypres",
+  "lat": 50.8506,
+  "lng": 2.8841,
+  "coordsPrecision": "property pin",
+  "type": "Boutique rooms",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "town centre",
+   "modern",
+   "walk to dinner"
+  ],
+  "distinctive": "Crisp minimalist rooms in the middle of Ypres",
+  "summary": "Crisp, minimalist rooms behind a historic front in the middle of Ypres, a minute from the Grote Markt and its restaurants.",
+  "whyGo": [
+   "Clean-lined rooms, freshly done",
+   "Steps from the Grote Markt",
+   "No motorway tolls",
+   "Booking.com score 9.2 from 328 reviews"
+  ],
+  "drawbacks": [
+   "Park for free five minutes away",
+   "Non-refundable",
+   "No breakfast"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/manteka.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £229 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 229,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 229,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": "328",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free car park five minutes' walk away",
+  "privacy": "Room in a small hotel, inn or B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695057069.jpg?k=88f58cba90c72fc5ac77a874ed28e399942ac1b7d0273793db1dc185bd3758c8",
+    "credit": "Manteka via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/manteka.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695057090.jpg?k=c0d161ba2a177aa1cf6fa42c3add2ac2c14e61f43c145357826d2ac48d29ac8e",
+    "credit": "Manteka via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/manteka.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695057073.jpg?k=12fd8722305a8666b1f6d60b23ef69db8f30a203ee163b9a5e4e75f0707ed8a5",
+    "credit": "Manteka via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/manteka.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/762620252.jpg?k=8028159f574056e66838726121913d1f11025eaa0de8adfbe72321e8ff0bf96f",
+    "credit": "Manteka via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/manteka.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695057068.jpg?k=4e35862ee3bd614cc59c7e76a56d20176a431070a67e8d7cc5c636bcc5718c11",
+    "credit": "Manteka via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/manteka.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Menin Gate",
+    "type": "historic",
+    "lat": 50.8520318,
+    "lng": 2.8912458,
+    "note": "The Last Post sounds here every evening at 20:00.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.8
+   },
+   {
+    "name": "Ypres Grote Markt",
+    "type": "town",
+    "lat": 50.8512101,
+    "lng": 2.8862187,
+    "note": "Rebuilt medieval Cloth Hall, cafés and chocolate shops.",
+    "newYear": null,
+    "driveMin": 1,
+    "distanceKm": 0.2
+   },
+   {
+    "name": "Kemmelberg",
+    "type": "nature",
+    "lat": 50.7790139,
+    "lng": 2.8129826,
+    "note": "Wooded hill with views across Flanders.",
+    "newYear": null,
+    "driveMin": 16,
+    "distanceKm": 11.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ypres restaurants",
+    "driveMin": 1,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 0.2
+   }
+  ],
+  "nye": {
+   "summary": "The Last Post at eight, dinner on the Grote Markt, then champagne.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/manteka.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-belgium"
+ },
+ {
+  "id": "mezza-notte-ronse",
+  "name": "Hotel Mezza Notte",
+  "unitName": "Standard Double or Twin Room",
+  "country": "BE",
+  "region": "Flemish Ardennes",
+  "locality": "Ronse",
+  "lat": 50.7459,
+  "lng": 3.5959,
+  "coordsPrecision": "property pin",
+  "type": "Small design hotel",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "hills",
+   "breakfast included",
+   "modern",
+   "restaurant"
+  ],
+  "distinctive": "A smart small hotel among the hills of the Flemish Ardennes",
+  "summary": "A small modern hotel in the Flemish Ardennes with walk-in showers, a restaurant and breakfast included. Good walking hills start at the edge of town.",
+  "whyGo": [
+   "Sharp grey and walnut rooms",
+   "Restaurant on site and breakfast included",
+   "Rolling hills and beech woods",
+   "Booking.com score 9.1 from 463 reviews"
+  ],
+  "drawbacks": [
+   "Confirm the double bed when booking",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/mezza-notte.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £284 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 284,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 284,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.1,
+   "scale": 10,
+   "count": "463",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double, or two singles: ask for the double",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small hotel, inn or B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/547317686.jpg?k=b1089584cb49a9e9e27a731de58c18bcbfc4951d4a91fb0ec8207a4864f020a1",
+    "credit": "Hotel Mezza Notte via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/mezza-notte.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/869020285.jpg?k=1cec44d69715263d8c22433244b483dc2e088b33eb61e7a8fa49ab821134b4f4",
+    "credit": "Hotel Mezza Notte via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/mezza-notte.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/869019338.jpg?k=3218de047acff4bec4f6a356efe3b1b664508fc1cc6140a689da046a09c78d80",
+    "credit": "Hotel Mezza Notte via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/mezza-notte.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/869020248.jpg?k=a8806775058b9d161f47b1fc1f395896aa525c939e3435552204c52e9b8c4dcb",
+    "credit": "Hotel Mezza Notte via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/mezza-notte.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/547317783.jpg?k=7c9132ebd10cc3e2a1bd301aab9ffd24c12a81bcaa606b6187b8c33d157a360f",
+    "credit": "Hotel Mezza Notte via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/mezza-notte.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8433705,
+    "lng": 3.6041443,
+    "note": "Gothic town hall and the Tour of Flanders museum.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 13.0
+   },
+   {
+    "name": "Muziekbos",
+    "type": "nature",
+    "lat": 50.7635959,
+    "lng": 3.645631,
+    "note": "Beech woods on the hills above Ronse.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 4.9
+   },
+   {
+    "name": "Geraardsbergen",
+    "type": "town",
+    "lat": 50.7715779,
+    "lng": 3.8827287,
+    "note": "Steep cobbles, a famous climb and almond tarts.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 22.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Oudenaarde restaurants",
+    "driveMin": 17,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 13.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then a quiet midnight in the hills.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/mezza-notte.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-belgium"
+ },
+ {
+  "id": "de-la-poste-ellezelles",
+  "name": "Hôtel de la Poste",
+  "unitName": "Double Room",
+  "country": "BE",
+  "region": "Pays des Collines",
+  "locality": "Ellezelles",
+  "lat": 50.733,
+  "lng": 3.6809,
+  "coordsPrecision": "property pin",
+  "type": "Small village hotel",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "village",
+   "hills",
+   "moody",
+   "bar"
+  ],
+  "distinctive": "Inky walls and amber lamps in a hill village known for witches",
+  "summary": "A village hotel turned moody and modern, with inky walls and low amber lamps. The surrounding hills are full of footpaths.",
+  "whyGo": [
+   "Dark walls, amber light and a freestanding bath in some rooms",
+   "Village in the hills, known for its witches",
+   "Booking.com score 9.0 from 214 reviews"
+  ],
+  "drawbacks": [
+   "A standard double bed",
+   "Breakfast £15 extra each",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/de-la-poste-ellezelles1.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £236 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 236,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 236,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.0,
+   "scale": 10,
+   "count": "214",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small hotel, inn or B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/373470854.jpg?k=b18140affe7d3fd67f3f2591214bebc47bad37d816d02eea532407a0e529bb9b",
+    "credit": "Hôtel de la Poste via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/de-la-poste-ellezelles1.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/373470836.jpg?k=b56d143791de7af70c8e9e1a482486ffcf11a01075799a67e6617d7e89deb930",
+    "credit": "Hôtel de la Poste via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/de-la-poste-ellezelles1.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/373470852.jpg?k=422122d5f0f93a3af7f734cac5582397ae95de6f2bcc166d5183ddc63019c59b",
+    "credit": "Hôtel de la Poste via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/de-la-poste-ellezelles1.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/373470878.jpg?k=02d58737b27af210b98b3601a123b305f08342fe1db3d6feb343a019020af7e8",
+    "credit": "Hôtel de la Poste via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/de-la-poste-ellezelles1.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/373470838.jpg?k=627202e17506c95e7345f16643c99cb6312b8f71f7bae0b941f0d9e31b9cec1e",
+    "credit": "Hôtel de la Poste via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/de-la-poste-ellezelles1.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8433705,
+    "lng": 3.6041443,
+    "note": "Gothic town hall and the Tour of Flanders museum.",
+    "newYear": null,
+    "driveMin": 23,
+    "distanceKm": 19.1
+   },
+   {
+    "name": "Muziekbos",
+    "type": "nature",
+    "lat": 50.7635959,
+    "lng": 3.645631,
+    "note": "Beech woods on the hills above Ronse.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 7.3
+   },
+   {
+    "name": "Geraardsbergen",
+    "type": "town",
+    "lat": 50.7715779,
+    "lng": 3.8827287,
+    "note": "Steep cobbles, a famous climb and almond tarts.",
+    "newYear": null,
+    "driveMin": 23,
+    "distanceKm": 19.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Oudenaarde restaurants",
+    "driveMin": 23,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 19.1
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then a quiet midnight in the hills.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3.5,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/de-la-poste-ellezelles1.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-belgium"
+ },
+ {
+  "id": "meningate-lodge",
+  "name": "Meningate Lodge",
+  "unitName": "Comfort Quadruple Room",
+  "country": "BE",
+  "region": "West Flanders",
+  "locality": "Ypres",
+  "lat": 50.8517,
+  "lng": 2.8896,
+  "coordsPrecision": "property pin",
+  "type": "Boutique guesthouse",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "town centre",
+   "breakfast included",
+   "walk to dinner"
+  ],
+  "distinctive": "A big, bright room beside the Menin Gate",
+  "summary": "A large, light room with mustard sofas right by the Menin Gate, so the Last Post is on your doorstep each evening.",
+  "whyGo": [
+   "Beside the Menin Gate",
+   "Big room with a terrace",
+   "Breakfast included",
+   "Booking.com score 9.0 from 370 reviews"
+  ],
+  "drawbacks": [
+   "No parking of its own",
+   "Non-refundable",
+   "Priced as a family room"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/meningate-lodge.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £322 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 322,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 322,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.0,
+   "scale": 10,
+   "count": "370",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double plus a sofa bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "None on site. Ypres has free car parks a short walk away.",
+  "privacy": "Room in a small hotel, inn or B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560924097.jpg?k=e84a71e61567a01949cbbf0756c8ef7c3088896cb274aad1ef5ea30ecdf82833",
+    "credit": "Meningate Lodge via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/meningate-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560946401.jpg?k=31ae81b8e745840b5e84b6e6643d975448b9dd5d052ac150e636e3dff1a3a4a2",
+    "credit": "Meningate Lodge via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/meningate-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560970949.jpg?k=5b5405f72e2ac2ef43d5904d8920744fac1cf18a3a4f5024bb36efb6f98cdc8d",
+    "credit": "Meningate Lodge via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/meningate-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560924143.jpg?k=464ff8502d9c19ab034a1bf2be2506ccbe014fad13ee251d1efa5a286943cf40",
+    "credit": "Meningate Lodge via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/meningate-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560970808.jpg?k=a9cfb0d6b1fb83b33a4df440d8eb223c8863ef01466053489350c0196163c43f",
+    "credit": "Meningate Lodge via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/meningate-lodge.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Menin Gate",
+    "type": "historic",
+    "lat": 50.8520318,
+    "lng": 2.8912458,
+    "note": "The Last Post sounds here every evening at 20:00.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.6
+   },
+   {
+    "name": "Ypres Grote Markt",
+    "type": "town",
+    "lat": 50.8512101,
+    "lng": 2.8862187,
+    "note": "Rebuilt medieval Cloth Hall, cafés and chocolate shops.",
+    "newYear": null,
+    "driveMin": 1,
+    "distanceKm": 0.2
+   },
+   {
+    "name": "Kemmelberg",
+    "type": "nature",
+    "lat": 50.7790139,
+    "lng": 2.8129826,
+    "note": "Wooded hill with views across Flanders.",
+    "newYear": null,
+    "driveMin": 16,
+    "distanceKm": 11.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ypres restaurants",
+    "driveMin": 1,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 0.2
+   }
+  ],
+  "nye": {
+   "summary": "The Last Post at eight, dinner on the Grote Markt, then champagne.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/meningate-lodge.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-belgium"
+ },
+ {
+  "id": "reveries-roeselare",
+  "name": "B&B Rêveries",
+  "unitName": "Deluxe King Room",
+  "country": "BE",
+  "region": "West Flanders",
+  "locality": "Roeselare",
+  "lat": 50.8963,
+  "lng": 3.1326,
+  "coordsPrecision": "property pin",
+  "type": "Boutique B&B",
+  "primaryCategory": "spa-wellness",
+  "tags": [
+   "private sauna",
+   "modern",
+   "near Bruges"
+  ],
+  "distinctive": "A polished room with its own sauna, between Bruges and Ypres",
+  "summary": "A polished four-room style B&B between Bruges and Ypres. The Deluxe room has its own sauna.",
+  "whyGo": [
+   "Sauna in the Deluxe room",
+   "Glossy hotel-style bathrooms",
+   "Bruges, Ypres and Kortrijk all close",
+   "Booking.com score 9.2 from 187 reviews"
+  ],
+  "drawbacks": [
+   "Breakfast costs extra",
+   "Suburban setting"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/reveries.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T20:10:00Z",
+   "evidence": "Booking.com showed £346 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 346,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 346,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 29 December 2026",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": "187",
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": "Private, in the Deluxe room",
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": true,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Confirm the sauna is in the room you book."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "Not stated",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/701470519.jpg?k=4c9f2d75db2bc836ebb8fccebb4851cd929c9503179f779da5eff3296d1b6909",
+    "credit": "B&B Rêveries via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/reveries.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/701470522.jpg?k=3be5b493ea0e42a1a05496701a73ef6422118c03320fe56af648957dcc4371f2",
+    "credit": "B&B Rêveries via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/reveries.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262555545.jpg?k=74711534074881ca95d605311570591bb7997e59765a1f1af330838033cc27ad",
+    "credit": "B&B Rêveries via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/reveries.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/378850533.jpg?k=0df670eb369bfead4095ddf1e5becbd673b0d56598df6ffce3269258a8bca7a4",
+    "credit": "B&B Rêveries via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/reveries.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/378850532.jpg?k=0043c4a8774ce8f9a0dbe733405d79014c324334d7a48130c706957abd89cf96",
+    "credit": "B&B Rêveries via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/reveries.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Bruges",
+    "type": "town",
+    "lat": 51.2087089,
+    "lng": 3.2243951,
+    "note": "Canals, cobbles and Christmas lights.",
+    "newYear": null,
+    "driveMin": 35,
+    "distanceKm": 40.7
+   },
+   {
+    "name": "Kortrijk",
+    "type": "town",
+    "lat": 50.8277739,
+    "lng": 3.2651061,
+    "note": "Medieval towers and a good restaurant scene.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 26.1
+   },
+   {
+    "name": "Ypres",
+    "type": "historic",
+    "lat": 50.8512101,
+    "lng": 2.8862187,
+    "note": "The Last Post at the Menin Gate, 20:00 every evening.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 19.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Roeselare restaurants",
+    "driveMin": 10,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 6.8
+   }
+  ],
+  "nye": {
+   "summary": "Sauna first, dinner in town, then midnight in your room.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 8,
+   "area": 7,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/reveries.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "more-belgium"
+ }
+]

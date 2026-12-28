@@ -1,0 +1,8 @@
+{
+  "name": "somewhere-for-two",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [{ "binding": "DB", "database_name": "somewhere-for-two", "database_id": "54941e0c-d8ba-4614-ab38-4825fc082390" }]
+}
