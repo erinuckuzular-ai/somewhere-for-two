@@ -1,0 +1,1890 @@
+[
+  {
+    "id": "green-grove-country-house-malhamdale",
+    "name": "Green Grove Country House",
+    "unitName": "Executive Suite",
+    "country": "GB",
+    "region": "Yorkshire Dales",
+    "locality": "Bell Busk (Malhamdale), near Skipton, North Yorkshire",
+    "lat": 54.00214,
+    "lng": -2.14741,
+    "coordsPrecision": "exact",
+    "type": "bnb",
+    "primaryCategory": "hidden-gems",
+    "tags": [
+      "historic",
+      "river",
+      "breakfast-included"
+    ],
+    "distinctive": "A beamed suite in the oldest part of a converted stone barn on the River Aire, ten minutes below Malham Cove, with a 9.8 guest score.",
+    "summary": "A small, very highly rated country B&B in a stone barn conversion at the quiet southern end of Malhamdale. The Executive Suite sits in the oldest part of the building under vaulted, beamed ceilings, with its own sitting area, a walk-in wardrobe and views to the river in front and the garden and Dales behind. Guests share a vaulted lounge with a fire, and breakfast is rated exceptional.",
+    "whyGo": [
+      "Malham Cove, Gordale Scar and Janet's Foss are 12 to 17 minutes away: the best short winter walks in the Dales",
+      "The suite is 35 sq m with a separate sitting area, super-king bed and wet-room shower, not just a B&B bedroom",
+      "9.8 from 246 Booking.com reviews, with breakfast included",
+      "Skipton (castle, canal, restaurants) is 14 minutes away for an easy afternoon"
+    ],
+    "drawbacks": [
+      "About 4 h 40 free-flow from Islington (226 miles); realistically 5 h+ on 31 Dec",
+      "Shower only: no bath, no hot tub or spa",
+      "Rate is non-refundable and it is the last suite showing",
+      "No dinner on site as far as the listing shows; New Year's Eve dinner means a 7 to 14 minute drive and a booked table",
+      "Checkout is by 10:30"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Executive Suite bookable at £364, 'We have 1 left'",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 364,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 364,
+      "verified": true,
+      "includes": "Breakfast (rated exceptional), free parking, WiFi",
+      "cancellation": "Non-refundable",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges. Paid to the property before arrival."
+    },
+    "reviews": {
+      "score": 9.8,
+      "scale": 10,
+      "count": 246,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Extra-large double (super king)",
+      "bathroom": "Private en-suite shower room",
+      "bathtub": false,
+      "shower": "Wet-room style walk-in shower",
+      "heating": "Heating listed (radiators visible in photos)",
+      "kitchen": "none (fridge, kettle)",
+      "sizeSqm": 35
+    },
+    "parking": "Free private parking on site",
+    "privacy": "self-contained-suite",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "shared-lounge",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "No spa facilities. The guest lounge has a fire (seen in listing photos); the suite has its own sitting area. Slippers and toiletries provided."
+    },
+    "checkIn": "16:00 to 23:30",
+    "checkOut": "Until 10:30",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838821543.jpg?k=7c9430c1b850c734a893000889a0171ab4139bc8d9793173f188a2155d587824",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73759887.jpg?k=562b34f95b4b1c9b67f42e10829f67318015e24e87b1082f843169cf315dd52f",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73746309.jpg?k=a13032a37e17f9639856f931ffdf7b08e70ac4b73ebef60cef78427b581a894e",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73759975.jpg?k=327995fae3881c40e7fe748a4f1dabf76702a52f758bbc9945bd324c5cd45fbb",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73759970.jpg?k=027a63487bc40d18a985a6e995e9fe59fa69f89377884df6dfea37b77b5ee475",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426007514.jpg?k=5a6f6ad5b34fb8a12f910270bd15810cf3b2c8cd4a8f49370de2ed75f5d396d4",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/743972204.jpg?k=a72c3d56a9b6b99f1c51e2b170514e08c64b78277387e76c3cab46d7c31f8427",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/63044050.jpg?k=282a9f8507c03e524e0def4b5ed3b5a846cddf4cf4a2b436facda3b7b72a6497",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Malham and Malham Cove",
+        "type": "walk",
+        "lat": 54.0613,
+        "lng": -2.1537,
+        "driveMin": 12,
+        "distanceKm": 7.3,
+        "note": "The great limestone amphitheatre, a flat 20-minute walk from the village; Janet's Foss waterfall is nearby.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Gordale Scar",
+        "type": "nature",
+        "lat": 54.072,
+        "lng": -2.131,
+        "driveMin": 17,
+        "distanceKm": 9.5,
+        "note": "A dramatic limestone gorge reached by a short level path.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Skipton",
+        "type": "town",
+        "lat": 53.962,
+        "lng": -2.0163,
+        "driveMin": 14,
+        "distanceKm": 11.6,
+        "note": "Market town with a medieval castle, canal basin and plenty of places to eat.",
+        "newYear": "Town and canal towpath fine both days; shops and the castle likely closed on 1 Jan (not checked)."
+      },
+      {
+        "name": "Settle",
+        "type": "town",
+        "lat": 54.0686,
+        "lng": -2.2777,
+        "driveMin": 17,
+        "distanceKm": 13.6,
+        "note": "Small Dales market town under limestone crags; start of the Settle to Carlisle line.",
+        "newYear": "Good for a wander; expect most shops shut on 1 Jan."
+      },
+      {
+        "name": "Bolton Abbey",
+        "type": "walk",
+        "lat": 53.9836,
+        "lng": -1.888,
+        "driveMin": 21,
+        "distanceKm": 21.6,
+        "note": "Priory ruins and riverside walks on the Wharfe.",
+        "newYear": "Estate walks are a New Year's Day classic; car park charges apply; opening not checked."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Angel at Hetton",
+        "driveMin": 12,
+        "note": "Michelin-starred inn; would need booking well ahead. Nothing about New Year's Eve on its home page when checked.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://angelhetton.co.uk/"
+      },
+      {
+        "name": "The Lister Arms, Malham",
+        "driveMin": 12,
+        "note": "Village-green inn with open fires. Its Christmas page runs a festive dining offer up to 1 January 2027 and advises booking over the festive period; no specific New Year's Eve event listed.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.listerarms.co.uk/christmas"
+      },
+      {
+        "name": "Masons Arms, Gargrave",
+        "driveMin": 7,
+        "note": "Nearest village pub; opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "A quiet one: an early dinner at a booked table in Malham, Hetton or Skipton, then back to the fire in the guest lounge or the suite's own sitting area for midnight. No public event found in the dale.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public New Year's Eve fireworks found for Malhamdale or Skipton for 31 Dec 2026.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 8,
+      "romance": 7.5,
+      "wellness": 4.5,
+      "area": 8.5,
+      "nye": 5.5
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/green-grove-country-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "The Lister Arms Christmas page",
+        "url": "https://www.listerarms.co.uk/christmas"
+      },
+      {
+        "label": "The Angel at Hetton",
+        "url": "https://angelhetton.co.uk/"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "porters-helmsley",
+    "name": "Porters Coffee Shop and B&B",
+    "unitName": "Deluxe Double Room with Bath",
+    "country": "GB",
+    "region": "North York Moors",
+    "locality": "Helmsley, North Yorkshire",
+    "lat": 54.2457,
+    "lng": -1.06048,
+    "coordsPrecision": "exact",
+    "type": "bnb",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "historic",
+      "village",
+      "breakfast-included",
+      "design"
+    ],
+    "distinctive": "A big Georgian room with a freestanding bath standing in the bedroom, in the middle of Yorkshire's prettiest market town.",
+    "summary": "Rooms above a coffee shop on Bridge Street, a minute from Helmsley's market square. The Deluxe Double is a 39 sq m Georgian room with tall sash windows, wooden floors, a period fireplace, a freestanding roll-top bath in the room and a separate walk-in shower. Everything in Helmsley, including the castle, pubs and restaurants, is on foot.",
+    "whyGo": [
+      "The room itself: large, light, with a freestanding bath beside the window",
+      "No driving on New Year's Eve: Helmsley's pubs and hotel restaurants are a few minutes' walk",
+      "Rievaulx Abbey, Sutton Bank and the Michelin-starred Star at Harome are 5 to 10 minutes away",
+      "9.6 from 140 Booking.com reviews; breakfast included"
+    ],
+    "drawbacks": [
+      "Check-in window is 15:00 to 17:00 only: tight after a 4 h 35 drive (237 miles) on 31 Dec, so arrange arrival with the owners",
+      "On the main road through town: several reviews mention traffic noise",
+      "A town B&B above a cafe, not a secluded hideaway; no lounge, spa or garden to yourselves",
+      "Fireplaces look decorative in the photos"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Deluxe Double Room with Bath bookable at £300 (and £324 on a flexible rate)",
+      "unitsLeft": null
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 300,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 300,
+      "verified": true,
+      "includes": "Breakfast (rated exceptional), free parking, WiFi",
+      "cancellation": "The £300 rate is charged in full if cancelled; pay at the property. A £324 rate was fully refundable only until 29 Dec 2026.",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges."
+    },
+    "reviews": {
+      "score": 9.6,
+      "scale": 10,
+      "count": 140,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Large double",
+      "bathroom": "Private bathroom",
+      "bathtub": true,
+      "shower": "Walk-in shower",
+      "heating": "Heating listed (cast-iron radiators in photos)",
+      "kitchen": "none",
+      "sizeSqm": 39
+    },
+    "parking": "Free parking (listed as a facility; arrangement not detailed)",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "Freestanding roll-top bath in the room plus a walk-in shower. Period fireplaces appear decorative. No spa."
+    },
+    "checkIn": "15:00 to 17:00",
+    "checkOut": "10:00 to 11:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480210874.jpg?k=5d702b706012cb24f9807321028b1f6e4d979c155c2d877231f01c87f571b792",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480171558.jpg?k=398b6deab7e770c808dccf3392faf886d67024e0fb777ce7d6ba9ecb789cecd9",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480210869.jpg?k=49d44b5780a8d5b6c313946d61500ef1095f0caae2ace7c3f307ed1d7d982a0c",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/481034981.jpg?k=c26fe488df1733fedc80f14f3a807b671f3d45605bf13e017605aea8c5432a70",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480171616.jpg?k=2f01abf1a64e87bb4de1887e0a66f1e1a1e13e2f26521d6f1db67aaeac6e014e",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480171532.jpg?k=22dc64cef394298d0ec907b7d23206f575e9b72e167b5e106fa7141cdae16df9",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592370766.jpg?k=b9436aba6f57eeb068c7c60c9bc8b2b5525aaf00dad7d74fc95a75143f7fb05d",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Rievaulx Abbey and Rye valley",
+        "type": "walk",
+        "lat": 54.2575,
+        "lng": -1.117,
+        "driveMin": 6,
+        "distanceKm": 4.4,
+        "note": "Cistercian ruins in a wooded valley; also reachable on foot from Helmsley along the Cleveland Way (about 5 km each way).",
+        "newYear": "The valley walk is fine both days; abbey opening over New Year not checked."
+      },
+      {
+        "name": "Sutton Bank",
+        "type": "viewpoint",
+        "lat": 54.24,
+        "lng": -1.212,
+        "driveMin": 10,
+        "distanceKm": 12.6,
+        "note": "Escarpment-edge path with one of the widest views in England.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Hutton-le-Hole",
+        "type": "village",
+        "lat": 54.3,
+        "lng": -0.918,
+        "driveMin": 16,
+        "distanceKm": 15.2,
+        "note": "Moorland village with a beck running through the green.",
+        "newYear": "Good for a stroll; museum and shops likely closed."
+      },
+      {
+        "name": "Byland Abbey",
+        "type": "attraction",
+        "lat": 54.203,
+        "lng": -1.159,
+        "driveMin": 13,
+        "distanceKm": 12.4,
+        "note": "Ruined abbey with a great west front, in quiet country near Coxwold.",
+        "newYear": "Visible from the road; opening not checked."
+      },
+      {
+        "name": "Castle Howard",
+        "type": "attraction",
+        "lat": 54.1215,
+        "lng": -0.906,
+        "driveMin": 29,
+        "distanceKm": 21.3,
+        "note": "The great baroque house of the Howardian Hills.",
+        "newYear": "Christmas opening dates for the house not checked; grounds and estate roads are worth the drive either way."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Black Swan, Helmsley",
+        "driveMin": 0,
+        "note": "On the market square, two minutes' walk. The Inn Collection Group's New Year's Eve 2026 page lists The Black Swan among inns taking bookings for a set menu with live music, from £40 per person. Table availability not checked.",
+        "nyeStatus": "confirmed-open",
+        "source": "https://www.inncollectiongroup.com/christmas/new-years-eve"
+      },
+      {
+        "name": "The Star Inn at Harome",
+        "driveMin": 5,
+        "note": "Michelin-starred thatched inn. Its site was advertising a dinner, bed and breakfast offer for New Year's Day, so it is trading over the period; New Year's Eve tables not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.thestaratharome.co.uk/"
+      },
+      {
+        "name": "The Feathers Hotel, Helmsley",
+        "driveMin": 0,
+        "note": "On the market square. Its 2026 Christmas brochure lists a New Year's Eve gala dinner, sold with a two-night package; whether non-residents can book was not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://feathershotelhelmsley.co.uk/"
+      }
+    ],
+    "nye": {
+      "summary": "The easiest New Year's Eve of the northern set: walk to dinner and a pub on the market square, walk home. Midnight would be in a pub or back in the room; there is no private outdoor space.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public fireworks found for Helmsley for 31 Dec 2026.",
+        "source": null
+      },
+      "events": [
+        {
+          "name": "New Year's Eve dinner and live music at The Black Swan",
+          "status": "confirmed",
+          "detail": "Set menu with live music from £40 per person, listed for 31 Dec 2026; booking required, availability not checked.",
+          "source": "https://www.inncollectiongroup.com/christmas/new-years-eve"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 8,
+      "romance": 7.5,
+      "wellness": 6,
+      "area": 8.5,
+      "nye": 7
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/porters-coffee-shop-and-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Inn Collection Group New Year's Eve 2026",
+        "url": "https://www.inncollectiongroup.com/christmas/new-years-eve"
+      },
+      {
+        "label": "The Star Inn at Harome",
+        "url": "https://www.thestaratharome.co.uk/"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "fleece-inn-dolphinholme",
+    "name": "The Fleece Inn",
+    "unitName": "Double Room 6",
+    "country": "GB",
+    "region": "Forest of Bowland",
+    "locality": "Dolphinholme, near Lancaster, Lancashire",
+    "lat": 53.97291,
+    "lng": -2.74984,
+    "coordsPrecision": "exact",
+    "type": "inn",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "historic",
+      "village",
+      "breakfast-included",
+      "dog-friendly"
+    ],
+    "distinctive": "A Grade II listed country inn on the edge of the Forest of Bowland, named the UK's best pub at the 2025 Countryside Alliance Awards.",
+    "summary": "A stone-built inn with log fires, oak beams and a well-regarded kitchen (AA Dinner Award 2026), two miles from the M6 but facing the Bowland fells. Rooms are freshly done with exposed beams and stone-tiled bathrooms; Room 6 has both a bath and a walk-in shower. Dinner, the bar and the fire are all downstairs, so there is no driving on New Year's Eve.",
+    "whyGo": [
+      "Eat, drink and see in the New Year under one roof, then walk upstairs",
+      "The Trough of Bowland starts ten minutes away: empty moorland roads and riverside walks",
+      "The only pick with free cancellation (until 30 Dec 2026)",
+      "The quickest of the northern drives: 4 h 30 free-flow, almost all motorway"
+    ],
+    "drawbacks": [
+      "Stretch price: £412 is above the £390 ceiling for this distance",
+      "Room 6 is small (about 12.5 sq m per the listing); the larger Standard King (£432) and Superior Double 3 (£480) were also available",
+      "The pub's New Year's Eve arrangements are not published online: ask whether dinner must be pre-booked or ticketed before relying on it",
+      "A pub with rooms: expect some noise below on New Year's Eve",
+      "Score is 9.2 rather than the 9.5+ of the other picks"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": [
+        "https://fleeceinn.co.uk/"
+      ]
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Double Room 6 bookable at £412, 'We have 2 left'; Standard King £432 and Superior Double Room 3 £480 also bookable",
+      "unitsLeft": 2
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 412,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 412,
+      "verified": true,
+      "includes": "Breakfast (rated very good), free parking, WiFi",
+      "cancellation": "Free cancellation before 30 December 2026; pay online",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges. Direct price on the inn's own site not checked."
+    },
+    "reviews": {
+      "score": 9.2,
+      "scale": 10,
+      "count": 436,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Double",
+      "bathroom": "Private en-suite",
+      "bathtub": true,
+      "shower": "Walk-in shower",
+      "heating": "Heating listed",
+      "kitchen": "none (coffee machine, kettle)",
+      "sizeSqm": 12.5
+    },
+    "parking": "Free private parking on site; two 22 kW EV chargers",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "shared-lounge",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "Log fires in the pub (per the inn's own site). Bath and walk-in shower in the room. No spa."
+    },
+    "checkIn": "15:00 to 22:30",
+    "checkOut": "Until 11:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/78338290.jpg?k=42199ed637651def3a55f993fe0e57e724d79413e63b3c7dfa9dfa00c5907493",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669976756.jpg?k=dee86916e712980070391dc10e547ffe1009ca8ef02be1f7f063a65ef106bdbb",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669976761.jpg?k=ae37201ba1b0f83a2eb40337100ab4278cb800f22934399fdfe78b7fbf66fed0",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669976781.jpg?k=8a3299a6caeb350054e548abbf6c5b75d14ccab29fa95094fe4198f6ae7e2aab",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669976828.jpg?k=a5353a2631a5ac6b28f9abc2f4f0b93ffb44775279a234ccca5db14d476d3c3d",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669976841.jpg?k=d238d82d550a2845c22019685b0173f939fba603f5687f70a0d4f0a44f6953c0",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669976847.jpg?k=24cf244673ed9d89cf3562aa1ddb58d25fda100c5e8c2d4463f104f0a6e72699",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Abbeystead and the Trough of Bowland",
+        "type": "nature",
+        "lat": 53.981,
+        "lng": -2.671,
+        "driveMin": 9,
+        "distanceKm": 6.2,
+        "note": "The start of the moorland road through the Trough; Wyre-side walks around Abbeystead.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Dunsop Bridge",
+        "type": "village",
+        "lat": 53.945,
+        "lng": -2.518,
+        "driveMin": 25,
+        "distanceKm": 19.7,
+        "note": "Tiny village at the far end of the Trough road, the geographic centre of Great Britain.",
+        "newYear": "A fine drive in clear weather; the Trough road can be icy, so check conditions."
+      },
+      {
+        "name": "Lancaster",
+        "type": "town",
+        "lat": 54.049,
+        "lng": -2.801,
+        "driveMin": 14,
+        "distanceKm": 11.2,
+        "note": "Georgian city with a hilltop castle and priory, quayside and good independent restaurants.",
+        "newYear": "Streets and quay fine both days; castle tours and most shops likely closed on 1 Jan (not checked)."
+      },
+      {
+        "name": "Glasson Dock",
+        "type": "village",
+        "lat": 53.997,
+        "lng": -2.849,
+        "driveMin": 11,
+        "distanceKm": 8.7,
+        "note": "Small working harbour on the Lune estuary with flat estuary walks.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Morecambe promenade",
+        "type": "walk",
+        "lat": 54.073,
+        "lng": -2.869,
+        "driveMin": 21,
+        "distanceKm": 21.3,
+        "note": "Long promenade with the view across the bay to the Lake District fells.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Fleece Inn (on site)",
+        "driveMin": 0,
+        "note": "Normal food service is Mon to Sat 12:00 to 14:30 and 18:00 to 21:00 per the inn's site. Its festive blog invites guests to see in the New Year at the inn, but no New Year's Eve menu, hours or ticketing were published when checked.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://fleeceinn.co.uk/christmas-breaks-lancashire-fleece-inn/"
+      },
+      {
+        "name": "The Bay Horse Inn, Bay Horse",
+        "driveMin": 3,
+        "note": "Well-known dining pub a mile away; New Year's Eve opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "Lancaster restaurants",
+        "driveMin": 14,
+        "note": "Widest choice nearby; individual New Year's Eve openings not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Dinner and midnight in the pub by the fire, assuming the inn confirms a table. A good choice for a sociable but low-effort New Year's Eve; not private.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public fireworks found for Dolphinholme or Lancaster for 31 Dec 2026.",
+        "source": null
+      },
+      "events": [
+        {
+          "name": "New Year's Eve at The Fleece Inn",
+          "status": "unverified",
+          "detail": "The inn says it welcomes guests for New Year but had published no details for 31 Dec 2026. (A New Year's Eve fancy-dress party found online belongs to a different Fleece Inn, at Bretforton in Worcestershire.)",
+          "source": "https://fleeceinn.co.uk/christmas-breaks-lancashire-fleece-inn/"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 8,
+      "romance": 7,
+      "wellness": 5.5,
+      "area": 7,
+      "nye": 7
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/the-fleece-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "The Fleece Inn, Dolphinholme",
+        "url": "https://fleeceinn.co.uk/"
+      }
+    ],
+    "stretch": true
+  },
+  {
+    "id": "englefield-guesthouse-goathland",
+    "name": "Englefield Guesthouse",
+    "unitName": "Deluxe Double Room (the 495 sq ft room with spa bath)",
+    "country": "GB",
+    "region": "North York Moors",
+    "locality": "Goathland, near Whitby, North Yorkshire",
+    "lat": 54.39997,
+    "lng": -0.71752,
+    "coordsPrecision": "exact",
+    "type": "bnb",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "village",
+      "breakfast-included",
+      "historic",
+      "design"
+    ],
+    "distinctive": "A cheerfully eccentric moorland guesthouse on Goathland green, with a hotel New Year's Eve party and garden fireworks half a mile up the lane.",
+    "summary": "A guesthouse on the green in Goathland, high on the North York Moors, with big mustard-and-timber bedrooms and a breakfast room lined with enamel signs and railway memorabilia. The larger Deluxe Double is 46 sq m with a spa bath. Whitby is 17 minutes away, the Mallyan Spout waterfall is a walk from the door, and the village hotel runs a ticketed New Year's Eve house party with fireworks.",
+    "whyGo": [
+      "A confirmed New Year's Eve event within walking distance: the Mallyan Spout Hotel house party (£99 per person for non-residents) with dinner, live music and garden fireworks at 12:10, weather permitting",
+      "Moorland on the doorstep and Whitby, Sandsend and Robin Hood's Bay within 25 minutes",
+      "Large room with a spa bath; 9.8 from 420 Booking.com reviews",
+      "Breakfast included and rated exceptional"
+    ],
+    "drawbacks": [
+      "About 4 h 50 free-flow from Islington (249 miles), the last stretch on moorland roads that can be icy",
+      "Decor is quirky and bright rather than elegant: check the photos suit you",
+      "Checkout is 09:30 to 10:00",
+      "The hotel party is a separate purchase (£198 for two) and its availability was not checked",
+      "Two room types share the name 'Deluxe Double Room'; pick the 495 sq ft one with the spa bath"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: both Deluxe Double Rooms bookable at £285 (£314 flexible); Double Room with Private Bathroom at £257",
+      "unitsLeft": null
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 285,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 285,
+      "verified": true,
+      "includes": "Breakfast (rated exceptional), free parking, WiFi",
+      "cancellation": "The £285 rate is partially refundable (terms not captured); pay online. A £314 rate was fully refundable only until 29 Dec 2026.",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges."
+    },
+    "reviews": {
+      "score": 9.8,
+      "scale": 10,
+      "count": 420,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Large double",
+      "bathroom": "Private bathroom",
+      "bathtub": true,
+      "shower": null,
+      "heating": "Heating listed",
+      "kitchen": "none (kettle)",
+      "sizeSqm": 46
+    },
+    "parking": "Free private parking on site",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "Spa (jetted) bath in the room. No hot tub, sauna or spa."
+    },
+    "checkIn": "15:00 to 22:00",
+    "checkOut": "09:30 to 10:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/815419188.jpg?k=e7ba66a05f4289798e325fb4ce88aaad00c28f0104aa3bb06cbff8d265d8085c",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/815419080.jpg?k=0ef56e858e89308d9ab3e8041194d9e78fc18b4f769d089152e3efb714e982e8",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/815418525.jpg?k=be6e9de80a896f05f49a822f94ac78ed12e20d59259a3241675641319e183dba",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/815418807.jpg?k=84edfb6811f6c0c247432d9cd06d42b855c26b0343510a0ec81f460ac8bcf25a",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/541149326.jpg?k=93d64397af037408568512593afff4842b2fda165d8c6de7b1e6baee475c6578",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/815419357.jpg?k=eb564fa62485a463ad22cd56ce3a42923b2a87eef4c5501a70f18c7c3e6bdc7b",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/817638656.jpg?k=e5ab6179a8f278c913f0f35be7bf9d31f3e8c921ec666956c3ab97dbae0d9ca5",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Beck Hole and the Mallyan Spout waterfall",
+        "type": "walk",
+        "lat": 54.409,
+        "lng": -0.735,
+        "driveMin": 4,
+        "distanceKm": 1.7,
+        "note": "Hamlet in a wooded gorge with the tiny Birch Hall Inn; the waterfall path starts beside the Mallyan Spout Hotel.",
+        "newYear": "Walkable from the door. The waterfall path is steep and slippery when wet."
+      },
+      {
+        "name": "Whitby",
+        "type": "town",
+        "lat": 54.486,
+        "lng": -0.614,
+        "driveMin": 17,
+        "distanceKm": 14.2,
+        "note": "Harbour town under the abbey ruins: 199 steps, piers, fish and chips.",
+        "newYear": "Harbour, piers and beach fine both days; abbey and many shops likely closed on 1 Jan (not checked)."
+      },
+      {
+        "name": "Hole of Horcum",
+        "type": "viewpoint",
+        "lat": 54.333,
+        "lng": -0.695,
+        "driveMin": 9,
+        "distanceKm": 9.6,
+        "note": "Huge natural amphitheatre beside the Whitby to Pickering road, with a rim path.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Sandsend",
+        "type": "nature",
+        "lat": 54.502,
+        "lng": -0.672,
+        "driveMin": 19,
+        "distanceKm": 15.6,
+        "note": "Long sandy beach north of Whitby.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Robin Hood's Bay",
+        "type": "village",
+        "lat": 54.434,
+        "lng": -0.535,
+        "driveMin": 23,
+        "distanceKm": 19.6,
+        "note": "Red-roofed fishing village tumbling down to the sea.",
+        "newYear": "Lovely for a walk; park at the top. Pubs' opening not checked."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Mallyan Spout Hotel, Goathland",
+        "driveMin": 2,
+        "note": "About 900 m away, walkable. New Year's Eve House Party on Thursday 31 December 2026: drinks reception 18:30, four-course dinner 19:00, live entertainment 21:30, Champagne toast at midnight. £99 per person for non-residents, over 18s only. Availability not checked.",
+        "nyeStatus": "confirmed-open",
+        "source": "https://mallyanspout.co.uk/offers/new-years-celebration-2026/"
+      },
+      {
+        "name": "Goathland Hotel",
+        "driveMin": 1,
+        "note": "Village pub on the green; New Year's Eve opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "Birch Hall Inn, Beck Hole",
+        "driveMin": 4,
+        "note": "Tiny historic pub; opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Either book the hotel house party up the lane and walk home after the fireworks, or eat early and have a quiet midnight in the room. No private outdoor space of your own.",
+      "fireworks": {
+        "status": "confirmed",
+        "detail": "Mallyan Spout Hotel, Goathland: fireworks in the hotel garden at 12:10 am after its New Year's Eve House Party, 'weather permitting and at the discretion of our external supplier'. Part of a ticketed event; whether they can be seen from the village was not established.",
+        "source": "https://mallyanspout.co.uk/offers/new-years-celebration-2026/"
+      },
+      "events": [
+        {
+          "name": "New Year's Eve House Party, Mallyan Spout Hotel",
+          "status": "confirmed",
+          "detail": "31 Dec 2026 from 18:30; £99 per person for guests not staying at the hotel; four-course dinner, live music, Champagne toast, fireworks weather permitting.",
+          "source": "https://mallyanspout.co.uk/offers/new-years-celebration-2026/"
+        },
+        {
+          "name": "Whitby harbour New Year's Eve",
+          "status": "unverified",
+          "detail": "Whitby is known for a fancy-dress New Year's Eve in its pubs; no official 2026 listing or fireworks confirmation found.",
+          "source": null
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 7.5,
+      "romance": 6.5,
+      "wellness": 6,
+      "area": 8.5,
+      "nye": 8
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/englefield-guesthouse-goathland-north-york-moors-national-park-united-kingdom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Mallyan Spout Hotel New Year's Celebration 2026",
+        "url": "https://mallyanspout.co.uk/offers/new-years-celebration-2026/"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "wyvill-arms-constable-burton",
+    "name": "The Wyvill Arms",
+    "unitName": "Double Room",
+    "country": "GB",
+    "region": "Yorkshire Dales (Wensleydale)",
+    "locality": "Constable Burton, near Leyburn, North Yorkshire",
+    "lat": 54.31275,
+    "lng": -1.75374,
+    "coordsPrecision": "exact",
+    "type": "inn",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "historic",
+      "village",
+      "breakfast-included",
+      "design"
+    ],
+    "distinctive": "An ivy-covered 18th-century farmhouse inn at the mouth of Wensleydale, with boutique-style bedrooms and a restaurant downstairs.",
+    "summary": "A creeper-clad inn on the Leyburn road with log fires in the bars and a serious restaurant. Bedrooms are a surprise for a Dales pub: grey velvet headboards, chandeliers and smart bathrooms. Leyburn, Middleham and the lower Wensleydale castles and waterfalls are all within 20 minutes.",
+    "whyGo": [
+      "The cheapest verified pick at £260 for two nights with breakfast",
+      "Restaurant and bar on site, so dinner needs no driving if a table is available",
+      "Wensleydale on the doorstep: Middleham, Jervaulx Abbey, Bolton Castle and Aysgarth Falls",
+      "9.5 from 481 Booking.com reviews"
+    ],
+    "drawbacks": [
+      "About 4 h 35 free-flow from Islington (237 miles)",
+      "The inn's New Year's Eve dinner arrangements could not be checked (its website would not load securely): confirm whether a set menu or pre-booking applies before booking",
+      "Roadside position on the A684",
+      "Standard double with shower only; the Double Room with Terrace (£300) has its own outdoor seating",
+      "Check-in closes at 20:30"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Double Room bookable at £260, 'We have 1 left'; Double Room with Terrace £300, 1 left",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 260,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 260,
+      "verified": true,
+      "includes": "Breakfast (rated exceptional), free parking, WiFi",
+      "cancellation": "Partially refundable (terms not captured); pay the property before arrival",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges. No compulsory New Year's Eve dinner is shown on Booking.com, but this was not confirmed with the inn."
+    },
+    "reviews": {
+      "score": 9.5,
+      "scale": 10,
+      "count": 481,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Extra-large double (super king)",
+      "bathroom": "Private en-suite",
+      "bathtub": false,
+      "shower": "Shower",
+      "heating": "Heating listed",
+      "kitchen": "none (kettle)",
+      "sizeSqm": null
+    },
+    "parking": "Free private parking on site",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "shared-lounge",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "Log fires in the bars. No spa. Shower only in the standard double."
+    },
+    "checkIn": "16:30 to 20:30",
+    "checkOut": "Until 10:30",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/177049209.jpg?k=e4b03b0530d1eb02bd482a6c0d5581553b43d8d2eada7d6af1396a431117069d",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/177051993.jpg?k=91bf0ffa3084447d00090209b0904bd22dfeb15b5c3526e317ad433f60911a84",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/177054799.jpg?k=657b84e11b10638a0a704263a38906feac0c34db1b3aceb225abaa888797add3",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/61396487.jpg?k=d337cbaefef82a41a5ef435ead9e60c631e2a1f7a31bb1946ac757b153e6a562",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/177051902.jpg?k=823313ab775efe23536ccff8bc6dd5524f7de27c89e64c4b8f56c2d89f66bb7f",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496911788.jpg?k=bda57b0f5b164904a7a6dacc383a641c9a223dbf6b0bd502332dac18afc8d834",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496911781.jpg?k=8575d855e96ab27e5f54c78fbae55a5d910750dbe9a634787153ec086c9e62fa",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Leyburn",
+        "type": "town",
+        "lat": 54.3103,
+        "lng": -1.829,
+        "driveMin": 6,
+        "distanceKm": 5.4,
+        "note": "Market town with the Leyburn Shawl, an easy ridge walk with long views up Wensleydale.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Middleham",
+        "type": "village",
+        "lat": 54.285,
+        "lng": -1.806,
+        "driveMin": 8,
+        "distanceKm": 7.1,
+        "note": "Richard III's castle, cobbled squares and racehorses on the gallops.",
+        "newYear": "Village and gallops walk fine; castle opening not checked."
+      },
+      {
+        "name": "Jervaulx Abbey",
+        "type": "attraction",
+        "lat": 54.267,
+        "lng": -1.736,
+        "driveMin": 10,
+        "distanceKm": 8.9,
+        "note": "Romantic, overgrown abbey ruins in parkland.",
+        "newYear": "Privately owned open ruins, normally accessible with an honesty box; not checked for 1 Jan."
+      },
+      {
+        "name": "Bolton Castle",
+        "type": "castle",
+        "lat": 54.322,
+        "lng": -1.95,
+        "driveMin": 14,
+        "distanceKm": 15.2,
+        "note": "Massive medieval fortress above the dale.",
+        "newYear": "Likely closed in winter; worth it for the view and the drive."
+      },
+      {
+        "name": "Aysgarth Falls",
+        "type": "nature",
+        "lat": 54.294,
+        "lng": -1.981,
+        "driveMin": 17,
+        "distanceKm": 17.4,
+        "note": "Three broad waterfalls on the Ure, best after winter rain.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Richmond",
+        "type": "town",
+        "lat": 54.4035,
+        "lng": -1.737,
+        "driveMin": 19,
+        "distanceKm": 13.7,
+        "note": "Georgian market town with a Norman castle above the Swale.",
+        "newYear": "Town and riverside walk fine; shops likely shut on 1 Jan."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Wyvill Arms (on site)",
+        "driveMin": 0,
+        "note": "The inn's own restaurant; New Year's Eve menu, price and booking rules not established.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "The Blue Lion, East Witton",
+        "driveMin": 7,
+        "note": "Classic Dales dining inn; New Year's Eve opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.thebluelion.co.uk/"
+      },
+      {
+        "name": "The Sandpiper Inn, Leyburn",
+        "driveMin": 6,
+        "note": "Well-regarded restaurant with rooms on Leyburn market place; opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Dinner downstairs and midnight in the bar by the fire, if the inn confirms a table for residents. Otherwise a short drive to Leyburn or East Witton.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public fireworks found for Leyburn or lower Wensleydale for 31 Dec 2026.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 7.5,
+      "romance": 7,
+      "wellness": 4,
+      "area": 8,
+      "nye": 6.5
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/the-wyvill-arms.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "woodward-farm-house-appleton-le-moors",
+    "name": "Woodward Farm House",
+    "unitName": "Deluxe Double Room with Bath",
+    "country": "GB",
+    "region": "North York Moors",
+    "locality": "Appleton-le-Moors, near Kirkbymoorside, North Yorkshire",
+    "lat": 54.2801,
+    "lng": -0.87172,
+    "coordsPrecision": "exact",
+    "type": "farmhouse",
+    "primaryCategory": "hidden-gems",
+    "tags": [
+      "historic",
+      "village",
+      "breakfast-included",
+      "secluded"
+    ],
+    "distinctive": "One of only two guest rooms in a 1780 stone farmhouse in a one-street moorland-edge village.",
+    "summary": "A very small, owner-run B&B in a handsome stone farmhouse in Appleton-le-Moors, a single wide street of honey-stone houses on the southern edge of the moors. The room is calm and freshly done, with a smart new bathroom with both bath and shower, and electric blankets on the bed. Guests have a sitting room overlooking the garden, and the village pub is 200 m away.",
+    "whyGo": [
+      "Properly peaceful: two rooms, a quiet village, and a pub within a short walk",
+      "Lastingham, Hutton-le-Hole and Rosedale are 3 to 10 minutes away; Helmsley and Pickering 12 to 15",
+      "New bathroom with a full bath and separate shower",
+      "9.6 on Booking.com, full English breakfast included"
+    ],
+    "drawbacks": [
+      "Only 23 reviews, so the 9.6 is less proven than the others",
+      "About 4 h 40 free-flow from Islington (239 miles)",
+      "The bedroom is small (listed at about 11 sq m) and, going by a listing photo, has no TV",
+      "Staying in the owner's home, with two resident dogs: not a private hideaway",
+      "Checkout by 10:30; village pub's New Year's Eve opening not confirmed"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Deluxe Double Room with Bath bookable at £300 (£312 flexible)",
+      "unitsLeft": null
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 300,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 300,
+      "verified": true,
+      "includes": "Full English breakfast, free parking, WiFi",
+      "cancellation": "The £300 rate is non-refundable, paid online. A £312 rate was fully refundable only until 29 Dec 2026.",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges."
+    },
+    "reviews": {
+      "score": 9.6,
+      "scale": 10,
+      "count": 23,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Double",
+      "bathroom": "Private bathroom",
+      "bathtub": true,
+      "shower": "Shower over or beside the bath (both listed)",
+      "heating": "Heating listed; electric blankets",
+      "kitchen": "none (kettle)",
+      "sizeSqm": 10.6
+    },
+    "parking": "Free parking (listed as a facility)",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": null,
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "Bath and shower in the private bathroom. Guest sitting room available; whether it has a fire was not established. No spa."
+    },
+    "checkIn": "16:00 to 21:00",
+    "checkOut": "07:00 to 10:30",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/892109755.jpg?k=ae8f17bf09eddb764d6c839edb4d55eec8dc6dd2b532b4f39eebe48a7c72fe8b",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/663364575.jpg?k=1b5228b3962701108af93ad62af0610417b3fd8eec715a8094b76534b6d3dfdd",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/663364574.jpg?k=100957421d9262b770d06668ad787e40f88960cf345c23ee80b1602aaf69d712",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/663364571.jpg?k=55625f242a4139af7a2f3f02e6b232d94e4f6f9a0ec605877e79533e7952bf10",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/738729673.jpg?k=a3259e7fcf88a07d29dda3557271e74c71a180b712ae376d6b298293b17afa73",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/817066792.jpg?k=2ed83a880b6a56a87a50d8d995c99fbc8e9a877e6c8ecc643b0fb5461b632f85",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Lastingham",
+        "type": "village",
+        "lat": 54.304,
+        "lng": -0.883,
+        "driveMin": 3,
+        "distanceKm": 2.8,
+        "note": "Hollow-set village with an 11th-century crypt church and the Blacksmiths Arms opposite.",
+        "newYear": "Church normally open daily; village walk fine both days."
+      },
+      {
+        "name": "Hutton-le-Hole",
+        "type": "village",
+        "lat": 54.3,
+        "lng": -0.918,
+        "driveMin": 8,
+        "distanceKm": 8.2,
+        "note": "Sheep-grazed green with a beck through the middle; moor road north to Blakey Ridge.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Rosedale Abbey",
+        "type": "nature",
+        "lat": 54.354,
+        "lng": -0.888,
+        "driveMin": 10,
+        "distanceKm": 11.2,
+        "note": "Deep moorland dale with old ironstone railway paths around the rim.",
+        "newYear": "Walks fine; the Chimney Bank road is very steep and best avoided in ice."
+      },
+      {
+        "name": "Pickering",
+        "type": "town",
+        "lat": 54.244,
+        "lng": -0.777,
+        "driveMin": 12,
+        "distanceKm": 11.7,
+        "note": "Market town with a castle and the steam railway terminus.",
+        "newYear": "Town open for a wander; railway and castle not checked for 1 Jan."
+      },
+      {
+        "name": "Helmsley",
+        "type": "town",
+        "lat": 54.246,
+        "lng": -1.061,
+        "driveMin": 15,
+        "distanceKm": 14.9,
+        "note": "Market square, castle and the best choice of restaurants in the area.",
+        "newYear": "Pubs and hotel restaurants trade over New Year; book ahead."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Moors Inn, Appleton-le-Moors",
+        "driveMin": 0,
+        "note": "Village pub about 200 m along the street; New Year's Eve opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "Blacksmiths Arms, Lastingham",
+        "driveMin": 3,
+        "note": "Old stone pub opposite the church; opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "The Star Inn at Harome",
+        "driveMin": 13,
+        "note": "Michelin-starred inn; advertising a New Year's Day dinner, bed and breakfast offer, so trading over the period. New Year's Eve tables not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.thestaratharome.co.uk/"
+      }
+    ],
+    "nye": {
+      "summary": "A gentle New Year's Eve: supper at the village pub if it is serving (unconfirmed), or a booked table in Helmsley, then a quiet midnight. Not the place for a party.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public fireworks found nearby for 31 Dec 2026.",
+        "source": null
+      },
+      "events": [
+        {
+          "name": "New Year's Eve dinner and live music at The Black Swan, Helmsley",
+          "status": "confirmed",
+          "detail": "15 minutes away; set menu with live music from £40 per person; booking required, availability not checked.",
+          "source": "https://www.inncollectiongroup.com/christmas/new-years-eve"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 7.5,
+      "romance": 7,
+      "wellness": 5.5,
+      "area": 8,
+      "nye": 5.5
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/woodward-farm-house-appleton-le-moors.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Inn Collection Group New Year's Eve 2026",
+        "url": "https://www.inncollectiongroup.com/christmas/new-years-eve"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "elm-tree-cottage-thirsk",
+    "name": "Elm Tree Cottage",
+    "unitName": "Holiday Home (entire one-bedroom cottage)",
+    "country": "GB",
+    "region": "Vale of Mowbray / edge of the North York Moors",
+    "locality": "Near Thirsk (YO7 3HY), North Yorkshire",
+    "lat": 54.18077,
+    "lng": -1.34083,
+    "coordsPrecision": "exact",
+    "type": "cottage",
+    "primaryCategory": "countryside-cottages",
+    "tags": [
+      "kitchen",
+      "secluded"
+    ],
+    "distinctive": "The only whole place to yourselves in the northern set: a spotless brick cottage with its own kitchen, in open country south of Thirsk.",
+    "summary": "A 90 sq m one-bedroom brick cottage in open farmland, fresh-looking inside with a blue Shaker-style kitchen, a comfortable sitting room and a large walk-in shower. It is plain rather than characterful, but it is entirely private, which means your own dinner, your own midnight and no checkout scramble with other guests. Sutton Bank and the Hambleton Hills are 15 minutes east.",
+    "whyGo": [
+      "Entire cottage with a full kitchen: cook a proper New Year's Eve dinner and stay in",
+      "The shortest northern drive at 4 h 15 free-flow (220 miles), close to the A1(M)",
+      "10/10 from its first 16 reviewers, with the bed rated 10 for comfort",
+      "Sutton Bank, Kilburn, Coxwold, Ripon and Fountains Abbey all within 30 minutes"
+    ],
+    "drawbacks": [
+      "Only 16 reviews",
+      "No fire, wood burner, bath or hot tub: comfortable but not atmospheric",
+      "Flat farmland setting; the pretty country starts 15 minutes away",
+      "Non-refundable, and checkout is by 10:00",
+      "Self-catering: bring food, as shops are shut on 1 Jan"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Holiday Home (entire cottage) bookable at £375",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 375,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 375,
+      "verified": true,
+      "includes": "Entire cottage, free parking, WiFi; no breakfast",
+      "cancellation": "Non-refundable; pay online",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges; no separate cleaning fee was shown."
+    },
+    "reviews": {
+      "score": 10,
+      "scale": 10,
+      "count": 16,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Large double",
+      "bathroom": "Private bathroom",
+      "bathtub": false,
+      "shower": "Walk-in shower",
+      "heating": "Heating listed",
+      "kitchen": "Full kitchen",
+      "sizeSqm": 90
+    },
+    "parking": "Free parking on site (listed as a facility)",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "No spa features. Private garden seating."
+    },
+    "checkIn": "From 15:00",
+    "checkOut": "Until 10:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376996.jpg?k=184501e7c801c720b02951d2e31ffb10662236a67ae7fec5e3d6bc20adad07c9",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376965.jpg?k=4c7577fc820d875f73c85bc2359fe63f0c7cc12eca784b735af41cd2a1d3f55b",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376967.jpg?k=28242ff2f6de7961627cd7ee4f22be57c5511c70d6c5471da75eac8527f45c23",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376966.jpg?k=e13a665ccb5791db950a6005e0f1550440ae62f6e60b50e270895382636f48c5",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655377002.jpg?k=0bfb9c3218eba50791f8462b6b32aa075d080ecb864663c54c897f5433bd11b1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655376982.jpg?k=09d9a4dc71b1ebc540576ad162b4056781ec4145d1debda02c09eb3a02f624a7",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655377025.jpg?k=766fbe8d7ef05ab0e3f535c379f7e059515a918144f343b81e4e48adfe0bd30e",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655377028.jpg?k=1e74f164e728268b3e5f06db7561677e459ee33819b945f3da46c9797a07139a",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Thirsk",
+        "type": "town",
+        "lat": 54.233,
+        "lng": -1.342,
+        "driveMin": 10,
+        "distanceKm": 9.1,
+        "note": "Cobbled market square; James Herriot's town. Supermarkets for supplies.",
+        "newYear": "Stock up on 31 Dec; most shops shut on 1 Jan."
+      },
+      {
+        "name": "Sutton Bank",
+        "type": "viewpoint",
+        "lat": 54.24,
+        "lng": -1.212,
+        "driveMin": 17,
+        "distanceKm": 14.6,
+        "note": "Cliff-top path with a huge westward view, best at sunset.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Kilburn and the White Horse",
+        "type": "walk",
+        "lat": 54.206,
+        "lng": -1.213,
+        "driveMin": 16,
+        "distanceKm": 15.4,
+        "note": "Hill figure above a pretty village; woodland loop along the escarpment.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy."
+      },
+      {
+        "name": "Coxwold and Byland Abbey",
+        "type": "village",
+        "lat": 54.187,
+        "lng": -1.181,
+        "driveMin": 13,
+        "distanceKm": 13.7,
+        "note": "Handsome estate village with the abbey ruins a mile beyond.",
+        "newYear": "Village walk fine; abbey and pub opening not checked."
+      },
+      {
+        "name": "Ripon",
+        "type": "town",
+        "lat": 54.136,
+        "lng": -1.523,
+        "driveMin": 17,
+        "distanceKm": 15.6,
+        "note": "Small cathedral city; the hornblower sets the watch in the market square at 21:00 every night.",
+        "newYear": "Cathedral service times and New Year's Eve events not checked."
+      },
+      {
+        "name": "Fountains Abbey and Studley Royal",
+        "type": "attraction",
+        "lat": 54.1097,
+        "lng": -1.581,
+        "driveMin": 27,
+        "distanceKm": 23.2,
+        "note": "Vast abbey ruins and water garden (National Trust, World Heritage Site).",
+        "newYear": "Opening on 31 Dec and 1 Jan not checked; confirm with the National Trust before going."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Crab & Lobster, Asenby",
+        "driveMin": 9,
+        "note": "Thatched restaurant with two AA rosettes; New Year's Eve arrangements not shown on its home page.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://crabandlobster.co.uk/"
+      },
+      {
+        "name": "Carpenters Arms, Felixkirk",
+        "driveMin": 14,
+        "note": "Dining pub under the Hambleton Hills; opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "Thirsk pubs and restaurants",
+        "driveMin": 10,
+        "note": "Individual openings not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "A stay-in New Year's Eve: cook, open something good and have midnight to yourselves. The most private option here, if the least glamorous.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public fireworks found for Thirsk or Ripon for 31 Dec 2026. Do not assume private fireworks are allowed at the cottage.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 7,
+      "romance": 7,
+      "wellness": 3.5,
+      "area": 6.5,
+      "nye": 6.5
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/elm-tree-cottage-thirsk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "corner-beech-house-grange-over-sands",
+    "name": "Corner Beech House",
+    "unitName": "Deluxe Double Room",
+    "country": "GB",
+    "region": "South Lakes / Morecambe Bay",
+    "locality": "Grange-over-Sands, Cumbria",
+    "lat": 54.18727,
+    "lng": -2.91677,
+    "coordsPrecision": "exact",
+    "type": "bnb",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "sea",
+      "village",
+      "breakfast-included",
+      "design"
+    ],
+    "distinctive": "A bright, adults-only guesthouse above Morecambe Bay, five minutes from Cartmel and 25 from Windermere.",
+    "summary": "A tall stone villa on the hillside in Grange-over-Sands, run as an adults-only B&B with fresh, colourful rooms and a breakfast room looking out over the bay. It is the one Lake District-area stay that was both available and inside the budget. Cartmel, with its priory and restaurants, is a five-minute drive and the foot of Windermere is 15.",
+    "whyGo": [
+      "Cartmel on the doorstep and Windermere 15 to 25 minutes away, without Lake District New Year prices",
+      "Adults-only, 9.7 from 190 Booking.com reviews, breakfast rated superb",
+      "Grange's bay-edge promenade is a short walk downhill",
+      "£276 for two nights"
+    ],
+    "drawbacks": [
+      "The longest drive of the set: 5 h 05 free-flow (266 miles), over the 5 h ideal",
+      "This room type is not guaranteed a bay view (the house has only two sea-view rooms)",
+      "No fire, bath, lounge bar or spa: a good B&B room, not a retreat",
+      "Steep steps up from the road and stairs inside",
+      "Check-in closes at 20:00 and checkout is by 10:00"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Deluxe Double Room bookable at £276, 'We have 1 left'",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 276,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 276,
+      "verified": true,
+      "includes": "Breakfast (rated superb), free parking, WiFi",
+      "cancellation": "Partially refundable (terms not captured); pay the property before arrival",
+      "deposit": null,
+      "notes": "Price shown includes taxes and charges."
+    },
+    "reviews": {
+      "score": 9.7,
+      "scale": 10,
+      "count": 190,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "Extra-large double (super king)",
+      "bathroom": "Private en-suite",
+      "bathtub": false,
+      "shower": "Walk-in shower",
+      "heating": "Heating listed",
+      "kitchen": "none (kettle)",
+      "sizeSqm": 24
+    },
+    "parking": "Free private parking on site",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": null,
+      "notes": "No spa features."
+    },
+    "checkIn": "15:00 to 20:00",
+    "checkOut": "07:30 to 10:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/199329596.jpg?k=57ebe48a2cfb8b9fba5e4d15935edc5e966e929aa098105faf1670ebf62baf4b",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710301242.jpg?k=cea958a9435474b57716d1a52a4369a97ab642de0300a0d16a494997c7a6ac51",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710301392.jpg?k=90b078ea74c40bf9523d96c1aee4102cea3ca643edc22b2a58e03f7e545ab0ec",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710303663.jpg?k=cf62ef2498ee1275ab333826b09e25af332e59e3e6677b87ceab0f64fc72bd03",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710305315.jpg?k=c28495678672ba5941ac12509371adf590dfea9445f05c2f4acce6468d6e87c2",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710307025.jpg?k=d8f3ba1d50d39c5cdfb0fd4c55a55906b34f68cc0d7a3a2129ec39af312a2951",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710306886.jpg?k=8cb06924c5976d21fc219042640492583f0552c8fa924c23253a7de861e4d878",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Cartmel",
+        "type": "village",
+        "lat": 54.201,
+        "lng": -2.953,
+        "driveMin": 5,
+        "distanceKm": 3.5,
+        "note": "Medieval priory, village square, racecourse meadow and a cluster of very good places to eat.",
+        "newYear": "Priory normally open daily; village walk fine both days; shops likely shut on 1 Jan."
+      },
+      {
+        "name": "Humphrey Head",
+        "type": "walk",
+        "lat": 54.175,
+        "lng": -2.93,
+        "driveMin": 4,
+        "distanceKm": 2.2,
+        "note": "Limestone headland walk with views across the sands of Morecambe Bay.",
+        "newYear": "Outdoors and free: fine on both 31 Dec and 1 Jan in daylight (sunset about 15:50); paths can be icy or muddy. Never walk out onto the sands."
+      },
+      {
+        "name": "Newby Bridge and Lakeside, Windermere",
+        "type": "nature",
+        "lat": 54.279,
+        "lng": -2.956,
+        "driveMin": 15,
+        "distanceKm": 13.1,
+        "note": "The quiet southern foot of Windermere.",
+        "newYear": "Lakeshore fine; steamers and the railway not checked for 1 Jan."
+      },
+      {
+        "name": "Bowness-on-Windermere",
+        "type": "town",
+        "lat": 54.364,
+        "lng": -2.92,
+        "driveMin": 23,
+        "distanceKm": 23.1,
+        "note": "The lake's main waterfront; locals gather by the lake for an informal midnight countdown, per Visit Lake District.",
+        "newYear": "Busy on New Year's Eve; parking tight."
+      },
+      {
+        "name": "Kendal",
+        "type": "town",
+        "lat": 54.328,
+        "lng": -2.746,
+        "driveMin": 23,
+        "distanceKm": 23.6,
+        "note": "Grey-stone market town with a ruined castle on the hill.",
+        "newYear": "Castle hill walk fine; shops likely shut on 1 Jan."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Kings Arms, Cartmel",
+        "driveMin": 5,
+        "note": "Pub on the village square. A TableAgent listing shows a New Year's Eve dinner on 31 Dec 2026, 17:00 to 20:00 (seen in search results; the page itself could not be opened).",
+        "nyeStatus": "unconfirmed",
+        "source": "https://tableagent.com/cumbria/the-kings-arms-qrcycpsf/event/293881/new-years-eve-dinner/"
+      },
+      {
+        "name": "Rogan & Co / L'Enclume, Cartmel",
+        "driveMin": 5,
+        "note": "Simon Rogan's restaurants; booked far ahead, New Year's Eve availability not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "Pheasant Inn, Allithwaite",
+        "driveMin": 4,
+        "note": "Village pub between Grange and Cartmel; opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Early dinner in Cartmel, then either a quiet midnight back in Grange or a 23-minute drive to the lakeshore at Bowness for the informal countdown. No private outdoor space.",
+      "fireworks": {
+        "status": "possible",
+        "detail": "Low Wood Bay on Windermere (32 minutes away) advertises a New Year gala with a fireworks display over the lake for its own guests (as summarised in search results; page not opened). Nothing public is confirmed for 31 Dec 2026.",
+        "source": "https://englishlakes.co.uk/hotels/low-wood-bay/festive/new-year-breaks-at-low-wood-bay/"
+      },
+      "events": [
+        {
+          "name": "Informal lakeside countdown, Bowness-on-Windermere",
+          "status": "unverified",
+          "detail": "Visit Lake District's New Year guide (2025/26 edition) says locals gather by the lake in Bowness to count down; not an organised event.",
+          "source": "https://www.visitlakedistrict.com/blog/things-to-do/celebrate-the-new-year-in-cumbria"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 7.5,
+      "romance": 6.5,
+      "wellness": 3.5,
+      "area": 7.5,
+      "nye": 6
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/gb/corner-beech-house-grange-over-sands.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Visit Lake District: Celebrate the New Year in Cumbria",
+        "url": "https://www.visitlakedistrict.com/blog/things-to-do/celebrate-the-new-year-in-cumbria"
+      }
+    ],
+    "stretch": false
+  }
+]

@@ -1,0 +1,2774 @@
+[
+ {
+  "id": "wren-lodge-lingwood-norfolk",
+  "name": "Wren Lodge",
+  "unitName": "Entire log cabin (studio) with private hot tub",
+  "country": "GB",
+  "region": "Norfolk (Broads fringe)",
+  "locality": "Lingwood and Burlingham",
+  "lat": 52.6226,
+  "lng": 1.4911,
+  "coordsPrecision": "approximate",
+  "type": "Log cabin",
+  "primaryCategory": "hot-tub-retreats",
+  "tags": [
+   "private hot tub",
+   "log cabin",
+   "enclosed garden",
+   "self-catering",
+   "Norfolk Broads",
+   "free cancellation until 30 Dec",
+   "good value"
+  ],
+  "distinctive": "The only private hot tub we found still bookable for New Year's Eve in the whole eastern/central patch at a sane price: a simple pine cabin with its own tub on the deck and a fenced garden.",
+  "summary": "A small pine log cabin in a fenced garden plot between Norwich and the Broads, with a private hot tub on the deck, kitchenette, shower room and a welcome bottle of fizz mentioned in reviews. It is honest and homely rather than designer: orange-pine walls, a double bed tucked into a corner of the studio, a small table for two. What it offers is privacy, bubbles under a (hopefully) clear Norfolk sky at midnight and a price that leaves room for a good dinner out.",
+  "whyGo": [
+   "Private hot tub on your own deck, not shared",
+   "£296 all-in for both nights, and still free to cancel until 14:00 on 30 Dec",
+   "4.96 from 57 reviews, Guest favourite, Superhost",
+   "Norwich, the Broads and the Horsey seal colony all within 25 minutes",
+   "Free New Year's Day fireworks at Great Yarmouth (1 Jan, 5:30pm) 18 minutes away"
+  ],
+  "drawbacks": [
+   "Interior is plain varnished pine with basic furnishings; do not expect boutique styling",
+   "Studio layout: bed, table and kitchenette share one room",
+   "Bed size is not stated on the listing (photos show a double in an alcove)",
+   "No fireplace or wood burner",
+   "Village setting is ordinary commuter Norfolk rather than a beauty spot",
+   "Check-out is 10:00"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:01:00Z",
+   "evidence": "Airbnb listing page opened with 31 Dec 2026 to 2 Jan 2027, 2 adults: booking panel showed '£296 total' with a Reserve button (checked four times between 16:20 and 17:01 UTC).",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 296,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 296,
+   "verified": true,
+   "includes": "2 nights for 2 adults, all Airbnb fees and cleaning as shown in the panel total",
+   "cancellation": "Free cancellation before 14:00 on 30 December; partial refund if cancelled before check-in on 31 December",
+   "deposit": null,
+   "notes": "Instant Book. Total as displayed on the dated listing page; no separate cleaning fee line was shown."
+  },
+  "reviews": {
+   "score": 4.96,
+   "scale": 5,
+   "count": 57,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Bed size not stated (listing: studio, 2 beds; photos show a double bed in an alcove)",
+   "bathroom": "Private shower room inside the cabin (basin, WC, shower cubicle)",
+   "bathtub": false,
+   "shower": true,
+   "heating": "Heating listed",
+   "kitchen": "Kitchenette: microwave, fridge, air fryer, toaster, kettle",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on premises",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": true,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": true,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Private hot tub on the deck, listed as an included amenity with no seasonal restriction stated; confirm with the host that it will be heated for arrival. Listing also mentions gym equipment and table tennis."
+  },
+  "checkIn": "After 14:00",
+  "checkOut": "Before 10:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/c2b5da11-b644-46d3-ad41-dbb14d90d7c6.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/862718dc-d009-436b-b8ff-0d3b5294b43c.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/c7c19d53-b7a7-49f1-86c3-1b7bf0e2deeb.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/cdf54792-58db-441f-a2a2-c0e2c870f5b3.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-554898481645246345/original/2d929722-59df-4e22-b30b-533f746207ca.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ranworth Broad and St Helen's church",
+    "type": "nature",
+    "lat": 52.679,
+    "lng": 1.488,
+    "driveMin": 9,
+    "distanceKm": 8.0,
+    "note": "Boardwalk through wet woodland to the broad, and the 'cathedral of the Broads' with its tower view.",
+    "newYear": "Open-access staithe and boardwalk; visitor centre and church tower opening not checked for New Year."
+   },
+   {
+    "name": "Norwich (cathedral, Elm Hill, the Lanes)",
+    "type": "city",
+    "lat": 52.6309,
+    "lng": 1.2974,
+    "driveMin": 18,
+    "distanceKm": 17.5,
+    "note": "Medieval streets, market and a fine Norman cathedral.",
+    "newYear": "Open every day over Christmas and New Year with altered hours; a cathedral post gives 1 Jan as 10:00-16:00. New Year's Day organ recital 11am and Eucharist 12 noon. 31 Dec hours not confirmed."
+   },
+   {
+    "name": "Wroxham and Hoveton",
+    "type": "village",
+    "lat": 52.7147,
+    "lng": 1.4101,
+    "driveMin": 17,
+    "distanceKm": 16.3,
+    "note": "Riverside 'capital of the Broads'.",
+    "newYear": "Unconfirmed: no dated source found. The riverside and village are walkable any day, but assume boat trips and day-boat hire are not running in midwinter and check shops/cafes before going."
+   },
+   {
+    "name": "Horsey Gap grey seal colony",
+    "type": "wildlife",
+    "lat": 52.7556,
+    "lng": 1.6506,
+    "driveMin": 22,
+    "distanceKm": 23.1,
+    "note": "Hundreds of seal pups on the beach in midwinter, watched from the dunes.",
+    "newYear": "Doable both days, peak pupping season. Wardens on duty through the Christmas school holidays; view from dune viewing areas (beach closed). Horsey Gap car park is pay-and-display, fills early."
+   },
+   {
+    "name": "Great Yarmouth seafront and Britannia Pier",
+    "type": "coast",
+    "lat": 52.608,
+    "lng": 1.734,
+    "driveMin": 18,
+    "distanceKm": 18.9,
+    "note": "Old-school seaside front.",
+    "newYear": "Free New Year's Day fireworks from Britannia Pier at 5:30pm on Fri 1 Jan 2027 (pier open 12:00-20:00)."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The White Horse, Upton",
+    "driveMin": 6,
+    "note": "Community-owned Broads village pub. NYE: food 12-8pm, bar 12pm-1am, free-entry 80s party with live band The Avi80rs ('See out 2026'). NYD: bar 12-9pm, food 12-7pm.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.whitehorseupton.com/"
+   },
+   {
+    "name": "The Fur & Feather Inn, Woodbastwick",
+    "driveMin": 11,
+    "note": "Thatched Woodforde's brewery tap. Social post: 'See out 2026' NYE with live music from Forged, food served until 9pm. Not listed on pub's own site; no ticket price given.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.facebook.com/VisittheBroads/posts/good-food-great-beer-and-plenty-of-festive-cheer-theres-always-a-warm-welcome-at/1461931179429247/"
+   },
+   {
+    "name": "The Kings Head, Blofield",
+    "driveMin": 5,
+    "note": "Gastro pub ~5 min away. Facebook post advertises an NYE brunch 9-11:30am and a New Year's Day 2027 brunch; NYE evening service not established. Tel 01603 336095.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.facebook.com/kingsheadblofield/posts/-new-years-day-brunch-start-2027-the-right-way-and-join-us-at-the-kings-head-blo/1072693359126528/"
+   }
+  ],
+  "nye": {
+   "summary": "Midnight here is the hot tub and a bottle on your own deck. Two nearby Broads pubs are confirmed open on the night (the White Horse at Upton has a free-entry party with a band; the Fur & Feather has live music). No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. The only midnight display found is a ticketed hotel party at Coltishall; the free fireworks are on New Year's Day evening at Great Yarmouth.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ticketed NYE only: Norfolk Mead Hotel (Coltishall, ~30 min) party + fireworks, 31 Dec 2026, doors 8pm, GBP45pp. No free public NYE display found. Free fireworks are on 1 Jan (see events).",
+    "source": "https://www.visitnorwich.co.uk/event/new-years-eve-party-and-fireworks/"
+   },
+   "events": [
+    {
+     "name": "Free New Year's Day Fireworks Extravaganza, Britannia Pier, Great Yarmouth",
+     "status": "confirmed",
+     "detail": "Fri 1 Jan 2027, pier open 12:00-20:00, 'BIG BANG' fireworks from 5:30pm, free. About 25 min drive.",
+     "source": "https://www.visitgreatyarmouth.co.uk/whats-on/free-new-years-day-fireworks-extravaganza-p2707301"
+    },
+    {
+     "name": "80s vs 90s New Year's Eve Party, The Pier Tavern, Britannia Pier",
+     "status": "confirmed",
+     "detail": "Listed 31 Dec 2026 - 1 Jan 2027; pier site says tickets GBP10. Party, not fireworks.",
+     "source": "https://www.visitgreatyarmouth.co.uk/whats-on/80s-vs-90s-new-years-eve-party-the-pier-tavern-p2706001"
+    },
+    {
+     "name": "Horsey Gap grey seal colony viewing",
+     "status": "possible",
+     "detail": "Peak pupping season. Friends of Horsey Seals say wardens are on duty through the Christmas school holidays; view from dune areas via Horsey Gap car park, not the beach. Page undated.",
+     "source": "https://www.friendsofhorseyseals.co.uk/visit/"
+    },
+    {
+     "name": "New Year's Day Organ Recital and Eucharist, Norwich Cathedral",
+     "status": "confirmed",
+     "detail": "Fri 1 Jan 2027: organ recital 11am, Eucharist at the High Altar 12 noon. Cathedral open daily over New Year with altered hours.",
+     "source": "https://www.networknorwich.co.uk/Articles/753458/Network_Norwich_and_Norfolk/Events/Events/Norwich_Cathedral_filled_with_carols_and_song.aspx"
+    },
+    {
+     "name": "Cromer Pier New Year's Day Fireworks",
+     "status": "confirmed",
+     "detail": "1 Jan 2027, display 5pm, free, non-ticketed. Roughly 50 min drive, so outside the 35 min range.",
+     "source": "https://www.visitnorthnorfolk.com/whats-on/new-years-day-fireworks-at-cromer-pier-2027-p2482181"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 6,
+   "romance": 6.5,
+   "wellness": 7.5,
+   "area": 6,
+   "nye": 5.5
+  },
+  "sources": [
+   {
+    "label": "Airbnb listing (dated)",
+    "url": "https://www.airbnb.co.uk/rooms/554898481645246345?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "label": "Visit Norwich: Norfolk Mead NYE party and fireworks",
+    "url": "https://www.visitnorwich.co.uk/event/new-years-eve-party-and-fireworks/"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "art-studio-dykebeck-wymondham",
+  "name": "The Art Studio Couples Retreat",
+  "unitName": "Entire former coach house with private garden sauna",
+  "country": "GB",
+  "region": "Norfolk",
+  "locality": "Dykebeck, Wymondham",
+  "lat": 52.5692,
+  "lng": 1.1006,
+  "coordsPrecision": "approximate",
+  "type": "Converted coach house",
+  "primaryCategory": "spa-wellness",
+  "tags": [
+   "private sauna",
+   "freestanding bath",
+   "couples only",
+   "converted coach house",
+   "self-catering",
+   "market town",
+   "non-refundable"
+  ],
+  "distinctive": "A couples-only coach house on a farm with its own garden sauna, a freestanding bath in the bedroom and a heated outdoor shower, under a mile from an abbey town.",
+  "summary": "A former coach house at Dykebeck Farm, set up purely for two: king bed, freestanding bath in the bedroom, lounge and conservatory, proper kitchen, and a private garden with a sauna, loungers and a heated outdoor shower. Wymondham's abbey and medieval Green Dragon pub (live music confirmed for New Year's Eve) are a couple of minutes away and Norwich is 25. The closest thing to a private mini-spa we found in East Anglia for these dates.",
+  "whyGo": [
+   "Your own sauna in a secluded garden, no sharing",
+   "Freestanding bath in the bedroom",
+   "5.0 from 18 reviews, Superhost",
+   "£305 all-in, the best wellness value in the patch",
+   "Green Dragon in Wymondham confirmed open with live music on 31 Dec"
+  ],
+  "drawbacks": [
+   "The only shower is the (heated, private) OUTDOOR one; indoors there is the bath plus a ground-floor WC, so winter showering means stepping outside",
+   "Non-refundable for these dates",
+   "Only 18 reviews so far",
+   "Managed by a professional host company rather than the owners",
+   "King bed is a low frame; WC is downstairs",
+   "No hot tub or fireplace listed"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/51162043?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:01:00Z",
+   "evidence": "Airbnb listing page opened with 31 Dec 2026 to 2 Jan 2027, 2 adults: booking panel showed '£305 total' with a Reserve button (16:53 and 17:01 UTC).",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 305,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 305,
+   "verified": true,
+   "includes": "2 nights for 2 adults, all Airbnb fees and cleaning as shown in the panel total",
+   "cancellation": "Non-refundable ('This reservation is non-refundable')",
+   "deposit": null,
+   "notes": "Total as displayed on the dated listing page."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 18,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "King bed (low frame)",
+   "bathroom": "1.5 bathrooms: ground-floor WC, freestanding bath in the bedroom, private heated outdoor shower",
+   "bathtub": true,
+   "shower": true,
+   "heating": "Heating listed",
+   "kitchen": "Full kitchen with induction hob and combination oven",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on premises",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": false,
+   "sauna": true,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": true,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Private garden sauna for the guests' sole use, plus freestanding bath and heated outdoor shower. No seasonal restriction stated on the listing."
+  },
+  "checkIn": "15:00-21:00 (self check-in, lockbox)",
+  "checkOut": "Before 10:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-51162043/original/1be6a340-17ba-4d2f-bf5e-fa02147a6462.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/51162043?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-51162043/original/188e19b1-2c2b-4459-84ba-3eee4adb4e65.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/51162043?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-51162043/original/ac929de4-175a-4a0a-9a90-67a09e0c870d.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/51162043?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-51162043/original/5381e24a-ab7b-494c-8e95-58b29ef70add.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/51162043?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-51162043/original/6f0f004c-9f53-4e7c-b709-69acd9373861.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/51162043?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Wymondham Abbey and market cross",
+    "type": "heritage",
+    "lat": 52.5703,
+    "lng": 1.1068,
+    "driveMin": 1,
+    "distanceKm": 0.4,
+    "note": "Twin-towered abbey church and a timbered market town centre; about a mile on foot.",
+    "newYear": "Published hours are Mon-Sat 10am-3pm and Sunday from 10am, with no New Year closure stated. Fine for 31 Dec in principle; 1 Jan opening not specifically confirmed."
+   },
+   {
+    "name": "Norwich (cathedral, Elm Hill, the Lanes)",
+    "type": "city",
+    "lat": 52.6309,
+    "lng": 1.2974,
+    "driveMin": 24,
+    "distanceKm": 18.7,
+    "note": "Medieval streets, market and Norman cathedral.",
+    "newYear": "Open every day over Christmas and New Year with altered hours; a cathedral post gives 1 Jan as 10:00-16:00. New Year's Day organ recital 11am and Eucharist 12 noon. 31 Dec hours not confirmed."
+   },
+   {
+    "name": "Whitlingham Country Park and Broad",
+    "type": "nature",
+    "lat": 52.619,
+    "lng": 1.336,
+    "driveMin": 27,
+    "distanceKm": 26.6,
+    "note": "Flat lakeside circuit on the edge of Norwich.",
+    "newYear": "Open-access country park; cafe hours over New Year not checked."
+   },
+   {
+    "name": "Wroxham and Hoveton",
+    "type": "village",
+    "lat": 52.7147,
+    "lng": 1.4101,
+    "driveMin": 34,
+    "distanceKm": 39.0,
+    "note": "Riverside 'capital of the Broads'.",
+    "newYear": "Unconfirmed: no dated source found. The riverside and village are walkable any day, but assume boat trips and day-boat hire are not running in midwinter and check shops/cafes before going."
+   },
+   {
+    "name": "Horsey Gap grey seal colony",
+    "type": "wildlife",
+    "lat": 52.7556,
+    "lng": 1.6506,
+    "driveMin": 48,
+    "distanceKm": 56.6,
+    "note": "Seal pups on the beach in midwinter.",
+    "newYear": "Doable both days, peak pupping season. Wardens on duty through the Christmas school holidays; view from dune viewing areas (beach closed). Horsey Gap car park is pay-and-display, fills early."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Green Dragon, Wymondham",
+    "driveMin": 5,
+    "note": "Medieval timbered pub by the Abbey ('since 1310'). What's On lists Thu 31 Dec 2026: 'See in 2027' with live music headlined by Avalon Lilly. No price or times shown; book a table. Tel 01953 607907. About a mile from the farm.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://greendragonwymondham.com/whats-on"
+   },
+   {
+    "name": "The Bird in Hand, Wreningham",
+    "driveMin": 12,
+    "note": "Country dining pub ~10 min. 'Thursday 31 December': NYE Chef's Menu (3 courses, priced per dish approx GBP10-28.50) and live music from Joey Grande 7:30pm. Year not printed; menu file dated 2026.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.thebih.co.uk/"
+   },
+   {
+    "name": "The Queens Head, Hethersett",
+    "driveMin": 10,
+    "note": "Third-party local roundup says it serves its main menu with seasonal specials on NYE, no pre-order. Not checked against the pub's own site.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://wymondhamnews.co.uk/christmas-dinner-wymondham/"
+   }
+  ],
+  "nye": {
+   "summary": "A sauna-then-supper New Year: the Green Dragon in Wymondham (medieval pub by the abbey) lists a 'See in 2027' night with live music, and the Bird in Hand at Wreningham has a New Year's Eve chef's menu. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public NYE fireworks found for Wymondham or Norwich. Nearest are ticketed (Norfolk Mead Hotel, Coltishall, GBP45, ~40 min) or on New Year's Day (Great Yarmouth 5:30pm, ~50 min).",
+    "source": null
+   },
+   "events": [
+    {
+     "name": "New Year's Eve live music at The Green Dragon, Wymondham",
+     "status": "confirmed",
+     "detail": "Thu 31 Dec 2026, headlined by Avalon Lilly. Times and any entry charge not published.",
+     "source": "https://greendragonwymondham.com/whats-on"
+    },
+    {
+     "name": "New Year's Day Organ Recital and Eucharist, Norwich Cathedral",
+     "status": "confirmed",
+     "detail": "Fri 1 Jan 2027: recital 11am, Eucharist 12 noon. About 25 min drive.",
+     "source": "https://www.networknorwich.co.uk/Articles/753458/Network_Norwich_and_Norfolk/Events/Events/Norwich_Cathedral_filled_with_carols_and_song.aspx"
+    },
+    {
+     "name": "Wymondham Abbey visiting",
+     "status": "possible",
+     "detail": "Published hours Mon-Sat 10am-3pm, Sun from 10am. No New Year closure stated, but 31 Dec / 1 Jan not specifically confirmed.",
+     "source": "https://www.wymondhamabbey.org.uk/opening-times-facilities/"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 7.5,
+   "area": 6.5,
+   "nye": 6
+  },
+  "sources": [
+   {
+    "label": "Airbnb listing (dated)",
+    "url": "https://www.airbnb.co.uk/rooms/51162043?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "the-woodshed-ubbeston-suffolk",
+  "name": "The Woodshed",
+  "unitName": "Entire one-bedroom barn-style cottage",
+  "country": "GB",
+  "region": "Suffolk (Blyth Valley)",
+  "locality": "Ubbeston, near Laxfield",
+  "lat": 52.3018,
+  "lng": 1.3668,
+  "coordsPrecision": "approximate",
+  "type": "Barn-style cottage",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "wood burner",
+   "king bed",
+   "vaulted oak frame",
+   "rain shower",
+   "fire pit",
+   "deep countryside",
+   "Suffolk Heritage Coast within reach"
+  ],
+  "distinctive": "A black-clad, oak-framed hideaway for two in the quiet Blyth Valley, with a log burner (logs supplied), vaulted ceilings and a rain shower, hosted by a 10-year Superhost.",
+  "summary": "Billed by its owner as a luxury romantic retreat, and the photos back it up: black weatherboard outside, exposed oak frame and vaulted ceilings inside, calm neutral furnishings, a wood burner with logs provided, king bed and a rain shower. It sits in deep north Suffolk farmland near Laxfield, where the village pub has a free New Year's Eve disco, with Framlingham Castle 13 minutes away and Southwold half an hour.",
+  "whyGo": [
+   "Genuinely attractive interior: oak frame, vaulted ceilings, wood burner",
+   "170 reviews at 4.87, Superhost for 10 years",
+   "Logs provided; fire pit outside for a midnight toast",
+   "Framlingham Castle open both 31 Dec and 1 Jan",
+   "Royal Oak in Laxfield has a free-entry NYE disco; Sibton White Horse serving as normal with a late bar"
+  ],
+  "drawbacks": [
+   "£379 is at the upper end for a one-bed cottage here",
+   "Garden is shared (fenced) rather than fully private",
+   "No hot tub or sauna",
+   "Coast is 30 minutes away, not on the doorstep; Dunwich Heath (National Trust) is closed after the July 2026 wildfire",
+   "Only a partial refund if cancelled",
+   "Check-out is 10:00"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/31207064?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:01:00Z",
+   "evidence": "Airbnb listing page opened with 31 Dec 2026 to 2 Jan 2027, 2 adults: booking panel showed '£379 total' with a Reserve button (16:53 and 17:01 UTC).",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 379,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 379,
+   "verified": true,
+   "includes": "2 nights for 2 adults, all Airbnb fees and cleaning as shown in the panel total; logs for the wood burner",
+   "cancellation": "Partial refund if cancelled before check-in on 31 December",
+   "deposit": null,
+   "notes": "Total as displayed on the dated listing page."
+  },
+  "reviews": {
+   "score": 4.87,
+   "scale": 5,
+   "count": 170,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "King bed",
+   "bathroom": "Private bathroom with rain shower and heated towel rail",
+   "bathtub": null,
+   "shower": true,
+   "heating": "Heating listed, plus wood burner",
+   "kitchen": "Full kitchen; washer/dryer",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on premises",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": true,
+   "spa": false,
+   "included": true,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Wood burner with logs provided, rain shower, outdoor fire pit. No hot tub or sauna."
+  },
+  "checkIn": "Self check-in with lockbox (time not shown on the page)",
+  "checkOut": "Before 10:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/4e641b87-8010-4063-a7b2-5441a9b66055.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/31207064?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/745321cc-46f0-4f92-b6b7-d21aa98e4732.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/31207064?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/8fde4a1d-519c-442b-931c-f1310df2c6d1.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/31207064?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/1332b4b6-bee5-4c58-9572-7021567a2f86.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/31207064?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/59ab1b94-72b2-41dc-b265-9b2a0bf0efce.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/31207064?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Framlingham Castle and town",
+    "type": "heritage",
+    "lat": 52.2243,
+    "lng": 1.3467,
+    "driveMin": 13,
+    "distanceKm": 12.2,
+    "note": "Curtain-walled castle above a handsome market town.",
+    "newYear": "Open 10:00-16:00 on both Thu 31 Dec 2026 and Fri 1 Jan 2027 per the English Heritage calendar. Adult about GBP14.50-16 on the day, free for members."
+   },
+   {
+    "name": "Halesworth",
+    "type": "town",
+    "lat": 52.343,
+    "lng": 1.503,
+    "driveMin": 14,
+    "distanceKm": 13.5,
+    "note": "Small market town with a pedestrian thoroughfare of independents.",
+    "newYear": "Walkable either day; shop hours on New Year's Day not checked."
+   },
+   {
+    "name": "Walberswick",
+    "type": "coast",
+    "lat": 52.313,
+    "lng": 1.662,
+    "driveMin": 28,
+    "distanceKm": 29.2,
+    "note": "Dunes, creek and harbour huts across the Blyth from Southwold.",
+    "newYear": "Open beach and marsh paths; note Dunwich Heath (National Trust) just south is closed after the July 2026 wildfire."
+   },
+   {
+    "name": "Southwold (pier, lighthouse, beach huts)",
+    "type": "coast",
+    "lat": 52.327,
+    "lng": 1.68,
+    "driveMin": 31,
+    "distanceKm": 28.1,
+    "note": "The classic Suffolk seaside town.",
+    "newYear": "Town and beach walkable both days. Pier opening-hours page is down (call 01502 722105); an unverified post suggests it closes 3pm NYE, 4pm NYD. New Year's Day concert 3pm, St Edmund's."
+   },
+   {
+    "name": "Aldeburgh",
+    "type": "coast",
+    "lat": 52.153,
+    "lng": 1.601,
+    "driveMin": 34,
+    "distanceKm": 35.3,
+    "note": "Shingle beach, fishermen's huts and the Scallop.",
+    "newYear": "Seafront open; shop and cafe hours on 1 Jan unconfirmed."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Sibton White Horse Inn, Sibton",
+    "driveMin": 15,
+    "note": "AA 4-star gold dining pub with rooms. Site: 'Thursday 31st December, normal service with late evening bar' (kitchen 6-8:30pm); 'Friday 1st January, normal service'. Tel 01728 660337.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://sibtonwhitehorseinn.co.uk/"
+   },
+   {
+    "name": "The Royal Oak, Laxfield",
+    "driveMin": 2,
+    "note": "Village pub. Social posts: NYE retro disco Thu 31 Dec, 7:30pm till late, free entry ('last outing of 2026'). Food service that night not established. Drive time is approximate: the Airbnb pin is only accurate to the Laxfield/Ubbeston area.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.instagram.com/p/DhSQUpRDT6i/"
+   },
+   {
+    "name": "The Queen's Head, Bramfield",
+    "driveMin": 17,
+    "note": "Grade II listed dining pub. Regular hours: bar daily from midday, food Mon-Sat 12-8pm; 'Bank Holidays may vary - please call'. No NYE info published. Tel 01986 784214.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://queensheadbramfield.co.uk/"
+   }
+  ],
+  "nye": {
+   "summary": "Light the burner and stay in, or go to the pub: the Royal Oak in Laxfield has a free-entry retro disco from 7:30pm and the Sibton White Horse is running normal dinner service with a late bar. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. The one midnight display found is the ticketed Thorpeness Country Club party (about 35-40 minutes away). New Year's Day has a concert in Southwold church at 3pm.",
+   "fireworks": {
+    "status": "possible",
+    "detail": "Only one found: Thorpeness Country Club NYE party with midnight fireworks, ticketed (GBP95pp per Explore Suffolk), ~35-40 min. No public displays listed for Southwold, Aldeburgh or Halesworth.",
+    "source": "https://www.exploresuffolk.co.uk/post/what-s-on-in-suffolk-new-year-s-eve-celebrations-and-things-to-do-in-january-2027"
+   },
+   "events": [
+    {
+     "name": "New Year's Eve Celebration, Halesworth Golf Club",
+     "status": "possible",
+     "detail": "Listed 31 December, 7:30pm-1am, GBP60 non-members (GBP52 members). Listing snippet does not state the year; not opened and checked.",
+     "source": "https://halesworthtown.co.uk/event/new-years-eve-at-halesworth-golf-club-2/"
+    },
+    {
+     "name": "New Year's Day Concert, St Edmund's Church, Southwold",
+     "status": "confirmed",
+     "detail": "1 Jan 2027, 3pm, GBP10-30 (under 16s free). Described as a popular sell-out.",
+     "source": "https://visitsouthwold.org/events/new-years-day-concert/"
+    },
+    {
+     "name": "New Year's Day guided walk, Carlton Marshes (Lowestoft)",
+     "status": "confirmed",
+     "detail": "Fri 1 Jan 2027, 11am-1pm, GBP5pp, per Explore Suffolk roundup. About 40 min drive.",
+     "source": "https://www.exploresuffolk.co.uk/post/what-s-on-in-suffolk-new-year-s-eve-celebrations-and-things-to-do-in-january-2027"
+    },
+    {
+     "name": "New Year's Day sea dips (Southwold / Aldeburgh)",
+     "status": "possible",
+     "detail": "No 1 Jan 2027 dip found for Southwold or Aldeburgh. Southwold's swim is on Christmas Day; Aldeburgh's festive dip is a Boxing Day event.",
+     "source": null
+    },
+    {
+     "name": "Framlingham Castle open New Year's Eve and New Year's Day",
+     "status": "confirmed",
+     "detail": "English Heritage calendar: Thu 31 Dec and Fri 1 Jan both 10:00-16:00. Adult GBP14.50-16 on the day.",
+     "source": "https://www.english-heritage.org.uk/visit/places/framlingham-castle/prices-and-opening-times/"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 5,
+   "area": 7,
+   "nye": 6
+  },
+  "sources": [
+   {
+    "label": "Airbnb listing (dated)",
+    "url": "https://www.airbnb.co.uk/rooms/31207064?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "label": "Explore Suffolk NYE roundup",
+    "url": "https://www.exploresuffolk.co.uk/post/what-s-on-in-suffolk-new-year-s-eve-celebrations-and-things-to-do-in-january-2027"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "the-den-pudding-bag-cottage-exton",
+  "name": "The Den, Pudding Bag Cottage",
+  "unitName": "Self-contained studio with own entrance",
+  "country": "GB",
+  "region": "Rutland",
+  "locality": "Exton",
+  "lat": 52.703,
+  "lng": -0.6497,
+  "coordsPrecision": "approximate",
+  "type": "Studio annexe to a village cottage",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "exceptional value",
+   "thatched ironstone village",
+   "Rutland Water 5 minutes",
+   "vaulted ceiling",
+   "top 1% Guest favourite",
+   "self-catering"
+  ],
+  "distinctive": "A top-1% Airbnb 'Guest favourite' studio in one of Rutland's prettiest ironstone-and-thatch villages, five minutes from Rutland Water, for £250 all-in.",
+  "summary": "A vaulted, garden-view studio attached to a cottage in Exton, with its own entrance, a well-equipped kitchenette (hob, air fryer, espresso machine), central heating and spotless reviews (cleanliness 5.0). Exton is a postcard estate village of honey stone and thatch around a green, with parkland walks from the door and Rutland Water's north shore five minutes away. Modest in size but the best value-for-quality stay we found.",
+  "whyGo": [
+   "4.98 from 44 reviews, cleanliness 5.0, top 1% Guest favourite",
+   "£250 total for New Year",
+   "Beautiful village and Exton Park walks from the door",
+   "Rutland Water and Hambleton peninsula 5-11 minutes away",
+   "Finch's Arms (Hambleton), The Barnsdale and Greetham Valley all have confirmed NYE dinners or parties nearby"
+  ],
+  "drawbacks": [
+   "Parking is free but on the village street, not a private space",
+   "A studio: one room plus bathroom",
+   "Bed size is not stated on the listing (photos show a large double)",
+   "Village pub (Fox & Hounds) status is unclear: its website is parked and Tripadvisor flags a closure",
+   "No fireplace, hot tub or bath listed",
+   "The nearby NYE dinners are £85-150 a head; Rutland Water's New Year's Day dip is cancelled"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1093889017809427185?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:01:00Z",
+   "evidence": "Airbnb listing page opened with 31 Dec 2026 to 2 Jan 2027, 2 adults: booking panel showed '£250 total' with a Reserve button (16:54 and 17:01 UTC).",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 250,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 250,
+   "verified": true,
+   "includes": "2 nights for 2 adults, all Airbnb fees and cleaning as shown in the panel total",
+   "cancellation": "Partial refund if cancelled before check-in on 31 December",
+   "deposit": null,
+   "notes": "Total as displayed on the dated listing page."
+  },
+  "reviews": {
+   "score": 4.98,
+   "scale": 5,
+   "count": 44,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "1 bed, size not stated (photos show a large double)",
+   "bathroom": "Private bathroom inside the studio",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Central heating",
+   "kitchen": "Kitchenette with hob, air fryer and espresso machine",
+   "sizeSqm": null
+  },
+  "parking": "Free on-street parking outside (no private space)",
+  "privacy": "self-contained-suite",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No wellness facilities."
+  },
+  "checkIn": "Not shown on the page",
+  "checkOut": "Before 10:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1093889017809427185/original/014ca462-ad10-4271-aa9e-2c296da57f17.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1093889017809427185?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1093889017809427185/original/f3a975f2-52a0-4285-8d9f-c26f94eb5298.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1093889017809427185?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1093889017809427185/original/f43f6c3f-4fc1-473f-a1c6-f659f5b5f4fc.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1093889017809427185?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1093889017809427185/original/6ea66887-2154-4de3-9136-db20b5fc1a4c.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1093889017809427185?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1093889017809427185/original/460c71a4-e3d5-4796-9f0e-31454d8765c0.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1093889017809427185?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Oakham (castle hall, market place, Buttercross)",
+    "type": "town",
+    "lat": 52.67,
+    "lng": -0.73,
+    "driveMin": 9,
+    "distanceKm": 8.6,
+    "note": "Rutland's small county town.",
+    "newYear": "Fine for a wander; shop hours on New Year's Day not checked."
+   },
+   {
+    "name": "Hambleton peninsula, Rutland Water",
+    "type": "nature",
+    "lat": 52.6585,
+    "lng": -0.671,
+    "driveMin": 11,
+    "distanceKm": 9.9,
+    "note": "Lane and shore path round the peninsula in the middle of the reservoir.",
+    "newYear": "Park open daily except Christmas Day, car parks 9am-4pm in winter, so shore walks and Normanton Church (outside) are fine both days. Several cafes shut Dec-Mar; New Year's Day dip cancelled."
+   },
+   {
+    "name": "Normanton Church, Rutland Water",
+    "type": "viewpoint",
+    "lat": 52.6397,
+    "lng": -0.619,
+    "driveMin": 13,
+    "distanceKm": 11.9,
+    "note": "The half-drowned church on the south shore; best at sunset.",
+    "newYear": "Park open daily except Christmas Day, car parks 9am-4pm in winter, so shore walks and Normanton Church (outside) are fine both days. Several cafes shut Dec-Mar; New Year's Day dip cancelled."
+   },
+   {
+    "name": "Stamford",
+    "type": "town",
+    "lat": 52.652,
+    "lng": -0.48,
+    "driveMin": 17,
+    "distanceKm": 20.1,
+    "note": "One of England's finest stone towns.",
+    "newYear": "Fine for a wander on either day; no public NYE fireworks or town event found. Expect many independent shops to be shut on New Year's Day (not verified shop by shop)."
+   },
+   {
+    "name": "Burghley House park",
+    "type": "heritage",
+    "lat": 52.642,
+    "lng": -0.452,
+    "driveMin": 23,
+    "distanceKm": 24.0,
+    "note": "Deer park around the Elizabethan prodigy house.",
+    "newYear": "Parkland and visitor car park open daily 7am-dusk, free to walk. House and gardens are closed for winter (house reopens 6 Mar 2027); cafe opening over New Year is unclear, so check."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Finch's Arms, Hambleton",
+    "driveMin": 11,
+    "note": "Pub on the Hambleton peninsula with Rutland Water views. NYE page (linked from its Christmas 2026 page): GBP150pp, Champagne on arrival, 5-course dinner and live music. Page itself prints no year.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.finchsarms.co.uk/new-years-eve-2024"
+   },
+   {
+    "name": "The Barnsdale, Exton",
+    "driveMin": 4,
+    "note": "Country hotel ~5 min. New Year's House Party 31/12/2026: listed at GBP150, welcome drink then 5-course dinner 8:30pm, entertainment, midnight toast. Ticketed.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://discover-rutland.co.uk/event/new-years-house-party/"
+   },
+   {
+    "name": "The Olive Branch, Clipsham",
+    "driveMin": 10,
+    "note": "Acclaimed gastropub. Lunch only on NYE (tables 12-4pm, pub closes 6pm), so no NYE evening. New Year's Day: lunch Fri 1 Jan 2027, 12-4pm. Tel 01780 410355.",
+    "nyeStatus": "closed",
+    "source": "https://www.theolivebranchpub.com/christmas"
+   },
+   {
+    "name": "Fox & Hounds, Exton",
+    "driveMin": 5,
+    "note": "17th-century inn on the village green. Its old website domain is parked and Tripadvisor flags a closure, though social accounts exist. Current trading and NYE status not established. Listing describes it as the village pub, walkable.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.tripadvisor.com/Restaurant_Review-g190770-d2550455-Reviews-The_Fox_Hounds-Oakham_Rutland_England.html"
+   }
+  ],
+  "nye": {
+   "summary": "Rutland does New Year as ticketed dinners rather than street parties: the Finch's Arms at Hambleton, The Barnsdale (5-course house party) and Greetham Valley (£85, 4 courses and live entertainment) are all confirmed for 31 Dec and all need booking. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. New Year's Day is for a Rutland Water walk and lunch at the Olive Branch in Clipsham (a la carte 12-4pm).",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public NYE fireworks found for Oakham, Stamford, Rutland Water or Peterborough. Discover Rutland lists only ticketed hotel/golf-club parties for 31 Dec 2026, none mentioning fireworks.",
+    "source": "https://discover-rutland.co.uk/events/list/?tribe-bar-date=2026-12-30"
+   },
+   "events": [
+    {
+     "name": "New Year's Eve Party, Greetham Valley",
+     "status": "confirmed",
+     "detail": "Thu 31 Dec 2026, arrival 7pm, carriages 1am, GBP85pp: 4-course meal and live entertainment (Lily Von Rouge). About 10 min drive.",
+     "source": "https://www.theclubcompany.com/greetham-valley/event/new-years-eve-party"
+    },
+    {
+     "name": "New Year's House Party, The Barnsdale (Exton)",
+     "status": "confirmed",
+     "detail": "31/12/2026 from 7pm, listed cost GBP150. Whether open to non-residents is not stated.",
+     "source": "https://discover-rutland.co.uk/event/new-years-house-party/"
+    },
+    {
+     "name": "New Year's Eve Gala Ball, Rutland Hall Hotel",
+     "status": "confirmed",
+     "detail": "31 Dec 2026, 7pm-1am. Ticketed; price not shown on the listing. About 10 min drive.",
+     "source": "https://discover-rutland.co.uk/event/new-years-eve-gala-ball-at-rutland-hall/"
+    },
+    {
+     "name": "Rutland Water New Year's Day Dip - CANCELLED",
+     "status": "confirmed",
+     "detail": "Was 1 Jan 2027, 11am, Whitwell, GBP8.50. Rutland Water Park's Facebook post says cancelled due to low water levels; park open on New Year's Day for walks.",
+     "source": "https://www.facebook.com/rutlandwaterpark/posts/new-years-day-dip-cancelled-due-to-low-water-levels-at-rutland-water-were-sorry/1604144745076280/"
+    },
+    {
+     "name": "New Year's Day lunch, The Olive Branch (Clipsham)",
+     "status": "confirmed",
+     "detail": "Fri 1 Jan 2027, a la carte lunch, tables 12 noon-4pm. Book on 01780 410355.",
+     "source": "https://www.theolivebranchpub.com/christmas"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 2,
+   "area": 8,
+   "nye": 6.5
+  },
+  "sources": [
+   {
+    "label": "Airbnb listing (dated)",
+    "url": "https://www.airbnb.co.uk/rooms/1093889017809427185?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "label": "Discover Rutland events",
+    "url": "https://discover-rutland.co.uk/events/list/?tribe-bar-date=2026-12-30"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "cider-press-symonds-yat-west",
+  "name": "Converted Cider Press",
+  "unitName": "Entire stone barn for two",
+  "country": "GB",
+  "region": "Herefordshire (Wye Valley)",
+  "locality": "Symonds Yat West",
+  "lat": 51.8537,
+  "lng": -2.6507,
+  "coordsPrecision": "approximate",
+  "type": "Converted cider press barn",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "converted stone barn",
+   "bedroom cut into the rock",
+   "private woodland with deer",
+   "river valley views",
+   "fire pit",
+   "riverside pub on foot",
+   "Wye Valley"
+  ],
+  "distinctive": "An old stone cider press turned upside-down house in the Wye gorge, with the bedroom set into the hillside rock, valley views from the living room and private woodland where deer wander past.",
+  "summary": "A characterful stone barn above the River Wye at Symonds Yat West: living space and kitchen upstairs for the valley view, a cool, cave-like bedroom below set into the rock, a private patio with fire pit (logs supplied) and the hosts' private woodland behind. The riverside Ye Old Ferrie Inn is about ten minutes' walk and confirmed open on New Year's Eve until 10pm. The most distinctive building in our set, in the most dramatic scenery.",
+  "whyGo": [
+   "4.95 from 204 reviews, Guest favourite, Superhost",
+   "Unusual upside-down layout with a rock-walled bedroom",
+   "Gorge scenery: Symonds Yat Rock, Goodrich Castle and Monmouth all within 10 minutes",
+   "Fire pit with logs for a midnight toast",
+   "Walk to a 15th-century riverside inn that is confirmed open on 31 Dec"
+  ],
+  "drawbacks": [
+   "£425 is about £5 over the guide ceiling for this distance, so flagged as a stretch",
+   "Bed is a standard double, not a king",
+   "Bedroom set into the hillside will be darker and cooler than the rest of the house",
+   "Steep lanes and steps in the gorge; a dark walk back from the pub",
+   "The Ferrie Inn stops food at 8pm and closes at 10pm on NYE, so midnight is at home; the Saracens Head is daytime only that day",
+   "Cancellation terms were not displayed on the page",
+   "No hot tub or indoor fireplace listed"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:02:00Z",
+   "evidence": "Airbnb listing page opened with 31 Dec 2026 to 2 Jan 2027, 2 adults: booking panel showed '£425 total' with a Reserve button (16:54 and 17:02 UTC).",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 425,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 425,
+   "verified": true,
+   "includes": "2 nights for 2 adults, all Airbnb fees and cleaning as shown in the panel total; logs for the fire pit",
+   "cancellation": null,
+   "deposit": null,
+   "notes": "Total as displayed on the dated listing page. Cancellation policy text was not shown in the panel; check before booking."
+  },
+  "reviews": {
+   "score": 4.95,
+   "scale": 5,
+   "count": 204,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "1 double bed (plus sofa bed in the living room)",
+   "bathroom": "Private bathroom inside the barn",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Heating listed",
+   "kitchen": "Full kitchen; washer/dryer",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking adjacent to the Cider Press",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities; private patio with fire pit (logs provided) and BBQ, private woodland."
+  },
+  "checkIn": "15:00-19:00 (self check-in, lockbox)",
+  "checkOut": "Before 11:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/6c436877-7476-4353-bc19-6b3edde1be4b.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/d5864b50-460b-43c0-8b8a-a012770b8872.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/f62598fb-92c9-428b-a6e2-c00312a4336a.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/d8109498-6d27-422b-a9b9-77435700cada.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/c22ac15e-1b79-4ff6-81ca-81cd2f6b18ad.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/f7bb924e-09c8-4f98-ad2d-577d8362160a.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/935f7664-e136-4570-9811-7c55ff0288e0.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Monmouth and the Monnow Bridge",
+    "type": "town",
+    "lat": 51.812,
+    "lng": -2.715,
+    "driveMin": 8,
+    "distanceKm": 7.6,
+    "note": "Border town with a fortified medieval bridge.",
+    "newYear": "Town and Monnow Bridge are open-access either day; a NYE party is listed locally but not verified. Shop/cafe hours on New Year's Day unconfirmed."
+   },
+   {
+    "name": "Symonds Yat Rock viewpoint",
+    "type": "viewpoint",
+    "lat": 51.8405,
+    "lng": -2.6335,
+    "driveMin": 10,
+    "distanceKm": 6.1,
+    "note": "The famous view down the Wye's horseshoe bend.",
+    "newYear": "Forestry England: open every day except Christmas Day, 8am-5pm in winter; explicitly open 1 Jan 2027 with cafe 9am-4pm. Parking GBP 4 up to 2 hrs. 31 Dec cafe hours not stated."
+   },
+   {
+    "name": "Goodrich Castle",
+    "type": "heritage",
+    "lat": 51.876,
+    "lng": -2.615,
+    "driveMin": 10,
+    "distanceKm": 5.0,
+    "note": "Red sandstone castle ruin above the Wye.",
+    "newYear": "English Heritage opening table shows 10:00-16:00 on both Thursday (New Year's Eve) and Friday (New Year's Day); last entry 3.30pm. Doable either day."
+   },
+   {
+    "name": "Ross-on-Wye",
+    "type": "town",
+    "lat": 51.914,
+    "lng": -2.583,
+    "driveMin": 11,
+    "distanceKm": 11.7,
+    "note": "Hilltop market town over the river.",
+    "newYear": "Market town, walkable either day; no public NYE event confirmed beyond venue parties. Shop/cafe hours on New Year's Day unconfirmed."
+   },
+   {
+    "name": "Tintern Abbey",
+    "type": "heritage",
+    "lat": 51.697,
+    "lng": -2.677,
+    "driveMin": 26,
+    "distanceKm": 24.5,
+    "note": "Great roofless Cistercian abbey beside the Wye.",
+    "newYear": "Cadw: open 10am-4pm on 31 Dec and 2 Jan (last admission 30 min before close); closed 1 January. Scaffolding on the church for conservation work."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ye Old Ferrie Inn, Symonds Yat West",
+    "driveMin": 2,
+    "note": "15th-century riverside inn. Festive hours: Thu 31 Dec open 11am-10pm, food 12pm-8pm (so not a midnight venue). 1-3 Jan open from 11am, food 12-8pm. Tables booked via its app. About 10 minutes on foot per the listing.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.yeoldferrieinn.com/"
+   },
+   {
+    "name": "Meyrick Arms (formerly Ye Hostelrie), Goodrich",
+    "driveMin": 5,
+    "note": "Pub with rooms, c.10 min. NYE 'Thursday 31 December': fizz, set menu, GBP 59.95pp, dinner from 6pm, last tables 8pm, open to 12.30am. Year not printed on page; availability not checked.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://meyrickarms.com/new-years-eve"
+   },
+   {
+    "name": "The Saracens Head Inn, Symonds Yat East",
+    "driveMin": 11,
+    "note": "Riverside inn by the hand ferry. Christmas & New Year times 2026/27 list 'Thursday 31st December: 10.30~4.30pm' and New Year's Day 10.30~4.30pm: daytime only, not open NYE evening.",
+    "nyeStatus": "closed",
+    "source": "https://www.saracensheadinn.co.uk/christmas-new-year-opening-times-2026/"
+   }
+  ],
+  "nye": {
+   "summary": "Early dinner at the riverside Ferrie Inn (food until 8pm) or the Meyrick Arms set dinner at Goodrich (£59.95pp), then back for the fire pit at midnight. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. Symonds Yat Rock (cafe 9am-4pm) and Goodrich Castle (10-4) are both open on New Year's Day; Tintern Abbey is closed on 1 Jan.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public NYE 2026 fireworks found for Symonds Yat, Ross-on-Wye, Monmouth or the Forest of Dean. Visit Dean Wye listings show none; local events are parties/ceremonies.",
+    "source": "https://www.visitdeanwye.co.uk/whats-on"
+   },
+   "events": [
+    {
+     "name": "New Year's Eve party, Bells Hotel & Country Club, Coleford",
+     "status": "confirmed",
+     "detail": "SoGlos NYE 2026 guide (published 22 Dec 2026): charity party for Great Oaks Hospice with buffet, disco, prosecco. Price not stated. No fireworks mentioned. c.15 min.",
+     "source": "https://www.soglos.com/hot-list/entertainment/fabulous-ways-to-celebrate-new-years-eve-in-gloucestershire/22333/"
+    },
+    {
+     "name": "New Year's Eve Earth Celebration, EarthHeart, Forest of Dean",
+     "status": "confirmed",
+     "detail": "SoGlos NYE 2026 guide: outdoor fires, music, singing, ceremony and food. Price, times and exact location not stated. No fireworks mentioned.",
+     "source": "https://www.soglos.com/hot-list/entertainment/fabulous-ways-to-celebrate-new-years-eve-in-gloucestershire/22333/"
+    },
+    {
+     "name": "New Year's Eve Bash, The New Harp Inn, Hoarwithy",
+     "status": "confirmed",
+     "detail": "Third-party listing: Thu 31 Dec 2026, 8pm; also 'New Year Day Brunch and Lunch' Fri 1 Jan 11am at Hoarwithy. Details/price not checked. c.25 min.",
+     "source": "https://allevents.in/hereford/new-year"
+    },
+    {
+     "name": "Club 22, The Old Conservative Club, Ross-on-Wye",
+     "status": "possible",
+     "detail": "Eventbrite search snippet only: 'Thu 31 Dec, 21:00', from GBP 22.38. Year and details not verified on the event page.",
+     "source": "https://www.eventbrite.co.uk/b/united-kingdom--ross-on-wye/holiday/new-years-eve/"
+    },
+    {
+     "name": "Festive Forest (underground, Clearwell Caves) - daytime 31 Dec",
+     "status": "confirmed",
+     "detail": "Visit Dean Wye lists Festive Forest on 31 December 2026 from 10am (booking link points to Clearwell Caves). Nothing listed for 1 January.",
+     "source": "https://www.visitdeanwye.co.uk/events/festive-forest"
+    },
+    {
+     "name": "New Year's Day: Symonds Yat Rock and cafe open; Goodrich Castle open",
+     "status": "confirmed",
+     "detail": "Forestry England: Yat Rock open 1 Jan 2027, cafe 9am-4pm. English Heritage: Goodrich Castle 10:00-16:00 on New Year's Day. No organised NYD walk found. Tintern Abbey closed 1 Jan.",
+     "source": "https://www.forestryengland.uk/symonds-yat-rock"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 8.5,
+   "nye": 6
+  },
+  "sources": [
+   {
+    "label": "Airbnb listing (dated)",
+    "url": "https://www.airbnb.co.uk/rooms/44112294?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   },
+   {
+    "label": "Visit Dean Wye what's on",
+    "url": "https://www.visitdeanwye.co.uk/whats-on"
+   }
+  ],
+  "stretch": true
+ },
+ {
+  "id": "old-white-hart-lyddington",
+  "name": "Old White Hart",
+  "unitName": "Superior Queen Room with spa bath",
+  "country": "GB",
+  "region": "Rutland",
+  "locality": "Lyddington",
+  "lat": 52.5645,
+  "lng": -0.711,
+  "coordsPrecision": "exact",
+  "type": "17th-century village inn with rooms",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "17th-century inn",
+   "ironstone village",
+   "spa bath in room",
+   "restaurant and bar downstairs",
+   "NYE dinner with dancing on site",
+   "under 100 miles",
+   "last room"
+  ],
+  "distinctive": "A honey-stone 17th-century inn on the green of a conservation village, with beams, real ales, its own New Year's Eve dinner with dancing downstairs and a spa-bath room upstairs.",
+  "summary": "A proper English country inn in Lyddington, one of Rutland's best-preserved ironstone villages: beams, a bar with real ales, a restaurant using produce from its own gardens, and a handful of rooms. The Superior Queen Room has an extra-large double and an ensuite spa bath. The inn is advertising New Year's Eve at £75 a head with dancing, so the whole evening can happen under one roof with no driving, and at 2h06 it is the joint-shortest journey in our set.",
+  "whyGo": [
+   "New Year's Eve dinner with dancing downstairs, bed upstairs, no taxi needed",
+   "Spa bath in the room",
+   "9.2 from 144 Booking reviews; couples rate the location 9.6",
+   "Lovely stone village; Uppingham 5 minutes, Rutland Water 19",
+   "Only 92 miles from Islington"
+  ],
+  "drawbacks": [
+   "Last room of this type (and one Standard King at £290)",
+   "NYE dinner is £75pp on top; the inn does not say whether it is compulsory for room guests, so ring to confirm and to book a table",
+   "Free-cancellation window closes on 29 Dec, so treat it as non-refundable",
+   "Booking.com does not show breakfast as included (the inn says breakfast is included when booked direct)",
+   "Rooms above a pub on a party night: expect noise until late",
+   "On 1 Jan the inn serves lunch only; the Lake Isle in Uppingham is closed until 5 Jan",
+   "Booking.com's room data lists a 'private hot tub' but the live page shows only a spa bath: assume an in-room whirlpool bath, not an outdoor tub"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+   "altUrls": [
+    "https://www.oldwhitehart.co.uk/"
+   ]
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:02:00Z",
+   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Superior Queen Room £300 incl. taxes, 'We have 1 left'; Standard King Room £290, 1 left (16:54 and 17:02 UTC).",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 300,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 300,
+   "verified": true,
+   "includes": "2 nights, room only, taxes and charges included",
+   "cancellation": "Free cancellation only before 29 December 2026 (effectively non-refundable now); pay online",
+   "deposit": null,
+   "notes": "NYE dinner with dancing is advertised at £75 per person (£150 for two); not confirmed as compulsory, so not added to the total. If required the total becomes £450. Standard King Room is £290."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 144,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 extra-large double bed",
+   "bathroom": "Ensuite bathroom with spa bath",
+   "bathtub": true,
+   "shower": null,
+   "heating": null,
+   "kitchen": "None (tea/coffee maker)",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site (per the inn's description); EV charging point",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": true,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "In-room spa (whirlpool) bath in the Superior Queen Room. No spa, sauna or outdoor hot tub."
+  },
+  "checkIn": "15:00-22:30 (tell the inn your arrival time)",
+  "checkOut": "Until 11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/654483025.jpg?k=eae4c27aa38601dcbfc955b58f0200b88bb8251f0fcd70abee7cab5e9812b4c1&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655810629.jpg?k=0e2e06b3e8cd029e349bbd1782a3a0b12a7754b6f87e95f69ef590a11db68a00&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/655810702.jpg?k=1335e490df7ae616b637a2961174d0e13f4a00a134701b99cc8ead12509bd0ff&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/664409261.jpg?k=fe41b4190bd31f487445aad5787ce54185265a99e868e16c1ee4bc49c5b26f06&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/664409267.jpg?k=334c2b842623659ac3eabdaac312a9dc9849986069dea4b38c8f42447ec10682&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/664409197.jpg?k=6893ea00b56c2c5545be03060ac722e5d73d0a1eff75f77acdf425f7273493c2&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/664409220.jpg?k=36c8fb6a2be4afdb04bf53890b6222fecc41184f163ee6df10907416d6ce3cbd&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Uppingham",
+    "type": "town",
+    "lat": 52.589,
+    "lng": -0.722,
+    "driveMin": 5,
+    "distanceKm": 3.3,
+    "note": "Small market town of bookshops, galleries and the school.",
+    "newYear": "Small market town, fine for a short stroll and galleries on 31 Dec (Goldmark exhibition listed to 31 Dec). The Lake Isle is closed 26 Dec-5 Jan; shop opening on New Year's Day is unconfirmed."
+   },
+   {
+    "name": "Harringworth (Welland) Viaduct",
+    "type": "viewpoint",
+    "lat": 52.568,
+    "lng": -0.652,
+    "driveMin": 8,
+    "distanceKm": 6.3,
+    "note": "82 brick arches striding across the Welland valley.",
+    "newYear": "Open countryside; viewable any day from the lanes and footpaths."
+   },
+   {
+    "name": "Oakham",
+    "type": "town",
+    "lat": 52.67,
+    "lng": -0.73,
+    "driveMin": 16,
+    "distanceKm": 13.2,
+    "note": "Rutland's county town with its castle hall of horseshoes.",
+    "newYear": "Fine for a wander; shop hours on New Year's Day not checked."
+   },
+   {
+    "name": "Normanton Church, Rutland Water",
+    "type": "viewpoint",
+    "lat": 52.6397,
+    "lng": -0.619,
+    "driveMin": 19,
+    "distanceKm": 15.1,
+    "note": "The half-drowned church on the reservoir's south shore.",
+    "newYear": "Park open daily except Christmas Day, car parks 9am-4pm in winter, so shore walks and Normanton Church (outside) are fine both days. Several cafes shut Dec-Mar; New Year's Day dip cancelled."
+   },
+   {
+    "name": "Stamford",
+    "type": "town",
+    "lat": 52.652,
+    "lng": -0.48,
+    "driveMin": 25,
+    "distanceKm": 22.4,
+    "note": "One of England's finest stone towns.",
+    "newYear": "Fine for a wander on either day; no public NYE fireworks or town event found. Expect many independent shops to be shut on New Year's Day (not verified shop by shop)."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Old White Hart (the inn itself), Lyddington",
+    "driveMin": 0,
+    "note": "Homepage: 'New Years Eve Bookings - GBP75 per head with Dancing'; 2026 flyer lists NYE 'Special Menu'. Book by phone 01572 821703.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.oldwhitehart.co.uk/"
+   },
+   {
+    "name": "Marquess of Exeter, Lyddington",
+    "driveMin": 1,
+    "note": "Thatched pub a short walk up Main St. 'Christmas and NYE' page promises a NYE celebration with special menu but says 'Menu Coming Soon'; no year, price or times. Tel 01572 822477. Two minutes' walk along Main Street.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://marquessofexeter.com/christmas-nye/"
+   },
+   {
+    "name": "The Lake Isle, Uppingham",
+    "driveMin": 5,
+    "note": "2 AA rosette restaurant with rooms, ~7 min. Site says 'closed from 26th December until the evening of 5th January'.",
+    "nyeStatus": "closed",
+    "source": "https://lakeisle.co.uk/"
+   }
+  ],
+  "nye": {
+   "summary": "The evening is on site: the inn advertises New Year's Eve at £75 per head with a special menu and dancing. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. On New Year's Day the inn does lunch only. Lyddington Bede House is closed for winter, so the day is for Rutland Water, Uppingham or Stamford.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public NYE fireworks found for Uppingham, Oakham, Stamford, Rutland Water or Peterborough. Discover Rutland lists only ticketed hotel parties for 31 Dec 2026, none mentioning fireworks.",
+    "source": "https://discover-rutland.co.uk/events/list/?tribe-bar-date=2026-12-30"
+   },
+   "events": [
+    {
+     "name": "New Year's Eve dinner with dancing at the Old White Hart",
+     "status": "confirmed",
+     "detail": "GBP75 per head with dancing, special menu. Homepage does not print the year but sits beside the Christmas 2026 menu (page updated Nov 2026).",
+     "source": "https://www.oldwhitehart.co.uk/"
+    },
+    {
+     "name": "New Year's Eve Gala Ball, Rutland Hall Hotel (Oakham)",
+     "status": "confirmed",
+     "detail": "31 Dec 2026, 7pm-1am. Ticketed; price not shown on the listing. About 25 min drive.",
+     "source": "https://discover-rutland.co.uk/event/new-years-eve-gala-ball-at-rutland-hall/"
+    },
+    {
+     "name": "Rutland Water New Year's Day Dip - CANCELLED",
+     "status": "confirmed",
+     "detail": "Planned for 1 Jan 2027, 11am at Whitwell. Rutland Water Park's Facebook post says it is cancelled due to low water levels; the park itself is open on New Year's Day.",
+     "source": "https://www.facebook.com/rutlandwaterpark/posts/new-years-day-dip-cancelled-due-to-low-water-levels-at-rutland-water-were-sorry/1604144745076280/"
+    },
+    {
+     "name": "Old White Hart on New Year's Day",
+     "status": "confirmed",
+     "detail": "Inn's 2026 Christmas flyer: 'New Year's Day - Lunch only'. No dinner service on 1 Jan.",
+     "source": "https://oldwhitehart.co.uk/wp-content/uploads/2026/09/Christmas-Menu-2026.pdf"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 4,
+   "area": 7.5,
+   "nye": 7.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing (dated)",
+    "url": "https://www.booking.com/hotel/gb/old-white-hart.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "label": "Old White Hart website (NYE)",
+    "url": "https://www.oldwhitehart.co.uk/"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "winsley-park-farm-leominster",
+  "name": "Winsley Park Farm",
+  "unitName": "Deluxe King Room with lake view and terrace",
+  "country": "GB",
+  "region": "Herefordshire",
+  "locality": "Hope under Dinmore, near Leominster",
+  "lat": 52.1701,
+  "lng": -2.7565,
+  "coordsPrecision": "exact",
+  "type": "Farmhouse bed and breakfast",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "perfect 10 review score",
+   "lake view room",
+   "private terrace",
+   "breakfast included",
+   "farm setting",
+   "40 sqm room",
+   "black-and-white villages"
+  ],
+  "distinctive": "A perfect 10.0 on Booking.com from 39 reviews: a big lake-view room with its own terrace on a Herefordshire farm, with breakfast that guests rave about.",
+  "summary": "A farmhouse B&B outside Leominster where every review category scores 9.9 or 10. The Deluxe King Room is 40 square metres with a view over the farm's lake, a terrace, bathrobes and fridge, and breakfast is included. There is a guest lounge and games room and a garden to wander. It is a calm, comfortable, beautifully looked-after base for Herefordshire's black-and-white villages, Ludlow and Hereford rather than a party destination.",
+  "whyGo": [
+   "10.0 from 39 reviews, with 9.9-10 in every category",
+   "Large room (431 sq ft) with lake view and its own terrace",
+   "Breakfast included in £351",
+   "Croft Castle and Ludlow Castle are both open on New Year's Day",
+   "Queenswood Country Park 7 minutes for a New Year's Day walk"
+  ],
+  "drawbacks": [
+   "A room in a B&B, not a self-contained place",
+   "Check-in window is tight (16:00-18:00) and check-out is by 10:00",
+   "Nothing on site in the evening: the nearest confirmed NYE dinner is the Riverside at Aymestrey (£80pp tasting menu, 24 minutes); the Lamb at Stoke Prior is open until 1am but stops food at 2:30pm",
+   "Non-refundable at this price",
+   "No spa, hot tub or fireplace listed",
+   "Bath or shower type not stated"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:02:00Z",
+   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Deluxe King Room £351 incl. taxes (non-refundable, breakfast included); King Room with Garden View £390 (16:54 and 17:02 UTC).",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 351,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 351,
+   "verified": true,
+   "includes": "2 nights for 2 adults with breakfast, taxes and charges included",
+   "cancellation": "Non-refundable; pay online. A second rate at £365 was shown with free cancellation only before 29 December 2026.",
+   "deposit": null,
+   "notes": "King Room with Garden View is £390 non-refundable or £406."
+  },
+  "reviews": {
+   "score": 10.0,
+   "scale": 10,
+   "count": 39,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 large double (king) bed",
+   "bathroom": "Private bathroom with bathrobes",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Heating (listed on Booking.com)",
+   "kitchen": "None (tea/coffee maker and fridge)",
+   "sizeSqm": 40
+  },
+  "parking": "Free private parking on site",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No wellness facilities; guest lounge, games room, garden and terrace."
+  },
+  "checkIn": "16:00-18:00",
+  "checkOut": "08:00-10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/369190287.jpg?k=bb3e6d62a12ef71235b979a8c48a986805959fe25453f7358d275498a6536cb0&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494837070.jpg?k=551dca5b2597db4a3c20e310731c204a1fb428bd32e1e3495c279680396fafaa&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494837048.jpg?k=9771688643032f098ab7463555f094bd317f82ee21e44095ca2ba215b1a3e59f&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494840519.jpg?k=5b61eae8fea3ff5b32417064286f9f2320e65df0a2f6d020d52290e104bdd639&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/369196995.jpg?k=2608305723ed65c4e7dd5cee1109d2c0b25cce944bccb7cfa011fed82e47a4ab&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494846868.jpg?k=7d0b61616811a7ac3eccfe92ea542954052a2ccc7d640dff426c0197a7f33895&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494837040.jpg?k=57311372b1789642719e27633ae2ac2a5cb2a84352aceff6f9caf2a253ec028a&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Queenswood Country Park and Arboretum",
+    "type": "nature",
+    "lat": 52.156,
+    "lng": -2.73,
+    "driveMin": 7,
+    "distanceKm": 3.9,
+    "note": "Hilltop arboretum and ancient woodland with a long view to the Malverns and Black Mountains.",
+    "newYear": "Herefordshire Wildlife Trust describes pay-before-you-leave parking, toilets, cafe and visitor centre; outdoor access should be fine, but New Year cafe/visitor-centre hours unconfirmed."
+   },
+   {
+    "name": "Leominster",
+    "type": "town",
+    "lat": 52.228,
+    "lng": -2.738,
+    "driveMin": 12,
+    "distanceKm": 11.9,
+    "note": "Antiques town with a priory church.",
+    "newYear": "Walkable either day; expect antique shops shut on New Year's Day (not checked)."
+   },
+   {
+    "name": "Hereford Cathedral",
+    "type": "heritage",
+    "lat": 52.054,
+    "lng": -2.716,
+    "driveMin": 21,
+    "distanceKm": 18.2,
+    "note": "Norman cathedral, home of the Mappa Mundi.",
+    "newYear": "Cathedral site gives Mon-Sat 7.30am-5pm with no New Year exception stated. Mappa Mundi & Chained Library is closed New Year's Day and all January 2027, so go on 31 Dec (normally 10am-4.30pm; 31 Dec hours unconfirmed)."
+   },
+   {
+    "name": "Weobley",
+    "type": "village",
+    "lat": 52.159,
+    "lng": -2.875,
+    "driveMin": 22,
+    "distanceKm": 22.5,
+    "note": "The pick of the black-and-white timbered villages.",
+    "newYear": "Open-access villages, fine for a stroll either day. Pub, cafe and shop hours on 31 Dec/1 Jan unconfirmed."
+   },
+   {
+    "name": "Croft Castle and parkland",
+    "type": "heritage",
+    "lat": 52.285,
+    "lng": -2.808,
+    "driveMin": 26,
+    "distanceKm": 20.7,
+    "note": "National Trust castle with ancient chestnut avenues.",
+    "newYear": "NT lists park and garden 09:00-16:00, castle from 11:00 (last entry 3pm), tea-room 10:00-15:30 for 28 Dec; a castle event is listed 1-3 Jan 11:00-16:00, so New Year's Day is open. 31 Dec hours not individually confirmed."
+   },
+   {
+    "name": "Ludlow",
+    "type": "town",
+    "lat": 52.367,
+    "lng": -2.718,
+    "driveMin": 26,
+    "distanceKm": 27.5,
+    "note": "Castle, market square and one of England's best small-town food scenes.",
+    "newYear": "Castle calendar shows 10am-4pm (last entry 3.15pm) on 31 Dec, 1 Jan and 2 Jan, with the Avenue of Christmas Trees until 3 Jan. Town shop/cafe hours on New Year's Day unconfirmed."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Lamb Inn, Stoke Prior (near Leominster)",
+    "driveMin": 12,
+    "note": "Village pub c.10 min away. Festive hours posted 20 Dec 2026: NYE open 12pm-1am but food served 12-2:30pm only (no evening food listed). New Year's Day closed.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.facebook.com/61573201964154/posts/heres-a-reminder-of-our-open-hours-for-the-festive-period-please-take-note-of-th/122222560340773398/"
+   },
+   {
+    "name": "The Riverside Inn, Aymestrey",
+    "driveMin": 24,
+    "note": "Well-regarded 16th-century riverside inn, c.25 min. 'New Year's Eve 2026' seven-course tasting menu, GBP 80pp incl. midnight fizz; GBP 40pp deposit; limited spaces, availability not checked.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://riversideaymestrey.co.uk/events/"
+   },
+   {
+    "name": "England's Gate Inn, Bodenham",
+    "driveMin": 10,
+    "note": "16th-century country pub c.10 min. No NYE notice found; regular Thursday hours are bar 4-10pm, kitchen 5.30-8.30pm. Tel 01568 797286.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.englandsgate.co.uk/"
+   }
+  ],
+  "nye": {
+   "summary": "A quiet New Year. For a celebration dinner the Riverside Inn at Aymestrey has a seven-course New Year's Eve tasting menu at £80pp (24 minutes; book, and agree a late return with the B&B). The Lamb at Stoke Prior is open until 1am for drinks. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. New Year's Day is well served: Croft Castle's Victorian Christmas (11-4) and Ludlow Castle (10-4) are both open.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public NYE 2026 fireworks display found for Leominster, Hereford or Ludlow. Hereford listings show venue parties only.",
+    "source": "https://allevents.in/hereford/new-year"
+   },
+   "events": [
+    {
+     "name": "Hereford NYE venue parties (e.g. Alternative NYE @ The Jam Factory, 8pm)",
+     "status": "confirmed",
+     "detail": "Third-party listing shows several Hereford venue parties on Thu 31 Dec 2026 (Jam Factory 8pm, others 7pm-9.30pm). No fireworks or public celebration listed. c.20 min drive.",
+     "source": "https://allevents.in/hereford/new-year"
+    },
+    {
+     "name": "The Lamb Inn, Stoke Prior - open until 1am on NYE",
+     "status": "confirmed",
+     "detail": "Pub's own festive hours (posted 20 Dec 2026) show New Year's Eve open 12pm-1am. No ticket or entertainment details seen.",
+     "source": "https://www.facebook.com/61573201964154/posts/heres-a-reminder-of-our-open-hours-for-the-festive-period-please-take-note-of-th/122222560340773398/"
+    },
+    {
+     "name": "New Year's Day: A Victorian Christmas in the castle, Croft Castle (NT)",
+     "status": "confirmed",
+     "detail": "National Trust lists the event on 1, 2 and 3 January 2027, 11:00-16:00. Normal admission applies. c.20 min drive.",
+     "source": "https://www.nationaltrust.org.uk/visit/worcestershire-herefordshire/croft-castle-and-parkland/events/14bbba37-34f5-4df5-8bfb-8d0b976ccabb"
+    },
+    {
+     "name": "New Year's Day: Ludlow Castle open, Avenue of Christmas Trees",
+     "status": "confirmed",
+     "detail": "Castle calendar shows 10am-4pm (last entry 3.15pm) on 31 Dec, 1 Jan and 2 Jan. Avenue of Christmas Trees runs 28 Nov 2026 - 3 Jan 2027. c.30 min drive.",
+     "source": "https://www.ludlowcastle.com/visit-us/opening-times-prices-book-tickets/"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 7,
+   "nye": 5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing (dated)",
+    "url": "https://www.booking.com/hotel/gb/winsley-park-farm-leominster.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "tirah-guest-house-aldringham",
+  "name": "Tirah Guest House",
+  "unitName": "Superior King Room",
+  "country": "GB",
+  "region": "Suffolk (Heritage Coast)",
+  "locality": "Aldringham, near Aldeburgh",
+  "lat": 52.1824,
+  "lng": 1.5796,
+  "coordsPrecision": "exact",
+  "type": "Four-star bed and breakfast",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "Suffolk Heritage Coast",
+   "9.8 review score",
+   "breakfast included",
+   "walk-in shower",
+   "Aldeburgh 5 minutes",
+   "Thorpeness 5 minutes",
+   "last rooms"
+  ],
+  "distinctive": "A 9.8-rated four-star guest house five minutes from both Aldeburgh's shingle beach and Thorpeness Meare, with an 'exceptional' breakfast included.",
+  "summary": "A small, immaculate guest house in the hamlet of Aldringham, between Aldeburgh and Thorpeness. The Superior King Room (20 sq m) has an extra-large double, garden view, seating area and a private bathroom with walk-in shower; breakfast is included and rated exceptional. The draw is the location: winter walks on Aldeburgh beach, Snape Maltings (open both days) ten minutes away and a village pub about 600 metres down the road.",
+  "whyGo": [
+   "9.8 from 126 Booking reviews",
+   "Breakfast included in £330",
+   "Best coastal location in our set: Aldeburgh and Thorpeness both 5 minutes",
+   "Snape Maltings shops and cafes confirmed open 31 Dec and 1 Jan",
+   "Free private parking; pub within a short walk"
+  ],
+  "drawbacks": [
+   "A B&B room, not a private retreat; no wellness facilities",
+   "Last room of each type",
+   "Free-cancellation window closes on 29 Dec, so treat as non-refundable",
+   "Check-in only 16:00-18:30; check-out by 10:00",
+   "No NYE opening confirmed for any nearby restaurant (Aldeburgh restaurants and the village pub need a phone call)",
+   "The only midnight fireworks nearby are for Thorpeness Country Club's hotel-package guests"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:02:00Z",
+   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Superior King Room £330 incl. taxes with breakfast, 'We have 1 left'; Double Room - Ground Floor £320, 1 left (16:55 and 17:02 UTC).",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 330,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 330,
+   "verified": true,
+   "includes": "2 nights for 2 adults with breakfast, taxes and charges included",
+   "cancellation": "Free cancellation only before 29 December 2026 (effectively non-refundable from then); pay the property before arrival",
+   "deposit": null,
+   "notes": "Ground-floor Double Room is £320 with breakfast."
+  },
+  "reviews": {
+   "score": 9.8,
+   "scale": 10,
+   "count": 126,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 extra-large double bed",
+   "bathroom": "Private bathroom with walk-in shower",
+   "bathtub": null,
+   "shower": true,
+   "heating": "Heating (listed on Booking.com)",
+   "kitchen": "None (kettle)",
+   "sizeSqm": 20
+  },
+  "parking": "Free private parking on site",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No wellness facilities; garden, terrace and guest lounge."
+  },
+  "checkIn": "16:00-18:30",
+  "checkOut": "09:30-10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/89233935.jpg?k=c311dcc407305e392eefa157f97f94e565bece298a5a4ceb3f1ae159da347632&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/300681313.jpg?k=2e28c3c2dcc0a1a6cf7898fa7959a569b20f35c0a8b37b81ce7a4fa2806acf9d&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/300681383.jpg?k=706e47f1fea6b1313c3b5c9e86f34e29fb942c477dc35d0c02cf5640e0c4fb60&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/300765888.jpg?k=c53f5d21ed7f2a1856d33c980bed20dd654dde5709e87aaf0090d083b39c5ce3&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/300765771.jpg?k=d3337b417a57e40d7a8b00be19f4819adc0fb778bea28a97507f09f3e6bf8e3e&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/300681325.jpg?k=534832036f641ffecc1fa2e9de81fc8edfa8fa72d701cb4a968244505e770720&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/818787743.jpg?k=df89042e1d113a6f0ebbcc398f7de9aa7231f97b390b66ae2359b596ecf4c492&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Aldeburgh (beach, Moot Hall, the Scallop)",
+    "type": "coast",
+    "lat": 52.153,
+    "lng": 1.601,
+    "driveMin": 5,
+    "distanceKm": 3.8,
+    "note": "Shingle beach, fishermen's huts and a handsome high street.",
+    "newYear": "Seafront and beach are open public space both days; shop hours for 31 Dec and 1 Jan are unconfirmed (no source found), so expect some closures on New Year's Day."
+   },
+   {
+    "name": "Thorpeness Meare and the House in the Clouds",
+    "type": "village",
+    "lat": 52.181,
+    "lng": 1.613,
+    "driveMin": 5,
+    "distanceKm": 4.2,
+    "note": "Edwardian fantasy holiday village round a boating lake.",
+    "newYear": "Unconfirmed: no winter or New Year information found; treat as a lakeside walk only and do not count on boat hire or the cafe."
+   },
+   {
+    "name": "Snape Maltings",
+    "type": "heritage",
+    "lat": 52.164,
+    "lng": 1.496,
+    "driveMin": 10,
+    "distanceKm": 9.1,
+    "note": "Concert hall, shops and cafes in Victorian maltings beside the reed beds.",
+    "newYear": "Open both days: shops 10am-4.30pm, Malt cafe 9am-5pm, River View Cafe 11.30am-3.30pm (snapemaltings.co.uk/opening-hours; year not printed, page dated 2026)."
+   },
+   {
+    "name": "Orford village and quay",
+    "type": "village",
+    "lat": 52.095,
+    "lng": 1.535,
+    "driveMin": 23,
+    "distanceKm": 21.9,
+    "note": "Castle keep, smokehouses and a quay looking across to Orford Ness.",
+    "newYear": "Unconfirmed: not checked this session. The village and quay are walkable; do not assume the National Trust ferry to Orford Ness runs in midwinter."
+   },
+   {
+    "name": "Framlingham Castle",
+    "type": "heritage",
+    "lat": 52.2243,
+    "lng": 1.3467,
+    "driveMin": 24,
+    "distanceKm": 22.7,
+    "note": "Curtain-walled castle above a market town.",
+    "newYear": "Open 10:00-16:00 on both Thu 31 Dec 2026 and Fri 1 Jan 2027 per the English Heritage calendar. Adult about GBP14.50-16 on the day, free for members."
+   },
+   {
+    "name": "Southwold",
+    "type": "coast",
+    "lat": 52.327,
+    "lng": 1.68,
+    "driveMin": 29,
+    "distanceKm": 25.2,
+    "note": "Pier, lighthouse and beach huts.",
+    "newYear": "Town and beach walkable both days. Pier opening-hours page is down (call 01502 722105); an unverified post suggests it closes 3pm NYE, 4pm NYD. New Year's Day concert 3pm, St Edmund's."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Parrot & Punchbowl, Aldringham",
+    "driveMin": 2,
+    "note": "Village pub a short walk/drive from Tirah; CAMRA-listed. No NYE 2026 page or holiday hours found; phone to check.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://camra.org.uk/pubs/parrot-punchbowl-aldringham-183092"
+   },
+   {
+    "name": "The Dolphin Inn, Thorpeness",
+    "driveMin": 5,
+    "note": "Village inn about 5 min drive. Nothing found on NYE 2026 opening or menu; not verified this session.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "The Lighthouse, Aldeburgh",
+    "driveMin": 5,
+    "note": "Long-standing High Street restaurant (reviews show it trading in 2026). No NYE 2026 menu or hours found.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A coastal New Year built around walks and a good dinner, but nothing nearby is confirmed open on the night yet: ring the Parrot & Punchbowl (two minutes away) and the Aldeburgh restaurants before committing. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. Thorpeness Country Club's party has midnight fireworks on the lawn but is sold as a hotel package from £468 a room; you may be able to see them from the village. Snape Maltings is open both days.",
+   "fireworks": {
+    "status": "possible",
+    "detail": "No public NYE 2026 display found for Aldeburgh, Southwold or Woodbridge. Thorpeness Country Club's NYE 2026 party ends with fireworks on the lawn just before midnight (party guests).",
+    "source": "https://www.thorpeness.co.uk/christmas/new-years-eve"
+   },
+   "events": [
+    {
+     "name": "Thorpeness Country Club New Year's Eve party",
+     "status": "confirmed",
+     "detail": "31 Dec 2026: supper, live music (Cosmic Girls), Champagne and fireworks at midnight. Listed as a one-night hotel package, rooms from £468.",
+     "source": "https://www.thorpeness.co.uk/christmas/new-years-eve"
+    },
+    {
+     "name": "Southwold New Year's Day Concert 2027",
+     "status": "possible",
+     "detail": "Listing titled 'Southwold New Year's Day Concert 2027' at Bartholomew Green, Southwold; page blocked (403) so time and price unconfirmed.",
+     "source": "https://list.co.uk/whats-on/3167849-southwold-new-year-s-day-concert-2027"
+    },
+    {
+     "name": "Aldeburgh New Year's Day dip",
+     "status": "possible",
+     "detail": "No 1 Jan 2027 swim found. Aldeburgh's charity swim is normally on Boxing Day (opposite Moot Hall), so do not count on one.",
+     "source": "https://www.entrycentral.com/boxingdayswim"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 7,
+   "wellness": 2,
+   "area": 8.5,
+   "nye": 5.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing (dated)",
+    "url": "https://www.booking.com/hotel/gb/tirah-guest-house.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "label": "Thorpeness NYE",
+    "url": "https://www.thorpeness.co.uk/christmas/new-years-eve"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "red-lion-inn-partney",
+  "name": "The Red Lion Inn, Partney",
+  "unitName": "King Room",
+  "country": "GB",
+  "region": "Lincolnshire Wolds",
+  "locality": "Partney, near Spilsby",
+  "lat": 53.1931,
+  "lng": 0.1104,
+  "coordsPrecision": "exact",
+  "type": "Village inn with rooms",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "exceptional value",
+   "9.8 review score",
+   "breakfast included",
+   "pub restaurant downstairs",
+   "Lincolnshire Wolds",
+   "big skies",
+   "off the tourist map"
+  ],
+  "distinctive": "A 9.8-rated village inn on the edge of the Lincolnshire Wolds at £240 for both nights with an 'exceptional' breakfast: the cheapest verified stay in our set.",
+  "summary": "A traditional inn in a historic building at Partney, where the Wolds meet the coastal marsh. Rooms are compact (15 sq m) with an extra-large double and private bathroom, and the pub restaurant, bar, garden and terrace are downstairs. Guests score it 9.8 from 247 reviews, largely for the welcome and the cooking. It is an unshowy, very good-value base for empty Wolds lanes, Gunby Hall, Bolingbroke Castle and a blast of winter air at Gibraltar Point.",
+  "whyGo": [
+   "£240 for two nights including breakfast",
+   "9.8 from 247 Booking reviews",
+   "Dinner downstairs: the inn says evening meals are available to B&B guests seven nights",
+   "Two rooms left, so less pressure than elsewhere",
+   "Bolingbroke Castle (free, open daylight hours) and Gunby Hall parkland within 10 minutes"
+  ],
+  "drawbacks": [
+   "Small room (161 sq ft) in a pub; comfortable rather than romantic",
+   "The inn is on the main Skegness road through Partney, so expect some road noise",
+   "No NYE event or menu has been published and holiday opening is unconfirmed: ring 01790 752271 before booking",
+   "Normal food service ends at 8pm",
+   "Quiet, flat-to-rolling farm country: lovely to some, plain to others",
+   "Only partially refundable; 3h08 drive",
+   "No wellness facilities; bath or shower type not stated"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+   "altUrls": [
+    "https://www.redlioninnpartney.co.uk/"
+   ]
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:02:00Z",
+   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: King Room £240 incl. taxes with breakfast, 'We have 2 left' (16:55 and 17:02 UTC).",
+   "unitsLeft": 2
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 240,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 240,
+   "verified": true,
+   "includes": "2 nights for 2 adults with breakfast, taxes and charges included",
+   "cancellation": "Partially refundable (see Booking.com conditions); pay the property before arrival",
+   "deposit": null,
+   "notes": null
+  },
+  "reviews": {
+   "score": 9.8,
+   "scale": 10,
+   "count": 247,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 extra-large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Heating (listed on Booking.com)",
+   "kitchen": "None (kettle)",
+   "sizeSqm": 15
+  },
+  "parking": "Free private parking on site",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No wellness facilities."
+  },
+  "checkIn": "16:00-22:00 (tell the inn your arrival time)",
+  "checkOut": "Until 10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/349469439.jpg?k=36ad81e7c6823513a120f2f688db68316df6389820649555742b8e8bfa79bd02&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/260558237.jpg?k=9716d63e7f6918023d19fc2aeabaaa84247c1a01e9777c779dfd4dba6a78a6fa&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/349468576.jpg?k=edc0149ae1477acf36a10ba4f443358241b9c5a6813f4a95045daccbb4bebb8c&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57199706.jpg?k=384641a608408ff1710dc5e3d2f500f3fce61daa7a6e58947c4139f97ce96d1b&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110484244.jpg?k=51ce8c33c85c9f31e2ce8381c924cb7fbd510606b146e6508062a8d47bdcc80c&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262511630.jpg?k=577b52c7a7ce6f9beeacd80e9d022e483c2ad1dc79af8d039072f84beacdeeaf&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262511640.jpg?k=6fa97dd99f9289c328233fd7e6bc43b0a8f66614bf6ba4d7876ef9f5c84a1b8b&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Gunby Hall parkland",
+    "type": "heritage",
+    "lat": 53.178,
+    "lng": 0.196,
+    "driveMin": 8,
+    "distanceKm": 6.4,
+    "note": "National Trust country house with gardens and estate walks.",
+    "newYear": "NT says Gunby is open through winter, gardens 10:00-15:00 and parkland dawn to dusk, but 31 Dec and 1 Jan opening is unconfirmed (NT site blocked the check)."
+   },
+   {
+    "name": "Bolingbroke Castle",
+    "type": "heritage",
+    "lat": 53.165,
+    "lng": 0.017,
+    "driveMin": 9,
+    "distanceKm": 8.5,
+    "note": "Moated ruin where Henry IV was born, in a pretty Wolds village.",
+    "newYear": "Doable both days: English Heritage lists it as free entry, 'open any reasonable time during daylight hours', with no closures noted."
+   },
+   {
+    "name": "Horncastle",
+    "type": "town",
+    "lat": 53.208,
+    "lng": -0.114,
+    "driveMin": 14,
+    "distanceKm": 16.2,
+    "note": "Antiques town on the western edge of the Wolds.",
+    "newYear": "Walkable either day; antique shops likely shut on New Year's Day (not checked)."
+   },
+   {
+    "name": "Louth",
+    "type": "town",
+    "lat": 53.366,
+    "lng": -0.006,
+    "driveMin": 20,
+    "distanceKm": 23.1,
+    "note": "Georgian market town under England's tallest parish spire.",
+    "newYear": "Unconfirmed: no source found for shop or market opening on 31 Dec or 1 Jan; the town itself is walkable either day."
+   },
+   {
+    "name": "Gibraltar Point nature reserve",
+    "type": "nature",
+    "lat": 53.097,
+    "lng": 0.33,
+    "driveMin": 29,
+    "distanceKm": 23.3,
+    "note": "Dunes, saltmarsh and huge skies south of Skegness.",
+    "newYear": "Unconfirmed: the Lincolnshire Wildlife Trust page gave no hours or holiday closures; visitor centre and cafe opening on 31 Dec/1 Jan not established."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Red Lion Inn (own restaurant), Partney",
+    "driveMin": 0,
+    "note": "Winter hours: Mon-Sat open 6-10pm, food 6-8pm, Sun closed; B&B guests get evening meals 7 nights. No NYE-specific info published.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.redlioninnpartney.co.uk/contact"
+   },
+   {
+    "name": "Massingberd Arms, South Ormsby",
+    "driveMin": 13,
+    "note": "Wolds estate pub about 15 min north. Named from general knowledge, not verified this session; check it is trading and its NYE plans.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "The Blue Bell Inn, Belchford",
+    "driveMin": 16,
+    "note": "Wolds dining pub, nearer 25 min than 15. Named from general knowledge, not verified this session; no NYE 2026 info found.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Unknown quantity: the inn has published no New Year's Eve plans. Its standing winter hours (food 6-8pm, bar to 10pm) cover Thursday 31 Dec and it says B&B guests can dine seven nights, but ring to confirm before booking. No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display. Skegness has indoor parties only.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public NYE 2026 fireworks found for Skegness, Louth, Horncastle or Spilsby; Skegness fireworks listings are summer/November. Only indoor parties listed.",
+    "source": "https://allevents.in/skegness/new-year"
+   },
+   "events": [
+    {
+     "name": "New Year's Eve Party 2026 at Suncastle, Skegness",
+     "status": "possible",
+     "detail": "Aggregator lists a free-entry party on Thu Dec 31 (matches 2026); also a party at Tina's Beach Bar. Not checked with the venues.",
+     "source": "https://allevents.in/skegness/new-year"
+    },
+    {
+     "name": "NYE Glitter Ball Disco, Alvingham Village Hall (near Louth)",
+     "status": "possible",
+     "detail": "Aggregator lists 'Glitter Ball Disco Party 2026' on Thu Dec 31 at Alvingham Village Community Hall; ticket details not seen.",
+     "source": "https://allevents.in/louth/new-year"
+    },
+    {
+     "name": "Skegness New Year's Day sea swim",
+     "status": "possible",
+     "detail": "A 2024 report describes about 40 bathers meeting at sunrise at North Shore for an annual 1 Jan swim; nothing found confirming 2027.",
+     "source": "https://www.marketrasenmail.co.uk/news/people/gallery-swimmers-make-a-splash-in-skegness-sea-to-start-2024-4462634"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 6,
+   "wellness": 1.5,
+   "area": 6,
+   "nye": 4.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing (dated)",
+    "url": "https://www.booking.com/hotel/gb/the-red-lion-inn-spilsby.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "label": "Red Lion Inn opening hours",
+    "url": "https://www.redlioninnpartney.co.uk/contact"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "pandy-bnb-dorstone-golden-valley",
+  "name": "Pandy B&B",
+  "unitName": "Deluxe King Room with balcony",
+  "country": "GB",
+  "region": "Herefordshire (Golden Valley)",
+  "locality": "Dorstone, near Hay-on-Wye",
+  "lat": 52.069,
+  "lng": -3.0029,
+  "coordsPrecision": "exact",
+  "type": "Bed and breakfast beside a village inn",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "Golden Valley",
+   "Hay-on-Wye 11 minutes",
+   "balcony",
+   "breakfast included",
+   "pub next door",
+   "Black Mountains",
+   "last room"
+  ],
+  "distinctive": "A balcony room beside the village inn in the Golden Valley, ten minutes from the bookshops of Hay-on-Wye, with a confirmed New Year's Eve party at The Globe in Hay.",
+  "summary": "Pandy B&B sits by the Pandy Inn in Dorstone, a small village at the head of the Golden Valley under the Black Mountains. The Deluxe King Room has an extra-large double, balcony and terrace over the garden, fridge, soundproofing and a private bathroom, with a 'fabulous' cooked breakfast included. Hay-on-Wye is 11 minutes away, the Neolithic Arthur's Stone seven, and Hay Bluff twenty for a New Year's Day walk with a view into Wales.",
+  "whyGo": [
+   "9.5 from 242 Booking reviews",
+   "£270 including breakfast",
+   "Pub next door; Hay-on-Wye's restaurants 11 minutes away",
+   "The Globe at Hay has a confirmed NYE party with live music and DJ",
+   "Proper hill country: Hay Bluff and the Black Mountains on the doorstep"
+  ],
+  "drawbacks": [
+   "Last room",
+   "Non-refundable",
+   "Compact room (172 sq ft)",
+   "3h33 drive, the longest in our set",
+   "The Pandy Inn's own New Year event (£20pp buffet) is advertised without a date, so ring 01981 550273 to confirm it is this year",
+   "No wellness facilities; bath or shower type not stated",
+   "Hay's bookshops may be shut on New Year's Day (unconfirmed)"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T17:02:00Z",
+   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027, 2 adults: Deluxe King Room £270 incl. taxes with breakfast, 1 left (16:55 and 17:02 UTC).",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 270,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 270,
+   "verified": true,
+   "includes": "2 nights for 2 adults with breakfast, taxes and charges included",
+   "cancellation": "Non-refundable; pay the property before arrival",
+   "deposit": null,
+   "notes": null
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 242,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 extra-large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Heating (listed on Booking.com)",
+   "kitchen": "None (tea/coffee maker and fridge)",
+   "sizeSqm": 16
+  },
+  "parking": "Free private parking on site",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": false,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No wellness facilities; garden and sun terrace."
+  },
+  "checkIn": "15:00-23:00",
+  "checkOut": "08:00-11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/119540780.jpg?k=77f7cbd30b7c24841a0f29e378367302f77c8df386332a75ac54316b19d75500&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/3876638.jpg?k=4388d5949a08efd813dbcb612dbd563f7512ada176dabd9bfc3d3209a3d94e17&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/343763340.jpg?k=6f92e2c3020ceb218e0419dd0d0d7ae66f56c7337b24620a23396f66b3e97db1&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/58946535.jpg?k=cc98e5997a8cb5681f6049b64309dee3fdf7fdf3e8cbf9e2fede39bce31410ca&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/343765741.jpg?k=803053313bf69ebd880e37bc32731f5b6f5ba0c6b0ab3576c743ef86e7cbb32c&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/343765485.jpg?k=41bb636a3d0d5a9d5690f842a88f8f76838342776e53cddbe47d5e18bc49d6c8&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/343765349.jpg?k=877dfb571bf02a403e15f393ade6032d24f2ce3bbd2ab995c225bfc5c7fa2639&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Arthur's Stone",
+    "type": "heritage",
+    "lat": 52.082,
+    "lng": -2.994,
+    "driveMin": 7,
+    "distanceKm": 3.2,
+    "note": "5,000-year-old chambered tomb on the ridge above the village, with a huge view.",
+    "newYear": "Doable both days: English Heritage lists free entry, 'open any reasonable time during daylight hours'; the access lane is narrow."
+   },
+   {
+    "name": "Hay-on-Wye",
+    "type": "town",
+    "lat": 52.075,
+    "lng": -3.126,
+    "driveMin": 11,
+    "distanceKm": 10.8,
+    "note": "The town of books, with a castle and good places to eat.",
+    "newYear": "Unconfirmed: Richard Booth's Bookshop site showed no holiday hours (tel 01497 820322); New Year's Day opening in particular should be checked."
+   },
+   {
+    "name": "Dore Abbey",
+    "type": "heritage",
+    "lat": 51.968,
+    "lng": -2.893,
+    "driveMin": 17,
+    "distanceKm": 16.5,
+    "note": "Cistercian abbey church at the foot of the Golden Valley.",
+    "newYear": "Unconfirmed: not checked this session; it is a working parish church at Abbey Dore, so confirm visiting hours before relying on it."
+   },
+   {
+    "name": "Hay Bluff and the Gospel Pass",
+    "type": "viewpoint",
+    "lat": 52.022,
+    "lng": -3.107,
+    "driveMin": 20,
+    "distanceKm": 17.4,
+    "note": "Open hill at the northern edge of the Black Mountains.",
+    "newYear": "No opening hours apply (open hill country), so doable both days in daylight; weather and Gospel Pass road conditions are unconfirmed."
+   },
+   {
+    "name": "Hereford",
+    "type": "city",
+    "lat": 52.054,
+    "lng": -2.716,
+    "driveMin": 29,
+    "distanceKm": 27.4,
+    "note": "Cathedral city on the Wye.",
+    "newYear": "Cathedral site gives Mon-Sat 7.30am-5pm with no New Year exception stated. Mappa Mundi & Chained Library is closed New Year's Day and all January 2027, so go on 31 Dec (normally 10am-4.30pm; 31 Dec hours unconfirmed)."
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Pandy Inn, Dorstone",
+    "driveMin": 0,
+    "note": "Next door. Normal hours Tue-Fri 5-10pm, food 5.30-8pm. Site mentions a New Year's event, £20pp with buffet and welcome drink, but gives no date or year.",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.thepandyinn.co.uk/news.htm"
+   },
+   {
+    "name": "The Globe at Hay, Hay-on-Wye",
+    "driveMin": 11,
+    "note": "NYE party listed for 31 Dec 2026: food, live music from The Humber Collective and DJ Georgie. Ticket price not listed.",
+    "nyeStatus": "confirmed-open",
+    "source": "https://www.hay-on-wye.co.uk/events"
+   },
+   {
+    "name": "The Old Black Lion, Hay-on-Wye",
+    "driveMin": 11,
+    "note": "Old inn in Hay, about 10-15 min. Named from general knowledge, not verified this session; no NYE 2026 info found.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Two options: next door at the Pandy Inn (its £20pp New Year buffet event is advertised without a date, so confirm), or The Globe at Hay, which has a confirmed New Year's Eve party with food, a live band and DJ (11 minutes' drive, so one of you drives or book a taxi early). No free public midnight fireworks were found anywhere nearby, so plan on a pub evening or a quiet night in rather than a display.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public NYE 2026 fireworks found for Hay-on-Wye, Hereford or Brecon. Hereford's big display is in November; Hereford NYE listings are indoor parties.",
+    "source": "https://allevents.in/hereford/new-year"
+   },
+   "events": [
+    {
+     "name": "The Globe at Hay: New Year's Eve Party",
+     "status": "confirmed",
+     "detail": "Town events page lists it for 31 Dec 2026, welcoming 2027, with food, The Humber Collective and DJ Georgie. Price and times not given.",
+     "source": "https://www.hay-on-wye.co.uk/events"
+    },
+    {
+     "name": "Pandy Inn New Year's event",
+     "status": "possible",
+     "detail": "Pub site: tickets from November, £20pp incl. buffet and welcome drink, booking ahead. No date or year stated, so 2026 unconfirmed; ring 01981 550273.",
+     "source": "https://www.thepandyinn.co.uk/news.htm"
+    },
+    {
+     "name": "New Year's Day 2027 in Hay",
+     "status": "possible",
+     "detail": "Nothing listed for 1-2 Jan 2027 on the town events page; no organised dip or walk found.",
+     "source": "https://www.hay-on-wye.co.uk/events"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 2,
+   "area": 8,
+   "nye": 6.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing (dated)",
+    "url": "https://www.booking.com/hotel/gb/the-pandy-inn.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "label": "Hay-on-Wye events",
+    "url": "https://www.hay-on-wye.co.uk/events"
+   },
+   {
+    "label": "Pandy Inn news",
+    "url": "https://www.thepandyinn.co.uk/news.htm"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "nether-farm-roundhouses-ashbourne",
+  "name": "Nether Farm Roundhouses",
+  "unitName": "Holiday Home (one roundhouse; which one is not identified)",
+  "country": "GB",
+  "region": "Derbyshire (Peak District fringe)",
+  "locality": "Ashbourne",
+  "lat": 53.0155,
+  "lng": -1.71,
+  "coordsPrecision": "exact",
+  "type": "Roundhouse holiday home",
+  "primaryCategory": "hot-tub-retreats",
+  "tags": [
+   "roundhouse",
+   "possible private hot tub",
+   "Peak District gateway",
+   "Dovedale",
+   "self-catering",
+   "stretch",
+   "needs a phone call"
+  ],
+  "distinctive": "Circular lodges on a farm outside Ashbourne, two of the three with private hot tubs; one is still bookable for New Year but Booking.com does not say which.",
+  "summary": "Nether Farm has three round holiday homes (the bookable one is listed at 52 sq m with a large double, ensuite, kitchen and terrace) on the southern edge of the Peak District; 'Henmore Water' and 'Sturston Winds' have hot tubs and 'Bradley Wood' does not. One unit is bookable at £528, but the listing does not identify it. If it is a hot-tub roundhouse this is the only Peak District hot-tub stay we could find; if it is Bradley Wood, £528 is poor value. Ask the owners before booking.",
+  "whyGo": [
+   "9.7 from 72 Booking reviews",
+   "Unusual round architecture with a private terrace",
+   "Ashbourne 3 minutes, Dovedale 18, Carsington Water 13",
+   "Potentially a private hot tub in the Peak District for New Year"
+  ],
+  "drawbacks": [
+   "UNCONFIRMED which roundhouse is left: it may be the one WITHOUT a hot tub",
+   "£528 is stretch pricing; the scraped £493 was a member deal that the live page did not show",
+   "£100 damage deposit noted on the listing",
+   "Only partially refundable",
+   "Restaurants and New Year events around Ashbourne were not researched",
+   "Address is on the main Belper road out of Ashbourne"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "unconfirmed",
+   "checkedAt": "2026-12-28T17:02:00Z",
+   "evidence": "Booking.com property page for 31 Dec 2026 to 2 Jan 2027 showed one 'Holiday Home' at £528 incl. taxes, 'We have 1 left' (17:02 UTC). Marked unconfirmed because the page does not say whether the remaining unit is one of the two hot-tub roundhouses.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 528,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 528,
+   "verified": true,
+   "includes": "2 nights for 2 adults, taxes and charges included",
+   "cancellation": "Partially refundable (see Booking.com conditions); pay online",
+   "deposit": "£100 damage deposit (per listing)",
+   "notes": "Live price £528; an Apify pull at 16:25 UTC showed £493.08 with a 17% deal that did not appear on the signed-out page."
+  },
+  "reviews": {
+   "score": 9.7,
+   "scale": 10,
+   "count": 72,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 large double bed",
+   "bathroom": "Ensuite bathroom",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Heating (listed on Booking.com)",
+   "kitchen": "Private kitchen with coffee machine",
+   "sizeSqm": 52
+  },
+  "parking": "Free private parking on site",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": false,
+   "pool": false,
+   "fireplace": false,
+   "spa": false,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Two of the three roundhouses have a hot tub; whether the bookable unit does is unconfirmed."
+  },
+  "checkIn": "15:00-22:00 (tell the property your arrival time)",
+  "checkOut": "06:00-11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/103722856.jpg?k=a21233a652541849057c9ef25d2c31f92ebc56d603a13d2fe53c6f948ad33b14&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/296026154.jpg?k=546fc7671951d73bc3d2d34bd3f2f2569b78e11a3e4947d79bef8f56bcbc4ee3&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/296057323.jpg?k=e02e719b1b153e376f615f16cd80415266612a8fd4e305bd87e1f8c6441b5b04&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/296026161.jpg?k=4db68aab55cba36a62b3a3984fd9fb173ed7507625579c50e5e7a82d319ee523&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/296057325.jpg?k=4ce43a3c27363f287f8b950bd85c73fb1d9ec41638f0c646db25c45b532992bb&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/103722900.jpg?k=5d8c3d830b6ab29a21d9bd400bef64db7873035849929a81d4fd56222bce016a&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/296025783.jpg?k=cdaae2f1eef2010820c3dfc1f5dc08dd218e1806183bf43f9ec2358bab0c1734&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ashbourne",
+    "type": "town",
+    "lat": 53.017,
+    "lng": -1.732,
+    "driveMin": 3,
+    "distanceKm": 1.9,
+    "note": "Georgian market town, gateway to Dovedale.",
+    "newYear": "Not checked for New Year opening."
+   },
+   {
+    "name": "Carsington Water",
+    "type": "nature",
+    "lat": 53.06,
+    "lng": -1.64,
+    "driveMin": 13,
+    "distanceKm": 10.1,
+    "note": "Reservoir with an easy shoreline walk.",
+    "newYear": "Not checked for New Year opening."
+   },
+   {
+    "name": "Dovedale stepping stones",
+    "type": "nature",
+    "lat": 53.059,
+    "lng": -1.777,
+    "driveMin": 18,
+    "distanceKm": 11.9,
+    "note": "The Peak District's most famous limestone dale.",
+    "newYear": "Open-access National Trust dale; busy on New Year's Day, car park hours not checked."
+   },
+   {
+    "name": "Chatsworth",
+    "type": "heritage",
+    "lat": 53.228,
+    "lng": -1.611,
+    "driveMin": 37,
+    "distanceKm": 34.8,
+    "note": "The great ducal house and park.",
+    "newYear": "Not checked for New Year opening."
+   }
+  ],
+  "restaurants": [],
+  "nye": {
+   "summary": "Not researched: this is an alternate pending confirmation of which unit is available. No restaurants or events were checked.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "Not researched.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 5,
+   "area": 8,
+   "nye": 4
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing (dated)",
+    "url": "https://www.booking.com/hotel/gb/nether-farm-roundhouses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+   }
+  ],
+  "stretch": true
+ }
+]

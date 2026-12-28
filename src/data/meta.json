@@ -1,0 +1,180 @@
+{
+ "builtAt": "2026-12-28T17:31:51Z",
+ "counts": {
+  "collection": 50,
+  "main": 49,
+  "stretch": 1,
+  "beyond": 4,
+  "unverified": 4,
+  "verifiedTotal": 71,
+  "held": 17,
+  "uk": 35,
+  "europe": 15,
+  "cat:hot-tub-retreats": 2,
+  "cat:spa-wellness": 4,
+  "cat:architectural-unusual": 5,
+  "cat:countryside-cottages": 6,
+  "cat:hidden-gems": 10,
+  "cat:lakeside-waterfront": 5,
+  "cat:village-retreats": 13,
+  "cat:woodland-cabins": 1,
+  "cat:mountain-forest-chalets": 2,
+  "cat:chateaux-castles": 2
+ },
+ "coverage": [
+  {
+   "workstream": "uk-south",
+   "label": "Southern England",
+   "verified": 15,
+   "notes": ""
+  },
+  {
+   "workstream": "uk-wales-west",
+   "label": "Wales and the Wye",
+   "verified": 4,
+   "notes": ""
+  },
+  {
+   "workstream": "uk-north",
+   "label": "Northern England",
+   "verified": 8,
+   "notes": ""
+  },
+  {
+   "workstream": "uk-east-mid",
+   "label": "East and Midlands",
+   "verified": 10,
+   "notes": ""
+  },
+  {
+   "workstream": "belgium-lux",
+   "label": "Belgium",
+   "verified": 8,
+   "notes": ""
+  },
+  {
+   "workstream": "france",
+   "label": "Northern France",
+   "verified": 12,
+   "notes": ""
+  },
+  {
+   "workstream": "nl-de",
+   "label": "Netherlands and western Germany",
+   "verified": 8,
+   "notes": ""
+  },
+  {
+   "workstream": "unusual-direct",
+   "label": "Unusual and direct-booking",
+   "verified": 6,
+   "notes": ""
+  }
+ ],
+ "shortfall": [
+  "Private hot tubs were almost entirely sold out: we could verify two for these nights.",
+  "Woodland cabins and chalets were mostly booked or needed a three-night stay, so village inns and cottages make up more of the list than planned.",
+  "The Ardennes, Limburg, the Eifel and Luxembourg fall outside eight hours once a ferry is included, and LeShuttle was £415 return."
+ ],
+ "awards": [
+  {
+   "key": "overall",
+   "title": "Best overall getaway",
+   "id": "ellasfield-shepherd-hut",
+   "reason": "A private outdoor tub and your own infrared sauna, still free for New Year, under two hours away and comfortably inside budget. Nothing else combined all four."
+  },
+  {
+   "key": "romantic",
+   "title": "Most romantic",
+   "id": "plumcot-halt-canterbury",
+   "reason": "A railway carriage with an indoor fireplace, a king-size bed and its own orchard garden, and a cathedral city you can walk to for dinner."
+  },
+  {
+   "key": "retreat",
+   "title": "Best private retreat",
+   "id": "mill-house-maescar",
+   "reason": "A whole Welsh farmhouse with a fire and a fire pit, deep in a dark-sky reserve."
+  },
+  {
+   "key": "spa",
+   "title": "Best spa experience",
+   "id": "maison-elincourt-spa-emily",
+   "reason": "An hour of private spa each evening is included in the price. Everywhere else in France charges extra or could not say."
+  },
+  {
+   "key": "bathroom",
+   "title": "Best bathroom",
+   "id": "porters-helmsley",
+   "reason": "A freestanding bath in the room itself, plus a separate walk-in shower."
+  },
+  {
+   "key": "cabin",
+   "title": "Best woodland cabin",
+   "id": "pheasant-field-cabin",
+   "reason": "A proper cabin at the edge of ancient woodland, with a covered verandah and no wifi."
+  },
+  {
+   "key": "chateau",
+   "title": "Best château",
+   "id": "hostellerie-du-chateau-mesnil-saint-nicaise",
+   "reason": "Three rooms behind wrought-iron gates, breakfast included and hosts who cook. Ask whether they are serving on the 31st."
+  },
+  {
+   "key": "uk",
+   "title": "Best UK getaway",
+   "id": "swan-inn-swinbrook",
+   "reason": "Dinner, log fires, the River Windrush and bed under one roof, two hours from Islington."
+  },
+  {
+   "key": "europe",
+   "title": "Best European getaway",
+   "id": "relais-de-la-baie-millencourt",
+   "reason": "A whole barn near the Somme bay for about £144, so even with the ferry it undercuts most of the UK list."
+  },
+  {
+   "key": "area",
+   "title": "Best surrounding area",
+   "id": "maes-y-neuadd",
+   "reason": "Harlech, Portmeirion and the mountains of Eryri, all within about twenty minutes."
+  },
+  {
+   "key": "value",
+   "title": "Best value for money",
+   "id": "mendip-magic-cottage",
+   "reason": "A whole cottage with a log fire and a shared hot tub and sauna for £231, twenty-five minutes from Bath."
+  },
+  {
+   "key": "short",
+   "title": "Best short journey",
+   "id": "shingle-shack-dungeness",
+   "reason": "About two hours to a landscape that feels nothing like the south-east."
+  },
+  {
+   "key": "road",
+   "title": "Best road trip",
+   "id": "hoeve-chartreuse-bruges",
+   "reason": "A morning ferry, an easy toll-free run up the coast and Bruges after dark, with free parking waiting."
+  },
+  {
+   "key": "nye",
+   "title": "Best New Year's Eve atmosphere",
+   "id": "englefield-guesthouse-goathland",
+   "reason": "The one stay with a published party and fireworks within walking distance. It is a separate ticket, and weather permitting."
+  },
+  {
+   "key": "stretch",
+   "title": "Best stretch-budget option",
+   "id": "kerkhotel-biervliet",
+   "reason": "You sleep inside a converted village church, with stained glass and the organ loft still in place."
+  }
+ ],
+ "itineraries": [],
+ "limitations": [
+  "Prices and availability were read on 28 December 2026 and can change at any moment. Check the booking page before you decide.",
+  "Drive times come from OpenStreetMap routing without live traffic. We add 10% by default, which you can change.",
+  "Restaurant opening on 31 December is unconfirmed unless a place is marked confirmed.",
+  "Fuel economy, traffic, rest stops and time to leave the ferry are estimates.",
+  "Nearby places and some restaurants come from general knowledge of the area; only those marked confirmed were checked for New Year.",
+  "Photographs are loaded from the original listings and belong to their owners."
+ ]
+}

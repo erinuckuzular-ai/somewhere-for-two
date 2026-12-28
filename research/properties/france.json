@@ -1,0 +1,2684 @@
+[
+ {
+  "id": "chateau-de-saint-pierre-brouck",
+  "name": "Château de Saint-Pierre-Brouck",
+  "unitName": "Family Room (extra-large double bed plus a bunk)",
+  "country": "FR",
+  "region": "Flemish plain between Calais and Saint-Omer",
+  "locality": "Saint-Pierre-Brouck, Nord",
+  "lat": 50.894988,
+  "lng": 2.184497,
+  "coordsPrecision": "exact",
+  "type": "chateau",
+  "primaryCategory": "chateaux-castles",
+  "tags": [
+   "historic",
+   "village"
+  ],
+  "distinctive": "A turreted brick château in a wooded park, barely half an hour from the ferry",
+  "summary": "A late-19th-century brick château in about 1.4 hectares of wooded garden, run as a chambres d'hôtes by Fanny, who gets as many mentions in reviews as the house. Rooms are old-fashioned in the right way: tall windows, antique furniture, a bay-windowed salon and a veranda. It is the shortest drive of anything here, which buys you a long New Year's Eve afternoon.",
+  "whyGo": [
+   "Real château atmosphere at B&B prices",
+   "9.5 from 315 Booking reviews; cleanliness 9.7",
+   "Saint-Omer, the Audomarois marshes, Bergues and Cassel all within about half an hour",
+   "Free on-site parking with an EV charging point",
+   "Drive from Calais ferry port: 0 h 34 free-flow (37 km), inside the 1 h 55 target"
+  ],
+  "drawbacks": [
+   "Only the Family Room is left: a 30 m² room with a king-size bed and an unused bunk",
+   "Breakfast is not included in this non-refundable rate",
+   "Decor is traditional and a little dated in places",
+   "Flat polder countryside",
+   "No spa, and no dinner on site",
+   "Check-in only 17:00–20:00"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Family Room, 'We have 1 left', EUR 261 including taxes and charges. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 261,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 261,
+   "verified": true,
+   "includes": "Room only",
+   "cancellation": "Non-refundable, pay online",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £219 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 315,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (plus a bunk bed in the room)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Bath or shower",
+   "heating": "Central heating (radiators visible in photos)",
+   "kitchen": "none",
+   "sizeSqm": 30
+  },
+  "parking": "Free private parking on site; EV charging point",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": "none",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "shared-lounge",
+   "spa": null,
+   "included": false,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Period fireplaces in the salons; whether any is lit is not confirmed."
+  },
+  "checkIn": "17:00–20:00 (tell the host your arrival time)",
+  "checkOut": "08:00–10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482869165.jpg?k=5ef78a768a35af6a6f8cb576e69585fd9057b3d5e10915fbe0b6f900ee99fee9&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482881683.jpg?k=d3457af0b9d305f40a93c1583c28fbc4e193c27833c91c70b7316d85a6fed6a7&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482869008.jpg?k=8ae3fcd808bb04ecd9aa988930731b52bfd6d7bbafb74c7561b5a94b1e54473b&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/537474207.jpg?k=c6a121639776ee5ddc1826c99ff5a750c0d2ce4f47c385c2e6dc13f93967522d&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/794224128.jpg?k=f1b216ae17b5c95a84571f05699ac2b103942160b3ea51465195b28c4c613b53&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482868989.jpg?k=bf5b21c3d3a328b381e7fa9574fc3dc110d7ae718ae82e9600408ca5f846d6bf&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482868856.jpg?k=f90f272a32ff5f04324de4dd2892a0ea0b35e215ad688213d662f7b409620ff8&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Gravelines",
+    "type": "town",
+    "lat": 50.987,
+    "lng": 2.127,
+    "driveMin": 20,
+    "distanceKm": 13,
+    "note": "Star-shaped Vauban fortress town with moats you can walk round",
+    "newYear": "Rampart walk any day"
+   },
+   {
+    "name": "Saint-Omer",
+    "type": "town",
+    "lat": 50.75,
+    "lng": 2.252,
+    "driveMin": 22,
+    "distanceKm": 21,
+    "note": "Handsome old town with a Gothic cathedral and good restaurants",
+    "newYear": "Town walk; shops shut 1 Jan"
+   },
+   {
+    "name": "Marais audomarois (Clairmarais)",
+    "type": "nature",
+    "lat": 50.773,
+    "lng": 2.302,
+    "driveMin": 30,
+    "distanceKm": 29,
+    "note": "Watery market-garden marshes with trails",
+    "newYear": "Trails open; boat trips do not run in winter"
+   },
+   {
+    "name": "Bergues",
+    "type": "town",
+    "lat": 50.969,
+    "lng": 2.433,
+    "driveMin": 27,
+    "distanceKm": 23,
+    "note": "Walled Flemish town with belfry and canals",
+    "newYear": "Walk the walls any day"
+   },
+   {
+    "name": "Cassel",
+    "type": "village",
+    "lat": 50.8,
+    "lng": 2.486,
+    "driveMin": 31,
+    "distanceKm": 29,
+    "note": "Hilltop Flemish village with a windmill and wide views; estaminets",
+    "newYear": "Village and views any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Turbot, Gravelines",
+    "driveMin": 20,
+    "note": "Seafood restaurant in the old town",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Cygne, Saint-Omer",
+    "driveMin": 22,
+    "note": "Classic French cooking near the cathedral",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Bruegel, Bergues",
+    "driveMin": 27,
+    "note": "Flemish estaminet in an old brick house",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Arrive early, dress up and drive to Saint-Omer or Gravelines for dinner (book now), then back to the château. More a gracious night away than a party.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 7,
+   "nye": 5.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/chambre-au-chateau-de-st-pierre-brouck.en-gb.html"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "la-coulonniere-wismes",
+  "name": "La Coulonnière",
+  "unitName": "Deluxe Double Room (dovecote tower room)",
+  "country": "FR",
+  "region": "Audomarois hills, between Saint-Omer and Boulogne",
+  "locality": "Wismes (hameau de Cantemerle), Pas-de-Calais",
+  "lat": 50.665245,
+  "lng": 2.078827,
+  "coordsPrecision": "exact",
+  "type": "bnb",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "breakfast-included",
+   "secluded",
+   "village"
+  ],
+  "distinctive": "A hexagonal dovecote-tower bedroom with a timbered pointed ceiling, its own door and a terrace on the garden",
+  "summary": "A single-room chambres d'hôtes in a hamlet in the hills west of Saint-Omer. The bedroom fills a six-sided tower beside the house: 35 m², ground floor, independent entrance, a timbered ceiling rising to a point, hydro-massage shower and a terrace on a big lawned garden. Breakfast is included and guests score comfort and cleanliness 10.",
+  "whyGo": [
+   "An unusual room in its own tower, with nobody above or beside you",
+   "Comfort and cleanliness both scored 10; breakfast rated exceptional and included",
+   "Saint-Omer 21 minutes, Boulogne 41, the two capes about 50",
+   "Deep-country quiet",
+   "Drive from Calais ferry port: 0 h 40 free-flow (50 km), inside the 1 h 55 target"
+  ],
+  "drawbacks": [
+   "Only 17 Booking reviews (9.6)",
+   "Decor is traditional: yellow walls, brass bed, chandelier, not to every taste",
+   "EUR 301 (about £252) is high for a B&B room without a spa",
+   "No kitchen and nothing in the hamlet: dinner means driving to Lumbres or Saint-Omer",
+   "Booking lists a fireplace but it is not clear it is in the guest room"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Deluxe Double Room, 1 large double, EUR 301 including taxes and charges, exceptional breakfast included. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 301,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 301,
+   "verified": true,
+   "includes": "Exceptional breakfast",
+   "cancellation": "Partially refundable, pay online",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £252 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": 17,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Hydro-massage shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "none",
+   "sizeSqm": 35
+  },
+  "parking": "Free private parking on site",
+  "privacy": "self-contained-suite",
+  "wellness": {
+   "hotTub": "none",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "none",
+   "spa": null,
+   "included": false,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Hydro-massage shower in the room. A fireplace is listed among the facilities; location not confirmed, so recorded as none."
+  },
+  "checkIn": "16:00–21:00",
+  "checkOut": "07:00–11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/19482921.jpg?k=ccbb681f749c7fab8cf1e60465d6ee3e039b272ed39b8dc21fe7a73c9c81215b&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/65595881.jpg?k=f63db3b1d6eccb3d70812e00b78a0877cba6be7e24115c016eb6ef98bc3ab02e&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/61994018.jpg?k=fd569335d468e8d33a44ddd05f7626aeae7b0308d005ed73bfb919137f6a718f&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/65596097.jpg?k=148a6e0dee81a7902e30cf70fbb4bb8cbc29a18f64dcf6dd76dba973bcc6b13d&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/61994501.jpg?k=a7bbc5ea240e12e6034eb8ea22f277c2a1fe4d48e6e6c6c69c008f524dd9f24d&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/61993636.jpg?k=36a4f70bf2fdf11573841409dbb6caa0eca40ac01815faee914df13c44d3ba7c&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/61993738.jpg?k=a14b2ce92f30aca8093378adbef8f7a9de6b032311c7a7a0cca521637b02fdb3&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Lumbres",
+    "type": "town",
+    "lat": 50.706,
+    "lng": 2.122,
+    "driveMin": 10,
+    "distanceKm": 7,
+    "note": "Nearest small town for supplies",
+    "newYear": "Shops shut 1 Jan"
+   },
+   {
+    "name": "Saint-Omer",
+    "type": "town",
+    "lat": 50.75,
+    "lng": 2.252,
+    "driveMin": 21,
+    "distanceKm": 21,
+    "note": "Handsome old town with a Gothic cathedral and good restaurants",
+    "newYear": "Town walk; shops shut 1 Jan"
+   },
+   {
+    "name": "Desvres forest",
+    "type": "walk",
+    "lat": 50.669,
+    "lng": 1.834,
+    "driveMin": 24,
+    "distanceKm": 21,
+    "note": "Forest and pottery town",
+    "newYear": "Forest walks any day"
+   },
+   {
+    "name": "Marais audomarois (Clairmarais)",
+    "type": "nature",
+    "lat": 50.773,
+    "lng": 2.302,
+    "driveMin": 31,
+    "distanceKm": 30,
+    "note": "Watery market-garden marshes with trails",
+    "newYear": "Trails open; boat trips do not run in winter"
+   },
+   {
+    "name": "Boulogne-sur-Mer old town",
+    "type": "town",
+    "lat": 50.726,
+    "lng": 1.614,
+    "driveMin": 41,
+    "distanceKm": 44,
+    "note": "Walled upper town with basilica dome and rampart walk",
+    "newYear": "Rampart walk any day"
+   },
+   {
+    "name": "Cap Blanc-Nez",
+    "type": "viewpoint",
+    "lat": 50.926,
+    "lng": 1.71,
+    "driveMin": 49,
+    "distanceKm": 61,
+    "note": "White chalk headland with views to Dover",
+    "newYear": "Open access; windy clifftop walk for 1 January"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Moulin de Mombreux, Lumbres",
+    "driveMin": 10,
+    "note": "Hotel-restaurant in an old mill",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Cygne, Saint-Omer",
+    "driveMin": 21,
+    "note": "Classic French cooking near the cathedral",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Saint-Omer or Lumbres (book now), then back to your own tower. Very quiet; no events found nearby.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 7,
+   "nye": 5.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/la-coulonnia-re.en-gb.html"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "au-coin-de-paradis-samer",
+  "name": "Au Coin de Paradis",
+  "unitName": "Superior King Room (Suite Plume d'Ange)",
+  "country": "FR",
+  "region": "Boulonnais, Opal Coast",
+  "locality": "Samer, Pas-de-Calais",
+  "lat": 50.638741,
+  "lng": 1.741194,
+  "coordsPrecision": "exact",
+  "type": "bnb",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "breakfast-included",
+   "village"
+  ],
+  "distinctive": "An adults-only B&B suite in soft pinks with a king bed, a conservatory breakfast and free cancellation",
+  "summary": "A small adults-only chambres d'hôtes in the market town of Samer with a freshly done room: blush walls, king-size bed, a pair of armchairs and a bright modern shower room. Breakfast is served in a conservatory on the garden. Boulogne's old town, Hardelot's dunes and Montreuil are all under half an hour.",
+  "whyGo": [
+   "Adults-only, 9.4 from 53 reviews",
+   "Free cancellation until 30 December: the most flexible rate in this set",
+   "Hardelot beach 14 minutes, Boulogne 21, Montreuil 25",
+   "Breakfast included",
+   "Drive from Calais ferry port: 0 h 48 free-flow (58 km), inside the 1 h 55 target"
+  ],
+  "drawbacks": [
+   "A pretty room rather than a destination: no fire, bath or spa",
+   "In a small town, not secluded countryside",
+   "Check-in only 18:00–20:00 and check-out by 10:00",
+   "No kitchen, so New Year's Eve dinner is out"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Superior King Room, EUR 216 including taxes and charges, breakfast included, free cancellation before 30 Dec. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 216,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 216,
+   "verified": true,
+   "includes": "Continental breakfast",
+   "cancellation": "Free cancellation before 30 December 2026; pay online",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £181 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.4,
+   "scale": 10,
+   "count": 53,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Walk-in shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "none",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking on site",
+  "privacy": "self-contained-suite",
+  "wellness": {
+   "hotTub": "none",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "none",
+   "spa": null,
+   "included": false,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": null
+  },
+  "checkIn": "18:00–20:00",
+  "checkOut": "06:00–10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222186.jpg?k=34a26e79d27038cb493ebe88c51aff68c1d5cc13f0c9a0cd18b1a37928789c32&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222296.jpg?k=29324cefb0bc1b78fa43d0a43348a3992300d033bd2b95ab62e5f3fff3681c7a&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222231.jpg?k=5fc64a7dfd78b9c770712dcfe0d38995a5d5e64f24c26c621d85d9baabcb8479&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/875890727.jpg?k=42a36ccbcecaad7c94e844ac582432a36e54f5e8d4414740736f0c9eb6b72668&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222260.jpg?k=0c93a894ae21448b006738ffaa29f826ad38d3d60c7a277ded29d749eba641f9&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/875892302.jpg?k=a88de8976dcb074058aeb63e975d5605236c1262c64e963f23b5062ad493040a&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477222249.jpg?k=978a2b5b4a2479a4bf5927b28be884970b5306504e9d0002d58e3f919d9bde1a&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Desvres",
+    "type": "town",
+    "lat": 50.669,
+    "lng": 1.834,
+    "driveMin": 12,
+    "distanceKm": 10,
+    "note": "Pottery town and forest",
+    "newYear": "Forest walks any day"
+   },
+   {
+    "name": "Hardelot château and beach",
+    "type": "castle",
+    "lat": 50.64,
+    "lng": 1.623,
+    "driveMin": 14,
+    "distanceKm": 12,
+    "note": "Neo-Tudor château in the dunes and a wide sandy beach",
+    "newYear": "Beach and dunes any day; château interior closed 1 Jan"
+   },
+   {
+    "name": "Boulogne-sur-Mer old town",
+    "type": "town",
+    "lat": 50.726,
+    "lng": 1.614,
+    "driveMin": 21,
+    "distanceKm": 18,
+    "note": "Walled upper town with basilica dome, belfry and rampart walk",
+    "newYear": "Rampart walk any day; Nausicaá hours not checked"
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "town",
+    "lat": 50.464,
+    "lng": 1.763,
+    "driveMin": 25,
+    "distanceKm": 24,
+    "note": "Hilltop walled town with cobbled lanes",
+    "newYear": "Rampart walk any day"
+   },
+   {
+    "name": "Cap Gris-Nez",
+    "type": "viewpoint",
+    "lat": 50.869,
+    "lng": 1.583,
+    "driveMin": 38,
+    "distanceKm": 40,
+    "note": "Cliff headland facing Dover",
+    "newYear": "Open access; bracing on 1 January"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "La Matelote, Boulogne-sur-Mer",
+    "driveMin": 21,
+    "note": "Boulogne's best-known seafood restaurant",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Auberge d'Inxent, Inxent",
+    "driveMin": 18,
+    "note": "Old inn in the Course valley",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Froggy's Tavern, Montreuil-sur-Mer",
+    "driveMin": 25,
+    "note": "Rotisserie run by the La Grenouillère team",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner out in Boulogne or Montreuil (book now) and back to a quiet, pretty room. Low-key; the coast walks on New Year's Day are the highlight.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 2,
+   "area": 8,
+   "nye": 5.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/au-coin-de-paradis-suite-plume-d-ange.en-gb.html"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "paardenhof-esquelbecq",
+  "name": "Paardenhof Guesthouse",
+  "unitName": "Double or Twin Room with Garden View",
+  "country": "FR",
+  "region": "French Flanders (Flanders hills)",
+  "locality": "Esquelbecq, Nord",
+  "lat": 50.876772,
+  "lng": 2.430626,
+  "coordsPrecision": "exact",
+  "type": "farmhouse",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "secluded",
+   "village"
+  ],
+  "distinctive": "An adults-only Flemish farm guesthouse with a duck pond, a beamed lounge and Cassel's hilltop twelve minutes away",
+  "summary": "An adults-only guesthouse on a brick farmstead outside the Flemish 'book village' of Esquelbecq. Rooms are calm and modern with garden views and a terrace; there is a big beamed lounge and a pond in the grounds. Cassel, Bergues and the Flanders hills are all within 25 minutes.",
+  "whyGo": [
+   "Adults-only and quiet; 9.6 from 97 reviews, comfort 9.8",
+   "No prepayment: pay at the property",
+   "Cassel 12 minutes, Bergues 16, Mont des Cats 25, Dunkirk's beach 29",
+   "Estaminet country: Flemish inns are the right food for a winter night",
+   "Drive from Calais ferry port: 0 h 49 free-flow (59 km), inside the 1 h 55 target"
+  ],
+  "drawbacks": [
+   "Room is small (about 16 m²)",
+   "Breakfast not included in this rate",
+   "No spa, fire in the room or kitchen",
+   "Free cancellation ends on 29 December",
+   "Rooms are set as doubles by default; confirm the double bed"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Double or Twin Room with Garden View, 'We have 1 left', EUR 205 including taxes and charges, pay at the property. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 205,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 205,
+   "verified": true,
+   "includes": "Room only",
+   "cancellation": "Free cancellation before 29 December 2026; no prepayment, pay at the property",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £172 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": 97,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 large double bed (or 2 singles on request)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Bath or shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "none",
+   "sizeSqm": 16
+  },
+  "parking": "Free private parking on site",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": "none",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "none",
+   "spa": null,
+   "included": false,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Shared lounge; no spa."
+  },
+  "checkIn": "17:00–20:00 (tell the hosts your arrival time)",
+  "checkOut": "07:00–11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/71296933.jpg?k=029ad2e49372f736f2ea9e3fe72c00a4f263a518937c67e15aa32ff4aa730949&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181706761.jpg?k=745906d49e5e6c51553cb43afc34fa12e5bbc237caa3158a4fd7d58dde72b408&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181706956.jpg?k=caf3a911d662cf25abf6af7e88a03cfe56f94a9bf45abccf675a934e35de4258&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181706596.jpg?k=3e2985445122618a3170255cc637dd2ec0e062055089c514beaed6ae4f9715df&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/71296919.jpg?k=3bda825302b9ba33c6ca185dfadcade82191f7e18711de3692f883f5c8044997&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92382110.jpg?k=b45a585d3c93b0606954230f694f4259bddcc165767ec96ac81e1a83d8e99fef&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/363561635.jpg?k=0584e356d6cdb03d33a624871addef17e6fc922c562a8fda92dcc5d505d1b088&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Cassel",
+    "type": "village",
+    "lat": 50.8,
+    "lng": 2.486,
+    "driveMin": 12,
+    "distanceKm": 11,
+    "note": "Hilltop Flemish village with a windmill and wide views; estaminets",
+    "newYear": "Village and views any day"
+   },
+   {
+    "name": "Bergues",
+    "type": "town",
+    "lat": 50.969,
+    "lng": 2.433,
+    "driveMin": 16,
+    "distanceKm": 13,
+    "note": "Walled Flemish town with belfry and canals",
+    "newYear": "Walk the walls any day"
+   },
+   {
+    "name": "Mont des Cats",
+    "type": "viewpoint",
+    "lat": 50.785,
+    "lng": 2.667,
+    "driveMin": 25,
+    "distanceKm": 25,
+    "note": "Abbey-topped hill in the Flanders hills",
+    "newYear": "Open access"
+   },
+   {
+    "name": "Saint-Omer",
+    "type": "town",
+    "lat": 50.75,
+    "lng": 2.252,
+    "driveMin": 27,
+    "distanceKm": 23,
+    "note": "Handsome old town with a Gothic cathedral",
+    "newYear": "Town walk; shops shut 1 Jan"
+   },
+   {
+    "name": "Dunkirk, Malo-les-Bains beach",
+    "type": "nature",
+    "lat": 51.05,
+    "lng": 2.4,
+    "driveMin": 29,
+    "distanceKm": 27,
+    "note": "Long sandy beach and seafront promenade",
+    "newYear": "Beach walk any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Estaminets in Cassel",
+    "driveMin": 12,
+    "note": "Several traditional Flemish inns on and around the Grand'Place; none checked for 31 December",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Bruegel, Bergues",
+    "driveMin": 16,
+    "note": "Flemish estaminet in an old brick house",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A Flemish estaminet dinner in Cassel or Bergues if one is open (book now), then a quiet night on the farm. Hill walks on New Year's Day.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 6.5,
+   "wellness": 2,
+   "area": 7.5,
+   "nye": 5.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/paarrdenhof.en-gb.html"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "le-clos-hucqueliers",
+  "name": "Le Clos",
+  "unitName": "Double Room",
+  "country": "FR",
+  "region": "Haut-Pays / Montreuil hinterland, Opal Coast",
+  "locality": "Hucqueliers, Pas-de-Calais",
+  "lat": 50.566686,
+  "lng": 1.905252,
+  "coordsPrecision": "exact",
+  "type": "bnb",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "breakfast-included",
+   "village",
+   "historic"
+  ],
+  "distinctive": "A white 19th-century house round a courtyard in a Haut-Pays village, with a breakfast guests call exceptional",
+  "summary": "A well-kept chambres d'hôtes in a handsome white townhouse and its outbuildings in the centre of a Haut-Pays village. Rooms are simple, light and spotless with good bathrooms; there is a shared kitchen, a garden and a courtyard. Montreuil's ramparts and the Course valley villages are close.",
+  "whyGo": [
+   "EUR 196 for two nights with breakfast: the best-value hosted stay near Calais",
+   "9.5 from 329 reviews, cleanliness 9.7",
+   "Montreuil-sur-Mer 24 minutes, Le Touquet 37",
+   "Shared kitchen means you can put together your own New Year's Eve supper",
+   "Drive from Calais ferry port: 1 h 00 free-flow (68 km), inside the 1 h 55 target"
+  ],
+  "drawbacks": [
+   "Pleasant rather than special: plain white rooms, no fire, no spa",
+   "Standard double bed",
+   "Check-in only 18:00–20:00",
+   "Little in the village itself in the evening"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Double Room, 'We have 2 left', EUR 196 including taxes and charges, breakfast included. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 2
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 196,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 196,
+   "verified": true,
+   "includes": "Exceptional breakfast",
+   "cancellation": "Partially refundable, pay online",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £164 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 329,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Bath or shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "Shared kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking on site",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": "none",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "none",
+   "spa": null,
+   "included": false,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": null
+  },
+  "checkIn": "18:00–20:00",
+  "checkOut": "08:00–11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/580203321.jpg?k=23f273d9e7d2031c5c0f4080e86a364c968886d9045aa8fbcefe698d9dce8d13&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525366482.jpg?k=fc4662a3015692579ed9d019fbc5280d6973933149b50e60883a2e2bf1b4b612&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/168243046.jpg?k=b03d7c7d7d02f5944d50f450df7b360661e75f678ebb98e16b92933c21e168b9&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525350660.jpg?k=56c2f09aa21162819d79c84e0abd985555d9d20d6002a14caba1eea830077e5f&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525356262.jpg?k=3af7bb6e299ba10d0829081e4c99db6074899f757c7a08a40e28a2c12c993907&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131638417.jpg?k=a3be05bc48410ee0663629595f07534c3e9fdd091a2739a85ad53750a563ee50&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780569000.jpg?k=c2a39f188d0215f322c6e76f47984b6e9ca0135150f4b3d8611d2a0d64e71793&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Vallée de la Course (Beussent, Inxent)",
+    "type": "village",
+    "lat": 50.547,
+    "lng": 1.793,
+    "driveMin": 12,
+    "distanceKm": 11,
+    "note": "Chalk-stream valley of watercress beds, mills and whitewashed farms",
+    "newYear": "Lanes and footpaths any day"
+   },
+   {
+    "name": "Desvres",
+    "type": "town",
+    "lat": 50.669,
+    "lng": 1.834,
+    "driveMin": 18,
+    "distanceKm": 15,
+    "note": "Faience pottery town with a forest on its edge",
+    "newYear": "Forest walks; shops shut 1 Jan"
+   },
+   {
+    "name": "Montreuil-sur-Mer",
+    "type": "town",
+    "lat": 50.464,
+    "lng": 1.763,
+    "driveMin": 24,
+    "distanceKm": 21,
+    "note": "Hilltop walled town with cobbled lanes and a full rampart circuit",
+    "newYear": "Rampart walk any day; several restaurants, book ahead"
+   },
+   {
+    "name": "Azincourt",
+    "type": "attraction",
+    "lat": 50.463,
+    "lng": 2.129,
+    "driveMin": 32,
+    "distanceKm": 27,
+    "note": "The Agincourt battlefield and its museum",
+    "newYear": "Battlefield lanes open; museum hours not checked"
+   },
+   {
+    "name": "Le Touquet-Paris-Plage",
+    "type": "town",
+    "lat": 50.521,
+    "lng": 1.591,
+    "driveMin": 37,
+    "distanceKm": 30,
+    "note": "Elegant resort with a vast beach and pine-forest villas",
+    "newYear": "Beach walk any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Auberge d'Inxent, Inxent",
+    "driveMin": 16,
+    "note": "Old inn in the Course valley",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Froggy's Tavern, Montreuil-sur-Mer",
+    "driveMin": 24,
+    "note": "Rotisserie run by the La Grenouillère team",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Anecdote, Montreuil-sur-Mer",
+    "driveMin": 24,
+    "note": "Bistro cooking in the Hermitage hotel",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Montreuil if you can get a table, otherwise a supper from the shared kitchen and a bottle in the room. New Year's Day on the ramparts or the beach at Le Touquet.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 6.5,
+   "romance": 6,
+   "wellness": 2,
+   "area": 8,
+   "nye": 5.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/le-clos-hucqueliers.en-gb.html"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "relais-de-la-baie-millencourt",
+  "name": "Relais de La Baie",
+  "unitName": "Entire gîte (renovated barn) for two",
+  "country": "FR",
+  "region": "Baie de Somme / Ponthieu, Picardy",
+  "locality": "Millencourt-en-Ponthieu, Somme",
+  "lat": 50.15203,
+  "lng": 1.90178,
+  "coordsPrecision": "approximate",
+  "type": "barn",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "kitchen",
+   "secluded",
+   "dog-friendly",
+   "historic"
+  ],
+  "distinctive": "A whole brocante-chic barn for two with a bookable private sauna and whirlpool room, for about £72 a night over New Year",
+  "summary": "A carefully renovated old barn behind farm walls in a quiet Ponthieu village, furnished with flea-market finds and good materials, all to yourselves. The hosts run a separate wellness room with a sauna and a balneo bath that you book privately by the hour, and will leave a breakfast basket if you ask. Saint-Riquier's abbey is six minutes away and the Somme bay about half an hour.",
+  "whyGo": [
+   "Entire place with its own kitchen, so New Year's Eve dinner can be exactly what you want",
+   "Private one-hour sauna and whirlpool sessions on site (optional extra)",
+   "Outstanding value: the cheapest verified stay in this patch by a wide margin",
+   "Seals, huge skies and empty beaches of the Baie de Somme within 35 minutes",
+   "Drive from Calais ferry port: 1 h 29 free-flow (120 km), inside the 1 h 55 target"
+  ],
+  "drawbacks": [
+   "Only 15 Airbnb reviews so far (4.93, cleanliness 5.0): credible but a short track record",
+   "Sauna and balneo are in a separate wellness room booked by the hour at extra cost; the price is not shown on the listing",
+   "No real fire: the 'fireplace' is electric",
+   "Village has no restaurant; you drive 10 minutes to Abbeville",
+   "Listing says no parties or events"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/714505436308632236?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": [
+    "https://www.clevacances.com/en/hebergement/43282-gite-le-relais-de-la-baie"
+   ]
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:33:00Z",
+   "evidence": "Airbnb listing page opened with check_in=2026-12-31&check_out=2027-01-02&adults=2: booking panel showed '£144 total' with a Reserve button. Also returned as available in the Apify Airbnb pull (2 nights x £69.45 + £4.97 taxes = £143.87).",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 138.9,
+   "cleaningFee": 0,
+   "touristTax": 4.97,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 143.87,
+   "verified": true,
+   "includes": "Linen; garden access. Breakfast basket optional at EUR 12 per person per day. Wellness room (sauna + balneo) optional, priced separately.",
+   "cancellation": null,
+   "deposit": null,
+   "notes": "Airbnb panel rounds to £144 total; no cleaning or service fee line shown. Cancellation terms were not captured: check the listing before booking."
+  },
+  "reviews": {
+   "score": 4.93,
+   "scale": 5,
+   "count": 15,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "1 double bed",
+   "bathroom": "Private bathroom inside the gîte",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Heated; electric fireplace effect",
+   "kitchen": "Full kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on the premises",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": "shared",
+   "sauna": "shared",
+   "pool": "none",
+   "fireplace": "electric",
+   "spa": "Hosts' wellness room with sauna and balneotherapy (whirlpool) bath, booked for private one-hour slots",
+   "included": false,
+   "extraCharges": "Charged per one-hour slot; amount not stated on the listing",
+   "openOverNewYear": "unconfirmed",
+   "notes": "Used privately by one booking at a time, but it serves the hosts' two gîtes, hence 'shared'. Ask the host to reserve slots for 31 Dec and 1 Jan before booking."
+  },
+  "checkIn": null,
+  "checkOut": null,
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/9c02fa0b-f12a-4f75-9859-7680ce913100.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NzE0NTA1NDM2MzA4NjMyMjM2/original/1da8b41e-b269-4496-8655-825d8357746c.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/7cada730-6a75-4041-a98c-dfc48b58b52c.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/81eb0f4a-07a4-4460-a177-39a2aa0e8b15.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/d65261bb-138d-41a1-b302-11b89c94d40d.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/4817aa3a-222f-43bc-8394-c1958bd0f890.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-714505436308632236/original/4ad6ee04-4b6b-4b87-bd84-315447c1db59.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Abbaye de Saint-Riquier",
+    "type": "village",
+    "lat": 50.1333,
+    "lng": 1.948,
+    "driveMin": 6,
+    "distanceKm": 5,
+    "note": "Small town built round a flamboyant Gothic abbey church",
+    "newYear": "Town and abbey exterior fine for a stroll both days; interior hours not checked"
+   },
+   {
+    "name": "Abbeville",
+    "type": "town",
+    "lat": 50.1058,
+    "lng": 1.8338,
+    "driveMin": 10,
+    "distanceKm": 8,
+    "note": "Nearest shops, bakeries and restaurants; collegiate church of Saint-Vulfran",
+    "newYear": "Supermarkets open 31 Dec (often closing early), shut 1 Jan"
+   },
+   {
+    "name": "Forêt de Crécy",
+    "type": "walk",
+    "lat": 50.252,
+    "lng": 1.883,
+    "driveMin": 14,
+    "distanceKm": 12,
+    "note": "Big beech and oak forest with waymarked trails; the Crécy battlefield is nearby",
+    "newYear": "Open access; a good 1 January walk"
+   },
+   {
+    "name": "Saint-Valery-sur-Somme",
+    "type": "town",
+    "lat": 50.187,
+    "lng": 1.632,
+    "driveMin": 34,
+    "distanceKm": 26,
+    "note": "Medieval upper town, quayside promenade and views across the bay",
+    "newYear": "Walks and views work on both days; many shops and some restaurants closed 1 Jan"
+   },
+   {
+    "name": "Le Crotoy",
+    "type": "town",
+    "lat": 50.216,
+    "lng": 1.625,
+    "driveMin": 31,
+    "distanceKm": 28,
+    "note": "South-facing beach resort on the bay, known for sunsets",
+    "newYear": "Beach walk any day"
+   },
+   {
+    "name": "Amiens",
+    "type": "town",
+    "lat": 49.8947,
+    "lng": 2.302,
+    "driveMin": 45,
+    "distanceKm": 47,
+    "note": "Gothic cathedral (UNESCO) and the Saint-Leu canal quarter",
+    "newYear": "Cathedral normally open daily; Christmas market dates not checked"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "L'Escale en Picardie, Abbeville",
+    "driveMin": 10,
+    "note": "Fish and seafood restaurant in Abbeville",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Relais Guillaume de Normandy, Saint-Valery-sur-Somme",
+    "driveMin": 34,
+    "note": "Hotel-restaurant on the bay front",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Self-catering at the gîte",
+    "driveMin": 0,
+    "note": "Full kitchen; shop in Abbeville on the morning of the 31st",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A private, quiet midnight: cook in, book the sauna and whirlpool for the early evening, and walk the bay at Saint-Valery or the Crécy forest on New Year's Day. Nothing organised nearby was found.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 8,
+   "wellness": 7,
+   "area": 7.5,
+   "nye": 6.5
+  },
+  "sources": [
+   {
+    "label": "Airbnb listing",
+    "url": "https://www.airbnb.co.uk/rooms/714505436308632236"
+   },
+   {
+    "label": "Clévacances listing (same gîte)",
+    "url": "https://www.clevacances.com/en/hebergement/43282-gite-le-relais-de-la-baie"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "la-demeure-n5-cambrai",
+  "name": "La Demeure N°5",
+  "unitName": "Superior Suite (35 m², with bath)",
+  "country": "FR",
+  "region": "Cambrésis",
+  "locality": "Cambrai, Nord",
+  "lat": 50.173156,
+  "lng": 3.230347,
+  "coordsPrecision": "exact",
+  "type": "townhouse",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "historic",
+   "design",
+   "town"
+  ],
+  "distinctive": "The best-reviewed stay in this patch: a stone 18th-century townhouse B&B with bold wallpapers, parquet and a bath in the suite",
+  "summary": "A small design-minded B&B behind the grey double doors of a historic townhouse in the centre of Cambrai. The Superior Suite is 35 m² with parquet floors, tall windows, air conditioning, bathrobes and a bath. Guests single out the hosts and the breakfast; restaurants are a walk away, which matters on New Year's Eve.",
+  "whyGo": [
+   "9.8 from 250 Booking reviews, cleanliness 10",
+   "Bath in the suite",
+   "Walk to dinner in Cambrai: no driving on New Year's Eve",
+   "Fully refundable until 29 December",
+   "Drive from Calais ferry port: 1 h 36 free-flow (150 km), inside the 1 h 55 target"
+  ],
+  "drawbacks": [
+   "Town-centre house, not countryside: this is a characterful town stay",
+   "Parking is free street parking in front, not private",
+   "Breakfast not included in this rate",
+   "EUR 295 (about £247) is close to the budget ceiling for this distance",
+   "Free cancellation ends on 29 December"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Superior Suite, 'We have 1 left', EUR 295 including taxes and charges, free cancellation before 29 Dec. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 295,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 295,
+   "verified": true,
+   "includes": "Room only",
+   "cancellation": "Free cancellation before 29 December 2026; pay online",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £247 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.8,
+   "scale": 10,
+   "count": 250,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "1 large double bed",
+   "bathroom": "Ensuite bathroom",
+   "bathtub": true,
+   "shower": null,
+   "heating": "Air conditioning / heating",
+   "kitchen": "none",
+   "sizeSqm": 35
+  },
+  "parking": "Free public street parking directly in front (not reservable)",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": "none",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "none",
+   "spa": null,
+   "included": false,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Bath in the suite; no spa."
+  },
+  "checkIn": "17:00–21:00",
+  "checkOut": "Until 11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769076783.jpg?k=6780979771a58c20aafce054493c1c96221276286653464c1b3e270f2aa8253b&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769080160.jpg?k=43ea998bffd379671b34be11065b50e1efa3c74af3411d3899f169118c9978f8&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769080192.jpg?k=3afecff984f7eb964882e858cd0b1c4edc96768db92621268cefd8ed72eff0d8&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769075488.jpg?k=9e458787597dd15fe2922031fac7de6ff9d2caedba7a509d5fa47383b16d9e22&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/841657739.jpg?k=d6789b578ee4b2d809eb57d9c9d720f70ddff4b44135b067e8d17fcb4fecad62&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769083918.jpg?k=9c264c72084854a92d8581a7e3848ecb65dca4c45dba8500b29ef34039c5b897&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769187003.jpg?k=c02c3f1e38395f874263b8f00560e61b3c6e006730287559c0e1b43f1a5fedc2&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Abbaye de Vaucelles",
+    "type": "attraction",
+    "lat": 50.077,
+    "lng": 3.222,
+    "driveMin": 18,
+    "distanceKm": 14,
+    "note": "Cistercian abbey in the Escaut valley",
+    "newYear": "Winter opening not checked; exterior and valley walk"
+   },
+   {
+    "name": "Musée Matisse, Le Cateau-Cambrésis",
+    "type": "attraction",
+    "lat": 50.104,
+    "lng": 3.544,
+    "driveMin": 32,
+    "distanceKm": 25,
+    "note": "Matisse's own museum in his birthplace",
+    "newYear": "Closed 1 Jan; 31 Dec hours not checked"
+   },
+   {
+    "name": "Douai",
+    "type": "town",
+    "lat": 50.371,
+    "lng": 3.08,
+    "driveMin": 34,
+    "distanceKm": 27,
+    "note": "UNESCO-listed belfry and canal-side old town",
+    "newYear": "Town walk any day"
+   },
+   {
+    "name": "Le Quesnoy",
+    "type": "town",
+    "lat": 50.249,
+    "lng": 3.636,
+    "driveMin": 39,
+    "distanceKm": 33,
+    "note": "Complete Vauban ramparts and moats",
+    "newYear": "Rampart walk open at all times"
+   },
+   {
+    "name": "Arras",
+    "type": "town",
+    "lat": 50.291,
+    "lng": 2.777,
+    "driveMin": 40,
+    "distanceKm": 54,
+    "note": "Two great arcaded Flemish-baroque squares and a belfry",
+    "newYear": "Squares any day; Christmas market dates not checked"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Restaurants in Cambrai centre",
+    "driveMin": 5,
+    "note": "Several within walking distance; none checked for 31 December",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "The one pick where you can walk to dinner and back. Ask the hosts which Cambrai restaurants are taking New Year's Eve bookings.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 7.5,
+   "wellness": 4,
+   "area": 6,
+   "nye": 6.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/la-demeure-numero-5.en-gb.html"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "suite-terracotta-wargnies-le-grand",
+  "name": "Suite Terracotta (Les Suites du 14)",
+  "unitName": "One-Bedroom House (entire 40 m² gîte)",
+  "country": "FR",
+  "region": "Avesnois",
+  "locality": "Wargnies-le-Grand, Nord",
+  "lat": 50.30293,
+  "lng": 3.655486,
+  "coordsPrecision": "exact",
+  "type": "cottage",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "wood-burner",
+   "kitchen",
+   "design",
+   "village"
+  ],
+  "distinctive": "A former cowshed and dairy turned into a brick-vaulted suite for two, with a pellet stove, bathrobes and a private terrace",
+  "summary": "One of two design-led gîtes made from old farm buildings on the edge of an Avesnois village. Terracotta is 40 m² on the ground floor with its own entrance: brick-vaulted ceiling, a proper kitchen, a pellet stove, bathrobes, and an 18 m² private terrace. Florence and Olivier include linen, energy and cleaning.",
+  "whyGo": [
+   "A place entirely your own with a real flame for midnight",
+   "9.7 on Booking with cleanliness 10; also a Gîtes de France listing",
+   "Le Quesnoy's intact Vauban ramparts 11 minutes away, Mormal forest 22",
+   "Free on-site parking and an EV charger"
+  ],
+  "drawbacks": [
+   "EUR 308 (about £258) is near the top of the budget for this distance",
+   "Only 17 Booking reviews",
+   "No hot tub or spa",
+   "On the main road through the village",
+   "One reviewer found the pellet stove noisy and bright at night",
+   "EUR 300 cash damage deposit on arrival",
+   "Drive from Calais ferry port: 1 h 58 free-flow (188 km): over the 1 h 55 target but inside the 2 h 45 cap"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: One-Bedroom House, EUR 308 including taxes and charges, selectable. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 308,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 308,
+   "verified": true,
+   "includes": "Linen, towels, bathrobes, energy and end-of-stay cleaning",
+   "cancellation": "Partially refundable, pay online",
+   "deposit": "EUR 300 damage deposit in cash on arrival, refunded at check-out",
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £258 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page. Breakfast optional at EUR 9.50 per person."
+  },
+  "reviews": {
+   "score": 9.7,
+   "scale": 10,
+   "count": 17,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Pellet stove plus heating",
+   "kitchen": "Full kitchen",
+   "sizeSqm": 40
+  },
+  "parking": "Free parking at the property",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": "none",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "wood-burner",
+   "spa": null,
+   "included": false,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Pellet stove rather than a log burner."
+  },
+  "checkIn": "16:00–21:00 (tell the hosts your arrival time)",
+  "checkOut": "08:00–12:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426669307.jpg?k=4f6472670b4bb94741827f892fc85013d9e2689c6b9597c6fe63d7879421f167&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458952842.jpg?k=1bc147ff2af4c953ec5f912d0bbdfdba629c34310edf30e33ae26e7187b5f1bc&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496184008.jpg?k=7a2585b9418f1a4c3b313c534630c3ea805d513e1658c5d9e3afb85041dfcebc&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426669337.jpg?k=f5be4daceb7c8d76c5f7012acdabd13e561048496f6fb121498a6fda3cf291b4&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496184010.jpg?k=7c73c672a818d667df7a10c4e0cd3b01307a0646baa7cce19882131219fdcc2c&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426669334.jpg?k=0e49ad90a4117ffed625d304c743093104b4e8e3f09e8b617d7a2fc750b7ad62&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496184018.jpg?k=2c86b9968f0fa89c074484ab24740d18b354fa2ac32dc34d6b14d0d475882328&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Le Quesnoy",
+    "type": "town",
+    "lat": 50.249,
+    "lng": 3.636,
+    "driveMin": 11,
+    "distanceKm": 8,
+    "note": "Complete star-shaped Vauban ramparts and moats you can walk right round",
+    "newYear": "Rampart walk open at all times"
+   },
+   {
+    "name": "Bavay Roman forum",
+    "type": "attraction",
+    "lat": 50.298,
+    "lng": 3.795,
+    "driveMin": 12,
+    "distanceKm": 13,
+    "note": "Remains of the Roman town of Bagacum",
+    "newYear": "Museum closed 1 Jan; site visible from outside"
+   },
+   {
+    "name": "Forêt de Mormal (Locquignol)",
+    "type": "walk",
+    "lat": 50.2,
+    "lng": 3.72,
+    "driveMin": 22,
+    "distanceKm": 17,
+    "note": "Largest forest in the Nord, with easy trails",
+    "newYear": "Open access"
+   },
+   {
+    "name": "Valenciennes",
+    "type": "town",
+    "lat": 50.358,
+    "lng": 3.524,
+    "driveMin": 15,
+    "distanceKm": 14,
+    "note": "Nearest sizeable town for shopping and restaurants",
+    "newYear": "Shops shut 1 Jan"
+   },
+   {
+    "name": "Maroilles",
+    "type": "village",
+    "lat": 50.135,
+    "lng": 3.76,
+    "driveMin": 31,
+    "distanceKm": 25,
+    "note": "Bocage village that gives its name to the cheese",
+    "newYear": "Village stroll; shops shut 1 Jan"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Auberge du Croisil, Locquignol",
+    "driveMin": 22,
+    "note": "Traditional inn in the middle of Mormal forest",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Le Jardin Fleuri, Sebourg",
+    "driveMin": 9,
+    "note": "Hotel-restaurant in the next valley",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Self-catering at the gîte",
+    "driveMin": 0,
+    "note": "Full kitchen; shop in Valenciennes or Le Quesnoy on the 31st",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A stay-in New Year: stove lit, your own dinner, nobody else around. Walk the Le Quesnoy ramparts on New Year's Day.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 3,
+   "area": 6.5,
+   "nye": 7
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/suite-terracotta-gite-de-charme-en-avesnois.en-gb.html"
+   },
+   {
+    "label": "Gîtes de France listing",
+    "url": "https://www.gites-de-france.com/en/hauts-de-france/nord/terracotta-59g592266"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "hostellerie-du-chateau-mesnil-saint-nicaise",
+  "name": "L'Hostellerie du Château",
+  "unitName": "Superior Double Room",
+  "country": "FR",
+  "region": "Santerre / Haute-Somme, Picardy",
+  "locality": "Mesnil-Saint-Nicaise, Somme",
+  "lat": 49.778112,
+  "lng": 2.914418,
+  "coordsPrecision": "exact",
+  "type": "manor",
+  "primaryCategory": "chateaux-castles",
+  "tags": [
+   "breakfast-included",
+   "historic",
+   "village"
+  ],
+  "distinctive": "A three-room brick manor behind wrought-iron gates, with a canopied freestanding bath in the photos and the hosts' own home-cooked dinners",
+  "summary": "Gaëlle and William run just three rooms in a 19th-century brick manor set in a walled park in a Somme farming village. Interiors are properly romantic without being fussy: tall windows, period salons, a big bed. Guests rave about the breakfast and the home-cooked table d'hôtes, and there is a small spa with hot tub that you pay to use.",
+  "whyGo": [
+   "9.4 from 236 Booking reviews, cleanliness 9.6",
+   "Breakfast described by guests as exceptional and included in the price",
+   "Host-cooked dinner offered on site (listed at about EUR 27), so no driving after champagne if they are serving on the 31st",
+   "Only three rooms: quiet and personal"
+  ],
+  "drawbacks": [
+   "Hot tub and spa are an extra charge, and the outdoor pool is closed until April",
+   "Flat arable countryside: the house is the draw, not the landscape",
+   "Non-refundable rate",
+   "Some reviewers found the mattresses soft",
+   "Whether the hosts serve dinner on 31 December is not confirmed: ask before booking",
+   "Drive from Calais ferry port: 1 h 59 free-flow (179 km): over the 1 h 55 target but inside the 2 h 45 cap"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Superior Double Room, 'We have 1 left', EUR 263 including taxes and charges, breakfast included. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 263,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 263,
+   "verified": true,
+   "includes": "Exceptional breakfast",
+   "cancellation": "Non-refundable, pay online",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £220 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.4,
+   "scale": 10,
+   "count": 236,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Bath or shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "none",
+   "sizeSqm": 24
+  },
+  "parking": "Free parking at the property",
+  "privacy": "hotel-room",
+  "wellness": {
+   "hotTub": "shared",
+   "sauna": "none",
+   "pool": "shared-outdoor",
+   "fireplace": "none",
+   "spa": "Small spa area with hot tub",
+   "included": false,
+   "extraCharges": "Hot tub/spa charged extra (price not shown)",
+   "openOverNewYear": "unconfirmed",
+   "notes": "Outdoor pool closed 11 Oct 2026 – 26 Apr 2027. Confirm the hot tub runs in winter and what it costs."
+  },
+  "checkIn": "17:00–21:00 (tell the hosts your arrival time)",
+  "checkOut": "08:00–11:30",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/116066647.jpg?k=a77054a01a409cd370c2048b1f0f8a6df82bac098294a9fd328a501bdefaa04d&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/319246548.jpg?k=fc4736cb7d578a43504696904cb2ec82146c8a3b9c02105b5360af56c34eb179&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/120582115.jpg?k=2ef457d3ef26aaf9858ab2c1ccacc88b1a6a9d99e7bd16a55d3c0feae6309b68&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/376824501.jpg?k=b0e1d7aacf9e4db736f1e2fa92ce35d992305af6463e08115633c1b9c8270e5e&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/116056141.jpg?k=299d630edf97f553e2b08edae3086858e9e12cc2e0585c5a607c4369e03b78cc&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158811705.jpg?k=9b28f39762077d8e6f4401dee393081786df0b82972ae0bb8ef69cbfc17eb40e&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/116054051.jpg?k=6f5d06a94c9d4c3c1762dbf57b342e7a8fc7c56e21fb795afccc29c63d019fee&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Nesle",
+    "type": "town",
+    "lat": 49.757,
+    "lng": 2.91,
+    "driveMin": 5,
+    "distanceKm": 3,
+    "note": "Nearest small town for a bakery and supplies",
+    "newYear": "Shops shut 1 Jan"
+   },
+   {
+    "name": "Péronne and the Historial de la Grande Guerre",
+    "type": "town",
+    "lat": 49.929,
+    "lng": 2.933,
+    "driveMin": 22,
+    "distanceKm": 19,
+    "note": "Castle-housed First World War museum beside the Somme lakes",
+    "newYear": "Museum hours over New Year not checked; lakeside walk any day"
+   },
+   {
+    "name": "Château de Ham",
+    "type": "castle",
+    "lat": 49.747,
+    "lng": 3.073,
+    "driveMin": 18,
+    "distanceKm": 15,
+    "note": "Ruined fortress on the Somme canal",
+    "newYear": "Outdoor ruins"
+   },
+   {
+    "name": "Saint-Quentin",
+    "type": "town",
+    "lat": 49.847,
+    "lng": 3.287,
+    "driveMin": 35,
+    "distanceKm": 38,
+    "note": "Art Deco centre, basilica and town hall carillon",
+    "newYear": "Town stroll; museums closed 1 Jan"
+   },
+   {
+    "name": "Noyon",
+    "type": "town",
+    "lat": 49.581,
+    "lng": 3.0,
+    "driveMin": 31,
+    "distanceKm": 26,
+    "note": "Early Gothic cathedral town",
+    "newYear": "Exterior any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Table d'hôtes at the Hostellerie",
+    "driveMin": 0,
+    "note": "Host-cooked dinner praised in reviews; must be arranged in advance",
+    "nyeStatus": "unconfirmed",
+    "source": "https://www.chambres-hotes.fr/43649"
+   },
+   {
+    "name": "La Flamiche, Roye",
+    "driveMin": 16,
+    "note": "Long-standing gastronomic restaurant in Roye",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Best if the hosts will cook: dinner downstairs, a soak in the hot tub if it is running, and upstairs by midnight. If they are not serving, options nearby are thin and you would need to book in Roye or Péronne.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 6,
+   "area": 5.5,
+   "nye": 6.5
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/hostellerie-du-chateau-morchain.en-gb.html"
+   },
+   {
+    "label": "chambres-hotes.fr listing (rooms, table d'hôtes)",
+    "url": "https://www.chambres-hotes.fr/43649"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "maison-elincourt-spa-emily",
+  "name": "Maison Elincourt & Spa",
+  "unitName": "Emily — Compiègne room (B&B room with private entrance)",
+  "country": "FR",
+  "region": "Oise, Picardy (Compiègne forest)",
+  "locality": "Élincourt-Sainte-Marguerite, Oise",
+  "lat": 49.527,
+  "lng": 2.816,
+  "coordsPrecision": "approximate",
+  "type": "bnb",
+  "primaryCategory": "spa-wellness",
+  "tags": [
+   "breakfast-included",
+   "historic",
+   "village"
+  ],
+  "distinctive": "A half-canopy bed under the beams of an 1884 townhouse annexe, with an hour's private use of the spa every evening included",
+  "summary": "Period-style rooms in the restored annexe of a family townhouse in a rural Picardy village, 12 km from Compiègne. Emily has plum and pink fabrics, herringbone parquet, exposed beams and its own lit stone staircase from the garden. Breakfast is included, and each room gets the spa to itself for an hour a day between 4 and 8 pm.",
+  "whyGo": [
+   "Private spa hour included both evenings, including New Year's Eve",
+   "4.97 from 68 Airbnb reviews, hosted by the same family for 12 years",
+   "Free cancellation until 15:00 on 30 December",
+   "Compiègne palace and forest 21 minutes away, Pierrefonds castle 32"
+  ],
+  "drawbacks": [
+   "A room in a B&B, not a place of your own: no kitchen, so New Year's Eve dinner means a restaurant or a picnic",
+   "Bed is a standard 140 x 190 cm double",
+   "Room reached by an outdoor stone staircase",
+   "Spa is one private hour per day, not unlimited",
+   "Village coordinates are approximate (Airbnb hides the exact address)",
+   "Drive from Calais ferry port: 2 h 19 free-flow (214 km): over the 1 h 55 target but inside the 2 h 45 cap"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/6235717?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:37:00Z",
+   "evidence": "Airbnb listing opened with the exact dates: 'only 1 room left'; Emily room details panel showed '£256 total, 31 Dec 2026 – 2 Jan 2027' with a Reserve button.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 256,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 256,
+   "verified": true,
+   "includes": "Breakfast; one hour of private spa use per day (16:00–20:00)",
+   "cancellation": "Free cancellation before 15:00 on 30 December",
+   "deposit": null,
+   "notes": "£256 is the all-in total on the Airbnb panel; any tax is inside that figure. No compulsory dinner."
+  },
+  "reviews": {
+   "score": 4.97,
+   "scale": 5,
+   "count": 68,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double (140 x 190 cm, half-canopy) plus a single",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": null,
+   "heating": "Heated (type not stated)",
+   "kitchen": "none",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on the premises",
+  "privacy": "self-contained-suite",
+  "wellness": {
+   "hotTub": "shared",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "none",
+   "spa": "Spa reserved privately for one hour per room per day",
+   "included": true,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Private slot between 16:00 and 20:00, included in the price. Confirm your slots for 31 Dec and 1 Jan with the host."
+  },
+  "checkIn": null,
+  "checkOut": null,
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/80275024/691d8f04_original.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/77770439/20992042_original.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/dc939606-9f86-4d6b-8556-5c284434950e.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/9d05d8fe-869b-47a2-8849-6c9ecb068651.jpg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806455472212676500/original/939fb046-80d4-43a3-8006-37b939dd4f97.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806455472212676500/original/016bac1c-e3d9-4a63-95c0-53bb1a508e2a.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806455472212676500/original/ae7ab751-eeff-4b6d-8210-783bb33d5879.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1806455472212676500/original/d3202ded-e5e5-4613-b8ff-748279e839c1.jpeg",
+    "credit": "Airbnb listing",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/6235717"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Compiègne",
+    "type": "town",
+    "lat": 49.419,
+    "lng": 2.83,
+    "driveMin": 21,
+    "distanceKm": 19,
+    "note": "Imperial palace, handsome centre and the start of the great forest",
+    "newYear": "Town and palace park fine to walk; palace museum closed 1 Jan"
+   },
+   {
+    "name": "Clairière de l'Armistice, Rethondes",
+    "type": "attraction",
+    "lat": 49.427,
+    "lng": 2.906,
+    "driveMin": 29,
+    "distanceKm": 23,
+    "note": "Forest glade where the 1918 armistice was signed",
+    "newYear": "Outdoor memorial accessible; museum hours not checked"
+   },
+   {
+    "name": "Château de Pierrefonds",
+    "type": "castle",
+    "lat": 49.347,
+    "lng": 2.98,
+    "driveMin": 32,
+    "distanceKm": 33,
+    "note": "Fairy-tale castle rebuilt by Viollet-le-Duc above a lakeside village",
+    "newYear": "Castle closed 1 Jan; the village, lake walk and views are the point anyway"
+   },
+   {
+    "name": "Noyon",
+    "type": "town",
+    "lat": 49.581,
+    "lng": 3.0,
+    "driveMin": 23,
+    "distanceKm": 19,
+    "note": "Early Gothic cathedral and old canons' quarter",
+    "newYear": "Exterior and streets any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Le Bistrot des Arts, Compiègne",
+    "driveMin": 21,
+    "note": "Bistro near the river in Compiègne",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Auberge du Pont, Rethondes",
+    "driveMin": 29,
+    "note": "Classic restaurant beside the Aisne",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Book the spa for the last slot of the evening, then dinner in Compiègne if you can get a table (book now) or a champagne picnic in the room. Quiet village, no events found.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 8,
+   "wellness": 7.5,
+   "area": 8,
+   "nye": 6.5
+  },
+  "sources": [
+   {
+    "label": "Airbnb listing",
+    "url": "https://www.airbnb.co.uk/rooms/6235717"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "clos-saint-joseph-yvetot",
+  "name": "Le Clos Saint Joseph",
+  "unitName": "Superior Double Room (ground floor, own entrance)",
+  "country": "FR",
+  "region": "Pays de Caux, Normandy",
+  "locality": "Sainte-Marie-des-Champs (Yvetot), Seine-Maritime",
+  "lat": 49.629547,
+  "lng": 0.772771,
+  "coordsPrecision": "exact",
+  "type": "manor",
+  "primaryCategory": "spa-wellness",
+  "tags": [
+   "historic",
+   "village"
+  ],
+  "distinctive": "A 19th-century brick manor with a hot tub and sauna used at set times, and a beamed ground-floor room with its own door",
+  "summary": "A B&B in a 19th-century brick house and outbuildings on the edge of Yvetot. The Superior Double is on the ground floor with its own entrance, timber beams and a terrace on the garden. The hot tub and sauna are used at fixed times, and the Seine abbeys, Rouen and the Alabaster Coast are all within easy reach.",
+  "whyGo": [
+   "Hot tub and sauna on site in midwinter",
+   "Independent ground-floor room, so you come and go as you please",
+   "9.2 on Booking (76) and 4.94 from 237 reviews on Airbnb",
+   "Central for Rouen (30 min), the Seine loops and the chalk coast"
+  ],
+  "drawbacks": [
+   "Spa is shared and run at fixed times, and Booking flags the hot tub as an extra charge: confirm cost and slots",
+   "Heated outdoor pool is closed in winter",
+   "Breakfast is extra (EUR 13 per person)",
+   "Non-refundable",
+   "Edge-of-town setting rather than deep countryside",
+   "Drive from Calais ferry port: 2 h 29 free-flow (229 km): over the 1 h 55 target but inside the 2 h 45 cap"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": [
+    "https://www.airbnb.co.uk/rooms/18185325?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+   ]
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:34:17Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Superior Double Room, EUR 217 including taxes and charges. Also bookable on its own Airbnb page for the same dates (£179 total, Reserve button). Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 217,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 217,
+   "verified": true,
+   "includes": "Room only",
+   "cancellation": "Non-refundable, pay online",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £181 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page. Breakfast EUR 13 per person optional. The same room showed £179 total on Airbnb at about 16:36Z."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 76,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (queen)",
+   "bathroom": "Private attached bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "none",
+   "sizeSqm": 27
+  },
+  "parking": "Free parking on site",
+  "privacy": "self-contained-suite",
+  "wellness": {
+   "hotTub": "shared",
+   "sauna": "shared",
+   "pool": "shared-outdoor",
+   "fireplace": "none",
+   "spa": "Hot tub and sauna open at set times; seasonal heated outdoor pool",
+   "included": false,
+   "extraCharges": "Booking lists the hot tub/spa as an additional charge (amount not shown)",
+   "openOverNewYear": "unconfirmed",
+   "notes": "Pool is seasonal and closed in winter. Ask the hosts for slot times and price for 31 Dec and 1 Jan."
+  },
+  "checkIn": "14:00–19:00 (tell the hosts your arrival time)",
+  "checkOut": "10:30–11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/812749963.jpg?k=df9954638bc1c54107c9cefe879dfb914ddce365232a7854a9d891c3bb6a130f&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/841465332.jpg?k=05b7ce0be947c982b9868e9c6b468c0ad8d43a7827ad4bc866b8216d97ef0729&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838129070.jpg?k=fc0a795bcdf9857887a5a7adfbe558c02562e37db710d5a866ba26670046375b&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838129071.jpg?k=ac678e5ff00b1926c53f619426059a3c570e78c82784dbecf211a2161fe0eec3&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/544982471.jpg?k=08114dc9ba75fce123ebadc940b4ccab3e3a5583be8f318472cc41555d3c0819&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/812753952.jpg?k=4fb5910e3af1abe9cc5c7c4f812d3d1640b8d4f546f7eb115f6af619d8c37668&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/841466068.jpg?k=5115ed830d137a5e615447c933b639260131644ec6cda2c0f7b124eb0ca9df48&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Yvetot",
+    "type": "town",
+    "lat": 49.617,
+    "lng": 0.755,
+    "driveMin": 3,
+    "distanceKm": 2,
+    "note": "Market town with a striking round stained-glass church",
+    "newYear": "Shops shut 1 Jan"
+   },
+   {
+    "name": "Caudebec-en-Caux and Villequier",
+    "type": "village",
+    "lat": 49.525,
+    "lng": 0.726,
+    "driveMin": 17,
+    "distanceKm": 14,
+    "note": "Seine-side villages with river walks",
+    "newYear": "Riverside walks any day"
+   },
+   {
+    "name": "Abbaye de Jumièges",
+    "type": "attraction",
+    "lat": 49.432,
+    "lng": 0.819,
+    "driveMin": 36,
+    "distanceKm": 28,
+    "note": "One of the great abbey ruins of Normandy",
+    "newYear": "Site closed 1 Jan; 31 Dec hours not checked"
+   },
+   {
+    "name": "Rouen",
+    "type": "town",
+    "lat": 49.44,
+    "lng": 1.095,
+    "driveMin": 30,
+    "distanceKm": 35,
+    "note": "Cathedral, half-timbered streets and the Gros-Horloge",
+    "newYear": "Old town walk any day; museums closed 1 Jan"
+   },
+   {
+    "name": "Veules-les-Roses",
+    "type": "village",
+    "lat": 49.875,
+    "lng": 0.798,
+    "driveMin": 39,
+    "distanceKm": 31,
+    "note": "Thatched cottages along a tiny river ending at a chalk-cliff beach",
+    "newYear": "Village and beach any day"
+   },
+   {
+    "name": "Fécamp",
+    "type": "town",
+    "lat": 49.758,
+    "lng": 0.374,
+    "driveMin": 42,
+    "distanceKm": 44,
+    "note": "Fishing port under high chalk cliffs",
+    "newYear": "Clifftop walks any day"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Auberge du Val au Cesne, Croix-Mare",
+    "driveMin": 9,
+    "note": "Half-timbered Norman inn in a wooded valley",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Manoir de Rétival, Caudebec-en-Caux",
+    "driveMin": 17,
+    "note": "Chef's-table restaurant above the Seine",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "An early-evening sauna and hot tub if slots are offered, dinner at a Norman inn (book immediately), and a quiet midnight in your own ground-floor room.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "No public New Year's Eve fireworks found for this area for 31 Dec 2026. French towns rarely stage official midnight fireworks, and prefectures in northern France often restrict the sale and use of fireworks around New Year (not checked for 2026), so do not plan on private fireworks.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 7,
+   "area": 7.5,
+   "nye": 6
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/clossaintjoseph-option-repas-piscine-chauffee.en-gb.html"
+   },
+   {
+    "label": "Airbnb listing (same room)",
+    "url": "https://www.airbnb.co.uk/rooms/18185325"
+   }
+  ],
+  "stretch": false
+ },
+ {
+  "id": "villa-h-garden-cramant",
+  "name": "VILLA.H Garden",
+  "unitName": "Superior Studio (entire 50 m² studio)",
+  "country": "FR",
+  "region": "Champagne (Côte des Blancs)",
+  "locality": "Cramant, Marne",
+  "lat": 48.986301,
+  "lng": 3.990818,
+  "coordsPrecision": "exact",
+  "type": "apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "kitchen",
+   "village",
+   "beyond-drive-limit"
+  ],
+  "distinctive": "Your own garden studio at a champagne grower's house in a grand cru village, with guests mentioning the jacuzzi and a glass on arrival",
+  "summary": "BEYOND THE DRIVE LIMIT (3 h 17 from Calais port): included only as the one flagged extra, for anyone who wants Champagne enough to take the long day. A self-contained 50 m² studio with kitchen, walk-in shower and private entrance in Cramant, among the chardonnay slopes south of Épernay. Reviews talk about being welcomed with champagne and about the jacuzzi. Épernay's Avenue de Champagne is eleven minutes away.",
+  "whyGo": [
+   "A place of your own in a grand cru champagne village for about £87 a night",
+   "Champagne from the grower on the doorstep for midnight",
+   "Vineyard walks from the door; Épernay 11 minutes, Hautvillers 18, Reims 41",
+   "Free on-site parking; kitchen for a private New Year's Eve dinner"
+  ],
+  "drawbacks": [
+   "Beyond the limit: about 3 h 17 free-flow from Calais port (305 km), which breaks the 8-hour door-to-door cap",
+   "The jacuzzi is mentioned in guest reviews but is not in Booking's facility list: winter operation and whether it is private are unconfirmed",
+   "Bed is listed as 'two extra-large doubles' and may be two beds: ask",
+   "No breakfast",
+   "Champagne houses and most restaurants are shut on 1 January",
+   "Listing description is thin; judge by the photos"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:41:00Z",
+   "evidence": "Booking.com property page opened for 31 Dec 2026 – 2 Jan 2027, 2 adults: Superior Studio, EUR 208 including taxes and charges, selectable. Same unit returned by the Apify live pull at about 16:30Z.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "EUR",
+   "accommodation": 208,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 208,
+   "verified": true,
+   "includes": "Entire studio, linen and towels",
+   "cancellation": "Partially refundable; pay the property before arrival",
+   "deposit": null,
+   "notes": "Booking.com total for the two nights, shown as 'includes taxes and charges' (tourist tax is inside the figure, so touristTax is 0 here). Property is priced in EUR; Booking showed about £174 when viewed in GBP. No compulsory New Year's Eve dinner or package appears on the booking page."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 69,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Listed as 2 extra-large double beds",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Walk-in shower",
+   "heating": "Heated (type not stated)",
+   "kitchen": "Full kitchen",
+   "sizeSqm": 50
+  },
+  "parking": "Free parking on site",
+  "privacy": "entire-place",
+  "wellness": {
+   "hotTub": "shared",
+   "sauna": "none",
+   "pool": "none",
+   "fireplace": "none",
+   "spa": "Jacuzzi mentioned in May 2026 guest reviews",
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Not in Booking's facility list. Whether it is private to the studio, included, and running in winter is not established: ask the host before relying on it. Recorded as 'shared' only because private use is unproven."
+  },
+  "checkIn": "11:30–18:00 (photo ID required)",
+  "checkOut": "Until 11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852264248.jpg?k=4b47db2bb805a1582eba795c58bb57245efdd475aa9e1bbcc248416e800748f5&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852263293.jpg?k=73550c4a4471a5fce29ce5b030a007f67e0f6afa27fd6fe7a4f6dbd6ca0f912d&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852264293.jpg?k=a590048b19ef15f54dc9691efd9e32c994406447448928bd0d9c99f36216e0e0&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/176679807.jpg?k=d001537e4796f763540081cdc0e3d4fb13449938e0986d730ef3cb17fc982930&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852264231.jpg?k=40165d9e21ef30b47a554e8072df5f9962a98b71b5687d86ffab696c40cf3983&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852263647.jpg?k=e2b71909e23884e6e208d0469af28d2b553fb73731e31e33914fc25bc2883db5&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/852264516.jpg?k=69cbdbb5fe43a147e72e341eea5c96ded2649bdb196e1771f4cd2ef670f901fc&o=&hp=1",
+    "credit": "Booking.com listing",
+    "sourceUrl": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Avize",
+    "type": "village",
+    "lat": 48.972,
+    "lng": 4.01,
+    "driveMin": 5,
+    "distanceKm": 3,
+    "note": "Neighbouring grand cru village; growers' cellars",
+    "newYear": "Cellars mostly closed over New Year; vineyard walks fine"
+   },
+   {
+    "name": "Épernay, Avenue de Champagne",
+    "type": "town",
+    "lat": 49.043,
+    "lng": 3.96,
+    "driveMin": 11,
+    "distanceKm": 9,
+    "note": "Mansions of the great houses along one UNESCO-listed avenue",
+    "newYear": "Avenue walk any day; house visits need booking and mostly stop over 31 Dec–1 Jan"
+   },
+   {
+    "name": "Hautvillers",
+    "type": "village",
+    "lat": 49.084,
+    "lng": 3.944,
+    "driveMin": 18,
+    "distanceKm": 14,
+    "note": "Dom Pérignon's hillside village with Marne valley views",
+    "newYear": "Village and viewpoints any day"
+   },
+   {
+    "name": "Mont Aimé",
+    "type": "viewpoint",
+    "lat": 48.865,
+    "lng": 4.01,
+    "driveMin": 23,
+    "distanceKm": 17,
+    "note": "Wooded hill with a wide view over the Côte des Blancs",
+    "newYear": "Open access"
+   },
+   {
+    "name": "Reims",
+    "type": "town",
+    "lat": 49.254,
+    "lng": 4.034,
+    "driveMin": 41,
+    "distanceKm": 36,
+    "note": "Coronation cathedral and Art Deco centre",
+    "newYear": "Cathedral normally open daily; museums closed 1 Jan"
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Les Avisés, Avize",
+    "driveMin": 5,
+    "note": "Restaurant of the Selosse family's hotel",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "La Grillade Gourmande, Épernay",
+    "driveMin": 11,
+    "note": "Wood-fire grill",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "La Cave à Champagne, Épernay",
+    "driveMin": 11,
+    "note": "Traditional Champenois cooking",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Buy bottles locally, cook in the studio and toast midnight among the vines; walk the Côte des Blancs slopes on New Year's Day. Reims has announced no official fireworks.",
+   "fireworks": {
+    "status": "none-known",
+    "detail": "Reims: as of 19 Nov 2026 the city had announced no fireworks for 31 December. Nothing found for Épernay.",
+    "source": "https://www.evous.fr/reims/feu-artifice-nouvel-an/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 7.5,
+   "wellness": 5,
+   "area": 8.5,
+   "nye": 7
+  },
+  "sources": [
+   {
+    "label": "Booking.com listing",
+    "url": "https://www.booking.com/hotel/fr/villa-h-garden.en-gb.html"
+   }
+  ],
+  "stretch": false
+ }
+]

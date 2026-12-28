@@ -1,0 +1,771 @@
+[
+ {
+  "id": "parva-farmhouse-tintern",
+  "name": "Parva Farmhouse",
+  "unitName": "Deluxe King Room with River View",
+  "country": "GB",
+  "region": "Wye Valley, Monmouthshire",
+  "locality": "Tintern",
+  "lat": 51.70397,
+  "lng": -2.67989,
+  "coordsPrecision": "property pin",
+  "type": "Riverside guesthouse",
+  "primaryCategory": "lakeside-waterfront",
+  "tags": [
+   "River Wye",
+   "river view",
+   "17th century",
+   "honesty bar",
+   "breakfast included",
+   "free cancellation"
+  ],
+  "distinctive": "A 17th-century farmhouse yards from the River Wye, under a mile from Tintern Abbey.",
+  "summary": "A stone guesthouse on the bank of the Wye with river-view rooms, an inglenook dining room and an honesty bar in the lounge. Breakfast is included, and the Wye Valley Walk passes the door.",
+  "whyGo": [
+   "River views in one of Britain's loveliest valleys",
+   "Free cancellation until 30 Dec and pay at the property",
+   "Booking.com 9.2 from 576 reviews",
+   "Tintern Abbey and woodland walks on foot"
+  ],
+  "drawbacks": [
+   "Guesthouse room, not a private hideaway",
+   "Tintern Abbey itself is closed on 1 Jan (Cadw sites usually are)",
+   "No spa; room fire not stated",
+   "About three hours from Islington"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/parva-riverside-guesthouse.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed river-view Deluxe King and Deluxe Double rooms at £334, one of each left.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 334,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 334,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Free cancellation before 30 Dec 2026; pay at the property",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 576,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Central heating",
+   "kitchen": "Coffee machine only",
+   "sizeSqm": null
+  },
+  "parking": "Free parking",
+  "privacy": "Room in a small guesthouse",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Inglenook in the dining room (shared)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-22:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/286826608.jpg?k=d1020d82a13248330ca26ebd1cd6c9968a5fe851932c33e105c85e0a9156f21d",
+    "credit": "Parva Farmhouse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/parva-riverside-guesthouse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339815663.jpg?k=8e51d398ccd7c46313ace17e3600602445520efbb1d013c595706ae5be5534d1",
+    "credit": "Parva Farmhouse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/parva-riverside-guesthouse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339816710.jpg?k=ad1983e5692a6f326b6cf95a4e9cb1cc157a357bbe104c36ce41961f9d121fce",
+    "credit": "Parva Farmhouse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/parva-riverside-guesthouse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339821976.jpg?k=e869d7bdc39be2affb735f31042fc9dde8c06f22eb241073f242bd86d949be95",
+    "credit": "Parva Farmhouse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/parva-riverside-guesthouse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339821296.jpg?k=e8abf70a6fbc01e1bf4953bf36f31ad849ca13de3fffe89fac1fcc3a4a2b7c16",
+    "credit": "Parva Farmhouse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/parva-riverside-guesthouse.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Tintern Abbey",
+    "type": "historic",
+    "lat": 51.6970661,
+    "lng": -2.6766949,
+    "note": "Roofless Cistercian abbey. Expect it closed on 1 Jan; the riverside view is free.",
+    "newYear": null,
+    "driveMin": 4,
+    "distanceKm": 1.5
+   },
+   {
+    "name": "Symonds Yat Rock",
+    "type": "viewpoint",
+    "lat": 51.8410376,
+    "lng": -2.6346978,
+    "note": "The classic view over a loop of the Wye.",
+    "newYear": null,
+    "driveMin": 24,
+    "distanceKm": 21.7
+   },
+   {
+    "name": "Chepstow Castle",
+    "type": "historic",
+    "lat": 51.6440095,
+    "lng": -2.6750524,
+    "note": "Cliff-top Norman castle. Check Cadw winter hours.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 10.1
+   },
+   {
+    "name": "Monmouth",
+    "type": "town",
+    "lat": 51.8089428,
+    "lng": -2.7201079,
+    "note": "Market town with a fortified medieval bridge.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 16.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "The Anchor Inn, Tintern",
+    "driveMin": null,
+    "note": "Pub beside the abbey.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "The Whitebrook",
+    "driveMin": 15,
+    "note": "Michelin-starred restaurant up the valley. Book far ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 9.5
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the valley and a glass on the riverbank at midnight. No public display was confirmed in Tintern.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 8,
+   "wellness": 3,
+   "area": 9,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/gb/parva-riverside-guesthouse.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "uk-wales-west"
+ },
+ {
+  "id": "mill-at-glynhir",
+  "name": "The Mill at Glynhir",
+  "unitName": "Double Room with Terrace",
+  "country": "GB",
+  "region": "Carmarthenshire, edge of Bannau Brycheiniog",
+  "locality": "Llandybie, near Llandeilo",
+  "lat": 51.82379,
+  "lng": -3.97036,
+  "coordsPrecision": "property pin",
+  "type": "Converted mill B&B",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "converted mill",
+   "private terrace",
+   "garden view",
+   "breakfast included",
+   "free cancellation"
+  ],
+  "distinctive": "A converted water mill above the Loughor gorge scoring 9.8 from 227 guests.",
+  "summary": "A small guesthouse in a converted mill on the western edge of the Brecon Beacons, with terrace, balcony and patio rooms looking over the garden. Breakfast is included and Carreg Cennen Castle is ten minutes away.",
+  "whyGo": [
+   "Booking.com 9.8 from 227 reviews",
+   "Room with its own terrace for £261",
+   "Free cancellation until 30 Dec",
+   "Dark skies and castle country"
+  ],
+  "drawbacks": [
+   "Roughly 4 h 30 of driving each way",
+   "Check-in closes at 18:00, so leave London early",
+   "B&B room; no kitchen, fire or spa",
+   "Few places to eat nearby on New Year's Day"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/the-mill-at-glynhir-ammanford.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed three room types for the dates, each with one left; \"Double Room with Terrace\" at £261.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 261,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 261,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included. A Double or Twin was £243 and a balcony room £261.",
+   "cancellation": "Free cancellation before 30 Dec 2026",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.8,
+   "scale": 10,
+   "count": 227,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Heating and air conditioning",
+   "kitchen": "Tea and coffee only",
+   "sizeSqm": 20
+  },
+  "parking": "Free private parking",
+  "privacy": "Room with private terrace",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:30-18:00",
+  "checkOut": "10:30",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/686303442.jpg?k=65d41f90c912de9e8ae0f177b23f46306fd33159eec243635ef01350b5695c5a",
+    "credit": "The Mill at Glynhir via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-mill-at-glynhir-ammanford.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/416115062.jpg?k=d4a5975892c078d3d2e359c552340b2e3c88e4ec49293e7467d51e8dbc19c545",
+    "credit": "The Mill at Glynhir via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-mill-at-glynhir-ammanford.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/416117763.jpg?k=7f0742d0aec9a0c3ec99f414512489ef763baff6f8f3bd67b270dfdfeb061d28",
+    "credit": "The Mill at Glynhir via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-mill-at-glynhir-ammanford.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399385053.jpg?k=b7615196b00ec0552d09b77e75c70c4a8fd63f97578a4d49a4520daef41b6fee",
+    "credit": "The Mill at Glynhir via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-mill-at-glynhir-ammanford.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399384996.jpg?k=884f2f1641c2377efb5ecdc64e4741dea13bbf1bc9c62cdf9a5268d6e41613c1",
+    "credit": "The Mill at Glynhir via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/the-mill-at-glynhir-ammanford.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Carreg Cennen Castle",
+    "type": "historic",
+    "lat": 51.8544482,
+    "lng": -3.9354487,
+    "note": "Crag-top ruin with enormous views. Check winter opening.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 6.4
+   },
+   {
+    "name": "Llandeilo",
+    "type": "town",
+    "lat": 51.8853935,
+    "lng": -3.9925144,
+    "note": "Colourful hill town with delis and galleries.",
+    "newYear": null,
+    "driveMin": 18,
+    "distanceKm": 10.6
+   },
+   {
+    "name": "Dinefwr Park",
+    "type": "nature",
+    "lat": 51.8803341,
+    "lng": -4.0163572,
+    "note": "Deer park and castle above the Tywi.",
+    "newYear": null,
+    "driveMin": 20,
+    "distanceKm": 11.6
+   },
+   {
+    "name": "National Botanic Garden of Wales",
+    "type": "garden",
+    "lat": 51.8414094,
+    "lng": -4.1485939,
+    "note": "The great glasshouse. Check holiday hours.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 21.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Y Polyn",
+    "driveMin": null,
+    "note": "Much-admired country restaurant.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "The Cawdor, Llandeilo",
+    "driveMin": null,
+    "note": "Hotel dining room on the main street.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A quiet Welsh New Year: dinner in Llandeilo and stars from your terrace.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 6
+  },
+  "sources": [
+   "https://www.booking.com/hotel/gb/the-mill-at-glynhir-ammanford.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "uk-wales-west"
+ },
+ {
+  "id": "maes-y-neuadd",
+  "name": "Maes y Neuadd",
+  "unitName": "King Room with Mountain View",
+  "country": "GB",
+  "region": "Eryri (Snowdonia), Gwynedd",
+  "locality": "Talsarnau, near Harlech",
+  "lat": 52.89004,
+  "lng": -4.05709,
+  "coordsPrecision": "property pin",
+  "type": "Historic manor house",
+  "primaryCategory": "chateaux-castles",
+  "tags": [
+   "14th-century manor",
+   "mountain view",
+   "restaurant and bar",
+   "Snowdonia",
+   "worth the drive"
+  ],
+  "distinctive": "A granite manor house on a wooded hillside above Cardigan Bay, with Snowdonia behind it.",
+  "summary": "A recently renovated country house, parts of it medieval, in its own grounds between Harlech and Portmeirion. King rooms look to the mountains, and there is a restaurant and bar in the house.",
+  "whyGo": [
+   "The most dramatic landscape of any UK option",
+   "A manor house for £333",
+   "Restaurant and bar on site",
+   "Harlech Castle and Portmeirion within fifteen minutes"
+  ],
+  "drawbacks": [
+   "Nearly five hours of driving each way, which eats into a two-night trip",
+   "Non-refundable",
+   "Breakfast not shown as included",
+   "Mountain roads can be icy; winter opening of attractions is limited"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/gb/maes-y-neuadd-talsarnau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed eight room types for the dates; \"King Room with Mountain View\" at £333 with one left.",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 333,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 333,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not shown as included. A Superior King with bath was £354; an Economy Double £240.",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.3,
+   "scale": 10,
+   "count": 263,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (super king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Central heating",
+   "kitchen": "Tea and coffee only",
+   "sizeSqm": null
+  },
+  "parking": "Free parking",
+  "privacy": "Hotel room in a country house",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities listed."
+  },
+  "checkIn": "16:00-22:00",
+  "checkOut": "10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/608584658.jpg?k=62e683329c232536c1d62026fa7a812ea495e142757cc4a25d09441461013251",
+    "credit": "Maes y Neuadd via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/maes-y-neuadd-talsarnau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/588815870.jpg?k=9173c6498e30c93376f86c9e5513a4fd587ffc31d6ffb9a9463c497a56b28344",
+    "credit": "Maes y Neuadd via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/maes-y-neuadd-talsarnau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/608584676.jpg?k=b1d96abc977599a5357dd4127849de396d99934ebda55be1d20027e303fa291f",
+    "credit": "Maes y Neuadd via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/maes-y-neuadd-talsarnau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/778768052.jpg?k=344d93cbfcff03ee981ebed809c216a7be92375f6b3c6eebabe77844db932b73",
+    "credit": "Maes y Neuadd via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/maes-y-neuadd-talsarnau.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/778768046.jpg?k=8a392aac8a06b638abee61c25f12149059fe2bc27ece9d1ea88f2915c9e8486f",
+    "credit": "Maes y Neuadd via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/gb/maes-y-neuadd-talsarnau.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Harlech Castle",
+    "type": "historic",
+    "lat": 52.8599658,
+    "lng": -4.1091431,
+    "note": "World Heritage castle. Expect it closed on 1 Jan.",
+    "newYear": null,
+    "driveMin": 7,
+    "distanceKm": 5.7
+   },
+   {
+    "name": "Portmeirion",
+    "type": "village",
+    "lat": 52.9134519,
+    "lng": -4.0993545,
+    "note": "Italianate village on the estuary. Check winter opening.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 9.8
+   },
+   {
+    "name": "Porthmadog",
+    "type": "town",
+    "lat": 52.9256029,
+    "lng": -4.129694,
+    "note": "Harbour town and steam railways.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 11.1
+   },
+   {
+    "name": "Beddgelert",
+    "type": "village",
+    "lat": 53.0116458,
+    "lng": -4.1027056,
+    "note": "Stone village under Snowdon; riverside walk.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 18.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Maes y Neuadd restaurant and bar",
+    "driveMin": 0,
+    "note": "On site (listed as a facility). New Year's Eve arrangements not confirmed.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the house and a walk out under a very dark sky.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed public display nearby. Private fireworks are legal on private land in England and Wales until 01:00 on New Year's Eve, but almost every rental bans them. Ask the host before assuming.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 9.5,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/gb/maes-y-neuadd-talsarnau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "uk-wales-west"
+ },
+ {
+  "id": "mill-house-maescar",
+  "name": "The Mill House",
+  "unitName": "Whole three-bedroom farmhouse cottage",
+  "country": "GB",
+  "region": "Bannau Brycheiniog (Brecon Beacons), Powys",
+  "locality": "Maescar, near Sennybridge",
+  "lat": 51.98481,
+  "lng": -3.5901,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Welsh farmhouse cottage",
+  "primaryCategory": "mountain-forest-chalets",
+  "tags": [
+   "mountain view",
+   "river view",
+   "wood fire",
+   "bath",
+   "dark sky reserve",
+   "fire pit"
+  ],
+  "distinctive": "A 200-year-old Welsh farmhouse in a remote hamlet inside an official dark-sky reserve.",
+  "summary": "A traditional stone cottage on two floors in half an acre of grounds, with mountain and river views, an indoor fire, a bath and a fire pit. Walks start at the door and the local pub is a mile away on foot.",
+  "whyGo": [
+   "Whole farmhouse with a fire, bath and big views",
+   "Proper remoteness and dark skies",
+   "Pub within a mile's walk",
+   "Pen y Fan within reach for New Year's Day"
+  ],
+  "drawbacks": [
+   "Over four hours of driving each way",
+   "Cleanliness rated 4.8, the lowest in this collection",
+   "Three bedrooms is more house than you need",
+   "Host must accept the request; remote lanes in winter"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/35783243?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:30:00Z",
+   "evidence": "Listing page with the dates applied showed \"£377 total\" and a Reserve button.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 377,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 377,
+   "verified": true,
+   "includes": "Airbnb total for the stay including cleaning and service fees",
+   "cancellation": "Partial refund if cancelled before check-in",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.93,
+   "scale": 5,
+   "count": 61,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Three bedrooms (bed sizes not stated)",
+   "bathroom": "One bathroom with bath",
+   "bathtub": true,
+   "shower": "Not stated",
+   "heating": "Central heating plus indoor fire",
+   "kitchen": "Full kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire cottage with private fenced garden",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Indoor fireplace (private) and outdoor fire pit",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No hot tub."
+  },
+  "checkIn": "Request to book",
+  "checkOut": "See listing",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-35783243/original/8375f512-7701-4f46-bdd6-d303e5923e07.jpeg?im_w=1200",
+    "credit": "Host photo via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-35783243/original/c35f7ef6-e5fb-4c7c-9635-eadc970e6a11.jpeg?im_w=1200",
+    "credit": "Host photo via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-35783243/original/0d6bff91-c0e1-435c-88ec-2068d30bfb93.jpeg?im_w=1200",
+    "credit": "Host photo via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/2aa74bb6-217e-4ed4-8546-0c18b9876c5f.jpg?im_w=1200",
+    "credit": "Host photo via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/a38616c0-0d9a-46bb-bd90-44706a552fa5.jpg?im_w=1200",
+    "credit": "Host photo via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/35783243"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Brecon",
+    "type": "town",
+    "lat": 51.950949,
+    "lng": -3.3922293,
+    "note": "Market town with a cathedral and canal basin.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 18.9
+   },
+   {
+    "name": "Pen y Fan (Pont ar Daf)",
+    "type": "nature",
+    "lat": 51.8686891,
+    "lng": -3.4713547,
+    "note": "The main path up the highest peak in southern Britain. Check conditions.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 21.2
+   },
+   {
+    "name": "Llandovery",
+    "type": "town",
+    "lat": 51.9954586,
+    "lng": -3.7977071,
+    "note": "Drovers' town with cafés.",
+    "newYear": null,
+    "driveMin": 28,
+    "distanceKm": 22.6
+   },
+   {
+    "name": "Usk Reservoir",
+    "type": "nature",
+    "lat": 51.942347,
+    "lng": -3.7191597,
+    "note": "Quiet forest-ringed water with a level walk.",
+    "newYear": null,
+    "driveMin": 40,
+    "distanceKm": 15.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Village pub (per the listing)",
+    "driveMin": null,
+    "note": "About a mile on foot. Name and New Year hours not confirmed.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Fire lit, supper cooked, then outside to the fire pit under a properly dark sky.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No public display. Fireworks are inappropriate in a dark-sky reserve and farming country.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 8.5,
+   "wellness": 5,
+   "area": 8.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/35783243?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "uk-wales-west"
+ }
+]

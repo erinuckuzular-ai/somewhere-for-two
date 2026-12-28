@@ -1,0 +1,2161 @@
+[
+  {
+    "id": "kerkhotel-biervliet",
+    "name": "KerkHotel Biervliet",
+    "unitName": "Double Room with Garden View",
+    "country": "NL",
+    "region": "Zeeland (Zeeuws-Vlaanderen)",
+    "locality": "Biervliet",
+    "lat": 51.332579,
+    "lng": 3.688306,
+    "coordsPrecision": "exact",
+    "type": "chapel",
+    "primaryCategory": "architectural-unusual",
+    "tags": [
+      "converted-church",
+      "design-led",
+      "adults-feel",
+      "quiet-village",
+      "free-parking",
+      "calais-port-125-min",
+      "stretch-price"
+    ],
+    "distinctive": "A four-star hotel built inside a deconsecrated village church: the vaulted nave is now the lounge and bar, with stained glass, galleries and the organ loft kept.",
+    "summary": "The one genuinely special building on this patch: a brick village church in the Zeeuws-Vlaanderen polders, converted with real care into a small owner-run hotel. Rooms are calm, plush and modern (boxspring king, bathrobes, garden outlook); the wow is the nave lounge downstairs. 125 min free-flow from Calais ferry port, the closest of the Dutch picks, but at about GBP 406 room-only it is over the ceiling and pushes the whole trip past the GBP 550 maximum.",
+    "whyGo": [
+      "Converted-church interior that reviewers call a marvel of design; 9.5/10 from 341 reviews, cleanliness singled out",
+      "Closest Dutch pick to Calais: 164.7 km, about 2 h 05 free-flow from the ferry port, no tolls",
+      "Owner-run, very quiet, free private parking at the door, bar and lounge in the nave for the evening",
+      "North Sea beaches at Breskens, Groede and Cadzand 18-28 min away; Ghent 45 min"
+    ],
+    "drawbacks": [
+      "STRETCH: GBP 406 for the room only is about GBP 106 over the GBP 300 ceiling for this distance band; with ferry and fuel the trip lands around GBP 590-600, above the GBP 550 maximum",
+      "Breakfast is not included (listed as an extra at GBP 21; reviewers rate it exceptional)",
+      "Check-in closes at 19:00 and arrival time must be given in advance: tight with a midday ferry, impossible with a late one",
+      "No restaurant on site and only a bistro or two in a very small village; nothing confirmed open on 31 Dec, so dinner needs arranging before travel",
+      "No wellness facilities and no bathtub; the room itself is a comfortable hotel room, the drama is in the shared spaces",
+      "Free cancellation ended 28 Dec, so treat as non-refundable"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:42:00Z",
+      "evidence": "Own dated Booking.com page for 31 Dec-2 Jan, 2 adults: 'Double Room with Garden View, 1 extra-large double bed, We have 1 left, GBP 406, includes taxes and charges'; a second garden-view double with terrace showed 3 left at the same price. Booking scraper total GBP 405.64.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 406,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 406,
+      "verified": true,
+      "includes": "Room only for 2 nights; Booking.com price includes taxes and charges (tourist tax is inside the figure). Free parking.",
+      "cancellation": "Listed as free cancellation before 29 December 2026, so effectively non-refundable from 29 Dec. Pay online.",
+      "deposit": null,
+      "notes": "Charged in GBP on Booking.com (property prices in EUR, so the GBP figure can move slightly). Breakfast optional at GBP 21 (per person per night is the usual Booking convention; not confirmed). No Genius/member price shown. No compulsory New Year package seen on the page."
+    },
+    "reviews": {
+      "score": 9.5,
+      "scale": 10,
+      "count": 341,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "1 extra-large double (boxspring)",
+      "bathroom": "Ensuite, in the room; bathrobes, slippers, toiletries",
+      "bathtub": false,
+      "shower": "Shower",
+      "heating": "Heating and air conditioning listed",
+      "kitchen": "None; tea and coffee maker",
+      "sizeSqm": 24
+    },
+    "parking": "Free private parking on site (listing description); EV charging station listed.",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "notes": "No wellness facilities. Shared lounge and bar in the nave; bar opening over New Year not confirmed."
+    },
+    "checkIn": "15:00-19:00 (arrival time must be advised)",
+    "checkOut": "08:00-11:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939117324.jpg?k=0821782b08d86b8cee08cc66cd384eb381d590a2cc4ed28f83f2271ae2d56766&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503986714.jpg?k=8d15a65b3035223e028ea033a0d408cded345b6b545aa1bfc86d26d6f878522d&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/326610988.jpg?k=6597803c212374c2e4279270b92115b1a9a224eee7afe292bdfbf03dcff24982&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/313502987.jpg?k=2a89ceeb6019d1f412801f3f91787125d658b4e99b196ff61b9588b38e6d073c&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/326612016.jpg?k=e6408417a78942591e3a5b17d1ba3e22c82c5655dfa69ab5a8f10ed2bc3d3fa6&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/321729068.jpg?k=a664749613e22a2ba00e5c973824d897723377c2bfd45bac86f25b7248aa816e&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/657417601.jpg?k=5bc67a826d47ef4754f2c763b0c68d799fe021b18686f4b325d17894374c12a4&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/657417179.jpg?k=22576fc863faac0ec0b88e5e8c8ecb5a7d60f1080320a687842cf44f7ba50588&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Breskens harbour and beach",
+        "type": "town",
+        "lat": 51.396,
+        "lng": 3.556,
+        "driveMin": 18,
+        "distanceKm": 14.2,
+        "note": "Fishing harbour and wide Westerschelde beach with ships passing close inshore.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Groede",
+        "type": "village",
+        "lat": 51.38,
+        "lng": 3.51,
+        "driveMin": 20,
+        "distanceKm": 19.0,
+        "note": "Pretty cobbled village behind the dunes; dune and beach walks at Groede strand.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Terneuzen Scheldeboulevard",
+        "type": "viewpoint",
+        "lat": 51.337,
+        "lng": 3.826,
+        "driveMin": 16,
+        "distanceKm": 14.8,
+        "note": "Sea-dike promenade for watching ocean-going ships on the Westerschelde.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Sluis",
+        "type": "town",
+        "lat": 51.3085,
+        "lng": 3.386,
+        "driveMin": 27,
+        "distanceKm": 27.1,
+        "note": "Small fortified town with ramparts and a belfry, known for shops open on Sundays.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only. Sluis shops often open on holidays but that is not confirmed for 1 Jan 2027."
+      },
+      {
+        "name": "Cadzand-Bad beach",
+        "type": "nature",
+        "lat": 51.378,
+        "lng": 3.385,
+        "driveMin": 28,
+        "distanceKm": 27.2,
+        "note": "Wide sandy North Sea beach and dunes, next to the Zwin nature reserve.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Ghent",
+        "type": "town",
+        "lat": 51.0565,
+        "lng": 3.7335,
+        "driveMin": 45,
+        "distanceKm": 45.5,
+        "note": "Medieval canal city in Belgium; the confirmed New Year fireworks are here.",
+        "newYear": "31 Dec: lively, restaurants need booking. 1 Jan: museums and most shops closed, the centre is still good for walking."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Bistro Bono, Biervliet",
+        "driveMin": null,
+        "note": "Named in third-party listings as a nearby village eatery; location and hours not verified. Reviewers mention a local bistro and a pub within walking distance.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.expedia.com.au/Biervliet-Hotels-KerkHotel-Biervliet.h93167879.Hotel-Information"
+      },
+      {
+        "name": "'t Dorpshart, Biervliet",
+        "driveMin": null,
+        "note": "Named in third-party listings as nearby; hours not verified.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.expedia.com.au/Biervliet-Hotels-KerkHotel-Biervliet.h93167879.Hotel-Information"
+      },
+      {
+        "name": "Auberge des Moules, Philippine",
+        "driveMin": 14,
+        "note": "Michelin-listed mussel restaurant in the mussel village (Visserslaan 3). Regular hours are Friday to Sunday; 31 Dec 2026 is a Thursday, so only open if they run a special evening.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://guide.michelin.com/nl/nl/zeeland/philippine/restaurant/auberge-des-moules"
+      }
+    ],
+    "nye": {
+      "summary": "A quiet New Year: champagne in the nave lounge if the bar is open, or your own bottle in the room. No private fireworks anywhere in the Netherlands this year and no organised display found in Zeeuws-Vlaanderen. The realistic spectacle is Ghent, 45 min away, which means a drive back after midnight.",
+      "fireworks": {
+        "status": "restricted",
+        "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+        "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      "events": [
+        {
+          "name": "Ghent New Year countdown and fireworks, Portus Ganda",
+          "status": "confirmed",
+          "detail": "City of Ghent event on 31 Dec 2026 at Portus Ganda, from 23:00, fireworks at midnight. About 45 min drive each way (Belgium); expect road closures and park-and-walk, and a late drive back.",
+          "source": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 8.5,
+      "romance": 8,
+      "wellness": 2,
+      "area": 6,
+      "nye": 4
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/nl/kerkhotel-biervliet-biervliet.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Binnenlands Bestuur (ANP), 15 Jul 2026: Zeeland municipalities grant no fireworks exemptions",
+        "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      {
+        "label": "Stad Gent: countdown to 2027 with fireworks at Portus Ganda",
+        "url": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+      }
+    ],
+    "stretch": true
+  },
+  {
+    "id": "bb-petit-chateau-biervliet",
+    "name": "B&B Petit Chateau",
+    "unitName": "Deluxe Double Room with Shower",
+    "country": "NL",
+    "region": "Zeeland (Zeeuws-Vlaanderen)",
+    "locality": "Biervliet",
+    "lat": 51.3292761,
+    "lng": 3.6871411,
+    "coordsPrecision": "exact",
+    "type": "bnb",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "private-use-wellness",
+      "jacuzzi",
+      "sauna",
+      "breakfast-included",
+      "1843-townhouse",
+      "free-parking",
+      "calais-port-125-min",
+      "free-cancellation-to-29-dec"
+    ],
+    "distinctive": "An 1843 townhouse and former coaching inn with only three rooms, a Chesterfield lounge with a stove, and an indoor jacuzzi and sauna room you reserve for yourselves.",
+    "summary": "The only pick on this patch with private-use wellness inside the budget. An owner-run three-room B&B in a white 1843 townhouse on the village street of Biervliet: antiques, Chesterfields and a stove in the guest lounge, a roof terrace looking at the windmill, a big breakfast included, and a wood-lined wellness room with jacuzzi and infrared sauna booked for your party alone at an extra charge. Homely and old-fashioned rather than stylish. 125 min free-flow from Calais ferry port.",
+    "whyGo": [
+      "Private-use jacuzzi and sauna in the house, reserved per party (extra charge)",
+      "GBP 283 including a breakfast guests rate superb, inside the GBP 300 ceiling, and still cancellable free until 29 Dec",
+      "Guest lounge with stove and Chesterfields, roof terrace with windmill view; only three rooms, so it is quiet",
+      "About 2 h 05 from Calais ferry port, no tolls; free on-site parking; beaches 18-28 min away"
+    ],
+    "drawbacks": [
+      "Decor is traditional and a little dated (the main review criticism is bathrooms that are slightly outdated); characterful, not design-led",
+      "In two of the three rooms the private bathroom is across the landing. The Deluxe Double Room with Shower matches the room the B&B describes as having shower and toilet inside the room, but confirm that when booking",
+      "Wellness is charged extra, the price is not published, and whether a slot is free on 31 Dec or 1 Jan is unconfirmed",
+      "Payment is by bank transfer before arrival (a euro transfer from a UK account), arranged by the host after booking",
+      "Check-in 15:00-20:00 with arrival time advised; a church bell strikes the hour; upper floors by stairs only",
+      "Tiny village: dinner on 31 Dec is unconfirmed (the B&B offers dinner on request, worth asking)"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": [
+        "https://www.bedandbreakfast.nl/en/a/76354/b-b-petit-chateau/"
+      ]
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:44:00Z",
+      "evidence": "Own dated Booking.com page for 31 Dec-2 Jan, 2 adults: 'Deluxe Double Room with Shower, 1 large double bed, We have 1 left, GBP 283, superb breakfast included, free cancellation before 30 December 2026'. Family Suite (40 m2) also showed 1 left at GBP 299. Booking scraper total GBP 282.76.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 283,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 283,
+      "verified": true,
+      "includes": "Two nights with breakfast; Booking.com price includes taxes and charges. Free parking.",
+      "cancellation": "Free cancellation before 30 December 2026 (so until the end of 29 Dec).",
+      "deposit": null,
+      "notes": "Charged in GBP on Booking.com; the property requires payment by bank transfer before arrival. Jacuzzi and sauna are an extra charge, amount not published, so not in the total. The larger Family Suite (2 bedrooms, 40 m2) was GBP 299 for two. No Genius/member price shown."
+    },
+    "reviews": {
+      "score": 8.9,
+      "scale": 10,
+      "count": 353,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "1 large double",
+      "bathroom": "Private bathroom; the B&B describes this room type as having shower and toilet inside the room (confirm, other rooms use a bathroom across the landing)",
+      "bathtub": false,
+      "shower": "Shower",
+      "heating": "Heating listed",
+      "kitchen": "None; coffee machine, kettle, fridge and minibar",
+      "sizeSqm": 22
+    },
+    "parking": "Free on-site parking (Booking.com and the B&B's own listing).",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "private",
+      "sauna": "private",
+      "pool": "none",
+      "fireplace": "shared-lounge",
+      "spa": null,
+      "included": false,
+      "extraCharges": "Jacuzzi and sauna are charged extra; price not published, ask the host",
+      "openOverNewYear": "unconfirmed",
+      "notes": "One indoor wellness room with a round jacuzzi and an infrared sauna, shared between the three rooms but reserved for one party at a time. Bathrobes shown in photos. Stove in the guest lounge."
+    },
+    "checkIn": "15:00-20:00 (arrival time must be advised)",
+    "checkOut": "08:00-12:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/512992962.jpg?k=dd7030f0fe3bb4d7538850f512c3943f29f13fdd159316c7ad820c61bc7a52cb&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/861760936.jpg?k=4a0389c21c55d431a8db81a293014b72a52e7f017ac4edd36fafca29576d99dc&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/861745475.jpg?k=8ee5db051250a59671eedff6eeeea986437209ea5f206c0a534c62ffeabe41ad&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838167645.jpg?k=da61b11f38b045f62cb323d834b67f4df81e537d7f007d654176042b5d1d2328&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/512993088.jpg?k=a694daa6aed7e7853ae472cf4283b210891ac6ad18d8342153850e2cae1aeed4&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/864090755.jpg?k=5fadeef32c8015554f3b36b829f09836a0efd7534cfee7b7cbb7b94135cb2910&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/837510341.jpg?k=87aec733f70930987afc8577dd2252e6fe5bb46e68878406064a2e03e445e145&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/512993103.jpg?k=0609d9f652a0f79530071cd24ea83cbe392dec25e2f81424aef3117b7fc8b7e8&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Breskens harbour and beach",
+        "type": "town",
+        "lat": 51.396,
+        "lng": 3.556,
+        "driveMin": 18,
+        "distanceKm": 19.0,
+        "note": "Fishing harbour and Westerschelde beach with ships passing close inshore.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Groede",
+        "type": "village",
+        "lat": 51.38,
+        "lng": 3.51,
+        "driveMin": 19,
+        "distanceKm": 18.6,
+        "note": "Cobbled village behind the dunes; beach walks at Groede strand.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Terneuzen Scheldeboulevard",
+        "type": "viewpoint",
+        "lat": 51.337,
+        "lng": 3.826,
+        "driveMin": 16,
+        "distanceKm": 14.5,
+        "note": "Sea-dike promenade for ship-watching.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Sluis",
+        "type": "town",
+        "lat": 51.3085,
+        "lng": 3.386,
+        "driveMin": 27,
+        "distanceKm": 26.7,
+        "note": "Small fortified town with ramparts and a belfry.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Cadzand-Bad beach",
+        "type": "nature",
+        "lat": 51.378,
+        "lng": 3.385,
+        "driveMin": 28,
+        "distanceKm": 26.8,
+        "note": "Wide North Sea beach and dunes beside the Zwin reserve.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Ghent",
+        "type": "town",
+        "lat": 51.0565,
+        "lng": 3.7335,
+        "driveMin": 44,
+        "distanceKm": 45.1,
+        "note": "Medieval canal city in Belgium; confirmed New Year fireworks.",
+        "newYear": "31 Dec: lively, book dinner. 1 Jan: museums and most shops closed."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Dinner at the B&B (on request)",
+        "driveMin": 0,
+        "note": "The B&B's own listing says lunch and dinner are available on request; not confirmed for 31 Dec.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.bedandbreakfast.nl/en/a/76354/b-b-petit-chateau/"
+      },
+      {
+        "name": "Bistro Bono, Biervliet",
+        "driveMin": null,
+        "note": "Named in third-party listings as a village eatery; location and hours not verified. A reviewer mentions a pub for dinner nearby.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.expedia.com.au/Biervliet-Hotels-KerkHotel-Biervliet.h93167879.Hotel-Information"
+      },
+      {
+        "name": "Auberge des Moules, Philippine",
+        "driveMin": 13,
+        "note": "Michelin-listed mussel restaurant. Regular hours Friday to Sunday; 31 Dec 2026 is a Thursday.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://guide.michelin.com/nl/nl/zeeland/philippine/restaurant/auberge-des-moules"
+      }
+    ],
+    "nye": {
+      "summary": "The best version is a booked wellness slot, the stove in the lounge and your own bottle at midnight. No private fireworks in the Netherlands this year and no organised display found nearby; Ghent (44 min) is the confirmed show if you want one.",
+      "fireworks": {
+        "status": "restricted",
+        "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+        "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      "events": [
+        {
+          "name": "Ghent New Year countdown and fireworks, Portus Ganda",
+          "status": "confirmed",
+          "detail": "City of Ghent event on 31 Dec 2026 at Portus Ganda, from 23:00, fireworks at midnight. About 44 min drive each way (Belgium); expect road closures and park-and-walk, and a late drive back.",
+          "source": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 6.5,
+      "romance": 7,
+      "wellness": 6.5,
+      "area": 6,
+      "nye": 4
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/nl/b-amp-b-met-wellness-petit-chateau.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "bedandbreakfast.nl listing (room and wellness detail)",
+        "url": "https://www.bedandbreakfast.nl/en/a/76354/b-b-petit-chateau/"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Binnenlands Bestuur (ANP), 15 Jul 2026: Zeeland municipalities grant no fireworks exemptions",
+        "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      {
+        "label": "Stad Gent: countdown to 2027 with fireworks at Portus Ganda",
+        "url": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "hotel-philippe-suites-philippine",
+    "name": "Hotel Philippe Suites (Kloeg Collection)",
+    "unitName": "Deluxe Suite",
+    "country": "NL",
+    "region": "Zeeland (Zeeuws-Vlaanderen)",
+    "locality": "Philippine",
+    "lat": 51.2804441,
+    "lng": 3.7594983,
+    "coordsPrecision": "exact",
+    "type": "apartment",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "design-led",
+      "suite",
+      "balcony",
+      "self-check-in",
+      "mussel-village",
+      "calais-port-128-min",
+      "free-cancellation-to-29-dec"
+    ],
+    "distinctive": "A new-build suite hotel on the square of Philippine, the Dutch mussel village: 42 m2 of walnut, brass and bouclé with a balcony, checked into at a kiosk.",
+    "summary": "A sleek 42 m2 hotel suite with separate sitting area and balcony in a recently built four-star on the village square of Philippine, famous for its mussel restaurants. The most polished interior on this patch inside the ceiling, and self check-in from 15:00 removes any ferry-timing worry. It is a hotel, not a hideaway: impersonal, no wellness, and breakfast is extra and served at a sister restaurant. 128 min free-flow from Calais ferry port.",
+    "whyGo": [
+      "42 m2 suite with sitting area and balcony for GBP 279, inside the GBP 300 ceiling; reviewers praise size, beds and the large stylish bathrooms",
+      "Self check-in kiosk from 15:00 with no cut-off, so a late ferry is not a problem",
+      "Mussel restaurants and cafes a short walk away; Ghent 38 min, Terneuzen sea dike 13 min",
+      "About 2 h 08 from Calais ferry port, no tolls; free cancellation until 29 Dec"
+    ],
+    "drawbacks": [
+      "A modern suite hotel with digital check-in: comfortable but impersonal, low on romance and atmosphere",
+      "Room only at GBP 279 (GBP 343 with breakfast, which is served at a separate restaurant nearby and which some find overpriced)",
+      "Parking is not stated on the listing (only an EV charger); the hotel fronts the village square, so expect public spaces rather than a private car park, and confirm",
+      "No wellness; whether this suite has a bathtub is not confirmed (photos show a freestanding bath in at least one suite type)",
+      "8.9/10 is solid but below the 9+ preferred; Philippine is very quiet in winter and restaurant opening on 31 Dec is unconfirmed"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:42:30Z",
+      "evidence": "Own dated Booking.com page for 31 Dec-2 Jan, 2 adults: 'Deluxe Suite, 1 large double bed, 452 ft2, balcony, We have 1 left, GBP 279, includes taxes and charges, free cancellation before 30 December 2026' (GBP 343 with breakfast). Booking scraper total GBP 279.37.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 279,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": null,
+      "total": 279,
+      "verified": true,
+      "includes": "Room only for 2 nights; Booking.com price includes taxes and charges.",
+      "cancellation": "Free cancellation before 30 December 2026 (until the end of 29 Dec). Pay the property before arrival.",
+      "deposit": null,
+      "notes": "Charged in GBP on Booking.com. Breakfast adds GBP 64 for two over the stay (GBP 343 rate). Parking cost not established: none is listed. No Genius/member price shown. No compulsory New Year package seen."
+    },
+    "reviews": {
+      "score": 8.9,
+      "scale": 10,
+      "count": 253,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "1 large double",
+      "bathroom": "Ensuite, in the suite",
+      "bathtub": null,
+      "shower": "Walk-in shower (listing)",
+      "heating": "Heating and air conditioning listed",
+      "kitchen": "No full kitchen confirmed; coffee machine and kettle (photos show a bar counter with sink)",
+      "sizeSqm": 42
+    },
+    "parking": "Not stated on the listing (EV charging station only). Village-square and street parking around Philipsplein; confirm with the hotel.",
+    "privacy": "self-contained-suite",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "notes": "No shared wellness. A sauna cabin appears in photos of another suite type, not established for the Deluxe Suite."
+    },
+    "checkIn": "From 15:00, self check-in kiosk",
+    "checkOut": "Until 11:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187946.jpg?k=25c597ea26cbee059fa93b72650f84067e91b5619fdfa364bc5ffd5826fa4402&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/672168665.jpg?k=1449b69a0c6889b569973448750b31a330633d7a53b5139ea1a19894887b4b5c&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187945.jpg?k=12da251cae2cbf9ef93f0129a941863cdf11ae9d6e103fe75886ea4491b0bacd&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671193262.jpg?k=62be23f32f001b41f23dffedc483ae80519ef11c786254200d89b81f08dda0f6&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671188241.jpg?k=21b96fe3b59e1b35a19d38316ffc935c0c32ce5703cc7744e0ce4e7c8f598e85&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187943.jpg?k=5f7ba66b6d47807c94fbe09cf846d5b7a8fb6e942eaca791383535e958dd42b5&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187948.jpg?k=1cf9287699d1e15d7dbe3f577f684f071a7d0ad24d8239bf13b3b1bed4971419&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/671187884.jpg?k=6d364bfa9ed95ccff71279f14157c1d18aa0c817933c59d95821da0f9e5f04cb&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Terneuzen Scheldeboulevard",
+        "type": "viewpoint",
+        "lat": 51.337,
+        "lng": 3.826,
+        "driveMin": 13,
+        "distanceKm": 9.2,
+        "note": "Sea-dike promenade for watching ocean-going ships.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Ghent",
+        "type": "town",
+        "lat": 51.0565,
+        "lng": 3.7335,
+        "driveMin": 38,
+        "distanceKm": 30.8,
+        "note": "Medieval canal city in Belgium, castle, quays, good restaurants; confirmed New Year fireworks.",
+        "newYear": "31 Dec: lively, book dinner. 1 Jan: museums and most shops closed, centre still good for walking."
+      },
+      {
+        "name": "Hulst",
+        "type": "town",
+        "lat": 51.2805,
+        "lng": 4.0535,
+        "driveMin": 29,
+        "distanceKm": 29.8,
+        "note": "Fully walled fortress town with a walkable rampart circuit.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Breskens harbour and beach",
+        "type": "town",
+        "lat": 51.396,
+        "lng": 3.556,
+        "driveMin": 27,
+        "distanceKm": 25.4,
+        "note": "Fishing harbour and Westerschelde beach.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Sluis",
+        "type": "town",
+        "lat": 51.3085,
+        "lng": 3.386,
+        "driveMin": 35,
+        "distanceKm": 33.1,
+        "note": "Small fortified town with ramparts and a belfry.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Auberge des Moules, Philippine",
+        "driveMin": null,
+        "note": "Michelin-listed mussel restaurant at Visserslaan 3, walkable. Regular hours Friday to Sunday; 31 Dec 2026 is a Thursday, so only open if they run a special evening.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://guide.michelin.com/nl/nl/zeeland/philippine/restaurant/auberge-des-moules"
+      },
+      {
+        "name": "Mosselrestaurant De Oude Haven, Philippine",
+        "driveMin": null,
+        "note": "Mussel restaurant at Waterpoortstraat 3, walkable; holiday hours not found.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://au.trip.com/restaurant/netherlands/philippine/detail/De%20Oude%20Haven%20Mussel%20Restaurant-19580253"
+      },
+      {
+        "name": "In den Vlaemschen Pot, Philippine",
+        "driveMin": null,
+        "note": "Village restaurant listed on eet.nu; holiday hours not found.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://en.eet.nu/philippine/in-den-vlaemschen-pot"
+      }
+    ],
+    "nye": {
+      "summary": "Mussels in the village if a restaurant opens, then either a quiet midnight on the balcony or the 38-minute drive to Ghent for the confirmed city fireworks. No private fireworks in the Netherlands this year and no local display found.",
+      "fireworks": {
+        "status": "restricted",
+        "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+        "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      "events": [
+        {
+          "name": "Ghent New Year countdown and fireworks, Portus Ganda",
+          "status": "confirmed",
+          "detail": "City of Ghent event on 31 Dec 2026 at Portus Ganda, from 23:00, fireworks at midnight. About 38 min drive each way (Belgium); expect road closures and park-and-walk, and a late drive back.",
+          "source": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 8,
+      "romance": 6.5,
+      "wellness": 3,
+      "area": 6,
+      "nye": 5
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/nl/philippe-suites-i-kloeg-collection.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Binnenlands Bestuur (ANP), 15 Jul 2026: Zeeland municipalities grant no fireworks exemptions",
+        "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      {
+        "label": "Stad Gent: countdown to 2027 with fireworks at Portus Ganda",
+        "url": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "chezsurmer-kloetinge",
+    "name": "Chezsurmer B&B",
+    "unitName": "Private guest suite in the old bicycle shop",
+    "country": "NL",
+    "region": "Zeeland (Zuid-Beveland)",
+    "locality": "Kloetinge (Goes)",
+    "lat": 51.4985,
+    "lng": 3.914,
+    "coordsPrecision": "approximate",
+    "type": "bnb",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "private-entrance",
+      "bathtub",
+      "courtyard",
+      "value",
+      "protected-village",
+      "calais-port-161-min"
+    ],
+    "distinctive": "A private suite in the former bicycle shop of Kloetinge, one of the prettiest village squares in Zeeland, with old beams and doors, its own entrance, a bath and a small walled courtyard.",
+    "summary": "Good-value, self-contained guest suite in a protected village on the edge of Goes: own front door, bedroom with dining corner, bathroom with both bath and rain shower, patio doors to a little fenced courtyard. Light, beachy decor, pleasant rather than special, and a warm long-standing host. 161 min free-flow from Calais ferry port, just inside the 2 h 45 limit.",
+    "whyGo": [
+      "GBP 185 all-in for two nights, well under the ceiling; 4.82/5 from 57 reviews",
+      "Own entrance, private bathroom with bath and rain shower, private courtyard; free parking on the street outside",
+      "Kloetinge village square is a short walk; Goes harbour and restaurants 8 min; Yerseke oysters 14 min; Veere and Middelburg about 30 min",
+      "Just inside the drive limit at 2 h 41 free-flow from Calais ferry port"
+    ],
+    "drawbacks": [
+      "Simple, light beach-themed decor: clean and cheerful, not a showpiece",
+      "No real kitchen (small fridge and small oven) and breakfast is extra at EUR 12.50 per person, paid on site",
+      "No wellness beyond the bath; no fireplace",
+      "Non-refundable; exact address and coordinates are only released after booking (location shown is approximate)",
+      "At 161 min it is at the edge of the drive limit; allow 10-15% more in winter"
+    ],
+    "booking": {
+      "platform": "Airbnb",
+      "url": "https://www.airbnb.co.uk/rooms/45143140?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:37:30Z",
+      "evidence": "Own dated Airbnb listing page for 31 Dec-2 Jan, 2 guests: booking panel showed 'GBP 185 total', check-in 31/12/2026, checkout 02/01/2027, 2 guests, with a Reserve button and no 'dates not available' message.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 185,
+      "cleaningFee": 0,
+      "touristTax": null,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 185,
+      "verified": true,
+      "includes": "Airbnb panel total for 2 nights, 2 guests, as displayed (fees included in the displayed total).",
+      "cancellation": "Non-refundable (listing).",
+      "deposit": null,
+      "notes": "Charged in GBP on Airbnb. Tourist tax not itemised on the panel: unknown whether any is collected on site. Breakfast optional at EUR 12.50 per person, payable to the host."
+    },
+    "reviews": {
+      "score": 4.82,
+      "scale": 5,
+      "count": 57,
+      "source": "Airbnb"
+    },
+    "room": {
+      "bed": "1 double",
+      "bathroom": "Private bathroom within the suite",
+      "bathtub": true,
+      "shower": "Rain shower",
+      "heating": "Heating listed",
+      "kitchen": "No kitchen; small fridge, small oven, tea and coffee",
+      "sizeSqm": null
+    },
+    "parking": "Free on-street parking outside (listing).",
+    "privacy": "self-contained-suite",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "confirmed",
+      "notes": "Bathtub in the private bathroom is the only wellness feature."
+    },
+    "checkIn": "After 15:00",
+    "checkOut": "Before 11:00",
+    "images": [
+      {
+        "url": "https://a0.muscache.com/im/pictures/miso/Hosting-45143140/original/8f4a69dc-d9c9-4de6-8fb5-56c85e40003d.jpeg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/45143140?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/90078b9f-e407-44ca-8cce-03db14192c8b.jpg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/45143140?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/d3dd9839-eb71-4432-8674-2bfa2b5387bf.jpg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/45143140?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/04e922d8-5646-43c6-b8bd-7c4fd799da74.jpg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/45143140?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/d943c34c-438a-447c-9b38-511ea07eb5e8.jpg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/45143140?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Goes old harbour and Grote Markt",
+        "type": "town",
+        "lat": 51.504,
+        "lng": 3.889,
+        "driveMin": 8,
+        "distanceKm": 3.9,
+        "note": "Market town with a pretty inner harbour lined with restaurants.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Wemeldinge and the Oosterschelde dike",
+        "type": "walk",
+        "lat": 51.518,
+        "lng": 4.0,
+        "driveMin": 12,
+        "distanceKm": 8.5,
+        "note": "Dike walks along the Oosterschelde national park, windmills and a small harbour.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Yerseke",
+        "type": "village",
+        "lat": 51.493,
+        "lng": 4.053,
+        "driveMin": 14,
+        "distanceKm": 11.3,
+        "note": "Oyster and mussel village with historic oyster pits on the harbour.",
+        "newYear": "31 Dec: oyster sellers usually trade in the morning before New Year, not confirmed. 1 Jan: expect closed."
+      },
+      {
+        "name": "Middelburg",
+        "type": "town",
+        "lat": 51.4988,
+        "lng": 3.611,
+        "driveMin": 28,
+        "distanceKm": 27.0,
+        "note": "Provincial capital: abbey, gothic town hall, canals.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Veere",
+        "type": "village",
+        "lat": 51.5494,
+        "lng": 3.6672,
+        "driveMin": 31,
+        "distanceKm": 31.3,
+        "note": "Tiny historic harbour town on the Veerse Meer, one of the most photogenic in Zeeland.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Domburg beach",
+        "type": "nature",
+        "lat": 51.565,
+        "lng": 3.496,
+        "driveMin": 40,
+        "distanceKm": 39.7,
+        "note": "North Sea beach, dunes and the Manteling woods.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Restaurant Slot Oostende, Goes",
+        "driveMin": 8,
+        "note": "Brewery-restaurant in a medieval town castle in the centre of Goes (drive time is to the town centre).",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.dagjeweg.nl/zeeland/restaurants"
+      },
+      {
+        "name": "De Oesterbeurs, Yerseke",
+        "driveMin": 14,
+        "note": "Long-established seafood restaurant in the oyster village (drive time is to Yerseke).",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.dagjeweg.nl/tip/7652/De-Oesterbeurs"
+      }
+    ],
+    "nye": {
+      "summary": "A very quiet village New Year. Private fireworks are banned nationally and the Zeeland municipalities are granting no exemptions, so expect a silent midnight; dinner in Goes needs booking and nothing was confirmed open. Ghent, the nearest confirmed display, is 66 min away, which is too far to be practical.",
+      "fireworks": {
+        "status": "restricted",
+        "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+        "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      "events": [
+        {
+          "name": "Ghent New Year countdown and fireworks, Portus Ganda",
+          "status": "confirmed",
+          "detail": "Confirmed for 31 Dec 2026 from 23:00 but 69.6 km, about 66 min each way: not realistic from here.",
+          "source": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 6.5,
+      "romance": 6.5,
+      "wellness": 3,
+      "area": 6.5,
+      "nye": 3.5
+    },
+    "sources": [
+      {
+        "label": "Airbnb listing",
+        "url": "https://www.airbnb.co.uk/rooms/45143140?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Binnenlands Bestuur (ANP), 15 Jul 2026: Zeeland municipalities grant no fireworks exemptions",
+        "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      {
+        "label": "Stad Gent: countdown to 2027 with fireworks at Portus Ganda",
+        "url": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "grannys-bb-kapelle",
+    "name": "Granny's B&B",
+    "unitName": "Deluxe Double Room (beamed attic apartment)",
+    "country": "NL",
+    "region": "Zeeland (Zuid-Beveland)",
+    "locality": "Kapelle",
+    "lat": 51.4739334,
+    "lng": 3.9656205,
+    "coordsPrecision": "exact",
+    "type": "apartment",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "beamed-attic",
+      "bathtub",
+      "kitchenette",
+      "free-parking",
+      "newly-fitted",
+      "calais-port-162-min"
+    ],
+    "distinctive": "A freshly fitted 35 m2 attic apartment under oak beams above a village coffee house, with a bath under the eaves and warm terracotta tiling.",
+    "summary": "A recently done, good-looking attic apartment above a lunchroom in the fruit-growing village of Kapelle: exposed oak trusses, soft neutral furnishings, kitchenette, and a bathroom with both bath and shower. Private and comfortable for a quiet couple of days, with free parking at the door. The village itself is sleepy and the place is geared to families as much as couples. 162 min free-flow from Calais ferry port, just inside the limit.",
+    "whyGo": [
+      "9.5/10 (26 reviews) and the freshest interior of the budget picks: beams, bath, kitchenette, 35 m2",
+      "GBP 234 for two nights (GBP 211 for Booking Genius members), inside the ceiling; free on-site parking",
+      "Whole upper-floor apartment to yourselves with a kitchenette for a self-catered New Year supper",
+      "Yerseke oysters 12 min, Goes 13 min, Middelburg and Veere about 30 min"
+    ],
+    "drawbacks": [
+      "Only 26 reviews, so the score is less proven than it looks",
+      "Kapelle is a quiet working village with, as one reviewer put it, not much to do; you will drive for everything",
+      "Above a lunchroom and family-oriented (play corner, room sold as 2 adults + 1 child); quiet hours 22:00-07:00",
+      "Upper floor reached by stairs only; check-in 16:00-22:00 with arrival time advised",
+      "No wellness beyond the bath, no fireplace; breakfast is extra (GBP 12)",
+      "The GBP 211 price needs a signed-in Booking Genius account; otherwise it is GBP 234"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:48:56Z",
+      "evidence": "Own dated Booking.com page for 31 Dec-2 Jan, 2 adults: 'Deluxe Double Room (2 Adults + 1 Child), 1 large double bed, 377 ft2, private kitchen, private bathroom, original price GBP 234, current price GBP 211, sign in for this members-only price, includes taxes and charges, partially refundable'. Earlier scrape showed 1 left.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 234,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 234,
+      "verified": true,
+      "includes": "Room only for 2 nights; Booking.com price includes taxes and charges. Free parking.",
+      "cancellation": "Shown as partially refundable; the exact terms were not captured. Pay online.",
+      "deposit": null,
+      "notes": "Charged in GBP on Booking.com. GBP 234 is the public price; a Genius members-only price of GBP 211 (scraper total GBP 210.82) appears when signed in. Breakfast optional at GBP 12."
+    },
+    "reviews": {
+      "score": 9.5,
+      "scale": 10,
+      "count": 26,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "1 large double",
+      "bathroom": "Private bathroom in the apartment",
+      "bathtub": true,
+      "shower": "Shower (separate from the bath, per photos)",
+      "heating": "Heating and air conditioning listed",
+      "kitchen": "Private kitchenette, coffee machine, minibar",
+      "sizeSqm": 35
+    },
+    "parking": "Free on-site parking (listing).",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "confirmed",
+      "notes": "Bathtub in the private bathroom is the only wellness feature."
+    },
+    "checkIn": "16:00-22:00 (arrival time must be advised)",
+    "checkOut": "07:00-10:30",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904871744.jpg?k=b0b7603d31cb7358b64ae42c7267d735b4308e570f78965c661024a27d8ec69b&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904871626.jpg?k=1c7e8a76b4186461290e5671a0fb254666b166152f25398870e83dbeacfb9ac0&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904871702.jpg?k=9c27aaadc71a07589efef6d714bae91b56074f662df74f42ef6e69823338f06c&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904871544.jpg?k=4283892e69c86d60d7fb5281bafba340718dc91795e6b74c79ce96d4313f1c89&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904871521.jpg?k=6c7a743a4392be0da4f873901b6d252f33f576ad77068d9aee57d351733a12fa&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904871562.jpg?k=ff0b46af907f43b69f93743022a35567aee98b037f77693389f51ded214faef7&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/886104472.jpg?k=c079aaeac3c621d3c070880178102b658a00d2396d47a4b39f8dbecda7a18986&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Yerseke",
+        "type": "village",
+        "lat": 51.493,
+        "lng": 4.053,
+        "driveMin": 12,
+        "distanceKm": 9.4,
+        "note": "Oyster and mussel village with historic oyster pits on the harbour.",
+        "newYear": "31 Dec: oyster sellers usually trade in the morning before New Year, not confirmed. 1 Jan: expect closed."
+      },
+      {
+        "name": "Wemeldinge and the Oosterschelde dike",
+        "type": "walk",
+        "lat": 51.518,
+        "lng": 4.0,
+        "driveMin": 12,
+        "distanceKm": 8.1,
+        "note": "Dike walks along the Oosterschelde national park.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Goes old harbour and Grote Markt",
+        "type": "town",
+        "lat": 51.504,
+        "lng": 3.889,
+        "driveMin": 13,
+        "distanceKm": 12.5,
+        "note": "Market town with a pretty inner harbour lined with restaurants.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Middelburg",
+        "type": "town",
+        "lat": 51.4988,
+        "lng": 3.611,
+        "driveMin": 28,
+        "distanceKm": 30.1,
+        "note": "Provincial capital: abbey, gothic town hall, canals.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Veere",
+        "type": "village",
+        "lat": 51.5494,
+        "lng": 3.6672,
+        "driveMin": 31,
+        "distanceKm": 34.4,
+        "note": "Tiny historic harbour town on the Veerse Meer.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Zierikzee",
+        "type": "town",
+        "lat": 51.6497,
+        "lng": 3.9175,
+        "driveMin": 33,
+        "distanceKm": 33.2,
+        "note": "Old harbour town with three medieval gates, across the Zeeland Bridge.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "De Oesterbeurs, Yerseke",
+        "driveMin": 12,
+        "note": "Long-established seafood restaurant in the oyster village (drive time is to Yerseke).",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.dagjeweg.nl/tip/7652/De-Oesterbeurs"
+      },
+      {
+        "name": "Restaurant Slot Oostende, Goes",
+        "driveMin": 13,
+        "note": "Brewery-restaurant in a medieval town castle in Goes (drive time is to the town centre).",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.dagjeweg.nl/zeeland/restaurants"
+      }
+    ],
+    "nye": {
+      "summary": "A stay-in New Year: cook in the kitchenette or book Goes or Yerseke early (nothing confirmed open), then a quiet midnight. Private fireworks are banned nationally and Zeeland is granting no exemptions; no organised display was found.",
+      "fireworks": {
+        "status": "restricted",
+        "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+        "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 7.5,
+      "romance": 6.5,
+      "wellness": 3,
+      "area": 5.5,
+      "nye": 3
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/nl/b-amp-b-abdijhof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Binnenlands Bestuur (ANP), 15 Jul 2026: Zeeland municipalities grant no fireworks exemptions",
+        "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "downtown46-bergen-op-zoom",
+    "name": "DownTown46",
+    "unitName": "Double or Twin Room with Terrace",
+    "country": "NL",
+    "region": "Noord-Brabant (Brabantse Wal)",
+    "locality": "Bergen op Zoom",
+    "lat": 51.497006,
+    "lng": 4.284205,
+    "coordsPrecision": "exact",
+    "type": "bnb",
+    "primaryCategory": "hidden-gems",
+    "tags": [
+      "old-town",
+      "courtyard",
+      "kitchenette",
+      "antiques",
+      "value",
+      "beyond-drive-limit",
+      "calais-port-169-min"
+    ],
+    "distinctive": "A moody, antique-filled studio hidden behind a small antiques shop in the old centre, opening onto its own planted courtyard.",
+    "summary": "An atmospheric 25 m2 studio behind an antiques shop on one of the old streets of Bergen op Zoom: dark walls, lantern light, rough timber floor, a proper kitchenette and a private courtyard terrace, with the Markiezenhof palace a minute away on foot. The most characterful of the cheaper picks. BEYOND THE LIMIT: 169 min free-flow from Calais ferry port, 4 min over the 2 h 45 cap.",
+    "whyGo": [
+      "Real atmosphere for GBP 209 all-in: candlelit, eclectic, with a private courtyard; 9.0/10 from 70 reviews, location 9.6",
+      "Private kitchenette with dishwasher and coffee machine, so a self-catered New Year supper works",
+      "In the historic centre: Grote Markt restaurants and the Markiezenhof on foot; Antwerp 38 min",
+      "Motorway almost door to door from Calais (the route round Antwerp may use the tolled Liefkenshoek tunnel unless you take the free Kennedy tunnel)"
+    ],
+    "drawbacks": [
+      "BEYOND THE DRIVE LIMIT: 232.4 km and 169 min free-flow from Calais ferry port (cap is about 165 min); realistically close to 3 h 10 in winter",
+      "Street parking only, in a town centre: expect paid or permit bays nearby, cost not established",
+      "A town-centre room, not a countryside retreat; no wellness, shower only",
+      "Non-refundable, and payment is by bank transfer before arrival (euro transfer from a UK account)",
+      "Checkout by 10:00; arrival time must be advised"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:38:20Z",
+      "evidence": "Own dated Booking.com page for 31 Dec-2 Jan, 2 adults: 'Double or Twin Room with Terrace, 1 large double bed, 269 ft2, private kitchenette, GBP 209 including taxes, non-refundable'. Booking scraper at 16:38Z: 1 left, total GBP 209.14.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 209,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": null,
+      "total": 209,
+      "verified": true,
+      "includes": "Room only for 2 nights; Booking.com price includes taxes and charges.",
+      "cancellation": "Non-refundable. Payment by bank transfer before arrival; the property sends instructions after booking.",
+      "deposit": null,
+      "notes": "Charged in GBP on Booking.com. Street-parking cost not established, so not in the total. No Genius/member price shown."
+    },
+    "reviews": {
+      "score": 9.0,
+      "scale": 10,
+      "count": 70,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "1 large double",
+      "bathroom": "Private bathroom in the unit",
+      "bathtub": false,
+      "shower": "Shower",
+      "heating": "Heating listed",
+      "kitchen": "Private kitchenette: dishwasher, coffee machine, minibar",
+      "sizeSqm": 25
+    },
+    "parking": "Street parking only (listing); no private space. Cost not established.",
+    "privacy": "self-contained-suite",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "notes": "No wellness facilities."
+    },
+    "checkIn": "From 14:00 (arrival time must be advised)",
+    "checkOut": "Until 10:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/192006791.jpg?k=e3def7083391ca0efd90d93e0aba794444c096cb3dccd0164b4efe8c8855b0a5&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/192005189.jpg?k=86de33bd9ea5448989e531bff66803a4940d8b2f0881f6afccca84d3e37f8e05&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/192005269.jpg?k=0d5445fb971bb78350b46182dd547aa1e62172e000d5e1815f23a63f26d5e2b1&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/192005511.jpg?k=f74d559291eac1e4eb94bc708c933e51abebee3dc6c309f1da0d3461c6c4fe2f&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/192005515.jpg?k=aeb292fb82c64c77c61dfe8595ca9a73066a9aeb3af7dad64161581eab56404b&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/192005325.jpg?k=2aefc48bd8c98289868ff1d2d243c8caa09bfbf30c07c7e6abb8d9f32177c3e6&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Markiezenhof and the old town",
+        "type": "attraction",
+        "lat": null,
+        "lng": null,
+        "driveMin": 0,
+        "distanceKm": null,
+        "note": "Late-gothic city palace about 1 minute on foot (per the listing), plus the Grote Markt and Gevangenpoort.",
+        "newYear": "Museum expected closed on 1 Jan; the courtyards and streets are free to wander."
+      },
+      {
+        "name": "Tholen",
+        "type": "town",
+        "lat": 51.533,
+        "lng": 4.22,
+        "driveMin": 13,
+        "distanceKm": 9.6,
+        "note": "Small Zeeland fortress town on the Eendracht with ramparts and a windmill.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Kalmthoutse Heide",
+        "type": "nature",
+        "lat": 51.3745,
+        "lng": 4.437,
+        "driveMin": 31,
+        "distanceKm": 24.4,
+        "note": "Cross-border heath, dunes and pine woods with waymarked walks.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Willemstad",
+        "type": "village",
+        "lat": 51.693,
+        "lng": 4.439,
+        "driveMin": 30,
+        "distanceKm": 32.2,
+        "note": "Star-shaped fortified harbour village on the Hollands Diep.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Antwerp",
+        "type": "town",
+        "lat": 51.2213,
+        "lng": 4.3997,
+        "driveMin": 38,
+        "distanceKm": 40.8,
+        "note": "Cathedral, Grote Markt, Scheldt quays; note the low-emission zone and paid parking.",
+        "newYear": "31 Dec: city in full swing, book dinner. 1 Jan: museums and shops mostly closed."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Restaurant 1397 at Hotel De Draak, Grote Markt",
+        "driveMin": 0,
+        "note": "Walkable. The published winter closure found was for 28 Dec 2025-13 Jan 2026, so it may well be closed over New Year again.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.hoteldedraak.nl/en/restaurant-1397"
+      },
+      {
+        "name": "Grote Markt restaurants (various), Bergen op Zoom",
+        "driveMin": 0,
+        "note": "The city site counts 36 restaurants within a 10-minute walk of the Grote Markt; individual New Year opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://bergenopzoom.nu/en/restaurants/"
+      }
+    ],
+    "nye": {
+      "summary": "A town New Year on foot: dinner on or near the Grote Markt if you can book one, drinks in the old centre, then back to the courtyard. No private fireworks under the national ban and no city display found; Antwerp is the possible big show, 38 min away.",
+      "fireworks": {
+        "status": "possible",
+        "detail": "Dutch national consumer fireworks ban applies (first New Year under it), so no private fireworks. No organised display found announced for Bergen op Zoom. The nearest large traditional display is Antwerp (Belgium), not confirmed for 2026/27.",
+        "source": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      "events": [
+        {
+          "name": "Antwerp midnight fireworks over the Scheldt",
+          "status": "unverified",
+          "detail": "Traditional city display (about 120,000 spectators for 2025/26, viewing from the Scheldt quays). The 2026/27 edition was not confirmed in my search. About 38 min drive each way.",
+          "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 7,
+      "romance": 7,
+      "wellness": 1,
+      "area": 6.5,
+      "nye": 4.5
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/nl/downtown46.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Brussels Times: Antwerp fireworks over the Scheldt (2025/26 edition)",
+        "url": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "t-voske-zundert",
+    "name": "'t Voske",
+    "unitName": "Deluxe King Room",
+    "country": "NL",
+    "region": "Noord-Brabant",
+    "locality": "Zundert",
+    "lat": 51.486587734135,
+    "lng": 4.645768735649,
+    "coordsPrecision": "exact",
+    "type": "farmhouse",
+    "primaryCategory": "countryside-cottages",
+    "tags": [
+      "farm-bnb",
+      "breakfast-included",
+      "ground-floor",
+      "garden-terrace",
+      "free-parking",
+      "beyond-drive-limit",
+      "calais-port-175-min",
+      "stretch-price"
+    ],
+    "distinctive": "Ground-floor garden rooms in a converted Brabant farm building, done in deep greens, floral wallpaper and barn doors, looking over open fields.",
+    "summary": "The best-reviewed B&B found on this patch (9.6/10 from 82 reviews): a small farm conversion on the edge of Zundert, Van Gogh's birthplace, with large stylish ground-floor rooms that open onto a terrace and garden, walk-in showers, bathrobes and a breakfast guests rave about. Calm, rural and genuinely well done. BEYOND THE LIMIT: 175 min free-flow from Calais ferry port, and at GBP 289 slightly over its ceiling.",
+    "whyGo": [
+      "9.6/10 from 82 reviews; 33 m2 room with king bed, garden view and own terrace, modern farm-barn styling",
+      "Superb breakfast included in the GBP 289",
+      "Free private parking at the door, quiet rural edge-of-village setting",
+      "Breda 23 min, Hoogstraten 19 min, Antwerp 41 min"
+    ],
+    "drawbacks": [
+      "BEYOND THE DRIVE LIMIT: 254.2 km and 175 min free-flow from Calais ferry port (cap about 165 min); allow about 3 h 15 in winter",
+      "STRETCH: GBP 289 is about GBP 19 over the GBP 270 ceiling for the 250-380 km band",
+      "Non-refundable (the refundable rate expired on 29 Dec)",
+      "Check-in closes at 20:00",
+      "No wellness, shower only, no fireplace; flat farmland rather than dramatic scenery",
+      "Zundert is small and restaurant opening on 31 Dec is unconfirmed"
+    ],
+    "booking": {
+      "platform": "Booking.com",
+      "url": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:38:27Z",
+      "evidence": "Own dated Booking.com page for 31 Dec-2 Jan, 2 adults: 'Deluxe King Room, 1 large double bed, 355 ft2, GBP 289 including superb breakfast, non-refundable'; Deluxe Double Room also offered at GBP 297. Booking scraper at 16:38Z: 1 left of each, total GBP 288.95.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 289,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 289,
+      "verified": true,
+      "includes": "Two nights with breakfast; Booking.com price includes taxes and charges. Free parking.",
+      "cancellation": "Non-refundable.",
+      "deposit": null,
+      "notes": "Charged in GBP on Booking.com. A second room type (Deluxe Double Room) was GBP 297. No Genius/member price shown."
+    },
+    "reviews": {
+      "score": 9.6,
+      "scale": 10,
+      "count": 82,
+      "source": "Booking.com"
+    },
+    "room": {
+      "bed": "1 large double (king)",
+      "bathroom": "Private bathroom in the room, double basins, bathrobes",
+      "bathtub": false,
+      "shower": "Walk-in shower",
+      "heating": "Heating and air conditioning listed",
+      "kitchen": "None; tea and coffee maker",
+      "sizeSqm": 33
+    },
+    "parking": "Free private parking on site (listing).",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "notes": "No wellness facilities; bathrobes and a walk-in shower."
+    },
+    "checkIn": "15:00-20:00",
+    "checkOut": "08:00-11:00",
+    "images": [
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606607055.jpg?k=2d6ab7f387bb413fa92f68ecea51f750158b6ccc3a5fdc543a6b60e30dceef90&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606607050.jpg?k=12126905a1e4960e55f26fec769dbd8c6073effe2bf8b66ee0f8ad49da3db18a&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606656901.jpg?k=007e058a051464d623b0a3ed7e4259f99aa05dbcec6f84dd2604a4cea088f0d1&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606657296.jpg?k=497bb29b7c35a01d230416901775b1c90328147cd5d9e9927a97c0580b0a63f7&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606656899.jpg?k=7b8dc27f68cc4336c635b27e8c5bb42da88746c02d4a3caf6f828b84d6be64fd&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606606999.jpg?k=6e45276017caf9180f2bce2fc786ac41d2629728b0d2b771253e0c191b21f8a3&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606655322.jpg?k=c1b55416cfa92558d89eee9741c1e0d3b5afb0b9bfce371e3cf00884c55c0016&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606606896.jpg?k=ebee7c24167e5f027525329899c797ccfc2aa1b42a9eb7c9f1d7f1563113b81c&o=&hp=1",
+        "credit": "Booking.com listing",
+        "sourceUrl": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Van Gogh House, Zundert",
+        "type": "attraction",
+        "lat": 51.4697,
+        "lng": 4.661,
+        "driveMin": 6,
+        "distanceKm": 4.3,
+        "note": "Museum on the site of Vincent van Gogh's birthplace, with the church and garden he knew.",
+        "newYear": "Opening on 31 Dec and 1 Jan not checked; expect closed on 1 Jan."
+      },
+      {
+        "name": "Hoogstraten",
+        "type": "town",
+        "lat": 51.401,
+        "lng": 4.761,
+        "driveMin": 19,
+        "distanceKm": 14.4,
+        "note": "Belgian market town with a towering brick church and a UNESCO-listed beguinage.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Breda",
+        "type": "town",
+        "lat": 51.5887,
+        "lng": 4.776,
+        "driveMin": 23,
+        "distanceKm": 18.2,
+        "note": "Lively historic city: Grote Kerk, harbour, castle park and plenty of restaurants.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Kalmthoutse Heide",
+        "type": "nature",
+        "lat": 51.3745,
+        "lng": 4.437,
+        "driveMin": 33,
+        "distanceKm": 23.2,
+        "note": "Cross-border heath, dunes and pine woods with waymarked walks.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Antwerp",
+        "type": "town",
+        "lat": 51.2213,
+        "lng": 4.3997,
+        "driveMin": 41,
+        "distanceKm": 47.4,
+        "note": "Cathedral, Grote Markt, Scheldt quays; low-emission zone and paid parking.",
+        "newYear": "31 Dec: city in full swing, book dinner. 1 Jan: museums and shops mostly closed."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Brasserie van Gogh, Zundert",
+        "driveMin": 6,
+        "note": "Village brasserie listed on eet.nu (drive time is to the village centre); holiday hours not found.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://en.eet.nu/zundert/brasserie-van-gogh/menus/desserts"
+      },
+      {
+        "name": "Breda city-centre restaurants (various)",
+        "driveMin": 23,
+        "note": "Widest choice nearby; individual New Year opening not checked.",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "A peaceful rural New Year with a very good breakfast on the 1st. No private fireworks under the national ban and nothing organised found in Zundert or Breda; Antwerp (41 min) is the possible big display but unconfirmed for this year.",
+      "fireworks": {
+        "status": "possible",
+        "detail": "Dutch national consumer fireworks ban applies (first New Year under it), so no private fireworks. No organised display found announced for Zundert or Breda. The nearest large traditional display is Antwerp (Belgium), not confirmed for 2026/27.",
+        "source": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      "events": [
+        {
+          "name": "Antwerp midnight fireworks over the Scheldt",
+          "status": "unverified",
+          "detail": "Traditional city display (about 120,000 spectators for 2025/26, viewing from the Scheldt quays). The 2026/27 edition was not confirmed in my search. About 41 min drive each way.",
+          "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 8,
+      "romance": 7.5,
+      "wellness": 2,
+      "area": 6,
+      "nye": 4
+    },
+    "sources": [
+      {
+        "label": "Booking.com listing",
+        "url": "https://www.booking.com/hotel/nl/t-voske.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0&selected_currency=GBP"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Brussels Times: Antwerp fireworks over the Scheldt (2025/26 edition)",
+        "url": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+      }
+    ],
+    "stretch": true
+  },
+  {
+    "id": "the-canon-zierikzee",
+    "name": "'The Canon' (B&B Het Kanon)",
+    "unitName": "Room 1",
+    "country": "NL",
+    "region": "Zeeland (Schouwen-Duiveland)",
+    "locality": "Zierikzee",
+    "lat": 51.64767,
+    "lng": 3.92749,
+    "coordsPrecision": "approximate",
+    "type": "bnb",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "harbour-town",
+      "value",
+      "self-check-in",
+      "garden-room",
+      "beyond-drive-limit",
+      "calais-port-178-min"
+    ],
+    "distinctive": "A garden-side room with a sleigh bed and French doors, two minutes on foot through a medieval gate from the old harbour of Zierikzee.",
+    "summary": "The value pick: a simple, homely private room with its own attached bathroom at the back of a house by the Zuidhavenpoort, opening onto a shared courtyard garden, for GBP 159 for both nights. Zierikzee is the most atmospheric town on this patch, and the Schouwen dunes and beaches are 20 minutes away. BEYOND THE LIMIT: 178 min free-flow from Calais ferry port.",
+    "whyGo": [
+      "GBP 159 total, the cheapest verified stay found, leaving plenty for dinner out; 4.81/5 from 105 reviews, Guest favourite, Superhost",
+      "Old harbour, three medieval gates, restaurants and cafes all on foot",
+      "Self check-in by keypad, so ferry timing does not matter",
+      "Schouwen coast close by: Renesse and Brouwersdam beaches about 20 min, Oosterschelde barrier 26 min"
+    ],
+    "drawbacks": [
+      "BEYOND THE DRIVE LIMIT: 225.9 km and 178 min free-flow from Calais ferry port (cap about 165 min); allow about 3 h 15-3 h 20 in winter",
+      "A plain, homely room in a shared house, not a retreat: shared garden, no kitchen (fridge, microwave, kettle, Nespresso), no breakfast",
+      "Parking is not on site as far as established (a review says parking nearby); confirm where with the host",
+      "No wellness, shower only; quiet hours 22:00-07:00, so midnight celebrations are muted",
+      "Non-refundable; only five listing photos; exact address released after booking"
+    ],
+    "booking": {
+      "platform": "Airbnb",
+      "url": "https://www.airbnb.co.uk/rooms/587669074461797906?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:48:52Z",
+      "evidence": "Own dated Airbnb listing page for 31 Dec-2 Jan, 2 guests: booking panel showed 'GBP 159 total', check-in 31/12/2026, checkout 02/01/2027, 2 guests, with a Reserve button and no 'dates not available' message.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 159,
+      "cleaningFee": 0,
+      "touristTax": null,
+      "mandatoryExtras": [],
+      "parkingFee": null,
+      "total": 159,
+      "verified": true,
+      "includes": "Airbnb panel total for 2 nights, 2 guests, as displayed (2 x GBP 79.49; no separate cleaning or service fee shown).",
+      "cancellation": "Non-refundable (listing).",
+      "deposit": null,
+      "notes": "Charged in GBP on Airbnb. Tourist tax not itemised: unknown whether any is collected on site. Parking cost not established."
+    },
+    "reviews": {
+      "score": 4.81,
+      "scale": 5,
+      "count": 105,
+      "source": "Airbnb"
+    },
+    "room": {
+      "bed": "1 double (sleigh bed)",
+      "bathroom": "Private attached bathroom, modern white-tiled",
+      "bathtub": false,
+      "shower": "Shower",
+      "heating": "Radiant heating listed",
+      "kitchen": "None; fridge, microwave, kettle, Nespresso",
+      "sizeSqm": null
+    },
+    "parking": "Not on site as far as established; a guest review mentions parking nearby and an EV charger is listed. Confirm with the host.",
+    "privacy": "hotel-room",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "notes": "No wellness facilities."
+    },
+    "checkIn": "After 15:00, self check-in with keypad",
+    "checkOut": "Before 11:00",
+    "images": [
+      {
+        "url": "https://a0.muscache.com/im/pictures/miso/Hosting-587669074461797906/original/ecd98241-5be5-415e-ab7c-cde3f08baaee.jpeg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/587669074461797906?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/miso/Hosting-587669074461797906/original/d80931e1-e92d-49bd-b67e-fb78b10ffa83.jpeg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/587669074461797906?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/miso/Hosting-587669074461797906/original/17f78d78-a750-406e-b46b-d609a2f9091b.jpeg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/587669074461797906?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/miso/Hosting-587669074461797906/original/76d8519a-1b69-4c4a-8d1a-3d4e5c9d3fb2.jpeg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/587669074461797906?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://a0.muscache.com/im/pictures/miso/Hosting-587669074461797906/original/6af303ad-c1ad-4659-84f2-7c5f686f3a32.jpeg",
+        "credit": "Airbnb listing",
+        "sourceUrl": "https://www.airbnb.co.uk/rooms/587669074461797906?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Dreischor",
+        "type": "village",
+        "lat": 51.688,
+        "lng": 3.981,
+        "driveMin": 10,
+        "distanceKm": 7.2,
+        "note": "Textbook Zeeland ring village: church on an island green circled by a moat.",
+        "newYear": "31 Dec: shops typically close early. 1 Jan is a public holiday: shops and museums mostly closed, good for a quiet wander only."
+      },
+      {
+        "name": "Renesse beach",
+        "type": "nature",
+        "lat": 51.7305,
+        "lng": 3.7745,
+        "driveMin": 19,
+        "distanceKm": 16.3,
+        "note": "Broad North Sea beach and dunes.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Brouwersdam",
+        "type": "viewpoint",
+        "lat": 51.757,
+        "lng": 3.855,
+        "driveMin": 21,
+        "distanceKm": 17.5,
+        "note": "Sea dam between North Sea and Grevelingen with long beaches, seals sometimes seen.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Westerschouwen dunes and woods, Burgh-Haamstede",
+        "type": "walk",
+        "lat": 51.6885,
+        "lng": 3.7005,
+        "driveMin": 23,
+        "distanceKm": 19.0,
+        "note": "Pine forest and high dunes with waymarked walks to the sea.",
+        "newYear": "31 Dec: fine in daylight (sunset about 16:40). 1 Jan: open-air, so unaffected by the public holiday; beach pavilions may be shut."
+      },
+      {
+        "name": "Oosterschelde storm-surge barrier (Neeltje Jans)",
+        "type": "viewpoint",
+        "lat": 51.629,
+        "lng": 3.705,
+        "driveMin": 26,
+        "distanceKm": 24.7,
+        "note": "Drive and walk on the Delta Works barrier.",
+        "newYear": "The barrier and beach are open-air; the Deltapark visitor attraction is not expected to be open (not checked)."
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Brasserie Maritime, Zierikzee",
+        "driveMin": 0,
+        "note": "Modern brasserie on the harbour, fish and shellfish; walkable. No holiday hours published in the listing found.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.opschouwenduiveland.nl/en/locaties/3253512388/brasserie-maritime"
+      },
+      {
+        "name": "Café-Restaurant de Proeverij, Zierikzee",
+        "driveMin": 0,
+        "note": "Town-centre restaurant, walkable; holiday hours not found.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.opschouwenduiveland.nl/en/locaties/3153500312/cafe-restaurant-de-proeverij"
+      },
+      {
+        "name": "Restaurant de Beuze, Zierikzee",
+        "driveMin": 0,
+        "note": "Town-centre restaurant, walkable; holiday hours not found.",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.opschouwenduiveland.nl/en/locaties/3164298369/restaurant-de-beuze"
+      }
+    ],
+    "nye": {
+      "summary": "Dinner on the old harbour if you can secure a table (none confirmed open), a walk under the lit gates, and a quiet midnight. Private fireworks are banned nationally, the Zeeland municipalities are granting no exemptions and no display was found for Zierikzee.",
+      "fireworks": {
+        "status": "restricted",
+        "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+        "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 6.5,
+      "romance": 6,
+      "wellness": 1,
+      "area": 7.5,
+      "nye": 4
+    },
+    "sources": [
+      {
+        "label": "Airbnb listing",
+        "url": "https://www.airbnb.co.uk/rooms/587669074461797906?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Binnenlands Bestuur (ANP), 15 Jul 2026: Zeeland municipalities grant no fireworks exemptions",
+        "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "axelse-hof-natuurhuisje-axel",
+    "name": "Axelse Hof (Natuurhuisje 62552)",
+    "unitName": "Converted barn studio",
+    "country": "NL",
+    "region": "Zeeland (Zeeuws-Vlaanderen)",
+    "locality": "Axel",
+    "lat": 51.266,
+    "lng": 3.909,
+    "coordsPrecision": "approximate",
+    "type": "barn",
+    "primaryCategory": "countryside-cottages",
+    "tags": [
+      "entire-place",
+      "own-garden",
+      "fireworks-free",
+      "unconfirmed-alternate",
+      "calais-port-131-min"
+    ],
+    "distinctive": "A whole converted Zeeland barn with its own garden, advertised as a fireworks-free setting.",
+    "summary": "UNCONFIRMED ALTERNATE. The only entire-place countryside stay with reviews that surfaced for the exact dates on Natuurhuisje.nl: a converted barn studio near Axel with a double bed, private bathroom, central heating, own garden and parking. Comfortable and quiet rather than exciting; the owners say it is furnished with older guests in mind. About 131 min free-flow from Calais ferry port (to Axel; exact address not captured).",
+    "whyGo": [
+      "An entire place with its own garden, which is rare on this patch at this price",
+      "Advertised as a fireworks-free setting; energy label A with central heating",
+      "About 2 h 11 from Calais ferry port, inside the limit"
+    ],
+    "drawbacks": [
+      "NOT VERIFIED: EUR 320 and the 31 Dec-2 Jan dates were shown on the dated search card only; the listing page did not display a dated price without starting a booking, which I did not do",
+      "Pleasant but ordinary interior, geared to older guests; some road noise mentioned",
+      "Only 25 reviews; minimum age of lead booker 25; no parties; free cancellation only within 24 hours of booking",
+      "Bed, bathroom and parking details come from the listing text and were not checked against the bookable unit for these dates"
+    ],
+    "booking": {
+      "platform": "Natuurhuisje.nl",
+      "url": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-28T16:46:00Z",
+      "evidence": "Appeared on the Natuurhuisje.nl dated search for Zeeland with the exact-date label 'do 31 dec t/m za 2 jan' at EUR 320. The listing page offered 'Start mijn boeking' but showed no price for the dates without entering the booking flow.",
+      "unitsLeft": null
+    },
+    "price": {
+      "currency": "EUR",
+      "accommodation": 320,
+      "cleaningFee": null,
+      "touristTax": null,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 320,
+      "verified": false,
+      "includes": "Search-card price for the two nights; what it includes (cleaning, tourist tax) was not established. The site states no booking fees.",
+      "cancellation": "Free cancellation within 24 hours of the booking being confirmed; after that partial refund, none from the arrival day.",
+      "deposit": null,
+      "notes": "Charged in EUR. Price not confirmed on a booking panel. Roughly GBP 270-280 at current rates (not converted precisely)."
+    },
+    "reviews": {
+      "score": 9.0,
+      "scale": 10,
+      "count": 25,
+      "source": "Natuurhuisje.nl"
+    },
+    "room": {
+      "bed": "Double bed (listing text)",
+      "bathroom": "1 private bathroom",
+      "bathtub": null,
+      "shower": null,
+      "heating": "Central heating",
+      "kitchen": null,
+      "sizeSqm": null
+    },
+    "parking": "Parking at the property (listing text).",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "fireplace": "none",
+      "spa": null,
+      "included": null,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "notes": "No wellness facilities listed."
+    },
+    "checkIn": "15:00-22:00",
+    "checkOut": "06:00-11:00",
+    "images": [
+      {
+        "url": "https://cdn.nature.house/houses/62552/446dafd9-afb1-4761-8aba-58abf88499fe.jpg",
+        "credit": "Natuurhuisje.nl listing",
+        "sourceUrl": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://cdn.nature.house/houses/62552/5a4b6230-de7a-4634-88cf-63850fc0aa6e.jpg",
+        "credit": "Natuurhuisje.nl listing",
+        "sourceUrl": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://cdn.nature.house/houses/62552/f86054ef-9175-4b08-b9c9-6a664ecc5dd9.jpg",
+        "credit": "Natuurhuisje.nl listing",
+        "sourceUrl": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://cdn.nature.house/houses/62552/b8e863d9-0fc0-450f-892a-303e22b3b13c.jpg",
+        "credit": "Natuurhuisje.nl listing",
+        "sourceUrl": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://cdn.nature.house/houses/62552/4b04430c-6381-4c98-b2af-157654e5c7e2.jpg",
+        "credit": "Natuurhuisje.nl listing",
+        "sourceUrl": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://cdn.nature.house/houses/62552/cc809e92-ecb4-41de-b1f3-365dc18b6cac.jpg",
+        "credit": "Natuurhuisje.nl listing",
+        "sourceUrl": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      },
+      {
+        "url": "https://cdn.nature.house/houses/62552/c54bea8c-cf7b-4cc7-9818-ddedbe8a9455.jpg",
+        "credit": "Natuurhuisje.nl listing",
+        "sourceUrl": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      }
+    ],
+    "nearby": [],
+    "restaurants": [],
+    "nye": {
+      "summary": "A deliberately quiet, fireworks-free New Year; the house rules forbid setting off fireworks and the national ban applies anyway. Ghent is the nearest confirmed display.",
+      "fireworks": {
+        "status": "restricted",
+        "detail": "First New Year under the Dutch national ban on consumer fireworks (Wet veilige jaarwisseling, in force 1 Aug 2026): only F1 novelties such as sparklers are legal for the public. The 13 Zeeland municipalities jointly decided to grant no exemptions to associations either (Veere a strict partial exception). No organised public display was found for this area for 31 Dec 2026.",
+        "source": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      "events": [
+        {
+          "name": "Ghent New Year countdown and fireworks, Portus Ganda",
+          "status": "confirmed",
+          "detail": "Confirmed for 31 Dec 2026 from 23:00; drive time from this property not computed (exact address not captured).",
+          "source": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 6.5,
+      "romance": 6,
+      "wellness": 1,
+      "area": 5.5,
+      "nye": 3.5
+    },
+    "sources": [
+      {
+        "label": "Natuurhuisje.nl listing",
+        "url": "https://www.natuurhuisje.nl/vakantiehuisje/62552?arrival-date=2026-12-31&departure-date=2027-01-02&adults=2"
+      },
+      {
+        "label": "Rijksoverheid: national consumer fireworks ban in force this year",
+        "url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+      },
+      {
+        "label": "Rijksoverheid: fireworks measures",
+        "url": "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk"
+      },
+      {
+        "label": "Binnenlands Bestuur (ANP), 15 Jul 2026: Zeeland municipalities grant no fireworks exemptions",
+        "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/geen-ontheffing-van-zeeuwse-gemeenten-voor-afsteken-vuurwerk"
+      },
+      {
+        "label": "Stad Gent: countdown to 2027 with fireworks at Portus Ganda",
+        "url": "https://stad.gent/nl/cultuur-vrije-tijd/nieuws-evenementen/gent-telt-af-naar-2027-met-vuurwerk-en-gewoon-gelukkig-nieuwjaar"
+      }
+    ],
+    "stretch": false
+  }
+]

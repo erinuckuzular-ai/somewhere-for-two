@@ -1,0 +1,3899 @@
+{
+  "checkedAt": "2026-12-28T16:36:00Z",
+  "vehicle": "Car under 1.85 m high and under 5 m long, 2 adults",
+  "operators": [
+    {
+      "id": "leshuttle",
+      "operator": "LeShuttle",
+      "mode": "train",
+      "ukTerminal": "Folkestone (Eurotunnel UK Terminal, M20 J11A)",
+      "euTerminal": "Calais (Coquelles)",
+      "crossingMinutes": 35,
+      "checkIn": {
+        "latestMinutesBefore": 60,
+        "recommendedMinutesBefore": 60,
+        "earliestMinutesBefore": 120,
+        "notes": "LeShuttle 'On the day' page (undated, read 28 Dec 2026): 'arrive at the terminal no more than 2 hours and no less than 1 hour before your booked departure time'; early access is not guaranteed. Boarding starts 25 minutes before departure. Advance Passenger Information must be completed for all passengers 24 hours before travel. The page gives no separate hard check-in cut-off, so 60 is the operator's stated minimum, not a verified gate-closing time. Source: https://www.leshuttle.com/uk-en/travelling-with-us/before-you-go/on-the-day"
+      },
+      "disembarkMinutes": null,
+      "fares": [
+        {
+          "ticketType": "Short Stay Saver",
+          "returnPriceGBP": 415,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:24",
+            "arriveLocal": "10:59",
+            "legPriceGBP": 156
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "13:36",
+            "arriveLocal": "13:11",
+            "legPriceGBP": 259
+          },
+          "flexibility": "Short Stay Saver: must be part of a return completed by midnight (local) on the 5th calendar day; date/time can be changed before departure for a fee (fare increase may apply; fee amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "HEADLINE (a): cheapest sensible pair that fits leaving home at about 06:30 (check-in by 08:24; drive time to Folkestone assumed at under 2 hours, not verified in this research). Same £259 return price on the 12:24, 12:36, 12:54, 13:06, 13:24 and 13:36 departures; 13:54 and 14:06 are sold out on this fare. Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        },
+        {
+          "ticketType": "Short Stay Saver",
+          "returnPriceGBP": 425,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:24",
+            "arriveLocal": "10:59",
+            "legPriceGBP": 156
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "14:54",
+            "arriveLocal": "14:29",
+            "legPriceGBP": 269
+          },
+          "flexibility": "Short Stay Saver: must be part of a return completed by midnight (local) on the 5th calendar day; date/time can be changed before departure for a fee (fare increase may apply; fee amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "Later-afternoon return on the saver fare: £269 on the 14:24, 14:36 and 14:54. From 15:06 to 19:06 the Short Stay Saver is sold out on every return departure. Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        },
+        {
+          "ticketType": "Short Stay Saver",
+          "returnPriceGBP": 386,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "07:54",
+            "arriveLocal": "09:29",
+            "legPriceGBP": 127
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "13:36",
+            "arriveLocal": "13:11",
+            "legPriceGBP": 259
+          },
+          "flexibility": "Short Stay Saver: must be part of a return completed by midnight (local) on the 5th calendar day; date/time can be changed before departure for a fee (fare increase may apply; fee amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "Cheaper outbound (£127 on the 06:24, 07:24 and 07:54) but it means leaving home well before 06:30. Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        },
+        {
+          "ticketType": "Short Stay Saver",
+          "returnPriceGBP": 455,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:24",
+            "arriveLocal": "10:59",
+            "legPriceGBP": 156
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "19:24",
+            "arriveLocal": "18:59",
+            "legPriceGBP": 299
+          },
+          "flexibility": "Short Stay Saver: must be part of a return completed by midnight (local) on the 5th calendar day; date/time can be changed before departure for a fee (fare increase may apply; fee amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "Only early-evening saver option: 19:24 or 19:36 at £299. Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        },
+        {
+          "ticketType": "Standard",
+          "returnPriceGBP": 448,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "07:54",
+            "arriveLocal": "09:29",
+            "legPriceGBP": 179
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:24",
+            "arriveLocal": "14:59",
+            "legPriceGBP": 269
+          },
+          "flexibility": "Standard: any duration; date/time can be changed for a fee (amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "BASKET-CONFIRMED: selected in the engine and read as 'Total £448' on the Trip extras page (https://www.leshuttle.com/booking/extras). Did not go further."
+        },
+        {
+          "ticketType": "Standard",
+          "returnPriceGBP": 454,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:24",
+            "arriveLocal": "10:59",
+            "legPriceGBP": 185
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:24",
+            "arriveLocal": "14:59",
+            "legPriceGBP": 269
+          },
+          "flexibility": "Standard: any duration; date/time can be changed for a fee (amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "Mid-afternoon return needs the Standard fare because the saver is sold out from 15:06. 15:06 and 15:24 are £269; 16:24, 16:36, 16:54, 17:36 and 18:54 are £299. Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        },
+        {
+          "ticketType": "Standard",
+          "returnPriceGBP": 484,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:24",
+            "arriveLocal": "10:59",
+            "legPriceGBP": 185
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "16:24",
+            "arriveLocal": "15:59",
+            "legPriceGBP": 299
+          },
+          "flexibility": "Standard: any duration; date/time can be changed for a fee (amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        },
+        {
+          "ticketType": "Standard Plus",
+          "returnPriceGBP": 514,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:24",
+            "arriveLocal": "10:59",
+            "legPriceGBP": 215
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:24",
+            "arriveLocal": "14:59",
+            "legPriceGBP": 299
+          },
+          "flexibility": "Standard Plus: date/time can be changed for a fee; can travel up to 4 hours after the booked time, subject to availability.",
+          "cancellation": "Refundable for a fee if cancelled more than 2 days before departure (already inside that window for the 31 Dec outbound when checked on 28 Dec).",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        },
+        {
+          "ticketType": "Short Stay Saver",
+          "returnPriceGBP": 314,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "23:32",
+            "arriveLocal": "01:07",
+            "legPriceGBP": 119
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "05:24",
+            "arriveLocal": "04:59",
+            "legPriceGBP": 195
+          },
+          "flexibility": "Short Stay Saver: must be part of a return completed by midnight (local) on the 5th calendar day; date/time can be changed before departure for a fee (fare increase may apply; fee amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.leshuttle.com/booking/outbound-ticket-types and https://www.leshuttle.com/booking/return-ticket-types",
+          "notes": "HEADLINE (b): cheapest return at any time of day. Outbound 23:32 on 31 Dec arrives 01:07 on 1 Jan; £195 returns are the 05:24 to 07:54 departures. A morning outbound (07:54, £127) with the same early-morning return would be £322. Computed as the sum of the two live per-leg prices. The engine prices each leg separately and the return total is the sum (confirmed in the basket for the Standard 07:54/15:24 pair: £179 + £269 = 'Total £448', no booking fee added at the extras stage)."
+        }
+      ],
+      "outboundDepartures": [
+        {
+          "departLocal": "01:10",
+          "arriveLocal": "02:45",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "01:10",
+          "arriveLocal": "02:45",
+          "oneWayOrLegPriceGBP": 171,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "01:10",
+          "arriveLocal": "02:45",
+          "oneWayOrLegPriceGBP": 201,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "01:10",
+          "arriveLocal": "02:45",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "02:53",
+          "arriveLocal": "04:28",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "02:53",
+          "arriveLocal": "04:28",
+          "oneWayOrLegPriceGBP": 171,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "02:53",
+          "arriveLocal": "04:28",
+          "oneWayOrLegPriceGBP": 201,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "02:53",
+          "arriveLocal": "04:28",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "04:35",
+          "arriveLocal": "06:10",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "04:35",
+          "arriveLocal": "06:10",
+          "oneWayOrLegPriceGBP": 171,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "04:35",
+          "arriveLocal": "06:10",
+          "oneWayOrLegPriceGBP": 201,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "04:35",
+          "arriveLocal": "06:10",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "06:24",
+          "arriveLocal": "07:59",
+          "oneWayOrLegPriceGBP": 127,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "06:24",
+          "arriveLocal": "07:59",
+          "oneWayOrLegPriceGBP": 179,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "06:24",
+          "arriveLocal": "07:59",
+          "oneWayOrLegPriceGBP": 209,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "06:24",
+          "arriveLocal": "07:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "07:24",
+          "arriveLocal": "08:59",
+          "oneWayOrLegPriceGBP": 127,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "07:24",
+          "arriveLocal": "08:59",
+          "oneWayOrLegPriceGBP": 179,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "07:24",
+          "arriveLocal": "08:59",
+          "oneWayOrLegPriceGBP": 209,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "07:24",
+          "arriveLocal": "08:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "07:54",
+          "arriveLocal": "09:29",
+          "oneWayOrLegPriceGBP": 127,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "07:54",
+          "arriveLocal": "09:29",
+          "oneWayOrLegPriceGBP": 179,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "07:54",
+          "arriveLocal": "09:29",
+          "oneWayOrLegPriceGBP": 209,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "07:54",
+          "arriveLocal": "09:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "08:24",
+          "arriveLocal": "09:59",
+          "oneWayOrLegPriceGBP": 156,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "08:24",
+          "arriveLocal": "09:59",
+          "oneWayOrLegPriceGBP": 185,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "08:24",
+          "arriveLocal": "09:59",
+          "oneWayOrLegPriceGBP": 215,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "08:24",
+          "arriveLocal": "09:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "08:54",
+          "arriveLocal": "10:29",
+          "oneWayOrLegPriceGBP": 156,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "08:54",
+          "arriveLocal": "10:29",
+          "oneWayOrLegPriceGBP": 185,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "08:54",
+          "arriveLocal": "10:29",
+          "oneWayOrLegPriceGBP": 215,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "08:54",
+          "arriveLocal": "10:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "09:24",
+          "arriveLocal": "10:59",
+          "oneWayOrLegPriceGBP": 156,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "09:24",
+          "arriveLocal": "10:59",
+          "oneWayOrLegPriceGBP": 185,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "09:24",
+          "arriveLocal": "10:59",
+          "oneWayOrLegPriceGBP": 215,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "09:24",
+          "arriveLocal": "10:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "09:54",
+          "arriveLocal": "11:29",
+          "oneWayOrLegPriceGBP": 156,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "09:54",
+          "arriveLocal": "11:29",
+          "oneWayOrLegPriceGBP": 185,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "09:54",
+          "arriveLocal": "11:29",
+          "oneWayOrLegPriceGBP": 215,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "09:54",
+          "arriveLocal": "11:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "10:24",
+          "arriveLocal": "11:59",
+          "oneWayOrLegPriceGBP": 157,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "10:24",
+          "arriveLocal": "11:59",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "10:24",
+          "arriveLocal": "11:59",
+          "oneWayOrLegPriceGBP": 216,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "10:24",
+          "arriveLocal": "11:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "10:54",
+          "arriveLocal": "12:29",
+          "oneWayOrLegPriceGBP": 157,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "10:54",
+          "arriveLocal": "12:29",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "10:54",
+          "arriveLocal": "12:29",
+          "oneWayOrLegPriceGBP": 216,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "10:54",
+          "arriveLocal": "12:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "11:24",
+          "arriveLocal": "12:59",
+          "oneWayOrLegPriceGBP": 157,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "11:24",
+          "arriveLocal": "12:59",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "11:24",
+          "arriveLocal": "12:59",
+          "oneWayOrLegPriceGBP": 216,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "11:24",
+          "arriveLocal": "12:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "11:54",
+          "arriveLocal": "13:29",
+          "oneWayOrLegPriceGBP": 157,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "11:54",
+          "arriveLocal": "13:29",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "11:54",
+          "arriveLocal": "13:29",
+          "oneWayOrLegPriceGBP": 216,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "11:54",
+          "arriveLocal": "13:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "12:24",
+          "arriveLocal": "13:59",
+          "oneWayOrLegPriceGBP": 158,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "12:24",
+          "arriveLocal": "13:59",
+          "oneWayOrLegPriceGBP": 187,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "12:24",
+          "arriveLocal": "13:59",
+          "oneWayOrLegPriceGBP": 217,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "12:24",
+          "arriveLocal": "13:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "12:54",
+          "arriveLocal": "14:29",
+          "oneWayOrLegPriceGBP": 158,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "12:54",
+          "arriveLocal": "14:29",
+          "oneWayOrLegPriceGBP": 187,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "12:54",
+          "arriveLocal": "14:29",
+          "oneWayOrLegPriceGBP": 217,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "12:54",
+          "arriveLocal": "14:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "13:24",
+          "arriveLocal": "14:59",
+          "oneWayOrLegPriceGBP": 158,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "13:24",
+          "arriveLocal": "14:59",
+          "oneWayOrLegPriceGBP": 187,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "13:24",
+          "arriveLocal": "14:59",
+          "oneWayOrLegPriceGBP": 217,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "13:24",
+          "arriveLocal": "14:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "13:54",
+          "arriveLocal": "15:29",
+          "oneWayOrLegPriceGBP": 158,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "13:54",
+          "arriveLocal": "15:29",
+          "oneWayOrLegPriceGBP": 187,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "13:54",
+          "arriveLocal": "15:29",
+          "oneWayOrLegPriceGBP": 217,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "13:54",
+          "arriveLocal": "15:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "14:24",
+          "arriveLocal": "15:59",
+          "oneWayOrLegPriceGBP": 125,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "14:24",
+          "arriveLocal": "15:59",
+          "oneWayOrLegPriceGBP": 177,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "14:24",
+          "arriveLocal": "15:59",
+          "oneWayOrLegPriceGBP": 207,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "14:24",
+          "arriveLocal": "15:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "14:54",
+          "arriveLocal": "16:29",
+          "oneWayOrLegPriceGBP": 125,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "14:54",
+          "arriveLocal": "16:29",
+          "oneWayOrLegPriceGBP": 177,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "14:54",
+          "arriveLocal": "16:29",
+          "oneWayOrLegPriceGBP": 207,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "14:54",
+          "arriveLocal": "16:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "15:24",
+          "arriveLocal": "16:59",
+          "oneWayOrLegPriceGBP": 125,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "15:24",
+          "arriveLocal": "16:59",
+          "oneWayOrLegPriceGBP": 177,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "15:24",
+          "arriveLocal": "16:59",
+          "oneWayOrLegPriceGBP": 207,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "15:24",
+          "arriveLocal": "16:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "15:54",
+          "arriveLocal": "17:29",
+          "oneWayOrLegPriceGBP": 125,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "15:54",
+          "arriveLocal": "17:29",
+          "oneWayOrLegPriceGBP": 177,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "15:54",
+          "arriveLocal": "17:29",
+          "oneWayOrLegPriceGBP": 207,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "15:54",
+          "arriveLocal": "17:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "16:24",
+          "arriveLocal": "17:59",
+          "oneWayOrLegPriceGBP": 124,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "16:24",
+          "arriveLocal": "17:59",
+          "oneWayOrLegPriceGBP": 173,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "16:24",
+          "arriveLocal": "17:59",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "16:24",
+          "arriveLocal": "17:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "16:54",
+          "arriveLocal": "18:29",
+          "oneWayOrLegPriceGBP": 124,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "16:54",
+          "arriveLocal": "18:29",
+          "oneWayOrLegPriceGBP": 173,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "16:54",
+          "arriveLocal": "18:29",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "16:54",
+          "arriveLocal": "18:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "17:24",
+          "arriveLocal": "18:59",
+          "oneWayOrLegPriceGBP": 124,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "17:24",
+          "arriveLocal": "18:59",
+          "oneWayOrLegPriceGBP": 173,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "17:24",
+          "arriveLocal": "18:59",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "17:24",
+          "arriveLocal": "18:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "17:55",
+          "arriveLocal": "19:30",
+          "oneWayOrLegPriceGBP": 124,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "17:55",
+          "arriveLocal": "19:30",
+          "oneWayOrLegPriceGBP": 173,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "17:55",
+          "arriveLocal": "19:30",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "17:55",
+          "arriveLocal": "19:30",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "18:25",
+          "arriveLocal": "20:00",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "18:25",
+          "arriveLocal": "20:00",
+          "oneWayOrLegPriceGBP": 233,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "18:25",
+          "arriveLocal": "20:00",
+          "oneWayOrLegPriceGBP": 263,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "18:25",
+          "arriveLocal": "20:00",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "18:54",
+          "arriveLocal": "20:29",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "18:54",
+          "arriveLocal": "20:29",
+          "oneWayOrLegPriceGBP": 233,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "18:54",
+          "arriveLocal": "20:29",
+          "oneWayOrLegPriceGBP": 263,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "18:54",
+          "arriveLocal": "20:29",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "19:24",
+          "arriveLocal": "20:59",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "19:24",
+          "arriveLocal": "20:59",
+          "oneWayOrLegPriceGBP": 233,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "19:24",
+          "arriveLocal": "20:59",
+          "oneWayOrLegPriceGBP": 263,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "19:24",
+          "arriveLocal": "20:59",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "19:55",
+          "arriveLocal": "21:30",
+          "oneWayOrLegPriceGBP": 186,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "19:55",
+          "arriveLocal": "21:30",
+          "oneWayOrLegPriceGBP": 233,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "19:55",
+          "arriveLocal": "21:30",
+          "oneWayOrLegPriceGBP": 263,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "19:55",
+          "arriveLocal": "21:30",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "21:35",
+          "arriveLocal": "23:10",
+          "oneWayOrLegPriceGBP": 120,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "21:35",
+          "arriveLocal": "23:10",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "21:35",
+          "arriveLocal": "23:10",
+          "oneWayOrLegPriceGBP": 196,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "21:35",
+          "arriveLocal": "23:10",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "21:46",
+          "arriveLocal": "23:21",
+          "oneWayOrLegPriceGBP": 120,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "21:46",
+          "arriveLocal": "23:21",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "21:46",
+          "arriveLocal": "23:21",
+          "oneWayOrLegPriceGBP": 196,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "21:46",
+          "arriveLocal": "23:21",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        },
+        {
+          "departLocal": "23:32",
+          "arriveLocal": "01:07",
+          "oneWayOrLegPriceGBP": 119,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "23:32",
+          "arriveLocal": "01:07",
+          "oneWayOrLegPriceGBP": 165,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "23:32",
+          "arriveLocal": "01:07",
+          "oneWayOrLegPriceGBP": 195,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "23:32",
+          "arriveLocal": "01:07",
+          "oneWayOrLegPriceGBP": 257,
+          "ticketType": "Short Stay Flexiplus"
+        }
+      ],
+      "returnDepartures": [
+        {
+          "departLocal": "01:24",
+          "arriveLocal": "00:59",
+          "oneWayOrLegPriceGBP": 197,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "01:24",
+          "arriveLocal": "00:59",
+          "oneWayOrLegPriceGBP": 208,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "01:24",
+          "arriveLocal": "00:59",
+          "oneWayOrLegPriceGBP": 238,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "03:24",
+          "arriveLocal": "02:59",
+          "oneWayOrLegPriceGBP": 197,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "03:24",
+          "arriveLocal": "02:59",
+          "oneWayOrLegPriceGBP": 208,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "03:24",
+          "arriveLocal": "02:59",
+          "oneWayOrLegPriceGBP": 238,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "05:24",
+          "arriveLocal": "04:59",
+          "oneWayOrLegPriceGBP": 195,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "05:24",
+          "arriveLocal": "04:59",
+          "oneWayOrLegPriceGBP": 211,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "05:24",
+          "arriveLocal": "04:59",
+          "oneWayOrLegPriceGBP": 241,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "06:24",
+          "arriveLocal": "05:59",
+          "oneWayOrLegPriceGBP": 195,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "06:24",
+          "arriveLocal": "05:59",
+          "oneWayOrLegPriceGBP": 211,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "06:24",
+          "arriveLocal": "05:59",
+          "oneWayOrLegPriceGBP": 241,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "06:36",
+          "arriveLocal": "06:11",
+          "oneWayOrLegPriceGBP": 195,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "06:36",
+          "arriveLocal": "06:11",
+          "oneWayOrLegPriceGBP": 211,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "06:36",
+          "arriveLocal": "06:11",
+          "oneWayOrLegPriceGBP": 241,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "06:54",
+          "arriveLocal": "06:29",
+          "oneWayOrLegPriceGBP": 195,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "06:54",
+          "arriveLocal": "06:29",
+          "oneWayOrLegPriceGBP": 211,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "06:54",
+          "arriveLocal": "06:29",
+          "oneWayOrLegPriceGBP": 241,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "07:24",
+          "arriveLocal": "06:59",
+          "oneWayOrLegPriceGBP": 195,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "07:24",
+          "arriveLocal": "06:59",
+          "oneWayOrLegPriceGBP": 211,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "07:24",
+          "arriveLocal": "06:59",
+          "oneWayOrLegPriceGBP": 241,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "07:54",
+          "arriveLocal": "07:29",
+          "oneWayOrLegPriceGBP": 195,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "07:54",
+          "arriveLocal": "07:29",
+          "oneWayOrLegPriceGBP": 211,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "07:54",
+          "arriveLocal": "07:29",
+          "oneWayOrLegPriceGBP": 241,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "08:24",
+          "arriveLocal": "07:59",
+          "oneWayOrLegPriceGBP": 202,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "08:24",
+          "arriveLocal": "07:59",
+          "oneWayOrLegPriceGBP": 218,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "08:24",
+          "arriveLocal": "07:59",
+          "oneWayOrLegPriceGBP": 248,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "08:36",
+          "arriveLocal": "08:11",
+          "oneWayOrLegPriceGBP": 202,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "08:36",
+          "arriveLocal": "08:11",
+          "oneWayOrLegPriceGBP": 218,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "08:36",
+          "arriveLocal": "08:11",
+          "oneWayOrLegPriceGBP": 248,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "08:54",
+          "arriveLocal": "08:29",
+          "oneWayOrLegPriceGBP": 202,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "08:54",
+          "arriveLocal": "08:29",
+          "oneWayOrLegPriceGBP": 218,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "08:54",
+          "arriveLocal": "08:29",
+          "oneWayOrLegPriceGBP": 248,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "09:24",
+          "arriveLocal": "08:59",
+          "oneWayOrLegPriceGBP": 202,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "09:24",
+          "arriveLocal": "08:59",
+          "oneWayOrLegPriceGBP": 218,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "09:24",
+          "arriveLocal": "08:59",
+          "oneWayOrLegPriceGBP": 248,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "09:54",
+          "arriveLocal": "09:29",
+          "oneWayOrLegPriceGBP": 202,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "09:54",
+          "arriveLocal": "09:29",
+          "oneWayOrLegPriceGBP": 218,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "09:54",
+          "arriveLocal": "09:29",
+          "oneWayOrLegPriceGBP": 248,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "10:24",
+          "arriveLocal": "09:59",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "10:24",
+          "arriveLocal": "09:59",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "10:24",
+          "arriveLocal": "09:59",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "10:36",
+          "arriveLocal": "10:11",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "10:36",
+          "arriveLocal": "10:11",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "10:36",
+          "arriveLocal": "10:11",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "10:54",
+          "arriveLocal": "10:29",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "10:54",
+          "arriveLocal": "10:29",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "10:54",
+          "arriveLocal": "10:29",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "11:06",
+          "arriveLocal": "10:41",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "11:06",
+          "arriveLocal": "10:41",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "11:06",
+          "arriveLocal": "10:41",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "11:24",
+          "arriveLocal": "10:59",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "11:24",
+          "arriveLocal": "10:59",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "11:24",
+          "arriveLocal": "10:59",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "11:36",
+          "arriveLocal": "11:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "11:36",
+          "arriveLocal": "11:11",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "11:36",
+          "arriveLocal": "11:11",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "11:54",
+          "arriveLocal": "11:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "11:54",
+          "arriveLocal": "11:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "11:54",
+          "arriveLocal": "11:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "12:24",
+          "arriveLocal": "11:59",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "12:24",
+          "arriveLocal": "11:59",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "12:24",
+          "arriveLocal": "11:59",
+          "oneWayOrLegPriceGBP": 289,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "12:36",
+          "arriveLocal": "12:11",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "12:36",
+          "arriveLocal": "12:11",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "12:36",
+          "arriveLocal": "12:11",
+          "oneWayOrLegPriceGBP": 289,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "12:54",
+          "arriveLocal": "12:29",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "12:54",
+          "arriveLocal": "12:29",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "12:54",
+          "arriveLocal": "12:29",
+          "oneWayOrLegPriceGBP": 289,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "13:06",
+          "arriveLocal": "12:41",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "13:06",
+          "arriveLocal": "12:41",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "13:06",
+          "arriveLocal": "12:41",
+          "oneWayOrLegPriceGBP": 289,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "13:24",
+          "arriveLocal": "12:59",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "13:24",
+          "arriveLocal": "12:59",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "13:24",
+          "arriveLocal": "12:59",
+          "oneWayOrLegPriceGBP": 289,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "13:36",
+          "arriveLocal": "13:11",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "13:36",
+          "arriveLocal": "13:11",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "13:36",
+          "arriveLocal": "13:11",
+          "oneWayOrLegPriceGBP": 289,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "13:54",
+          "arriveLocal": "13:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "13:54",
+          "arriveLocal": "13:29",
+          "oneWayOrLegPriceGBP": 259,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "13:54",
+          "arriveLocal": "13:29",
+          "oneWayOrLegPriceGBP": 289,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "14:06",
+          "arriveLocal": "13:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "14:06",
+          "arriveLocal": "13:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "14:06",
+          "arriveLocal": "13:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "14:24",
+          "arriveLocal": "13:59",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "14:24",
+          "arriveLocal": "13:59",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "14:24",
+          "arriveLocal": "13:59",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "14:36",
+          "arriveLocal": "14:11",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "14:36",
+          "arriveLocal": "14:11",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "14:36",
+          "arriveLocal": "14:11",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "14:54",
+          "arriveLocal": "14:29",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "14:54",
+          "arriveLocal": "14:29",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "14:54",
+          "arriveLocal": "14:29",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "15:06",
+          "arriveLocal": "14:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "15:06",
+          "arriveLocal": "14:41",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "15:06",
+          "arriveLocal": "14:41",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "15:24",
+          "arriveLocal": "14:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "15:24",
+          "arriveLocal": "14:59",
+          "oneWayOrLegPriceGBP": 269,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "15:24",
+          "arriveLocal": "14:59",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "15:36",
+          "arriveLocal": "15:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "15:36",
+          "arriveLocal": "15:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "15:36",
+          "arriveLocal": "15:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "16:06",
+          "arriveLocal": "15:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "16:06",
+          "arriveLocal": "15:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "16:06",
+          "arriveLocal": "15:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "16:24",
+          "arriveLocal": "15:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "16:24",
+          "arriveLocal": "15:59",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "16:24",
+          "arriveLocal": "15:59",
+          "oneWayOrLegPriceGBP": 329,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "16:36",
+          "arriveLocal": "16:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "16:36",
+          "arriveLocal": "16:11",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "16:36",
+          "arriveLocal": "16:11",
+          "oneWayOrLegPriceGBP": 329,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "16:54",
+          "arriveLocal": "16:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "16:54",
+          "arriveLocal": "16:29",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "16:54",
+          "arriveLocal": "16:29",
+          "oneWayOrLegPriceGBP": 329,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "17:06",
+          "arriveLocal": "16:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "17:06",
+          "arriveLocal": "16:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "17:06",
+          "arriveLocal": "16:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "17:24",
+          "arriveLocal": "16:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "17:24",
+          "arriveLocal": "16:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "17:24",
+          "arriveLocal": "16:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "17:36",
+          "arriveLocal": "17:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "17:36",
+          "arriveLocal": "17:11",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "17:36",
+          "arriveLocal": "17:11",
+          "oneWayOrLegPriceGBP": 329,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "17:54",
+          "arriveLocal": "17:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "17:54",
+          "arriveLocal": "17:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "17:54",
+          "arriveLocal": "17:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "18:06",
+          "arriveLocal": "17:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "18:06",
+          "arriveLocal": "17:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "18:06",
+          "arriveLocal": "17:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "18:36",
+          "arriveLocal": "18:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "18:36",
+          "arriveLocal": "18:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "18:36",
+          "arriveLocal": "18:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "18:54",
+          "arriveLocal": "18:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "18:54",
+          "arriveLocal": "18:29",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "18:54",
+          "arriveLocal": "18:29",
+          "oneWayOrLegPriceGBP": 329,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "19:06",
+          "arriveLocal": "18:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "19:06",
+          "arriveLocal": "18:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "19:06",
+          "arriveLocal": "18:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "19:24",
+          "arriveLocal": "18:59",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "19:24",
+          "arriveLocal": "18:59",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "19:24",
+          "arriveLocal": "18:59",
+          "oneWayOrLegPriceGBP": 329,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "19:36",
+          "arriveLocal": "19:11",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "19:36",
+          "arriveLocal": "19:11",
+          "oneWayOrLegPriceGBP": 299,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "19:36",
+          "arriveLocal": "19:11",
+          "oneWayOrLegPriceGBP": 329,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "19:54",
+          "arriveLocal": "19:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "19:54",
+          "arriveLocal": "19:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "19:54",
+          "arriveLocal": "19:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "20:06",
+          "arriveLocal": "19:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "20:06",
+          "arriveLocal": "19:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "20:06",
+          "arriveLocal": "19:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "20:24",
+          "arriveLocal": "19:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "20:24",
+          "arriveLocal": "19:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "20:24",
+          "arriveLocal": "19:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "20:36",
+          "arriveLocal": "20:11",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "20:36",
+          "arriveLocal": "20:11",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "20:36",
+          "arriveLocal": "20:11",
+          "oneWayOrLegPriceGBP": 303,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "20:54",
+          "arriveLocal": "20:29",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "20:54",
+          "arriveLocal": "20:29",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "20:54",
+          "arriveLocal": "20:29",
+          "oneWayOrLegPriceGBP": 303,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "21:06",
+          "arriveLocal": "20:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "21:06",
+          "arriveLocal": "20:41",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "21:06",
+          "arriveLocal": "20:41",
+          "oneWayOrLegPriceGBP": 303,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "21:24",
+          "arriveLocal": "20:59",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "21:24",
+          "arriveLocal": "20:59",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "21:24",
+          "arriveLocal": "20:59",
+          "oneWayOrLegPriceGBP": 303,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "21:36",
+          "arriveLocal": "21:11",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "21:36",
+          "arriveLocal": "21:11",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "21:36",
+          "arriveLocal": "21:11",
+          "oneWayOrLegPriceGBP": 303,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "21:54",
+          "arriveLocal": "21:29",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "21:54",
+          "arriveLocal": "21:29",
+          "oneWayOrLegPriceGBP": 273,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "21:54",
+          "arriveLocal": "21:29",
+          "oneWayOrLegPriceGBP": 303,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "22:24",
+          "arriveLocal": "21:59",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "22:24",
+          "arriveLocal": "21:59",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "22:24",
+          "arriveLocal": "21:59",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "22:54",
+          "arriveLocal": "22:29",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "22:54",
+          "arriveLocal": "22:29",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "22:54",
+          "arriveLocal": "22:29",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "23:06",
+          "arriveLocal": "22:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Stay Saver",
+          "available": false
+        },
+        {
+          "departLocal": "23:06",
+          "arriveLocal": "22:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "23:06",
+          "arriveLocal": "22:41",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard Plus",
+          "available": false
+        },
+        {
+          "departLocal": "23:24",
+          "arriveLocal": "22:59",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "23:24",
+          "arriveLocal": "22:59",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "23:24",
+          "arriveLocal": "22:59",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "23:36",
+          "arriveLocal": "23:11",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "23:36",
+          "arriveLocal": "23:11",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "23:36",
+          "arriveLocal": "23:11",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        },
+        {
+          "departLocal": "23:54",
+          "arriveLocal": "23:29",
+          "oneWayOrLegPriceGBP": 228,
+          "ticketType": "Short Stay Saver"
+        },
+        {
+          "departLocal": "23:54",
+          "arriveLocal": "23:29",
+          "oneWayOrLegPriceGBP": 244,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "23:54",
+          "arriveLocal": "23:29",
+          "oneWayOrLegPriceGBP": 274,
+          "ticketType": "Standard Plus"
+        }
+      ],
+      "mandatoryExtras": [],
+      "bookingUrl": "https://www.leshuttle.com/",
+      "notes": "Live engine, 28 Dec 2026. Vehicle entered by type and size, not registration: Car, 'Less than 1.85m', petrol/diesel, no roof box or other accessories, 2 passengers; no special category needed for a standard car. Price is per vehicle (up to 9 passengers) per leg; 'All times are local'. Arrival times here are derived from the engine's own listed arrivals (departure + 35 min, +1 hour going to France, -1 hour coming back). oneWayOrLegPriceGBP null with available:false means sold out on that fare. Short Stay Flexiplus was listed at £257 on every outbound departure (fully refundable if cancelled before the outward departure, no amendment fee, board any time on the booked day, priority boarding, lounge; 'Peak Day' charges of £10 to £250 per leg may apply); its return-leg price was not shown, and the extras page offered 'Upgrade Outbound and Return for £204' on top of the £448 Standard basket, so no Flexiplus return total is recorded. Day Trip & Overnight fares need the return completed by midnight on the 2nd calendar day, so they do not apply to 31 Dec to 2 Jan and the engine did not offer them. Day-strip 'from' prices: outbound 30 Dec £162, 31 Dec £119, 1 Jan £120; return 1 Jan £112, 2 Jan £195, 3 Jan £195, 4 Jan £181, 5 Jan £102. Ticket rules: https://www.leshuttle.com/uk-en/tickets-fares-add-ons/short-stay and https://www.leshuttle.com/uk-en/tickets-fares-add-ons/standard-fares-and-prices"
+    },
+    {
+      "id": "dfds-calais",
+      "operator": "DFDS",
+      "mode": "ferry",
+      "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+      "euTerminal": "Calais (ferry port)",
+      "crossingMinutes": 100,
+      "checkIn": {
+        "latestMinutesBefore": 60,
+        "recommendedMinutesBefore": 120,
+        "earliestMinutesBefore": 120,
+        "notes": "DFDS check-in page (undated, read 28 Dec 2026), both directions: 'Check in typically closes 60 minutes prior to the scheduled departure time. In high season we advise customers to allow 120 minutes before check in closes to pass through all controls.' Check-in and departure times are local. Port of Dover separately asks drivers to arrive no more than 2 hours before the sailing; the 120 here is that ceiling. Sources: https://www.dfds.com/en-gb/passenger-ferries/passenger-information/check-in-and-boarding and https://www.portofdover.com/ferry/travel-advice/getaway/"
+      },
+      "disembarkMinutes": null,
+      "fares": [
+        {
+          "ticketType": "Economy",
+          "returnPriceGBP": 212,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:10",
+            "arriveLocal": "11:50",
+            "legPriceGBP": 116
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "16:35",
+            "arriveLocal": "17:15",
+            "legPriceGBP": 86
+          },
+          "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "HEADLINE (a): the Calais sailing closest to the couple's window (check-in closes 08:10, so leaving home at about 06:00 assuming roughly 2 hours' drive, not verified here), with the late-afternoon return. £116 + £86 + £10 ETS. The next Calais sailing is not until 12:55. Computed from the live per-leg prices plus the £10 ETS surcharge; the same arithmetic matched the basket total on the pair that was selected."
+        },
+        {
+          "ticketType": "Economy",
+          "returnPriceGBP": 192,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "07:40",
+            "arriveLocal": "10:20",
+            "legPriceGBP": 96
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "16:35",
+            "arriveLocal": "17:15",
+            "legPriceGBP": 86
+          },
+          "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "BASKET-CONFIRMED £192.00 (£96 + £86 + £10 ETS). Cheapest morning-out / afternoon-back pair, but the 07:40 means leaving home at about 04:30 to 05:00."
+        },
+        {
+          "ticketType": "Flexi",
+          "returnPriceGBP": 312,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:10",
+            "arriveLocal": "11:50",
+            "legPriceGBP": 166
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "16:35",
+            "arriveLocal": "17:15",
+            "legPriceGBP": 136
+          },
+          "flexibility": "Flexi: can travel up to 72 hours before or after the booked crossing at no extra charge, subject to availability; no amendment fee (pay any fare difference).",
+          "cancellation": "Full refund if cancelled up to 48 hours before departure (already inside that window for the 31 Dec outbound when checked on 28 Dec).",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "Flexi was exactly £50 more than Economy on every sailing listed. Computed from the live per-leg prices plus the £10 ETS surcharge; the same arithmetic matched the basket total on the pair that was selected."
+        },
+        {
+          "ticketType": "Economy",
+          "returnPriceGBP": 186,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "07:40",
+            "arriveLocal": "10:20",
+            "legPriceGBP": 96
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "02:30",
+            "arriveLocal": "03:10",
+            "legPriceGBP": 80
+          },
+          "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "HEADLINE (b): cheapest at any time of day, using the 02:30 return on 2 Jan (£80). The 23:00 return (£82) would make £188. Computed from the live per-leg prices plus the £10 ETS surcharge; the same arithmetic matched the basket total on the pair that was selected."
+        }
+      ],
+      "outboundDepartures": [
+        {
+          "departLocal": "00:35",
+          "arriveLocal": "03:15",
+          "oneWayOrLegPriceGBP": 96,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "00:35",
+          "arriveLocal": "03:15",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "07:40",
+          "arriveLocal": "10:20",
+          "oneWayOrLegPriceGBP": 96,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "07:40",
+          "arriveLocal": "10:20",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "09:10",
+          "arriveLocal": "11:50",
+          "oneWayOrLegPriceGBP": 116,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "09:10",
+          "arriveLocal": "11:50",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "12:55",
+          "arriveLocal": "15:35",
+          "oneWayOrLegPriceGBP": 116,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "12:55",
+          "arriveLocal": "15:35",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "14:25",
+          "arriveLocal": "17:05",
+          "oneWayOrLegPriceGBP": 116,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "14:25",
+          "arriveLocal": "17:05",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "18:10",
+          "arriveLocal": "20:50",
+          "oneWayOrLegPriceGBP": 116,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "18:10",
+          "arriveLocal": "20:50",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Flexi"
+        }
+      ],
+      "returnDepartures": [
+        {
+          "departLocal": "02:30",
+          "arriveLocal": "03:10",
+          "oneWayOrLegPriceGBP": 80,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "02:30",
+          "arriveLocal": "03:10",
+          "oneWayOrLegPriceGBP": 130,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "06:05",
+          "arriveLocal": "06:45",
+          "oneWayOrLegPriceGBP": 92,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "06:05",
+          "arriveLocal": "06:45",
+          "oneWayOrLegPriceGBP": 142,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "07:35",
+          "arriveLocal": "08:15",
+          "oneWayOrLegPriceGBP": 92,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "07:35",
+          "arriveLocal": "08:15",
+          "oneWayOrLegPriceGBP": 142,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "09:05",
+          "arriveLocal": "09:45",
+          "oneWayOrLegPriceGBP": 94,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "09:05",
+          "arriveLocal": "09:45",
+          "oneWayOrLegPriceGBP": 144,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "11:20",
+          "arriveLocal": "12:00",
+          "oneWayOrLegPriceGBP": 104,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "11:20",
+          "arriveLocal": "12:00",
+          "oneWayOrLegPriceGBP": 154,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "12:50",
+          "arriveLocal": "13:30",
+          "oneWayOrLegPriceGBP": 104,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "12:50",
+          "arriveLocal": "13:30",
+          "oneWayOrLegPriceGBP": 154,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "14:20",
+          "arriveLocal": "15:00",
+          "oneWayOrLegPriceGBP": 104,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "14:20",
+          "arriveLocal": "15:00",
+          "oneWayOrLegPriceGBP": 154,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "16:35",
+          "arriveLocal": "17:15",
+          "oneWayOrLegPriceGBP": 86,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "16:35",
+          "arriveLocal": "17:15",
+          "oneWayOrLegPriceGBP": 136,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "18:05",
+          "arriveLocal": "18:45",
+          "oneWayOrLegPriceGBP": 94,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "18:05",
+          "arriveLocal": "18:45",
+          "oneWayOrLegPriceGBP": 144,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "23:00",
+          "arriveLocal": "23:40",
+          "oneWayOrLegPriceGBP": 82,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "23:00",
+          "arriveLocal": "23:40",
+          "oneWayOrLegPriceGBP": 132,
+          "ticketType": "Flexi"
+        }
+      ],
+      "mandatoryExtras": [
+        {
+          "name": "ETS Surcharge",
+          "amountGBP": 5,
+          "per": "leg",
+          "notes": "Shown as a separate £10 line for the return in the DFDS basket; included in the return totals quoted here, not in the per-leg prices."
+        }
+      ],
+      "bookingUrl": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais",
+      "notes": "Live engine, 28 Dec 2026. Vehicle category '1 x Standard car <1.85m x <5m', 2 adults; that is the standard category and the car fits it. The engine lists Calais and Dunkirk sailings in one list and lets you mix ports (for example out via Dunkirk, back via Calais) at the same per-leg prices. No DFDS sailing was sold out. Route page claims: 'From £105 per car + up to 5 people, one way (including ETS)', '100 minute crossing', up to 30 daily crossings. Times are local. No foot passengers on this route."
+    },
+    {
+      "id": "dfds-dunkirk",
+      "operator": "DFDS",
+      "mode": "ferry",
+      "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+      "euTerminal": "Dunkirk (Dunkerque ferry port, Loon-Plage)",
+      "crossingMinutes": 120,
+      "checkIn": {
+        "latestMinutesBefore": 60,
+        "recommendedMinutesBefore": 120,
+        "earliestMinutesBefore": 120,
+        "notes": "DFDS check-in page (undated, read 28 Dec 2026), both directions: 'Check in typically closes 60 minutes prior to the scheduled departure time. In high season we advise customers to allow 120 minutes before check in closes to pass through all controls.' Check-in and departure times are local. Port of Dover separately asks drivers to arrive no more than 2 hours before the sailing; the 120 here is that ceiling. Sources: https://www.dfds.com/en-gb/passenger-ferries/passenger-information/check-in-and-boarding and https://www.portofdover.com/ferry/travel-advice/getaway/"
+      },
+      "disembarkMinutes": null,
+      "fares": [
+        {
+          "ticketType": "Economy",
+          "returnPriceGBP": 192,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "08:00",
+            "arriveLocal": "11:00",
+            "legPriceGBP": 96
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "16:00",
+            "arriveLocal": "17:00",
+            "legPriceGBP": 86
+          },
+          "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "HEADLINE (a), BASKET-CONFIRMED £192.00 (£96 + £86 + £10 ETS). The 08:00 is the only morning Dunkirk sailing after 05:45 and means leaving home at about 05:00 (drive time assumed, not verified here). The mixed pair 08:00 Dunkirk out / 16:35 Calais back was also confirmed at £192.00."
+        },
+        {
+          "ticketType": "Economy",
+          "returnPriceGBP": 212,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "12:00",
+            "arriveLocal": "15:00",
+            "legPriceGBP": 116
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "16:00",
+            "arriveLocal": "17:00",
+            "legPriceGBP": 86
+          },
+          "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "Alternative if 08:00 is too early: the next Dunkirk sailing is the 12:00, which lands at 15:00 French time. £116 + £86 + £10 ETS. Computed from the live per-leg prices plus the £10 ETS surcharge; the same arithmetic matched the basket total on the pair that was selected."
+        },
+        {
+          "ticketType": "Flexi",
+          "returnPriceGBP": 312,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "12:00",
+            "arriveLocal": "15:00",
+            "legPriceGBP": 166
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "16:00",
+            "arriveLocal": "17:00",
+            "legPriceGBP": 136
+          },
+          "flexibility": "Flexi: can travel up to 72 hours before or after the booked crossing at no extra charge, subject to availability; no amendment fee (pay any fare difference).",
+          "cancellation": "Full refund if cancelled up to 48 hours before departure (already inside that window for the 31 Dec outbound when checked on 28 Dec).",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "Computed from the live per-leg prices plus the £10 ETS surcharge; the same arithmetic matched the basket total on the pair that was selected."
+        },
+        {
+          "ticketType": "Economy",
+          "returnPriceGBP": 186,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "08:00",
+            "arriveLocal": "11:00",
+            "legPriceGBP": 96
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "03:30",
+            "arriveLocal": "05:00",
+            "legPriceGBP": 80
+          },
+          "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais (live booking engine, 'Your booking' step)",
+          "notes": "HEADLINE (b): cheapest at any time of day, using the 03:30 return on 2 Jan (£80). The 22:00 return (£82) would make £188. Computed from the live per-leg prices plus the £10 ETS surcharge; the same arithmetic matched the basket total on the pair that was selected."
+        }
+      ],
+      "outboundDepartures": [
+        {
+          "departLocal": "02:00",
+          "arriveLocal": "05:00",
+          "oneWayOrLegPriceGBP": 96,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "02:00",
+          "arriveLocal": "05:00",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "05:45",
+          "arriveLocal": "09:15",
+          "oneWayOrLegPriceGBP": 96,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "05:45",
+          "arriveLocal": "09:15",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "08:00",
+          "arriveLocal": "11:00",
+          "oneWayOrLegPriceGBP": 96,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "08:00",
+          "arriveLocal": "11:00",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "12:00",
+          "arriveLocal": "15:00",
+          "oneWayOrLegPriceGBP": 116,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "12:00",
+          "arriveLocal": "15:00",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "14:00",
+          "arriveLocal": "17:00",
+          "oneWayOrLegPriceGBP": 116,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "14:00",
+          "arriveLocal": "17:00",
+          "oneWayOrLegPriceGBP": 166,
+          "ticketType": "Flexi"
+        }
+      ],
+      "returnDepartures": [
+        {
+          "departLocal": "03:30",
+          "arriveLocal": "05:00",
+          "oneWayOrLegPriceGBP": 80,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "03:30",
+          "arriveLocal": "05:00",
+          "oneWayOrLegPriceGBP": 130,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "06:00",
+          "arriveLocal": "07:00",
+          "oneWayOrLegPriceGBP": 92,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "06:00",
+          "arriveLocal": "07:00",
+          "oneWayOrLegPriceGBP": 142,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "07:30",
+          "arriveLocal": "09:00",
+          "oneWayOrLegPriceGBP": 92,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "07:30",
+          "arriveLocal": "09:00",
+          "oneWayOrLegPriceGBP": 142,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "10:00",
+          "arriveLocal": "11:00",
+          "oneWayOrLegPriceGBP": 94,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "10:00",
+          "arriveLocal": "11:00",
+          "oneWayOrLegPriceGBP": 144,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "12:00",
+          "arriveLocal": "13:00",
+          "oneWayOrLegPriceGBP": 104,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "12:00",
+          "arriveLocal": "13:00",
+          "oneWayOrLegPriceGBP": 154,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "14:00",
+          "arriveLocal": "15:00",
+          "oneWayOrLegPriceGBP": 110,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "14:00",
+          "arriveLocal": "15:00",
+          "oneWayOrLegPriceGBP": 160,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "16:00",
+          "arriveLocal": "17:00",
+          "oneWayOrLegPriceGBP": 86,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "16:00",
+          "arriveLocal": "17:00",
+          "oneWayOrLegPriceGBP": 136,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "18:00",
+          "arriveLocal": "19:00",
+          "oneWayOrLegPriceGBP": 94,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "18:00",
+          "arriveLocal": "19:00",
+          "oneWayOrLegPriceGBP": 144,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "20:00",
+          "arriveLocal": "21:00",
+          "oneWayOrLegPriceGBP": 169,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "20:00",
+          "arriveLocal": "21:00",
+          "oneWayOrLegPriceGBP": 219,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "22:00",
+          "arriveLocal": "23:00",
+          "oneWayOrLegPriceGBP": 82,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "22:00",
+          "arriveLocal": "23:00",
+          "oneWayOrLegPriceGBP": 132,
+          "ticketType": "Flexi"
+        }
+      ],
+      "mandatoryExtras": [
+        {
+          "name": "ETS Surcharge",
+          "amountGBP": 5,
+          "per": "leg",
+          "notes": "Shown as a separate £10 line for the return in the DFDS basket; included in the return totals quoted here, not in the per-leg prices."
+        }
+      ],
+      "bookingUrl": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-dunkirk",
+      "notes": "Quoted from the same DFDS engine session as Dover-Calais (the engine shows both ports together). Most Dunkirk crossings are timetabled at 2 hours; the 05:45 out, 03:30 back and 07:30 back are 2 hours 30. The 20:00 return on 2 Jan was £169, far above the rest. Same vehicle category and fare rules as DFDS Calais."
+    },
+    {
+      "id": "po-calais",
+      "operator": "P&O Ferries",
+      "mode": "ferry",
+      "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+      "euTerminal": "Calais (ferry port)",
+      "crossingMinutes": 95,
+      "checkIn": {
+        "latestMinutesBefore": 90,
+        "recommendedMinutesBefore": null,
+        "earliestMinutesBefore": 120,
+        "notes": "P&O's Dover-Calais route page contradicts itself (read 28 Dec 2026): the 'Travelling With Car/Motorbike' list says 'Check-in for the Dover to Calais route closes 90 minutes before departure', while the FAQ on the same page says check-in 'closes 60 minutes before your scheduled departure time if you are travelling with a vehicle'. 90 is recorded as the safe figure. P&O gives no recommended arrival figure, only 'plenty of time'; its EES page says to allow 'additional time' without a number. Port of Dover asks drivers to arrive no more than 2 hours before the sailing. Sources: https://www.poferries.com/en/routes/dover-to-calais , https://www.poferries.com/en/travel-information/ees , https://www.portofdover.com/ferry/travel-advice/getaway/"
+      },
+      "disembarkMinutes": null,
+      "fares": [
+        {
+          "ticketType": "Standard",
+          "returnPriceGBP": 160.5,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:45",
+            "arriveLocal": "12:20",
+            "legPriceGBP": 52.5
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "17:15",
+            "arriveLocal": "17:50",
+            "legPriceGBP": 98.0
+          },
+          "flexibility": "Standard: can travel within 4 hours either side of the booked time, subject to availability; other amendments incur a fee plus any fare difference.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://booking.poferries.com/ (live engine reached from https://www.poferries.com/)",
+          "notes": "HEADLINE (a), CART-CONFIRMED £160.50: £52.50 + £98.00 + £10 surcharge. 09:45 out suits leaving home at about 06:15 to 06:45 (drive time assumed at roughly 2 hours, not verified here); 17:15 back is the only late-afternoon Standard fare (13:20 has no Standard fare, 19:00 is £152)."
+        },
+        {
+          "ticketType": "Standard",
+          "returnPriceGBP": 111.5,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:45",
+            "arriveLocal": "12:20",
+            "legPriceGBP": 52.5
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "12:00",
+            "arriveLocal": "12:35",
+            "legPriceGBP": 49.0
+          },
+          "flexibility": "Standard: can travel within 4 hours either side of the booked time, subject to availability; other amendments incur a fee plus any fare difference.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://booking.poferries.com/ (live engine reached from https://www.poferries.com/)",
+          "notes": "CART-CONFIRMED £111.50: same outbound with the 12:00 (midday) return at £49.00."
+        },
+        {
+          "ticketType": "Flexi",
+          "returnPriceGBP": 275.0,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:45",
+            "arriveLocal": "12:20",
+            "legPriceGBP": 146
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "17:15",
+            "arriveLocal": "17:50",
+            "legPriceGBP": 119.0
+          },
+          "flexibility": "Flexi: can travel within 4 hours either side of the booked time; no amendment fee, pay any fare difference.",
+          "cancellation": "Refundable (conditions not shown at quote stage).",
+          "priceIsLive": true,
+          "source": "https://booking.poferries.com/ (live engine reached from https://www.poferries.com/)",
+          "notes": "Computed from the live per-leg prices plus 2 x £5 Fuel & Environmental Surcharge; the same arithmetic matched every cart total that was checked."
+        },
+        {
+          "ticketType": "Fully Flexi",
+          "returnPriceGBP": 378.15,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "09:45",
+            "arriveLocal": "12:20",
+            "legPriceGBP": 199
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "17:15",
+            "arriveLocal": "17:50",
+            "legPriceGBP": 169.15
+          },
+          "flexibility": "Fully Flexi: travel on any departure that suits, subject to availability; no amendment fee and nothing to pay if the duration and booking details stay the same.",
+          "cancellation": "Refundable (conditions not shown at quote stage).",
+          "priceIsLive": true,
+          "source": "https://booking.poferries.com/ (live engine reached from https://www.poferries.com/)",
+          "notes": "Computed from the live per-leg prices plus 2 x £5 Fuel & Environmental Surcharge; the same arithmetic matched every cart total that was checked."
+        },
+        {
+          "ticketType": "Standard",
+          "returnPriceGBP": 81.5,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "03:30",
+            "arriveLocal": "06:10",
+            "legPriceGBP": 40.5
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "01:40",
+            "arriveLocal": "02:15",
+            "legPriceGBP": 31.0
+          },
+          "flexibility": "Standard: can travel within 4 hours either side of the booked time, subject to availability; other amendments incur a fee plus any fare difference.",
+          "cancellation": "Non-refundable.",
+          "priceIsLive": true,
+          "source": "https://booking.poferries.com/ (live engine reached from https://www.poferries.com/)",
+          "notes": "HEADLINE (b), CART-CONFIRMED £81.50: cheapest at any time of day, 03:30 out and 01:40 back. With the 09:45 out and the 01:40 back the cart showed £93.50."
+        }
+      ],
+      "outboundDepartures": [
+        {
+          "departLocal": "03:30",
+          "arriveLocal": "06:10",
+          "oneWayOrLegPriceGBP": 40.5,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "03:30",
+          "arriveLocal": "06:10",
+          "oneWayOrLegPriceGBP": 126,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "03:30",
+          "arriveLocal": "06:10",
+          "oneWayOrLegPriceGBP": 199,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "06:15",
+          "arriveLocal": "08:50",
+          "oneWayOrLegPriceGBP": 45.5,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "06:15",
+          "arriveLocal": "08:50",
+          "oneWayOrLegPriceGBP": 126,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "06:15",
+          "arriveLocal": "08:50",
+          "oneWayOrLegPriceGBP": 199,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "09:45",
+          "arriveLocal": "12:20",
+          "oneWayOrLegPriceGBP": 52.5,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "09:45",
+          "arriveLocal": "12:20",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "09:45",
+          "arriveLocal": "12:20",
+          "oneWayOrLegPriceGBP": 199,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "11:30",
+          "arriveLocal": "14:05",
+          "oneWayOrLegPriceGBP": 99.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "11:30",
+          "arriveLocal": "14:05",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "11:30",
+          "arriveLocal": "14:05",
+          "oneWayOrLegPriceGBP": 199,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "15:05",
+          "arriveLocal": "17:40",
+          "oneWayOrLegPriceGBP": 90.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "15:05",
+          "arriveLocal": "17:40",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "15:05",
+          "arriveLocal": "17:40",
+          "oneWayOrLegPriceGBP": 199,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "16:40",
+          "arriveLocal": "19:15",
+          "oneWayOrLegPriceGBP": 87.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "16:40",
+          "arriveLocal": "19:15",
+          "oneWayOrLegPriceGBP": 146,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "16:40",
+          "arriveLocal": "19:15",
+          "oneWayOrLegPriceGBP": 199,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "20:45",
+          "arriveLocal": "23:20",
+          "oneWayOrLegPriceGBP": 86.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "20:45",
+          "arriveLocal": "23:20",
+          "oneWayOrLegPriceGBP": 144,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "20:45",
+          "arriveLocal": "23:20",
+          "oneWayOrLegPriceGBP": 199,
+          "ticketType": "Fully Flexi"
+        }
+      ],
+      "returnDepartures": [
+        {
+          "departLocal": "01:40",
+          "arriveLocal": "02:15",
+          "oneWayOrLegPriceGBP": 31.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "01:40",
+          "arriveLocal": "02:15",
+          "oneWayOrLegPriceGBP": 93.5,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "01:40",
+          "arriveLocal": "02:15",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "06:15",
+          "arriveLocal": "06:55",
+          "oneWayOrLegPriceGBP": 46.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "06:15",
+          "arriveLocal": "06:55",
+          "oneWayOrLegPriceGBP": 113.05,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "06:15",
+          "arriveLocal": "06:55",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "08:00",
+          "arriveLocal": "08:35",
+          "oneWayOrLegPriceGBP": 46.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "08:00",
+          "arriveLocal": "08:35",
+          "oneWayOrLegPriceGBP": 113.05,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "08:00",
+          "arriveLocal": "08:35",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "12:00",
+          "arriveLocal": "12:35",
+          "oneWayOrLegPriceGBP": 49.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "12:00",
+          "arriveLocal": "12:35",
+          "oneWayOrLegPriceGBP": 119.0,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "12:00",
+          "arriveLocal": "12:35",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "13:20",
+          "arriveLocal": "13:55",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Standard",
+          "available": false
+        },
+        {
+          "departLocal": "13:20",
+          "arriveLocal": "13:55",
+          "oneWayOrLegPriceGBP": 119.0,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "13:20",
+          "arriveLocal": "13:55",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "17:15",
+          "arriveLocal": "17:50",
+          "oneWayOrLegPriceGBP": 98.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "17:15",
+          "arriveLocal": "17:50",
+          "oneWayOrLegPriceGBP": 119.0,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "17:15",
+          "arriveLocal": "17:50",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "19:00",
+          "arriveLocal": "19:35",
+          "oneWayOrLegPriceGBP": 152.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "19:00",
+          "arriveLocal": "19:35",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "19:00",
+          "arriveLocal": "19:35",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        },
+        {
+          "departLocal": "22:25",
+          "arriveLocal": "23:00",
+          "oneWayOrLegPriceGBP": 148.0,
+          "ticketType": "Standard"
+        },
+        {
+          "departLocal": "22:25",
+          "arriveLocal": "23:00",
+          "oneWayOrLegPriceGBP": 102.85,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "22:25",
+          "arriveLocal": "23:00",
+          "oneWayOrLegPriceGBP": 169.15,
+          "ticketType": "Fully Flexi"
+        }
+      ],
+      "mandatoryExtras": [
+        {
+          "name": "Fuel & Environmental Surcharge",
+          "amountGBP": 5,
+          "per": "leg",
+          "notes": "The engine says 'Prices shown exclude mandatory surcharges'; £5 per leg is added in the cart and is included in the return totals quoted here, not in the per-leg prices."
+        }
+      ],
+      "bookingUrl": "https://www.poferries.com/en/routes/dover-to-calais",
+      "notes": "Live engine, 28 Dec 2026. Vehicle category 'Standard: <4.7m length; <1.8m height' (the car is 4.41 m x 1.61 m, so it fits; a longer or taller car needs a different category). The listed Standard prices already had a 'Mini Break' promotion applied for this 2-night return; the struck-through 'was' prices were £96 / £116 / £114 outbound and £80 / £103 / £110 / £169 return. No Standard fare was offered on the 13:20 return. Ships: Spirit of France and P&O Liberte. Crossing time is taken from the engine's timetable (09:45 to 12:20 local, about 1 h 35); the route page says 'around 90 minutes'. Fare is per car with up to 9 people."
+    },
+    {
+      "id": "irish-ferries-calais",
+      "operator": "Irish Ferries",
+      "mode": "ferry",
+      "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+      "euTerminal": "Calais (ferry port)",
+      "crossingMinutes": 90,
+      "checkIn": {
+        "latestMinutesBefore": 60,
+        "recommendedMinutesBefore": null,
+        "earliestMinutesBefore": 120,
+        "notes": "Irish Ferries Dover-Calais route page (read 28 Dec 2026): check-in 1 hour before departure for a car (1 hour 30 for coaches). Its FAQ says that at Calais border control comes after check-in, so allow time for both, and to allow 'additional time' for EES without giving a figure. No recommended arrival figure is given. Port of Dover asks drivers to arrive no more than 2 hours before the sailing. Sources: https://www.irishferries.com/uk-en/routes-and-times/dover-calais/ , https://www.irishferries.com/uk-en/frequently-asked-questions/your-trip/Sailing-check-in/ , https://www.irishferries.com/uk-en/frequently-asked-questions/travelling-on-dover-calais/"
+      },
+      "disembarkMinutes": null,
+      "fares": [
+        {
+          "ticketType": "Short Break",
+          "returnPriceGBP": 109.0,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "10:15",
+            "arriveLocal": "12:45",
+            "legPriceGBP": 51.5
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:55",
+            "arriveLocal": "16:25",
+            "legPriceGBP": 57.5
+          },
+          "flexibility": "Short Break: promotional fare for return trips of 6 hours to 5 days. Changes cost £20 (EUR 25) per journey plus any fare difference, and the short-trip duration must still be met. On the day at Dover or Calais you may take one sailing before or after the booked one.",
+          "cancellation": "Non-refundable (100% cancellation fee). Full payment at booking.",
+          "priceIsLive": true,
+          "source": "https://www.irishferries.com/uk-en/booking/step-2/ (live engine, 'Sailing options' step)",
+          "notes": "HEADLINE (a): 10:15 out suits leaving home at about 07:00 (drive time assumed at roughly 2 hours, not verified here); 15:55 is the last return before 23:00 with any availability (18:20 and 20:40 show 'No Availability' on every fare). Computed as the sum of the two live per-leg prices shown in the engine. For Short Break the listed per-leg price already includes the £17 Vehicle Environmental Charge (seen in the price breakdown). The identical-price pair 07:50 out / 15:55 back was confirmed at £109.00 in the price breakdown."
+        },
+        {
+          "ticketType": "Short Break",
+          "returnPriceGBP": 109.0,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "07:50",
+            "arriveLocal": "10:20",
+            "legPriceGBP": 51.5
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:55",
+            "arriveLocal": "16:25",
+            "legPriceGBP": 57.5
+          },
+          "flexibility": "Short Break: promotional fare for return trips of 6 hours to 5 days. Changes cost £20 (EUR 25) per journey plus any fare difference, and the short-trip duration must still be met. On the day at Dover or Calais you may take one sailing before or after the booked one.",
+          "cancellation": "Non-refundable (100% cancellation fee). Full payment at booking.",
+          "priceIsLive": true,
+          "source": "https://www.irishferries.com/uk-en/booking/step-2/ (live engine, 'Sailing options' step)",
+          "notes": "PRICE-BREAKDOWN-CONFIRMED £109.00: outward car £34.50 + Vehicle Environmental Charge £17.00 = £51.50; return car £40.50 + £17.00 = £57.50; passengers, administrative dues and environmental charges all £0.00."
+        },
+        {
+          "ticketType": "Economy",
+          "returnPriceGBP": 212,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "10:15",
+            "arriveLocal": "12:45",
+            "legPriceGBP": 121
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:55",
+            "arriveLocal": "16:25",
+            "legPriceGBP": 91
+          },
+          "flexibility": "Economy: £20 (EUR 25) change fee plus fare difference; on the day you may take one sailing before or after the booked one.",
+          "cancellation": "Non-refundable (100% cancellation fee).",
+          "priceIsLive": true,
+          "source": "https://www.irishferries.com/uk-en/booking/step-2/ (live engine, 'Sailing options' step)",
+          "notes": "Computed as the sum of the listed per-leg Economy prices; not opened in the price breakdown, so it is an assumption (by analogy with Short Break) that the listed prices already include the £17 per leg Vehicle Environmental Charge. A banner advertised 15% off Economy and Flexi for 2027 travel, 'applied on Step 3'; step 3 was not opened, so any effect on the 2 Jan leg is unknown."
+        },
+        {
+          "ticketType": "Flexi",
+          "returnPriceGBP": 272,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "10:15",
+            "arriveLocal": "12:45",
+            "legPriceGBP": 151
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:55",
+            "arriveLocal": "16:25",
+            "legPriceGBP": 121
+          },
+          "flexibility": "Flexi: change without a fee (pay any fare difference); on the day you may travel up to 4 hours before or after the booked sailing.",
+          "cancellation": "Cancel and refund allowed, 'T&Cs apply' (conditions not shown at quote stage).",
+          "priceIsLive": true,
+          "source": "https://www.irishferries.com/uk-en/booking/step-2/ (live engine, 'Sailing options' step)",
+          "notes": "Computed as the sum of the listed per-leg Flexi prices; same caveats as Economy."
+        },
+        {
+          "ticketType": "Flexi+",
+          "returnPriceGBP": 376,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "10:15",
+            "arriveLocal": "12:45",
+            "legPriceGBP": 203
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "15:55",
+            "arriveLocal": "16:25",
+            "legPriceGBP": 173
+          },
+          "flexibility": "Flexi+: change without a fee; travel up to 12 hours before or after the booked sailing; Club Class lounge included.",
+          "cancellation": "Cancel and refund allowed, 'T&Cs apply' (conditions not shown at quote stage).",
+          "priceIsLive": true,
+          "source": "https://www.irishferries.com/uk-en/booking/step-2/ (live engine, 'Sailing options' step)",
+          "notes": "Computed as the sum of the listed per-leg Flexi+ prices; same caveats as Economy."
+        },
+        {
+          "ticketType": "Short Break",
+          "returnPriceGBP": 99.5,
+          "outbound": {
+            "date": "2026-12-31",
+            "departLocal": "00:20",
+            "arriveLocal": "02:50",
+            "legPriceGBP": 48.0
+          },
+          "return": {
+            "date": "2027-01-02",
+            "departLocal": "01:30",
+            "arriveLocal": "02:00",
+            "legPriceGBP": 51.5
+          },
+          "flexibility": "Short Break: promotional fare for return trips of 6 hours to 5 days. Changes cost £20 (EUR 25) per journey plus any fare difference, and the short-trip duration must still be met. On the day at Dover or Calais you may take one sailing before or after the booked one.",
+          "cancellation": "Non-refundable (100% cancellation fee). Full payment at booking.",
+          "priceIsLive": true,
+          "source": "https://www.irishferries.com/uk-en/booking/step-2/ (live engine, 'Sailing options' step)",
+          "notes": "HEADLINE (b): cheapest at any time of day, 00:20 out and 01:30 back. Computed as the sum of the two live per-leg prices shown in the engine. For Short Break the listed per-leg price already includes the £17 Vehicle Environmental Charge (seen in the price breakdown)."
+        }
+      ],
+      "outboundDepartures": [
+        {
+          "departLocal": "00:20",
+          "arriveLocal": "02:50",
+          "oneWayOrLegPriceGBP": 101,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "00:20",
+          "arriveLocal": "02:50",
+          "oneWayOrLegPriceGBP": 131,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "00:20",
+          "arriveLocal": "02:50",
+          "oneWayOrLegPriceGBP": 183,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "00:20",
+          "arriveLocal": "02:50",
+          "oneWayOrLegPriceGBP": 48.0,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "05:20",
+          "arriveLocal": "07:50",
+          "oneWayOrLegPriceGBP": 101,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "05:20",
+          "arriveLocal": "07:50",
+          "oneWayOrLegPriceGBP": 131,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "05:20",
+          "arriveLocal": "07:50",
+          "oneWayOrLegPriceGBP": 183,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "05:20",
+          "arriveLocal": "07:50",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "07:50",
+          "arriveLocal": "10:20",
+          "oneWayOrLegPriceGBP": 109,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "07:50",
+          "arriveLocal": "10:20",
+          "oneWayOrLegPriceGBP": 139,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "07:50",
+          "arriveLocal": "10:20",
+          "oneWayOrLegPriceGBP": 191,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "07:50",
+          "arriveLocal": "10:20",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "10:15",
+          "arriveLocal": "12:45",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "10:15",
+          "arriveLocal": "12:45",
+          "oneWayOrLegPriceGBP": 151,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "10:15",
+          "arriveLocal": "12:45",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "10:15",
+          "arriveLocal": "12:45",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "12:35",
+          "arriveLocal": "15:05",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "12:35",
+          "arriveLocal": "15:05",
+          "oneWayOrLegPriceGBP": 151,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "12:35",
+          "arriveLocal": "15:05",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "12:35",
+          "arriveLocal": "15:05",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "14:55",
+          "arriveLocal": "17:25",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "14:55",
+          "arriveLocal": "17:25",
+          "oneWayOrLegPriceGBP": 151,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "14:55",
+          "arriveLocal": "17:25",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "14:55",
+          "arriveLocal": "17:25",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "17:20",
+          "arriveLocal": "19:50",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "17:20",
+          "arriveLocal": "19:50",
+          "oneWayOrLegPriceGBP": 151,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "17:20",
+          "arriveLocal": "19:50",
+          "oneWayOrLegPriceGBP": 203,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "17:20",
+          "arriveLocal": "19:50",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "19:40",
+          "arriveLocal": "22:10",
+          "oneWayOrLegPriceGBP": 119,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "19:40",
+          "arriveLocal": "22:10",
+          "oneWayOrLegPriceGBP": 149,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "19:40",
+          "arriveLocal": "22:10",
+          "oneWayOrLegPriceGBP": 201,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "19:40",
+          "arriveLocal": "22:10",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "22:00",
+          "arriveLocal": "00:30",
+          "oneWayOrLegPriceGBP": 107,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "22:00",
+          "arriveLocal": "00:30",
+          "oneWayOrLegPriceGBP": 137,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "22:00",
+          "arriveLocal": "00:30",
+          "oneWayOrLegPriceGBP": 189,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "22:00",
+          "arriveLocal": "00:30",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        }
+      ],
+      "returnDepartures": [
+        {
+          "departLocal": "01:30",
+          "arriveLocal": "02:00",
+          "oneWayOrLegPriceGBP": 85,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "01:30",
+          "arriveLocal": "02:00",
+          "oneWayOrLegPriceGBP": 115,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "01:30",
+          "arriveLocal": "02:00",
+          "oneWayOrLegPriceGBP": 167,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "01:30",
+          "arriveLocal": "02:00",
+          "oneWayOrLegPriceGBP": 51.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "03:50",
+          "arriveLocal": "04:20",
+          "oneWayOrLegPriceGBP": 87,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "03:50",
+          "arriveLocal": "04:20",
+          "oneWayOrLegPriceGBP": 117,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "03:50",
+          "arriveLocal": "04:20",
+          "oneWayOrLegPriceGBP": 169,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "03:50",
+          "arriveLocal": "04:20",
+          "oneWayOrLegPriceGBP": 57.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "06:30",
+          "arriveLocal": "07:00",
+          "oneWayOrLegPriceGBP": 97,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "06:30",
+          "arriveLocal": "07:00",
+          "oneWayOrLegPriceGBP": 127,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "06:30",
+          "arriveLocal": "07:00",
+          "oneWayOrLegPriceGBP": 179,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "06:30",
+          "arriveLocal": "07:00",
+          "oneWayOrLegPriceGBP": 57.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "08:50",
+          "arriveLocal": "09:20",
+          "oneWayOrLegPriceGBP": 99,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "08:50",
+          "arriveLocal": "09:20",
+          "oneWayOrLegPriceGBP": 129,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "08:50",
+          "arriveLocal": "09:20",
+          "oneWayOrLegPriceGBP": 181,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "08:50",
+          "arriveLocal": "09:20",
+          "oneWayOrLegPriceGBP": 57.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "11:10",
+          "arriveLocal": "11:40",
+          "oneWayOrLegPriceGBP": 109,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "11:10",
+          "arriveLocal": "11:40",
+          "oneWayOrLegPriceGBP": 139,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "11:10",
+          "arriveLocal": "11:40",
+          "oneWayOrLegPriceGBP": 191,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "11:10",
+          "arriveLocal": "11:40",
+          "oneWayOrLegPriceGBP": 57.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "13:35",
+          "arriveLocal": "14:05",
+          "oneWayOrLegPriceGBP": 109,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "13:35",
+          "arriveLocal": "14:05",
+          "oneWayOrLegPriceGBP": 139,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "13:35",
+          "arriveLocal": "14:05",
+          "oneWayOrLegPriceGBP": 191,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "13:35",
+          "arriveLocal": "14:05",
+          "oneWayOrLegPriceGBP": 57.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "15:55",
+          "arriveLocal": "16:25",
+          "oneWayOrLegPriceGBP": 91,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "15:55",
+          "arriveLocal": "16:25",
+          "oneWayOrLegPriceGBP": 121,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "15:55",
+          "arriveLocal": "16:25",
+          "oneWayOrLegPriceGBP": 173,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "15:55",
+          "arriveLocal": "16:25",
+          "oneWayOrLegPriceGBP": 57.5,
+          "ticketType": "Short Break"
+        },
+        {
+          "departLocal": "18:20",
+          "arriveLocal": "18:50",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Economy",
+          "available": false
+        },
+        {
+          "departLocal": "18:20",
+          "arriveLocal": "18:50",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Flexi",
+          "available": false
+        },
+        {
+          "departLocal": "18:20",
+          "arriveLocal": "18:50",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Flexi+",
+          "available": false
+        },
+        {
+          "departLocal": "18:20",
+          "arriveLocal": "18:50",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Break",
+          "available": false
+        },
+        {
+          "departLocal": "20:40",
+          "arriveLocal": "21:10",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Economy",
+          "available": false
+        },
+        {
+          "departLocal": "20:40",
+          "arriveLocal": "21:10",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Flexi",
+          "available": false
+        },
+        {
+          "departLocal": "20:40",
+          "arriveLocal": "21:10",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Flexi+",
+          "available": false
+        },
+        {
+          "departLocal": "20:40",
+          "arriveLocal": "21:10",
+          "oneWayOrLegPriceGBP": null,
+          "ticketType": "Short Break",
+          "available": false
+        },
+        {
+          "departLocal": "23:00",
+          "arriveLocal": "23:30",
+          "oneWayOrLegPriceGBP": 87,
+          "ticketType": "Economy"
+        },
+        {
+          "departLocal": "23:00",
+          "arriveLocal": "23:30",
+          "oneWayOrLegPriceGBP": 117,
+          "ticketType": "Flexi"
+        },
+        {
+          "departLocal": "23:00",
+          "arriveLocal": "23:30",
+          "oneWayOrLegPriceGBP": 169,
+          "ticketType": "Flexi+"
+        },
+        {
+          "departLocal": "23:00",
+          "arriveLocal": "23:30",
+          "oneWayOrLegPriceGBP": 57.5,
+          "ticketType": "Short Break"
+        }
+      ],
+      "mandatoryExtras": [
+        {
+          "name": "Vehicle Environmental Charge",
+          "amountGBP": 17,
+          "per": "leg",
+          "notes": "Already inside the listed Short Break per-leg prices and the £109.00 total; shown as its own line in the price breakdown."
+        }
+      ],
+      "bookingUrl": "https://www.irishferries.com/uk-en/routes-and-times/dover-calais/",
+      "notes": "Live engine, 28 Dec 2026. Vehicle category 'Car, MPV, 4x4 - up to 1.9m high' (the lowest height band; no length question was asked for a car without a trailer). Short Break return prices only appear once a Short Break outward sailing is selected. oneWayOrLegPriceGBP null with available:false means 'No Availability'. Ships: Isle of Inishmore and Oscar Wilde. Crossing time taken from the engine's timetable (for example 07:50 to 10:20 local, 1 h 30). Did not go to step 3 (Details)."
+    }
+  ],
+  "recommended": {
+    "cheapestReturn": {
+      "operatorId": "irish-ferries-calais",
+      "returnPriceGBP": 109.0,
+      "why": "Irish Ferries Short Break, Dover 10:15 (or 07:50) to Calais, back from Calais 15:55 on 2 Jan: £109.00 all-in, the cheapest return with a morning outbound and an afternoon return. P&O is close at £111.50 but only with a midday (12:00) return; its late-afternoon return makes £160.50. The absolute cheapest at any hour is P&O at £81.50 (03:30 out, 01:40 back), then Irish Ferries at £99.50 (00:20 out, 01:30 back)."
+    },
+    "fastestPractical": {
+      "operatorId": "leshuttle",
+      "returnPriceGBP": 415,
+      "why": "LeShuttle is a 35-minute crossing from Folkestone, which is also a shorter drive than Dover. Short Stay Saver 09:24 out and 13:36 back is £415 (£425 with a 14:24 to 14:54 return; £454 on Standard for 15:24; £386 if you take the 07:54 out). It costs roughly four times the cheapest ferry because 2 Jan returns are heavily booked: the saver fare is sold out from 15:06 to 19:06 and many afternoon departures are sold out entirely."
+    },
+    "bestOverall": {
+      "operatorId": "irish-ferries-calais",
+      "returnPriceGBP": 109.0,
+      "why": "Lowest price for the times the couple want, with a 10:15 sailing that suits leaving home at about 07:00 and a 15:55 return landing at Dover at 16:25. Trade-offs: non-refundable, changes cost £20 per journey, only one sailing either side on the day, and the two evening sailings after 15:55 are already full, so there is no later fallback until 23:00. If a later return or more slack matters, P&O Standard 09:45 out / 17:15 back at £160.50 allows 4 hours either side; if speed matters most, LeShuttle from £415."
+    }
+  },
+  "disruption": [
+    {
+      "topic": "Operation Brock (M20)",
+      "detail": "Not deployed. National Highways' status page said 'M20 is open' (undated, read 28 Dec 2026). The Transport Secretary told MPs on 10 Dec that Brock would not be deployed over the Christmas holidays, and the Kent Resilience Forum said the same (BBC, 18 Dec, updated 21 Dec). No statement names New Year specifically.",
+      "source": "https://nationalhighways.co.uk/roads-and-travel/live-travel-updates/operation-brock/ ; https://ashfordtimes.co.uk/operation-brock-christmas-2026/ ; https://www.bbc.com/news/articles/cq20x3dyllpzo"
+    },
+    {
+      "topic": "Dover TAP (A20 traffic holding)",
+      "detail": "Dover TAP was in use on 23 Dec during the Christmas getaway. No notice was found scheduling it for 31 Dec to 2 Jan; it is switched on as needed.",
+      "source": "https://www.kentonline.co.uk/dover/news/huge-queues-at-port-for-christmas-getaway-due-to-french-it-s-348787/"
+    },
+    {
+      "topic": "Port of Dover advice",
+      "detail": "Getaway page (modified 18 Dec): use only the M20/A20 or M2/A2 to reach the port, arrive no more than 2 hours before your sailing, and if you miss your sailing you are put on the next available one. It lists no New Year peak days or hours.",
+      "source": "https://www.portofdover.com/ferry/travel-advice/getaway/"
+    },
+    {
+      "topic": "Recent incident: French border IT outage",
+      "detail": "On 23 Dec a French border IT system outage caused waits of up to 90 minutes at Dover; it was fixed at about 13:30 the same day.",
+      "source": "https://www.itv.com/news/2026-12-23/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush"
+    },
+    {
+      "topic": "LeShuttle live status",
+      "detail": "On 28 Dec at about 16:25 UK time LeShuttle showed services running normally, fluid check-in and about 20 minutes at border controls. This is a snapshot, not a forecast for 31 Dec or 2 Jan.",
+      "source": "https://www.leshuttle.com/uk-en/travel-updates/live-departures"
+    },
+    {
+      "topic": "UK strikes",
+      "detail": "PCS held a national strike on 17 Dec and has run a continuous overtime ban since 18 Dec; further action is under consideration with no new dates. The PCS page does not name Border Force, so any effect at the ports is unconfirmed.",
+      "source": "https://www.pcs.org.uk/StrikeFAQ"
+    },
+    {
+      "topic": "French strikes",
+      "detail": "No strike notice was found for Calais or Dunkirk ports, the ferry operators, Eurotunnel or the French border police for these dates. FCDO travel advice for France (updated 18 Dec) carries only its general warning about demonstrations.",
+      "source": "https://www.gov.uk/foreign-travel-advice/france"
+    },
+    {
+      "topic": "Weather",
+      "detail": "The Met Office showed no weather warnings for 28 Dec to 3 Jan, but its page carried a banner saying warnings may be out of date. Meteo-France was not checked.",
+      "source": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings"
+    },
+    {
+      "topic": "Return-day capacity (2 Jan)",
+      "detail": "From the live engines on 28 Dec: LeShuttle had 12 Calais departures between 14:00 and 20:30 sold out on every fare and its saver fare sold out from 15:06 to 19:06; Irish Ferries showed 'No Availability' on its 18:20 and 20:40 Calais sailings. DFDS and P&O still had space on every sailing listed.",
+      "source": "https://www.leshuttle.com/booking/return-ticket-types ; https://www.irishferries.com/uk-en/booking/step-2/"
+    }
+  ],
+  "ees": {
+    "detail": "Dover: EES is not applied to car passengers. The Port of Dover EES page (modified 7 Dec 2026) says 'Cars and cyclists: EES isn't in use yet at Dover'; cars get the usual French passport check at the Eastern Docks, and EES is live only for coach, foot and freight traffic. The port's FAQ says the Western Docks EES facility for cars cannot open until the French system is ready, and the BBC reported on 30 Nov that there was no start date for ferry or Eurotunnel car traffic. Folkestone: apparently not applied either, but this is not confirmed for December: LeShuttle's EES article is undated and still carries a 'Summer 2026' note saying there is no biometric capture at its terminals pending French go-ahead, and its 'On the day' page still shows a summer-holiday banner saying the same. When it does go live, registration will be at kiosks after check-in. ETIAS has not started and is not needed for these dates.",
+    "extraTimeAdvised": "None specific to EES for car passengers at either terminal. Port of Dover: arrive no more than 2 hours before sailing. LeShuttle: arrive 1 to 2 hours before departure. P&O and Irish Ferries say to allow 'additional time' for EES but give no figure. DFDS advises allowing up to 120 minutes before check-in closes in high season for all controls.",
+    "source": "https://www.portofdover.com/ferry/travel-advice/ees/ ; https://www.portofdover.com/ees-faq/ ; https://www.bbc.com/news/articles/c5evr1nn27rgo ; https://www.leshuttle.com/uk-en/support/articles/entry-exit-system-(ees)-39866288391825 ; https://www.leshuttle.com/uk-en/travelling-with-us/before-you-go/on-the-day ; https://www.gov.uk/guidance/eu-entryexit-system ; https://travel-europe.europa.eu/en/etias"
+  }
+}

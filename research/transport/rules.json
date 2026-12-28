@@ -1,0 +1,1026 @@
+{
+  "meta": {
+    "researchedOn": "2026-12-28",
+    "trip": "Islington, London -> destination on Thu 31 Dec 2026, return Sat 2 Jan 2027",
+    "vehicle": "UK-registered 2021 Mercedes-Benz GLA 180 AMG Line (H247), 1.33 l turbo petrol, 7G-DCT, FWD, Euro 6d, standard UK (summer) tyres",
+    "verifiedMeaning": "verified=true means the figure was read on 28 Dec 2026 from the cited official/operator/government/motoring-organisation source. verified=false means the figure comes from a secondary source, conflicting sources, an inference, or is a labelled estimate. No charge in this file is invented: where a number could not be confirmed it is null or marked as an estimate.",
+    "routingMethod": "Toll-free alternatives were compared with the Valhalla open router (valhalla1.openstreetmap.de) from the Calais LeShuttle terminal, default route vs use_tolls=0. Times are router free-flow estimates, not live traffic."
+  },
+
+  "vehicle": {
+    "model": "Mercedes-Benz GLA 180 AMG Line 5dr Auto (H247), 136 hp 1,332 cc petrol, 7-speed dual-clutch",
+    "wltpMpg": {
+      "combined": 42.2,
+      "combinedLPer100km": 6.7,
+      "otherTrims": "GLA 180 Sport auto 42.8 mpg; WLTP range across 2021 GLA 180 trims/wheel sizes roughly 40.4-42.8 mpg. ADAC lists 6.5 l/100 km combined (43.5 mpg) and 6.6 l/100 km WLTP motorway phase for the closely related facelift GLA 200 7G-DCT.",
+      "asOf": "2026-12-28 (manufacturer homologation figure for the 2020-2023 car)",
+      "source": "https://www.autoexpress.co.uk/mercedes/gla/prices-specs/93671/gla-180-amg-line-5dr-auto ; https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/247-facelift/339192/",
+      "verified": true
+    },
+    "realWorldMpg": {
+      "value": null,
+      "estimateRange": "34-40 mpg (7.1-8.3 l/100 km) - ESTIMATE, not owner data",
+      "notes": "Could NOT be verified. Honest John Real MPG has been folded into drive.co.uk and showed no owner figure for the 2020-on GLA 180 (it lists the official 41.8 mpg only); Spritmonitor and Fuelly were blocked by bot checks. The range is an estimate at roughly 80-95% of WLTP, typical for small turbo-petrol SUVs.",
+      "asOf": "2026-12-28",
+      "source": "https://www.honestjohn.co.uk/realmpg/mercedes-benz/gla-2020/gla-180 (no data) ; https://www.spritmonitor.de/en/overview/28-Mercedes-Benz/1250-GLA-Class.html (blocked) ; https://www.fuelly.com/car/mercedes-benz/gla180 (blocked)",
+      "verified": false
+    },
+    "recommendedDefaultMpg": {
+      "value": 36,
+      "lPer100km": 7.85,
+      "basis": "ESTIMATE: about 85% of the 42.2 mpg WLTP combined figure, to allow for 70 mph / 130 km/h motorway cruising, two people plus luggage, cold dense air, heater/demist use and E10. Use 33 mpg as a pessimistic case (headwind, 130 km/h autoroute throughout) and 40 mpg as an optimistic case.",
+      "costPerMileGBP": {
+        "atUkPumpAverage": 0.187,
+        "atFrenchPumpAverage": 0.204,
+        "atBelgianPumpAverage": 0.178,
+        "atLuxembourgPumpAverage": 0.164,
+        "atUkMotorwayServices": 0.22,
+        "note": "Computed as price per litre x 4.54609 / 36. The project brief's GBP 0.16/mile assumption corresponds to the full WLTP 42.2 mpg at UK prices and is about 15% too low for this trip; use GBP 0.19/mile."
+      },
+      "verified": false
+    },
+    "tankLitres": {
+      "value": 43,
+      "usableRangeMiles": "about 340 miles at 36 mpg brim-to-empty; plan on about 290-300 miles between fills",
+      "asOf": "2026-12-28",
+      "source": "https://www.autoexpress.co.uk/mercedes/gla/prices-specs/93671/gla-180-amg-line-5dr-auto ; https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/mercedes-benz/gla/247-facelift/339192/",
+      "verified": true
+    },
+    "notes": [
+      "E10 compatible. GOV.UK: all new cars manufactured since 2011 are compatible with E10; standard 95-octane petrol in Great Britain has been E10 since September 2021; E10 costs about 1% in economy. Source https://www.gov.uk/guidance/e10-petrol-explained (read 28 Dec 2026). The page does not name Mercedes individually - the fuel-flap label on the car (E5/E10) is the final word.",
+      "Abroad buy the pump labelled with a circled E10 (or E5): France 'SP95-E10' (or SP95/SP98), Belgium and Luxembourg 'Euro 95 (E10)', Netherlands 'Euro 95 (E10)', Germany 'Super E10' (or 'Super' E5). Never E85 / Superethanol.",
+      "Minimum 95 RON. Premium 98/99 RON fuel is not required."
+    ]
+  },
+
+  "fuelPrices": [
+    {
+      "country": "United Kingdom",
+      "code": "GB",
+      "pricePerLitre": 1.483,
+      "currency": "GBP",
+      "grade": "Unleaded (ULSP, E10) - national average, all retailers",
+      "asOf": "2026-12-21 (weekly survey; 14 Dec was 150.6p, 7 Dec 153.6p - prices are falling after the autumn 2026 peak of 174.9p)",
+      "source": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices (CSV https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv)",
+      "verified": true,
+      "eurEquivalentPerLitre": 1.775,
+      "crossCheck": "RAC Fuel Watch 14 Dec 2026: unleaded 149.39p, diesel 182.99p - https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-below-150p-litre/"
+    },
+    {
+      "country": "United Kingdom - motorway services",
+      "code": "GB-MSA",
+      "pricePerLitre": 1.799,
+      "currency": "GBP",
+      "grade": "Unleaded at motorway services (RAC average)",
+      "asOf": "2026-11-30 (RAC article dated 3 Dec 2026). No December motorway figure found; with the national average down a further 7p since then, about 1.70-1.75 is an ESTIMATE for 31 Dec.",
+      "source": "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-by-16p-litre-ahead-of-christmas/",
+      "verified": true,
+      "premiumVsUkAveragePencePerLitre": 24.2,
+      "note": "Same RAC snapshot: UK average 155.69p, big-four supermarkets 153.57p (about 2p under average), motorway services 179.90p (about 24p over average, 26p over supermarkets). A 43-litre fill at services costs roughly GBP 10 more than at a supermarket."
+    },
+    {
+      "country": "United Kingdom - big-four supermarkets",
+      "code": "GB-SM",
+      "pricePerLitre": 1.536,
+      "currency": "GBP",
+      "grade": "Unleaded at Asda/Tesco/Sainsbury's/Morrisons (RAC average)",
+      "asOf": "2026-11-30 (RAC article dated 3 Dec 2026); ESTIMATE for 31 Dec about 1.46",
+      "source": "https://www.rac.co.uk/drive/news/fuel-news/petrol-drops-by-16p-litre-ahead-of-christmas/",
+      "verified": true
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "pricePerLitre": 1.934,
+      "currency": "EUR",
+      "grade": "Euro-super 95 (EU Weekly Oil Bulletin national average, taxes included)",
+      "asOf": "2026-12-21",
+      "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "verified": true,
+      "gbpEquivalentPerLitre": 1.616,
+      "note": "SP95-E10 specifically averaged about EUR 1.893 on 24 Dec 2026 per prix-carburant.eu (secondary, verified=false): https://prix-carburant.eu/article/prix-carburants-2026-12-24 . Autoroute service areas are typically 10-20 cents dearer than supermarkets (estimate); official station-by-station prices at https://www.prix-carburants.gouv.fr"
+    },
+    {
+      "country": "Belgium",
+      "code": "BE",
+      "pricePerLitre": 1.692,
+      "currency": "EUR",
+      "grade": "Euro-super 95 (E10) - EU Weekly Oil Bulletin, taxes included",
+      "asOf": "2026-12-21",
+      "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "verified": true,
+      "gbpEquivalentPerLitre": 1.414
+    },
+    {
+      "country": "Netherlands",
+      "code": "NL",
+      "pricePerLitre": 2.088,
+      "currency": "EUR",
+      "grade": "Euro 95 (E10) - EU Weekly Oil Bulletin, taxes included",
+      "asOf": "2026-12-21",
+      "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "verified": true,
+      "gbpEquivalentPerLitre": 1.744,
+      "note": "Dearest of the six: fill up in Belgium before crossing into the Netherlands."
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "pricePerLitre": 1.904,
+      "currency": "EUR",
+      "grade": "Euro-super 95 (Super E5/E10) - EU Weekly Oil Bulletin, taxes included",
+      "asOf": "2026-12-21",
+      "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "verified": true,
+      "gbpEquivalentPerLitre": 1.591
+    },
+    {
+      "country": "Luxembourg",
+      "code": "LU",
+      "pricePerLitre": 1.558,
+      "currency": "EUR",
+      "grade": "Euro 95 (E10) - EU Weekly Oil Bulletin, taxes included (state-capped maximum price)",
+      "asOf": "2026-12-21",
+      "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "verified": true,
+      "gbpEquivalentPerLitre": 1.302,
+      "note": "Cheapest of the six by a wide margin."
+    }
+  ],
+
+  "exchangeRate": {
+    "gbpToEur": 1.1971,
+    "eurToGbp": 0.83538,
+    "asOf": "2026-12-28",
+    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+    "verified": true,
+    "note": "ECB euro foreign exchange reference rate (1 EUR = 0.83538 GBP). Card payments abroad will be 0-3% worse depending on the card."
+  },
+
+  "frenchTolls": [
+    {
+      "destination": "Boulogne-sur-Mer",
+      "motorways": "A16 (free Calais to Boulogne; the tolled section starts south of Boulogne at the Herquelingue barrier)",
+      "oneWayEUR": 0,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "32 km, about 30-38 min. Only Boulogne Sud (exit 28) costs EUR 1.10 - use exits 29-32 for the town, Nausicaa and the port.",
+      "tollFreeAlternative": null
+    },
+    {
+      "destination": "Le Touquet / Etaples",
+      "motorways": "A16 to exit 26 Etaples-Le Touquet",
+      "oneWayEUR": 3.5,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "68 km, about 52-62 min. Hardelot (exit 27) is EUR 1.90.",
+      "tollFreeAlternative": {
+        "description": "Leave the free A16 at Boulogne and take the D901/D940 coast road via Neufchatel-Hardelot and Etaples.",
+        "extraMinutes": 11,
+        "extraKm": -3,
+        "worthIt": "Marginal: saves EUR 3.50 for about 10-12 minutes. Fine as a scenic choice in daylight, not worth it in the dark or rain."
+      }
+    },
+    {
+      "destination": "Montreuil-sur-Mer (Berck exit)",
+      "motorways": "A16 to exit 25 Berck, then D303/D901",
+      "oneWayEUR": 4.7,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "71 km, about 58-67 min. Exit 26 (EUR 3.50) plus the D939 is a near-equal option.",
+      "tollFreeAlternative": {
+        "description": "Free A16 to Boulogne, then the D901 (old N1) via Samer direct to Montreuil.",
+        "extraMinutes": 15,
+        "extraKm": 2,
+        "worthIt": "Marginal: saves EUR 4.70 for about 15 minutes on a single-carriageway road."
+      }
+    },
+    {
+      "destination": "Abbeville",
+      "motorways": "A16 to exit 23 Abbeville Nord (exit 22 Abbeville Est is EUR 10.30)",
+      "oneWayEUR": 9.3,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "111 km, about 77-86 min.",
+      "tollFreeAlternative": {
+        "description": "Free A16 to Boulogne, then D901 via Montreuil and Nouvion.",
+        "extraMinutes": 50,
+        "extraKm": 4,
+        "worthIt": "No. About 50 minutes extra to save EUR 9.30."
+      }
+    },
+    {
+      "destination": "Saint-Valery-sur-Somme",
+      "motorways": "A16 to exit 24 Cote Picarde (Rue), then D32/D940; or exit 23 Abbeville Nord then D40",
+      "oneWayEUR": 6.8,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "108-109 km, about 82-94 min. EUR 6.80 via exit 24 or EUR 9.30 via exit 23 (the faster dual-carriageway approach). The prices are verified; which exit a sat-nav picks is not.",
+      "tollFreeAlternative": {
+        "description": "Free A16 to Boulogne, then D901/D940 via Montreuil, Rue and Le Crotoy.",
+        "extraMinutes": 40,
+        "extraKm": 4,
+        "worthIt": "No as a through route (about 40 minutes extra). A sensible compromise is to pay only to exit 25 Berck (EUR 4.70) and follow the D940 bay road."
+      }
+    },
+    {
+      "destination": "Amiens",
+      "motorways": "A16 to exit 20 Amiens Nord or exit 19 Amiens Ouest",
+      "oneWayEUR": 13.6,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "155 km, about 1h42-1h54. Amiens Sud (Dury) is EUR 15.80.",
+      "tollFreeAlternative": {
+        "description": "D-roads via Saint-Omer or Montreuil, Hesdin and Doullens (N25).",
+        "extraMinutes": 80,
+        "extraKm": 14,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Rouen",
+      "motorways": "A16 to exit 23 Abbeville Nord, then the toll-free A28 all the way to Rouen",
+      "oneWayEUR": 9.3,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "209-211 km, about 2h16-2h25. The EUR 9.30 is the verified Calais-side to Abbeville Nord fare; that the A28 Abbeville-Rouen carries no toll is established knowledge rather than something the Sanef calculator states. Rouen has a low-emission zone (see lowEmissionZones).",
+      "tollFreeAlternative": {
+        "description": "Free A16 to Boulogne, D901 to Abbeville, then the free A28.",
+        "extraMinutes": 51,
+        "extraKm": 6,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Neufchatel-en-Bray",
+      "motorways": "A16 to exit 23 Abbeville Nord, then the toll-free A28 to exit 9",
+      "oneWayEUR": 9.3,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "164-167 km, about 1h46-1h54.",
+      "tollFreeAlternative": {
+        "description": "Free A16 to Boulogne, D901 to Abbeville, then the free A28.",
+        "extraMinutes": 51,
+        "extraKm": 6,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Dieppe",
+      "motorways": "A16 to exit 23 Abbeville Nord, free A28 to exit 5 (Blangy/Le Treport), then D925 via Eu",
+      "oneWayEUR": 9.3,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "About 165-186 km depending on the A28 exit used, about 2h20-2h35.",
+      "tollFreeAlternative": {
+        "description": "Coast roads throughout: D940 Boulogne-Berck-Le Crotoy, D925 via Eu/Le Treport.",
+        "extraMinutes": 48,
+        "extraKm": -19,
+        "worthIt": "No as a time-saver (about 45-50 minutes extra), though it is shorter and scenic."
+      }
+    },
+    {
+      "destination": "Le Havre",
+      "motorways": "A16 to Abbeville Nord, free A28 to the A29 junction near Saint-Saens, then A29 west (SAPN) through the Epretot barrier",
+      "oneWayEUR": 18.8,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-SAPN.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "273 km, about 2h55-3h12. DERIVED SUM of two verified components: A16 to Abbeville Nord EUR 9.30 + A29 Saint-Saens (A28) to Le Havre/Epretot EUR 9.50. The A29 is a classic barrier motorway - NOT free-flow (the Sanef calculator flags only the A13/A14 axis as free-flow).",
+      "tollFreeAlternative": {
+        "description": "D-roads via Abbeville, Dieppe and Fecamp (D925).",
+        "extraMinutes": 94,
+        "extraKm": 10,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Honfleur",
+      "motorways": "As Le Havre (A16, A28, A29) then the Pont de Normandie",
+      "oneWayEUR": 24.9,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.pontsnormandietancarville.fr/les-tarifs/ ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-SAPN.pdf ; https://www.autoroutes.sanef.com/fr/tarifs-peage",
+      "asOf": "2026-12-28 (autoroute tariff from 1 Feb 2026; bridge tariff from 1 May 2026)",
+      "notes": "273 km, about 2h53-3h02. DERIVED SUM: EUR 9.30 (A16) + EUR 9.50 (A29) + EUR 6.10 Pont de Normandie (class 1; paid at a staffed/automatic plaza on the bridge - card, cash or tag; not free-flow).",
+      "tollFreeAlternative": {
+        "description": "No practical fully toll-free route (the router's best still crosses a tolled Seine bridge). Cheaper option: use the Pont de Tancarville (EUR 2.90, class 1) instead of the Pont de Normandie, saving EUR 3.20 for roughly 15-20 minutes more (estimate).",
+        "extraMinutes": 98,
+        "extraKm": 16,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Arras",
+      "motorways": "A26 to exit 7 (Arras/Thelus); Arras Est via the A1 is EUR 9.20",
+      "oneWayEUR": 9.3,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "113 km, about 75-85 min. Intermediate A26 exits: Saint-Omer 2.80, Aire-sur-la-Lys 3.30, Lillers 5.50, Bethune 7.10.",
+      "tollFreeAlternative": {
+        "description": "A16/A25 towards Lille then A21/N17 via Lens, or D943/D341 via Saint-Omer and Therouanne.",
+        "extraMinutes": 28,
+        "extraKm": 39,
+        "worthIt": "No: the extra 39 km burns about EUR 6 of petrol, so the net saving is about EUR 3 for half an hour."
+      }
+    },
+    {
+      "destination": "Saint-Quentin",
+      "motorways": "A26 to exit 10 Saint-Quentin Nord (exit 11 Sud is EUR 15.90)",
+      "oneWayEUR": 15.4,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "181 km, about 1h55-2h09.",
+      "tollFreeAlternative": {
+        "description": "A16/A25 to Lille, A23/A2 to Cambrai (free), then D1044.",
+        "extraMinutes": 53,
+        "extraKm": 35,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Laon",
+      "motorways": "A26 to exit 13 Laon",
+      "oneWayEUR": 19.7,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "227 km, about 2h24-2h39.",
+      "tollFreeAlternative": {
+        "description": "Via Lille, Cambrai and Saint-Quentin on free motorways and the D1044.",
+        "extraMinutes": 82,
+        "extraKm": 35,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Reims",
+      "motorways": "A26 to the Courcy barrier (Reims), then the free A344/A26 urban section",
+      "oneWayEUR": 26.6,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "270-277 km, about 2h49-3h04. Grid and live calculator both give EUR 26.60. Reims has a low-emission zone (see lowEmissionZones).",
+      "tollFreeAlternative": {
+        "description": "Via Lille, Valenciennes, Cambrai, Saint-Quentin and Laon on free roads.",
+        "extraMinutes": 91,
+        "extraKm": 121,
+        "worthIt": "No: the extra petrol alone (about EUR 18) nearly cancels the toll."
+      }
+    },
+    {
+      "destination": "Epernay",
+      "motorways": "A26 to Reims (Courcy barrier), then free A344 and the D951 over the Montagne de Reims",
+      "oneWayEUR": 26.6,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "298 km, about 3h08-3h25. No further toll after Reims on this route.",
+      "tollFreeAlternative": {
+        "description": "As Reims, on free roads throughout.",
+        "extraMinutes": 99,
+        "extraKm": 127,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Chalons-en-Champagne",
+      "motorways": "A26 to Reims, then A4 Reims (Ormes) to exit 24 La Veuve/Chalons",
+      "oneWayEUR": 31.0,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "321 km, about 3h18-3h36. DERIVED SUM: EUR 26.60 + EUR 4.40 (A4 Reims-La Veuve). Exiting at Saint-Gibrien (exit 17) instead makes it EUR 5.10, total EUR 31.70.",
+      "tollFreeAlternative": {
+        "description": "Full toll-free route is impractical. Partial saving: leave the motorway at Reims and take the free N44/D944 to Chalons, saving the EUR 4.40 A4 leg for roughly 10-15 minutes more (estimate, not routed).",
+        "extraMinutes": 103,
+        "extraKm": 119,
+        "worthIt": "No for the full route; the N44 from Reims is a reasonable small saving."
+      }
+    },
+    {
+      "destination": "Charleville-Mezieres",
+      "motorways": "Tolled option: A26 to Reims then the free A34 (EUR 26.60), or A26 to exit 13 Laon then N2/D-roads (EUR 19.70)",
+      "oneWayEUR": 26.6,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "321-357 km, about 3h42-3h54 by the tolled route.",
+      "tollFreeAlternative": {
+        "description": "A16 to Dunkirk, A25 to Lille, then free motorways east (A27/E42 Tournai-Mons-Charleroi and the N5/E420 to the A304 via Rocroi, or A23/A2 via Valenciennes). The router found this about 330 km and marginally quicker than the tolled route; the exact path was not hand-checked.",
+        "extraMinutes": -4,
+        "extraKm": -28,
+        "worthIt": "Yes: toll EUR 0, no slower, shorter, and Belgian fuel is cheaper. Note the route passes Lille and enters Belgium."
+      }
+    },
+    {
+      "destination": "Compiegne",
+      "motorways": "A26 to Arras, A1 south to exit 10 Compiegne Ouest (Arsy)",
+      "oneWayEUR": 18.5,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "221 km, about 2h25-2h40. The A1 has time-modulated pricing on peak return days: the grid shows EUR 16.10 (green period) and EUR 20.70 (red period) against the normal EUR 18.50; which applies on 31 Dec / 2 Jan was not confirmed.",
+      "tollFreeAlternative": {
+        "description": "Via Arras and the D1017/N1031 or via Amiens on D-roads.",
+        "extraMinutes": 95,
+        "extraKm": 69,
+        "worthIt": "No."
+      }
+    },
+    {
+      "destination": "Lille",
+      "motorways": "A16 east to Dunkirk, then A25 to Lille - both toll-free throughout",
+      "oneWayEUR": 0,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage (no toll sections on this axis; the A16 east of Boulogne and the A25 are state motorways)",
+      "asOf": "2026-12-28",
+      "notes": "113 km, about 80-86 min. Do not let the sat-nav send you A26 + A1 via Fresnes (EUR 10.20). Lille has a low-emission zone (see lowEmissionZones).",
+      "tollFreeAlternative": null
+    },
+    {
+      "destination": "Saint-Omer",
+      "motorways": "A26 to exit 3 Saint-Omer (exit 2 Vallee de la Hem is EUR 1.30)",
+      "oneWayEUR": 2.8,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage ; https://www.autoroutes.sanef.com/sites/default/files/2026-01/2026_02-Grille-Sanef.pdf",
+      "asOf": "2026-12-28 (tariff in force since 1 Feb 2026)",
+      "notes": "49 km, about 38-50 min.",
+      "tollFreeAlternative": {
+        "description": "D943 from Calais via Ardres straight to Saint-Omer.",
+        "extraMinutes": 8,
+        "extraKm": 12,
+        "worthIt": "Either is fine: about 8-10 minutes extra saves EUR 2.80 (the router's free route was 12 km longer; the direct D943 is about the same distance as the motorway)."
+      }
+    },
+    {
+      "destination": "A16 Calais - Dunkirk - Belgian border (Adinkerke / E40)",
+      "motorways": "A16 / E40",
+      "oneWayEUR": 0,
+      "vehicleClass": 1,
+      "verified": true,
+      "source": "https://www.autoroutes.sanef.com/fr/tarifs-peage (no toll sections east of Boulogne)",
+      "asOf": "2026-12-28",
+      "notes": "64 km, about 50-56 min. Free. Belgian motorways are also free for cars; the planned Belgian digital vignette does not start until 1 May 2027 (https://www.touring.be/nl/artikels/tol-in-Belgie).",
+      "tollFreeAlternative": null
+    }
+  ],
+
+  "frenchTollNotes": {
+    "tariffYear": "Sanef/SAPN tariffs in force from 1 Feb 2026 (+0.70% average). The next annual rise takes effect on 1 Feb 2027 (about +2.4% was forecast) and is irrelevant to a 31 Dec - 2 Jan trip.",
+    "payment": "All barriers on the A16, A26, A1, A4 and A29 are conventional: take a ticket at the first barrier (Herquelingue south of Boulogne on the A16; Setques near Saint-Omer on the A26) and pay on exit by contactless/chip card (UK Visa/Mastercard accepted), cash, or a Liber-t/Emovis tag. Right-hand-drive cars need the passenger to reach the machine.",
+    "returnJourney": "Tolls are identical in the opposite direction: double every figure for the round trip.",
+    "freeFlow": {
+      "whereItApplies": "A13 and A14 (Paris - Normandy axis: Paris - Rouen - Caen) and the A79 in the Allier (operator ALIAE). None of the Calais routes above uses them; they matter only if continuing from Rouen towards Caen/Deauville or Paris on the A13.",
+      "howItWorks": "No barriers: overhead gantries read the number plate (or a tag). There is nothing to stop and pay at.",
+      "howAUkDriverPays": "Within 72 hours of passing: (1) online on the operator's own site sanef.com by entering the registration number (the only website Sanef authorises; for the A79 use the ALIAE site), (2) in cash or by card at a tobacconist in the Nirio network, or (3) automatically with a Liber-t/Emovis toll tag. The 72 hours run from when the passage becomes visible online.",
+      "penalty": "If unpaid after 72 hours a EUR 90 surcharge is added, reduced to EUR 10 if settled within 15 days of the notice.",
+      "exampleTariff": "A14 Montesson barrier equivalent EUR 10.80 normal / EUR 6.60 reduced (class 1).",
+      "verified": true,
+      "unverified": "Whether the online form handles UK plates without problems was not tested; the A79 payment steps were not read from the ALIAE site.",
+      "source": "https://www.autoroutes.sanef.com/fr/assistance/flux-libre/solutions-paiements-a13-a14 ; https://www.autoroutes.sanef.com/fr/assistance/flux-libre/payer-dans-reseau-nirio ; https://www.ecologie.gouv.fr/peage-flux-libre",
+      "asOf": "2026-12-28"
+    },
+    "bridges": {
+      "pontDeNormandieEUR": 6.1,
+      "pontDeTancarvilleEUR": 2.9,
+      "asOf": "tariff from 1 May 2026, read 2026-12-28",
+      "source": "https://www.pontsnormandietancarville.fr/les-tarifs/",
+      "verified": true
+    }
+  },
+
+  "otherTolls": [
+    {
+      "name": "Dartford Crossing (Dart Charge), A282/M25",
+      "country": "England",
+      "direction": "Both directions, charged per crossing",
+      "carCharge": 3.5,
+      "currency": "GBP",
+      "appliesTo": "NOT USED on Islington to Dover/Folkestone via the A2/M2 or the M20, nor on any UK destination route in scope unless the sat-nav sends you round the east side of the M25. Charged 06:00-22:00 every day including bank holidays; free 22:00-06:00. GBP 2.80 with a pre-pay account.",
+      "avoidable": true,
+      "howToPay": "No barriers. Pay online at gov.uk/pay-dartford-crossing-charge, by phone 0300 300 0120 or at Payzone shops by midnight the day after crossing. Penalty GBP 70 (GBP 35 within 14 days, GBP 105 if ignored) plus the charge.",
+      "verified": true,
+      "asOf": "2026-12-28 (rate in force since 1 Sep 2025)",
+      "source": "https://www.gov.uk/pay-dartford-crossing-charge ; https://www.rac.co.uk/drive/advice/know-how/the-dartford-crossing-charge/ (dated 16 Dec 2026)"
+    },
+    {
+      "name": "Blackwall and Silvertown tunnels user charge (A102 / A1026)",
+      "country": "England (London)",
+      "direction": "Both directions, both tunnels",
+      "carCharge": 4.2,
+      "currency": "GBP",
+      "appliesTo": "RELEVANT: the fastest Islington to A2/M2/M20 route uses the Blackwall Tunnel. Charged 06:00-22:00 every day except Christmas Day. Reported rates from 21 Sep 2026: peak GBP 4.20 (northbound 06:00-10:00, southbound 16:00-19:00, Mon-Fri), off-peak GBP 1.55. The off-peak rate is only available with TfL Auto Pay; without Auto Pay the peak rate is charged at all times. With Auto Pay the outbound run (southbound, Thursday morning) and the return (northbound, Saturday) would both be off-peak: GBP 3.10 return instead of GBP 8.40.",
+      "avoidable": true,
+      "howToPay": "No barriers. TfL Auto Pay account (set up before travelling to get off-peak rates) or pay online at tfl.gov.uk by midnight on the third day after the journey. Penalty GBP 180, halved to GBP 90 if paid within 14 days. Free alternatives: cross at Tower Bridge and take the A2 Old Kent Road (adds roughly 10-20 minutes, estimate), or drive 22:00-06:00. The Rotherhithe Tunnel is free but has a 2.0 m width restriction that is too tight for comfort in a GLA.",
+      "verified": false,
+      "asOf": "2026-12-28. Hours, Christmas Day exemption, Auto Pay rule, deadline and penalty confirmed from TfL leaflets; the GBP 4.20 / GBP 1.55 amounts come from Auto Express (31 Jul 2026) and were not re-read on a TfL page.",
+      "source": "https://www.autoexpress.co.uk/news/370118/drivers-face-price-hikes-londons-blackwall-and-silvertown-tunnels ; https://lruc.content.tfl.gov.uk/tfl-silvertown-blackwall-resident-leaflet.pdf ; https://lruc.content.tfl.gov.uk/tfl-silvertown-blackwall-business-leaflet.pdf"
+    },
+    {
+      "name": "London Congestion Charge",
+      "country": "England (London)",
+      "direction": "Zone charge, once per day",
+      "carCharge": 18,
+      "currency": "GBP",
+      "appliesTo": "Outbound Thu 31 Dec 2026: NO CHARGE - TfL suspends the charge from Christmas Day to the New Year's Day bank holiday inclusive (25 Dec 2026 - 1 Jan 2027). Return Sat 2 Jan 2027: the charge is back, 12:00-18:00 at weekends (07:00-18:00 Mon-Fri), GBP 18 on the day or GBP 21 if paid by midnight of the third day after. Islington's residential streets are outside the zone (its northern edge is the Pentonville Road / City Road ring), so the charge only bites if the route cuts through the City/West End on the way home - stay on the Inner Ring Road or use Tower Bridge / the A12, which are boundary roads and free.",
+      "avoidable": true,
+      "howToPay": "tfl.gov.uk or TfL Auto Pay.",
+      "verified": true,
+      "asOf": "2026-12-28",
+      "source": "https://tfl.gov.uk/modes/driving/congestion-charge"
+    },
+    {
+      "name": "London ULEZ",
+      "country": "England (London)",
+      "direction": "Zone, all of Greater London, every day except Christmas Day",
+      "carCharge": 0,
+      "currency": "GBP",
+      "appliesTo": "A 2021 Euro 6d petrol car meets the standard (petrol needs Euro 4). Nothing to pay or register.",
+      "avoidable": true,
+      "howToPay": "Not applicable. Plate check at tfl.gov.uk/modes/driving/check-your-vehicle.",
+      "verified": false,
+      "asOf": "2026-12-28 (standard unchanged; TfL checker not run for this specific plate)",
+      "source": "https://tfl.gov.uk/modes/driving/ultra-low-emission-zone"
+    },
+    {
+      "name": "M6 Toll",
+      "country": "England",
+      "direction": "Both directions (27 miles, M6 J3a to J11a, bypassing Birmingham)",
+      "carCharge": 12.0,
+      "currency": "GBP",
+      "appliesTo": "Optional on any route to the north-west (Cheshire, Lancashire, Lakes, North Wales via the M6). Class 2 car, zone-based pricing: full length (3 zones) GBP 12.00, 2 zones GBP 9.50, 1 zone GBP 6.90; GBP 10.20 full length with a Breeze account. From 5 Jan 2027: GBP 12.20 / 9.80 / 7.00 (after the trip).",
+      "avoidable": true,
+      "howToPay": "Contactless card at the plazas or number-plate account (Breeze). Worth it only when the free M6 through Birmingham (J4-J10a) is congested: in free-flowing traffic it saves about 5-10 minutes (estimate), so check live traffic approaching M6 J3a / M42 J9. On the morning of 31 Dec and on Sat 2 Jan it is a judgement call, not a default.",
+      "verified": true,
+      "asOf": "2026-12-28",
+      "source": "https://www.m6toll.co.uk/pricing-tables/"
+    },
+    {
+      "name": "Severn bridges (M4 Prince of Wales Bridge, M48 Severn Bridge)",
+      "country": "England / Wales",
+      "direction": "Both",
+      "carCharge": 0,
+      "currency": "GBP",
+      "appliesTo": "Routes to South and West Wales. Tolls were abolished on 17 Dec 2018. Neither bridge appears on GOV.UK's list of UK toll roads.",
+      "avoidable": true,
+      "howToPay": "Nothing to pay. The M48 bridge closes in high winds - follow the M4.",
+      "verified": true,
+      "asOf": "2026-12-28",
+      "source": "https://www.gov.uk/uk-toll-roads"
+    },
+    {
+      "name": "Humber Bridge (A15)",
+      "country": "England",
+      "direction": "Both, charged per crossing",
+      "carCharge": 2.0,
+      "currency": "GBP",
+      "appliesTo": "Only for trips between Lincolnshire and Hull/East Yorkshire. Free-flow tolling since 2 Feb 2026: GBP 2.00 without an account, GBP 1.50 with an account.",
+      "avoidable": true,
+      "howToPay": "No booths: pay online at humberbridge.co.uk or with an account. Payment deadline not confirmed.",
+      "verified": false,
+      "asOf": "2026-12-28 (operator page dated 31 Jan 2026, read via search summary only; some third-party sites still quote GBP 1.50)",
+      "source": "https://www.humberbridge.co.uk/"
+    },
+    {
+      "name": "Tyne Tunnels (A19)",
+      "country": "England",
+      "direction": "Both, charged per passage",
+      "carCharge": 2.6,
+      "currency": "GBP",
+      "appliesTo": "Only if a Northumberland route uses the A19 east of Newcastle. The A1 Western Bypass avoids it. GBP 2.60 for cars since 1 May 2026 (10% less with a pre-paid account).",
+      "avoidable": true,
+      "howToPay": "No barriers: pay online at tt2.co.uk, by phone or PayPoint by midnight the day after.",
+      "verified": false,
+      "asOf": "2026-12-28 (operator toll page tt2.co.uk/toll-charges read via search summary; payment deadline from general knowledge)",
+      "source": "https://www.tt2.co.uk/toll-charges/"
+    },
+    {
+      "name": "Mersey Gateway / Silver Jubilee Bridge (A533) and Mersey Tunnels (A41, A59)",
+      "country": "England",
+      "direction": "Both",
+      "carCharge": null,
+      "currency": "GBP",
+      "appliesTo": "Only for Liverpool/Wirral or Runcorn-Widnes crossings. Not needed for the Lakes, North Wales (use the M56/A55) or Cheshire. Mersey Gateway was reported at GBP 2.40 per crossing by a secondary source; Mersey Tunnels price not researched.",
+      "avoidable": true,
+      "howToPay": "Mersey Gateway is free-flow: pay online (merseyflow.co.uk) by midnight the day after. Mersey Tunnels have toll booths.",
+      "verified": false,
+      "asOf": "2026-12-28",
+      "source": "https://www.gov.uk/uk-toll-roads (lists the crossings, no prices)"
+    },
+    {
+      "name": "Tamar Bridge / Torpoint Ferry (A38)",
+      "country": "England (Devon/Cornwall border)",
+      "direction": "Eastbound only (leaving Cornwall)",
+      "carCharge": null,
+      "currency": "GBP",
+      "appliesTo": "Not needed for anywhere in Devon; only if the trip continues into Cornwall. Secondary sources conflict between GBP 2.60 and GBP 3.00 for a car in 2026.",
+      "avoidable": true,
+      "howToPay": "Card or cash at the plaza (eastbound), or TamarTag.",
+      "verified": false,
+      "asOf": "2026-12-28",
+      "source": "https://www.gov.uk/uk-toll-roads (lists the crossing, no price)"
+    },
+    {
+      "name": "Other English and Welsh tolls on in-scope routes",
+      "country": "England / Wales",
+      "direction": "n/a",
+      "carCharge": 0,
+      "currency": "GBP",
+      "appliesTo": "None on the main corridors: M1, A1(M), M11/A11 to Norfolk, M40, M4 and A40/A48 into Wales, A55 North Wales, M5/A30/A303 to Devon, M6 to the Lakes (apart from the optional M6 Toll), A1 to Northumberland. GOV.UK lists no tolled crossings in Wales. Small local toll bridges exist only on minor roads (e.g. Clifton Suspension Bridge, Whitney-on-Wye, Swinford, Dunham Bridge on the A57, Itchen Bridge in Southampton, Batheaston) and are easily avoided.",
+      "avoidable": true,
+      "howToPay": "n/a",
+      "verified": true,
+      "asOf": "2026-12-28",
+      "source": "https://www.gov.uk/uk-toll-roads"
+    },
+    {
+      "name": "Liefkenshoektunnel (R2, Antwerp port bypass)",
+      "country": "Belgium",
+      "direction": "Both, charged per passage",
+      "carCharge": 6.2,
+      "currency": "EUR",
+      "appliesTo": "The only tolled road for cars in Belgium. Category 1 (under 3 m): EUR 8.00 cash, EUR 6.20 by bank/credit/fuel card, cheaper again with a teletol badge (EUR 4.40 reported). A Calais to Zeeland/Walcheren route does NOT use it (E40 to Bruges, then N49/E34 and the Westerscheldetunnel). A Calais to Breda/Rotterdam route can avoid it via the free Antwerp ring R1 and Kennedytunnel; the Liefkenshoek is the paid way round Antwerp to the A12/Bergen op Zoom when the ring is jammed.",
+      "avoidable": true,
+      "howToPay": "Card or cash at the toll plaza.",
+      "verified": false,
+      "asOf": "2026-09-28 (Touring table 'tarieven op 28/9/2026', read 28 Dec 2026; the operator's own site was blocked by a bot check)",
+      "source": "https://www.touring.be/nl/artikels/tol-in-Belgie"
+    },
+    {
+      "name": "Belgian motorways / road vignette",
+      "country": "Belgium",
+      "direction": "n/a",
+      "carCharge": 0,
+      "currency": "EUR",
+      "appliesTo": "Motorways are free for cars at New Year 2026/27. A digital vignette for vehicles up to 3.5 t is planned (sales from 1 Mar 2027, in force 1 May 2027, still draft) - irrelevant to this trip.",
+      "avoidable": true,
+      "howToPay": "n/a",
+      "verified": true,
+      "asOf": "2026-12-28",
+      "source": "https://www.touring.be/nl/artikels/tol-in-Belgie"
+    },
+    {
+      "name": "Westerscheldetunnel (N62, Terneuzen - Zuid-Beveland)",
+      "country": "Netherlands",
+      "direction": "Both",
+      "carCharge": 0,
+      "currency": "EUR",
+      "appliesTo": "Free in both directions for cars, motorcycles, motorhomes and caravans under 3 m high since 1 Jan 2025 (vehicles over 3 m still pay). This is the natural route from Calais/Bruges to Middelburg, Vlissingen, Veere and Goes.",
+      "avoidable": true,
+      "howToPay": "Nothing to pay.",
+      "verified": true,
+      "asOf": "2026-12-28 (ADAC table 'valid for 2026')",
+      "source": "https://www.adac.de/reise-freizeit/maut-vignette/Niederlande/"
+    },
+    {
+      "name": "Kiltunnel (Dordrecht - Hoeksche Waard)",
+      "country": "Netherlands",
+      "direction": "Both, charged per passage",
+      "carCharge": 2.0,
+      "currency": "EUR",
+      "appliesTo": "Local tunnel south of Dordrecht; EUR 2.00 for vehicles under 2.30 m high. Not on any through route from Calais (the A16/A29 motorways bypass it).",
+      "avoidable": true,
+      "howToPay": "Card at the toll plaza.",
+      "verified": true,
+      "asOf": "2026-12-28 (ADAC table 'valid for 2026')",
+      "source": "https://www.adac.de/reise-freizeit/maut-vignette/Niederlande/"
+    },
+    {
+      "name": "A24 Blankenburgverbinding (west of Rotterdam)",
+      "country": "Netherlands",
+      "direction": "Both, free-flow",
+      "carCharge": 1.57,
+      "currency": "EUR",
+      "appliesTo": "Outside the southern Netherlands scope; only if driving between the A15 and A20 west of Rotterdam (e.g. towards Hook of Holland).",
+      "avoidable": true,
+      "howToPay": "No booths: pay online by card within 72 hours or via an e-TOL provider.",
+      "verified": true,
+      "asOf": "2026-12-28 (2026 rate per ADAC)",
+      "source": "https://www.adac.de/reise-freizeit/maut-vignette/Niederlande/"
+    },
+    {
+      "name": "German Autobahn and federal roads",
+      "country": "Germany",
+      "direction": "n/a",
+      "carCharge": 0,
+      "currency": "EUR",
+      "appliesTo": "No toll or vignette for cars anywhere in western Germany (the Lkw-Maut applies only to goods vehicles over 3.5 t). The only car tolls in Germany are two tunnels on the Baltic coast (Rostock, Lubeck), far out of scope.",
+      "avoidable": true,
+      "howToPay": "n/a",
+      "verified": false,
+      "asOf": "2026-12-28 (long-standing position; ADAC 'Maut in Deutschland' page located but not re-read)",
+      "source": "https://www.adac.de/reise-freizeit/maut-vignette/deutschland"
+    },
+    {
+      "name": "Luxembourg motorways",
+      "country": "Luxembourg",
+      "direction": "n/a",
+      "carCharge": 0,
+      "currency": "EUR",
+      "appliesTo": "Motorways are toll-free for private vehicles (Eurovignette applies to lorries only).",
+      "avoidable": true,
+      "howToPay": "n/a",
+      "verified": true,
+      "asOf": "2026-12-28",
+      "source": "https://www.rac.co.uk/drive/travel/country/luxembourg/"
+    }
+  ],
+
+  "lowEmissionZones": [
+    {
+      "zone": "France - Crit'Air sticker (all ZFE-m zones: Lille metropole, Rouen, Reims, Strasbourg, Greater Paris and others)",
+      "country": "France",
+      "requirement": "A 2021 Euro 6d petrol car is Crit'Air 1, which is not restricted in any French zone. But every vehicle driving inside a ZFE, including foreign-registered ones, is supposed to display its Crit'Air sticker. The sticker can only be ordered on the official site certificat-air.gouv.fr (upload a scan of the V5C); ignore reseller sites charging EUR 20-40.",
+      "cost": "EUR 4.51-4.91 including postage for a foreign-registered vehicle (two official service-public pages disagree; the RAC quotes EUR 4.91; one guide reported EUR 5.11 in Nov 2026). Pay what the official site shows.",
+      "leadTime": "Posted within about 10 working days in France; allow longer to a UK address.",
+      "achievableBefore31Dec": "The ORDER can be placed today in a few minutes, but the physical sticker will NOT arrive before 31 Dec. It is widely reported that the emailed order confirmation / receipt (which shows the vehicle's class) can be shown as proof until the sticker arrives - this could not be confirmed on an official page today, so treat it as probable, not certain. Print the email and keep it in the car.",
+      "fine": "EUR 68 fixed penalty for a car (EUR 45 if paid promptly, up to EUR 180 late). The RAC quotes EUR 135 for a missing sticker.",
+      "appliesToRouteWhen": "Only when driving on ordinary streets inside a zone: staying in or visiting central Lille, Rouen or Reims. Boulogne, Le Touquet, Montreuil, the Somme bay, Dieppe, Le Havre/Honfleur, Arras, Saint-Quentin, Laon, Epernay, Chalons, Charleville and Compiegne were not found to have an enforced zone. The repeal of the ZFE law was struck down by the Conseil constitutionnel on 21 May 2026, so the zones remain in force.",
+      "detail": {
+        "Lille": "ZFE covering the 95 communes of the Metropole Europeenne de Lille since 1 Jan 2025. Sources conflict on what is banned (a 2026 comparison says only unclassified vehicles, with a 'pedagogical' approach). Crit'Air 1 is unaffected either way. NOT VERIFIED: whether the A1/A22/A25/A27 motorways through the conurbation are excluded (they are generally reported to be).",
+        "Rouen": "Crit'Air 4, 5 and unclassified vehicles banned 24 hours a day, 7 days a week in the central communes. Crit'Air 1 unaffected.",
+        "Reims": "Crit'Air 4 and 5 banned since 2023; Crit'Air 3 not before 2029. Crit'Air 1 unaffected. NOT VERIFIED: status of the A344 urban motorway.",
+        "Amiens": "No enforced ZFE could be confirmed; status unclear.",
+        "Strasbourg": "Crit'Air 4, 5 and unclassified banned; Crit'Air 3 ban scheduled for 1 Jan 2027 and possibly postponed. Out of practical range for this trip.",
+        "Paris": "Greater Paris (inside the A86): Crit'Air 3 and worse banned Mon-Fri 08:00-20:00 except public holidays for cars; the no-fine 'pedagogical' period ends 31 Dec 2026 with fines from 1 Jan 2027. Out of scope for this trip.",
+        "weekendHolidayExemptions": "Paris-style weekday-only hours do not apply in Rouen, Reims or Strasbourg (24/7). 1 Jan is a public holiday. NOT fully verified for Lille.",
+        "enforcement": "Roadside police checks only at present; automated camera enforcement has been repeatedly postponed (not verified for end-2026)."
+      },
+      "verified": false,
+      "asOf": "2026-12-28",
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371?lang=en ; https://www.service-public.gouv.fr/particuliers/vosdroits/R59473?lang=en ; https://www.connexionfrance.com/driving/changes-coming-to-several-french-low-emission-zones-in-2027/824972 ; https://www.rac.co.uk/drive/travel/country/france/ ; order at https://www.certificat-air.gouv.fr"
+    },
+    {
+      "zone": "Antwerp LEZ and Ghent LEZ (Flanders)",
+      "country": "Belgium",
+      "requirement": "A Euro 6 petrol car is allowed, but EVERY foreign-registered vehicle except Dutch ones must be registered once, free of charge, even though it complies. Register online with a scan of the V5C. Ghent's city page says registration is possible up to and including the day after entering; entering before the confirmation arrives is at your own risk. One Flemish registration was reported to cover both cities (check on the form).",
+      "cost": "Free",
+      "leadTime": "Online form, about 10 minutes; confirmation by email. Processing time for a UK document was not confirmed (allow a few days).",
+      "achievableBefore31Dec": "Yes - do it today. Latest: the day after first entering the zone.",
+      "fine": "EUR 150-185 for an unregistered foreign car (ADAC: Antwerp from EUR 150; Ghent city page: EUR 185, once per day). In Ghent, registering after being fined cancels the fine but costs a EUR 75 administration fee.",
+      "appliesToRouteWhen": "Only when driving into central Antwerp (inside the R1 ring, plus part of Linkeroever) or central Ghent (inside the R40 inner ring). Motorways past both cities (E17, E40, R4, Antwerp R1 ring and the Kennedytunnel) are outside the zones - this last point is from general knowledge and was not re-verified today. Bruges has no LEZ.",
+      "verified": false,
+      "asOf": "2026-12-28",
+      "source": "https://www.vlaanderen.be/lez ; https://stad.gent/nl/mobiliteit-openbare-werken/lage-emissiezone/registratie-lez-voertuig-met-buitenlandse-nummerplaat ; https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/umweltzonen-belgien/ ; Antwerp check at https://lez.antwerpen.be"
+    },
+    {
+      "zone": "Brussels-Capital Region LEZ (all 19 communes; the R0 ring is outside)",
+      "country": "Belgium",
+      "requirement": "Euro 6 petrol is allowed (from 1 Jan 2026 the bans reach Euro 5 diesel and Euro 2 petrol). Foreign-registered vehicles (except Dutch) must register once, free, at lez.brussels - a separate registration from Flanders.",
+      "cost": "Free",
+      "leadTime": "Online; register before entering (processing time not confirmed).",
+      "achievableBefore31Dec": "Yes - do it today if Brussels is on the route or the destination.",
+      "fine": "EUR 150 for failing to register; EUR 350 for a non-compliant vehicle. In practice Brussels issued zero LEZ fines to foreign plates in 2025 and in 2026 up to 23 Oct (VRT, 19 Nov 2026) - but the obligation stands.",
+      "appliesToRouteWhen": "Only when leaving the R0 ring to drive into the Brussels region.",
+      "verified": false,
+      "asOf": "2026-12-28",
+      "source": "https://lez.brussels/mytax/en/registration ; https://www.vrt.be/vrtnws/en/2026/11/19/brussels-not-issuing-lez-fines-to-foreign-number-plates-only-fo/"
+    },
+    {
+      "zone": "Wallonia",
+      "country": "Belgium",
+      "requirement": "None. The planned region-wide low-emission zone was repealed by the Walloon Parliament in April 2024; communes may create their own zones but none was found in force for cars.",
+      "cost": "n/a",
+      "leadTime": "n/a",
+      "achievableBefore31Dec": "n/a",
+      "fine": "n/a",
+      "appliesToRouteWhen": "Never (Ardennes, Namur, Liege, Mons, Tournai all free to enter).",
+      "verified": true,
+      "asOf": "2026-12-28",
+      "source": "https://www.wallonie.be/fr/actualites/revision-du-decret-zone-basse-emission ; https://www.touring.be/fr/articles/lez-belgique-etat-des-lieux"
+    },
+    {
+      "zone": "Dutch milieuzones (Maastricht, Breda, Tilburg, Eindhoven, Den Bosch, Rotterdam, Utrecht, Amsterdam and others)",
+      "country": "Netherlands",
+      "requirement": "None for a petrol car: the zones restrict only diesel vehicles. No sticker and no registration.",
+      "cost": "n/a",
+      "leadTime": "n/a",
+      "achievableBefore31Dec": "n/a",
+      "fine": "n/a",
+      "appliesToRouteWhen": "Never for this car.",
+      "verified": true,
+      "asOf": "2026-12-28 (RAC page; its underlying data is dated Nov 2020, rule unchanged for petrol cars)",
+      "source": "https://www.rac.co.uk/drive/travel/country/netherlands/"
+    },
+    {
+      "zone": "German Umweltzonen - Aachen (inside the outer ring), Cologne, Bonn, Dusseldorf and other cities",
+      "country": "Germany",
+      "requirement": "A green emissions sticker (Umweltplakette, class 4) must be displayed inside the windscreen, on foreign cars too. A Euro 6 petrol car qualifies for green. The registration number is written on the sticker and it is valid for the life of the car.",
+      "cost": "EUR 5-15 over the counter at TUV/DEKRA test stations and authorised garages in the Aachen region; EUR 6 online from the Berlin registration authority; about EUR 17.50 from TUV SUD online. A foreign plate may attract a small research fee.",
+      "leadTime": "Over the counter: immediate, on showing the V5C. By post: up to two weeks.",
+      "achievableBefore31Dec": "NOT by post. Only in person in Germany, and test stations/garages are unlikely to be open on the afternoon of 31 Dec, on 1 Jan (public holiday) or reliably on Sat 2 Jan - so in practice assume NO for this trip and keep out of the zones.",
+      "fine": "EUR 100 (the figure most sources give; Aachen's own page and TUV Nord mention EUR 80) plus about EUR 28.50 costs. It applies to parked cars too.",
+      "appliesToRouteWhen": "Only when driving or parking inside a signed zone: central Aachen (Christmas-market area, cathedral), central Cologne, Bonn. Aachen's park-and-ride sites are outside/exempt. Motorways (A4, A44, A544 approaches) are outside the zones. Monschau, the Eifel National Park area, Nideggen, Bad Munstereifel and the Rursee have NO Umweltzone as far as could be established (zones exist only in cities) - not confirmed against an official list today.",
+      "verified": false,
+      "asOf": "2026-12-28",
+      "source": "https://www.aachen.de/:translation/en/stadt-aachen/de/in-aachen-leben/klima-umwelt/luftqualitaet/umweltzone/ ; https://www.adac.de/verkehr/abgas-diesel-fahrverbote/umweltzone/umweltplaketten/ ; https://www.berlin.de/sen/uvk/umwelt/luft/luftreinhaltung/umweltzone/fahrzeug-plakette/ ; https://www.tuvsud.com/de-de/branchen/mobilitaet-und-automotive/feinstaubplaketten"
+    },
+    {
+      "zone": "Luxembourg",
+      "country": "Luxembourg",
+      "requirement": "None found: no low-emission zone or sticker scheme for cars.",
+      "cost": "n/a",
+      "leadTime": "n/a",
+      "achievableBefore31Dec": "n/a",
+      "fine": "n/a",
+      "appliesToRouteWhen": "Never.",
+      "verified": false,
+      "asOf": "2026-12-28 (absence of any mention on the RAC Luxembourg page; no official statement located)",
+      "source": "https://www.rac.co.uk/drive/travel/country/luxembourg/"
+    }
+  ],
+
+  "winterAndKit": [
+    {
+      "country": "United Kingdom (England and Wales)",
+      "winterTyres": "No requirement.",
+      "compulsoryKit": "None by law. Sensible: scraper, de-icer, screenwash, torch, warm clothes, phone charger.",
+      "notes": "Speed limits 30/60/70 mph. Drink-drive limit in England and Wales is still 80 mg alcohol per 100 ml blood (35 micrograms per 100 ml breath) - higher than everywhere on the Continent; a cut to 50 mg was proposed in the January 2026 road safety strategy but was not found to be in force. Legal tyre tread minimum 1.6 mm.",
+      "verified": false,
+      "source": "https://www.gov.uk/drink-drive-limit"
+    },
+    {
+      "country": "France",
+      "winterTyres": "Not required anywhere on these routes. The Loi Montagne (winter tyres or chains, 1 Nov 2026 - 31 Mar 2027) applies only in designated communes of 34 mountain departements (Alps, Corsica, Massif Central, Jura, Pyrenees, Vosges). It does NOT cover Hauts-de-France, Normandy, Champagne or the French Ardennes.",
+      "compulsoryKit": "UK identifier (a 'UK' sticker, or number plates showing UK with the Union flag - GB or EU-star plates do not count); warning triangle; hi-vis vest reachable from the driver's seat (carry two); headlamp beam adjusted for driving on the right (deflector stickers, or the 'tourist/right-hand traffic' setting in the car's light menu if it has adaptive LED lamps - static LED units on many Mercedes need no change: check the handbook, not verified for this car); Crit'Air sticker when in a zone. Breathalyser: not legally required since 2020. Spare bulbs: recommended only. Devices or sat-nav layers that show speed-camera locations are illegal (up to EUR 1,500).",
+      "notes": "Speed limits: motorway 130 km/h (110 in rain), dual carriageway 110 (100 in rain), other roads 80 (some departements 90), towns 50; 50 km/h everywhere if visibility is under 50 m. Drink-drive limit 0.5 g/l blood (0.2 g/l for drivers with under 3 years' licence). On-the-spot fines commonly EUR 135.",
+      "verified": true,
+      "source": "https://www.rac.co.uk/drive/travel/country/france/ (2026 edition, read 28 Dec 2026) ; Loi Montagne scope: https://www.securite-routiere.gouv.fr (list of departements not re-read in full)"
+    },
+    {
+      "country": "Belgium",
+      "winterTyres": "No winter-tyre obligation.",
+      "compulsoryKit": "UK identifier, warning triangle, hi-vis vest (EUR 58 fine for not wearing one after a motorway breakdown), headlamp beam adjustment. First-aid kit and fire extinguisher are compulsory only for Belgian-registered cars.",
+      "notes": "Speed limits: motorway 120 km/h; outside towns 70 km/h in Flanders and 90 km/h in Wallonia and Brussels unless signed; towns 50 (Brussels region 30 by default). Priority to the right applies widely. Drink-drive limit 0.5 g/l; on-the-spot fine from EUR 179 and an immediate driving ban of at least 3 hours.",
+      "verified": false,
+      "source": "https://www.rac.co.uk/drive/travel/country/belgium/ (2026 page; underlying data dated Nov 2020 and silent on winter tyres)"
+    },
+    {
+      "country": "Netherlands",
+      "winterTyres": "No winter-tyre obligation.",
+      "compulsoryKit": "UK identifier and headlamp beam adjustment. Warning triangle and hi-vis are recommended, not compulsory.",
+      "notes": "Speed limits: motorway 100 km/h 06:00-19:00 on most stretches, up to 120/130 at night where signed; other roads 80; towns 50 (many 30). Drink-drive limit 0.5 g/l (0.2 g/l for drivers with under 5 years' licence). Speed enforcement is dense and automated.",
+      "verified": false,
+      "source": "https://www.rac.co.uk/drive/travel/country/netherlands/ (2026 page; underlying data dated Nov 2020; the daytime 100 km/h limit is from general knowledge)"
+    },
+    {
+      "country": "Germany",
+      "winterTyres": "Situational duty (StVO section 2(3a)): in wintry conditions - snow, slush, ice, black ice, frost-slick - a car may only be driven on tyres bearing the Alpine symbol (three-peak mountain snowflake). Since October 2024 M+S-only tyres no longer count. It applies to foreign cars. Fine EUR 60, EUR 80 if you obstruct traffic, more if you endanger others or crash; insurers can reduce a payout or assign part-blame after a collision on summer tyres. There are no fixed dates: on a dry or merely wet road summer tyres are legal.",
+      "compulsoryKit": "UK identifier, warning triangle. Hi-vis vest and first-aid kit are compulsory for German-registered cars and strongly advised for visitors. Headlamp beam adjustment. Green emissions sticker for city zones.",
+      "notes": "WHAT IT MEANS FOR THIS CAR: on standard UK summer tyres the Eifel (Monschau about 400-550 m, High Fens plateau to 690 m, frequent snow and ice at New Year) is only a legal and safe destination if the roads are clear. If snow or ice is forecast for 31 Dec - 2 Jan, do not go: driving is then illegal, the car has poor grip on hills, and insurance cover is at risk. Aachen itself (about 170 m) is far less exposed. Check the DWD forecast on 30 Dec. Speed limits: towns 50, other roads 100, Autobahn advisory 130 where no limit is signed. Drink-drive limit 0.5 g/l (zero for under-21s and drivers in their first two years).",
+      "verified": true,
+      "source": "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/winterreifenpflicht/ ; https://www.rac.co.uk/drive/travel/country/germany/"
+    },
+    {
+      "country": "Luxembourg",
+      "winterTyres": "Same situational rule as Germany: in wintry conditions (black ice, packed snow, slush, ice or frost) winter tyres marked M+S or with the Alpine symbol are compulsory for every vehicle on the road, foreign cars included. Fine EUR 74. No fixed dates.",
+      "compulsoryKit": "UK identifier, warning triangle, hi-vis vest (to be worn when leaving the car on a motorway or open road), headlamp beam adjustment.",
+      "notes": "The Oesling/Eislek (Clervaux, Vianden, Wiltz, 400-550 m) is as snow-prone as the Eifel; Luxembourg City and the Moselle less so. Same advice as for Germany on summer tyres. Speed limits: towns 50, open roads 90, motorways 130 (110 in rain or snow). Drink-drive limit 0.5 g/l (0.2 g/l for novice drivers).",
+      "verified": true,
+      "source": "https://guichet.public.lu/de/citoyens/actualites/2026/novembre/13-pneus-hiver.html ; https://www.rac.co.uk/drive/travel/country/luxembourg/"
+    }
+  ],
+
+  "documents": [
+    "Full UK photocard driving licence for each driver. No International Driving Permit is needed in France, Belgium, the Netherlands, Germany or Luxembourg for a photocard licence (verified=false: from general GOV.UK guidance, not re-read today). Source: https://www.gov.uk/driving-abroad",
+    "Original V5C registration certificate (logbook), not a photocopy. Source: https://www.rac.co.uk/drive/travel/country/france/ (read 28 Dec 2026)",
+    "Motor insurance certificate. A green card is no longer required in the EU; check the policy gives fully comprehensive (not just third-party) cover abroad and that breakdown cover extends to Europe. Source: https://www.rac.co.uk/drive/travel/country/belgium/ (read 28 Dec 2026)",
+    "Passports: each must have been issued less than 10 years before the day of entry AND be valid for at least 3 months after the planned day of leaving the Schengen area (i.e. expiry after 2 April 2027 for a 2 January return). Source: https://www.gov.uk/foreign-travel-advice/france/entry-requirements (read 28 Dec 2026)",
+    "EES (EU Entry/Exit System): in operation (full roll-out April 2026). British travellers are registered - photo and fingerprints, no fee, record valid 3 years - at the French border controls in Dover or at the Folkestone LeShuttle terminal BEFORE leaving the UK, and checked out again in Calais on the way back. GOV.UK warns of longer waits. Whether car passengers are currently being put through the full biometric step at Dover/Folkestone is unclear (an August 2026 guide said it was still switched off for cars; France has suspended it at Dover during peak queues). Sources: https://www.gov.uk/foreign-travel-advice/france/entry-requirements ; https://www.getlinkgroup.com/en/our-group/eurotunnel/ees-at-eurotunnel-terminals/ ; https://blog.wego.com/dover-eurotunnel-ees-delays/ (secondary) - verified=false for current car-lane practice",
+    "ETIAS: NOT required. The EU travel authorisation is not yet in operation; launch is now expected in spring / Q2 2027. Nothing to apply or pay for; any site selling an 'ETIAS' now is not official. Source: https://www.connexionfrance.com/transport/etias-update-eu-travel-authorisation-scheme-set-to-launch-spring-2027/837708 (Dec 2026)",
+    "Border officers may ask for proof of accommodation, a return crossing booking, sufficient funds and travel insurance: carry the booking confirmations. Stay counts toward the 90-days-in-180 limit. Source: https://www.gov.uk/foreign-travel-advice/france/entry-requirements",
+    "UK identifier on the car: 'UK' sticker or UK-with-Union-flag number plates (GB stickers and EU/GB-euro plates are not valid). Source: https://www.rac.co.uk/drive/travel/country/france/",
+    "Recommended, not compulsory: UK Global Health Insurance Card (GHIC/EHIC) and travel insurance; crossing booking reference; the printed Crit'Air order email and Belgian LEZ registration confirmation if applicable."
+  ],
+
+  "traffic": [
+    {
+      "corridor": "Islington to Dover / Folkestone, morning of Thursday 31 Dec 2026 (A12/A102 Blackwall Tunnel or Tower Bridge, A2, M2 or M25/M20)",
+      "expectation": "A normal working day but in the quietest commuting week of the year: expect light traffic out of London, roughly 1h45-2h15 to Folkestone and 2h-2h30 to Dover (ESTIMATE; free-flow is about 1h35-1h50). No New Year-specific forecast was published by the RAC or AA. The AA says half of festive travellers set off between 09:00 and 12:00, and names the M25 near Bluewater/Dartford as a hotspot - leave before 08:00. National Highways has lifted almost all roadworks on motorways and major A-roads from 18 Dec to 3 Jan. Operation Brock: the National Highways page read 'M20 is open' on 28 Dec 2026 and no Christmas 2026 deployment announcement was found (in 2024 and 2025 it was deployed only for the week before Christmas). At the Port of Dover the busiest window on peak days is 06:00-13:00 and the port asks passengers not to arrive more than 2 hours before sailing; allow extra time for EES at either terminal.",
+      "verified": false,
+      "source": "https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways (18 Dec 2026) ; https://www.theaa.com/about-us/newsroom/Christmas-getaway-2026 (7 Dec 2026) ; https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/ (16 Dec 2026) ; https://nationalhighways.co.uk/travel-updates/operation-brock/ (read 28 Dec 2026)"
+    },
+    {
+      "corridor": "Return, afternoon of Saturday 2 Jan 2027 (Calais to Folkestone/Dover, M20/M2/A2 into London)",
+      "expectation": "ESTIMATE, no published forecast found: this is the last weekend of the school holidays in England and in France (French schools return Mon 4 Jan), so it is one of the busier return days of the fortnight. Expect queues at the juxtaposed UK and French (EES exit) controls in Calais/Coquelles from late morning to early evening - arrive at check-in at the early end of the allowed window - and steady but moving traffic on the M20/A2. Into London the Blackwall Tunnel northbound and the A12/A102 approach are the usual pinch point; the tunnel charge applies until 22:00 and the Congestion Charge applies 12:00-18:00 if the route enters the central zone. Roadworks remain lifted until 3 Jan.",
+      "verified": false,
+      "source": "https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways ; https://tfl.gov.uk/modes/driving/congestion-charge"
+    },
+    {
+      "corridor": "UK motorway hotspots for UK destinations (M25, M1, M6, M5, M4, A303, A1(M))",
+      "expectation": "AA-named festive hotspots: M25 (especially near Heathrow J10-J16 and around Bluewater/Dartford), M1 near Meadowhall (Sheffield, J32-J35a), M6 around Birmingham (J4-J10a), M4/M5 interchange at Bristol (Almondsbury). Typical additional pinch points (general knowledge, not a 2026 forecast): M1 J6a-J13 out of London, M5 J15-J23 towards Devon, A303 at Stonehenge (single carriageway), A1(M) at Peterborough and the A1/A19 split, M6 J16-J19 and the Lancaster-Penrith section in bad weather. The RAC's advice is to travel before about 10:00 or after 18:00. New Year's Eve itself is usually much lighter than the pre-Christmas getaway; 2 Jan (Saturday) is a return day with heavier southbound/London-bound flows from late morning.",
+      "verified": false,
+      "source": "https://www.theaa.com/about-us/newsroom/Christmas-getaway-2026 ; https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/"
+    },
+    {
+      "corridor": "Planned roadworks and closures, 31 Dec 2026 - 2 Jan 2027 (England)",
+      "expectation": "National Highways announced on 18 Dec 2026 that almost all roadworks on motorways and major A-roads are lifted or completed over Christmas and New Year, until 3 Jan. The release does not list the exceptions, so individual long-term schemes with narrow lanes and 50 mph limits may remain. No specific full closure on the M25, M1, M6, M5, M4, A303, A1(M), M2 or M20 for these dates was found - but none was positively ruled out. Check https://nationalhighways.co.uk/travel-updates/ on the day. Central London has road closures for the New Year's Eve fireworks (Westminster/South Bank) from the afternoon of 31 Dec and the New Year's Day Parade on 1 Jan - neither affects a morning departure or a 2 Jan return (general knowledge).",
+      "verified": false,
+      "source": "https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways"
+    },
+    {
+      "corridor": "France: A16 and A26 from Calais",
+      "expectation": "Both are lightly trafficked motorways; delays at New Year are rare outside the Calais port/tunnel approaches. Bison Fute had no forecast page for 31 Dec - 2 Jan that could be found. Sat 2 Jan is a return day at the end of the French school holidays, so the A1 (Lille-Paris) and the A16/A28 towards Paris and Rouen will be busier southbound in the afternoon (estimate). Lorries over 7.5 t are banned from 22:00 on the eve of a public holiday to 22:00 on the holiday (so 31 Dec 22:00 - 1 Jan 22:00) and from Saturday 22:00 to Sunday 22:00, which empties the motorways on New Year's Day. Winter hazards: fog and black ice on the A26 plateau between Saint-Omer and Arras and in the Ardennes.",
+      "verified": false,
+      "source": "https://www.bison-fute.gouv.fr/restrictions-in-europe-european,langen.html ; https://www.ecologie.gouv.fr/politiques-publiques/regles-interdictions-circulation-transport-routier"
+    },
+    {
+      "corridor": "Belgium: E40 (Adinkerke - Bruges - Ghent - Brussels), E17, Antwerp ring R1, E34",
+      "expectation": "The E40 is free-flowing to Bruges; the Ghent interchanges and the Brussels ring (R0) are the regular slow points, and the Antwerp ring/Kennedytunnel is congested for much of any working day - 31 Dec is a working day until mid-afternoon, then roads empty. 1 Jan is very quiet. Belgium has no general holiday lorry ban, so HGV traffic continues on 31 Dec and resumes on 2 Jan; Germany bans lorries on Sundays and public holidays 00:00-22:00 and Luxembourg restricts transit lorries on holidays. Expect police drink-drive checkpoints (the Belgian 'BOB' winter campaign) on the night of 31 Dec (general knowledge).",
+      "verified": false,
+      "source": "https://www.bison-fute.gouv.fr/restrictions-in-europe-european,langen.html"
+    }
+  ],
+
+  "fireworksLaw": [
+    {
+      "country": "England and Wales",
+      "rule": "Adults (18+) may buy category F2/F3 fireworks from registered sellers between 26 and 31 December and set them off on private land. The usual 23:00-07:00 curfew is extended to 01:00 on New Year's Eve. It is an offence to set off or throw fireworks, including sparklers, in the street or any public place. Penalties: unlimited fine and up to 6 months in prison, or a GBP 90 on-the-spot fine. Check the rules of any rented cottage - most ban them.",
+      "verified": true,
+      "source": "https://www.gov.uk/fireworks-the-law (read 28 Dec 2026)"
+    },
+    {
+      "country": "France",
+      "rule": "No single national rule for the public: each prefect issues an order for the New Year period, and most ban the sale, carrying and use of fireworks and firecrackers (typically categories F2-F4) on the public highway around 31 Dec. Pas-de-Calais was reported to have restrictions from 30 Dec 12:00 to 4 Jan 08:00 this year (secondary report; the prefectoral order itself was not read; other departements not checked). Assume private fireworks are not allowed in public places; small F1 items such as sparklers are generally fine.",
+      "verified": false,
+      "source": "https://www.pas-de-calais.gouv.fr (prefecture site; order not located) - secondary press reports, December 2026"
+    },
+    {
+      "country": "Belgium",
+      "rule": "No federal ban: rules are set by each municipality. Roughly 70-75% of Flemish municipalities ban private fireworks outright (others require a permit) and about 98% of Walloon municipalities restrict or ban them; private fireworks are banned in the Brussels region's communes. Assume not allowed unless the commune says otherwise; fines are municipal (often up to EUR 350-500).",
+      "verified": false,
+      "source": "https://be.brussels/fr/securite-prevention/prevention-incendie-et-avis-de-securite/organisation-devenements/feux-dartifice ; https://www.rtbf.be/article/feux-d-artifice-pendant-les-fetes-vers-davantage-d-interdictions-11482537"
+    },
+    {
+      "country": "Netherlands",
+      "rule": "The national consumer fireworks ban IS in force for New Year 2026/27 (Wet veilige jaarwisseling, in force 1 Aug 2026): consumers may not buy, possess or set off F2/F3 fireworks; only F1 'fop- en schertsvuurwerk' (sparklers, party poppers) remains legal. Municipalities and organisations may stage organised displays. Do not bring fireworks across the border from Belgium or Germany.",
+      "verified": true,
+      "source": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+    },
+    {
+      "country": "Germany",
+      "rule": "No national ban. Category F2 fireworks are sold only on 29-31 Dec 2026 to adults (18+) and may be set off only on 31 Dec and 1 Jan. They are prohibited near churches, hospitals, children's and old people's homes and near thatched or half-timbered buildings - which covers most of Monschau's old town - and cities add their own ban zones (e.g. central Cologne inside the Ringe, 31 Dec 18:00 - 1 Jan 05:00).",
+      "verified": false,
+      "source": "https://www.stadt-koeln.de (Cologne ban zone, secondary summary) ; 1. Sprengstoffverordnung section 23 (general knowledge, not re-read)"
+    },
+    {
+      "country": "Luxembourg",
+      "rule": "Decided commune by commune. According to the Interior Minister's parliamentary answer of February 2026, private fireworks are generally banned in 85 of the 100 communes, with occasional exemptions; Luxembourg City banned them in each of the previous years. Assume not allowed unless the commune confirms otherwise.",
+      "verified": false,
+      "source": "https://chronicle.lu/category/at-home/58728-fireworks-rules-vary-across-luxembourg-on-new-years-eve ; https://csv.lu/sites/default/files/2026-02/reponse_du_ministre_0.pdf"
+    }
+  ],
+
+  "unverified": [
+    "Real-world owner mpg for the H247 GLA 180 (all three owner databases inaccessible) - default 36 mpg is an estimate.",
+    "UK motorway-services and supermarket petrol prices for late December (latest RAC split is end-November).",
+    "France SP95-E10 specific price (secondary source); French autoroute-station premium.",
+    "Blackwall/Silvertown tunnel charge amounts (GBP 4.20 / 1.55) - from Auto Express, not re-read on a TfL page.",
+    "Humber Bridge, Tyne Tunnel, Mersey Gateway, Mersey Tunnels and Tamar Bridge car tolls (search summaries / conflicting secondary sources; Mersey and Tamar left null).",
+    "Liefkenshoektunnel tariff (Touring.be table dated 28 Sep 2026; operator site blocked).",
+    "A1 time-modulated toll period applying to Compiegne on 31 Dec / 2 Jan.",
+    "Exact Crit'Air price for a UK car (EUR 4.51 vs 4.91 on official pages) and whether the emailed receipt is accepted as proof before the sticker arrives.",
+    "Lille ZFE banned classes, motorway exemptions in Lille/Reims/Rouen, and whether Amiens has any enforced zone.",
+    "Processing time for Flemish and Brussels LEZ registration of a UK car; whether one Flemish registration covers both Antwerp and Ghent; exact fine (EUR 150 vs 185).",
+    "German sticker fine (EUR 100 vs 80) and opening hours of sticker outlets on 31 Dec / 2 Jan; absence of an Umweltzone in Monschau/Eifel not checked against an official list.",
+    "Absence of a Luxembourg low-emission zone (no positive official statement).",
+    "Headlamp setting procedure for this specific GLA (LED High Performance vs MULTIBEAM) - check the handbook.",
+    "Current EES practice for car passengers at Dover and Folkestone, and queue lengths.",
+    "All traffic expectations for 31 Dec and 2 Jan (no New Year-specific forecast from National Highways, RAC, AA, Bison Fute or the Port of Dover was found); Operation Brock status beyond the 'M20 is open' banner on 28 Dec.",
+    "French, Belgian, German and Luxembourg local fireworks orders for the specific commune/departement visited.",
+    "Drink-drive limit in England and Wales (80 mg) and IDP position taken from standing guidance, not re-read today.",
+    "Toll-free alternative times and distances are open-source router output (Valhalla), not operator data; the Charleville-Mezieres toll-free path was not hand-checked."
+  ]
+}

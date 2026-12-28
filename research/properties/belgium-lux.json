@@ -1,0 +1,1538 @@
+[
+ {
+  "id": "hoeve-chartreuse-bruges",
+  "name": "Hoeve Chartreuse",
+  "unitName": "Double Room with Garden View",
+  "country": "BE",
+  "region": "West Flanders",
+  "locality": "Sint-Michiels, Bruges",
+  "lat": 51.16742,
+  "lng": 3.20372,
+  "coordsPrecision": "property pin",
+  "type": "Farmhouse B&B",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "Bruges",
+   "farmhouse",
+   "garden terrace",
+   "free parking",
+   "air conditioning"
+  ],
+  "distinctive": "A restored farmstead on the green edge of Bruges, with free parking and the medieval centre ten minutes away.",
+  "summary": "A quiet farmhouse B&B just outside the Bruges ring, with garden-view rooms, a terrace and an outdoor fireplace. It solves the usual Bruges problem: you park for free and still reach the Markt quickly.",
+  "whyGo": [
+   "Bruges on New Year's Eve without city-centre parking",
+   "Booking.com 9.5 from 270 reviews",
+   "Only about 1 h 20 from Calais",
+   "Bruges is outside any low-emission zone"
+  ],
+  "drawbacks": [
+   "Breakfast is extra",
+   "Last room at this price; non-refundable",
+   "Not in the old town: a short drive, bus or taxi in",
+   "No bath or spa"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/hoeve-chartreuse.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Double Room with Garden View\" at £336 for the dates with \"We have 1 left\".",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 336,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 336,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included.",
+   "cancellation": "Non-refundable (a free-cancellation rate was £372 until 29 Dec)",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 270,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Heating and air conditioning",
+   "kitchen": "Coffee machine and minibar",
+   "sizeSqm": 25
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Outdoor fireplace on the terrace (shared)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:00-22:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/311160571.jpg?k=fa22d93d216795e03ad7bce8bae5feb91c1bdbb45b62bc5be19fb0463c5c8985",
+    "credit": "Hoeve Chartreuse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hoeve-chartreuse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/286294239.jpg?k=f4a61d881deb8ad9840ce18e24509892fb0fcd7ea2d72287757f303dc89fbc9c",
+    "credit": "Hoeve Chartreuse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hoeve-chartreuse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/286294142.jpg?k=5a6cbd2e7cf35d4bc2646f723f4cd0fe4ebe1e7290b7a4898972b6c6183a63b8",
+    "credit": "Hoeve Chartreuse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hoeve-chartreuse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/286294073.jpg?k=123d9e3d412770735f19a5afcc161a7908b442f3b3e64850642eb91cd9ee6578",
+    "credit": "Hoeve Chartreuse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hoeve-chartreuse.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/325546468.jpg?k=96741f1cd013ba91efb7436c251eea6261045298b0261dd8a8ff99d996b226fa",
+    "credit": "Hoeve Chartreuse via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hoeve-chartreuse.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Bruges Markt and Belfry",
+    "type": "town",
+    "lat": 51.2087089,
+    "lng": 3.2243951,
+    "note": "Canals, the Belfry and the winter market. Check market dates.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 5.7
+   },
+   {
+    "name": "Damme",
+    "type": "village",
+    "lat": 51.2514978,
+    "lng": 3.281482,
+    "note": "Tiny canal town of bookshops and restaurants.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 13.3
+   },
+   {
+    "name": "De Haan beach",
+    "type": "coast",
+    "lat": 51.2726092,
+    "lng": 3.0322641,
+    "note": "Belle Époque resort and wide North Sea beach.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 23.1
+   },
+   {
+    "name": "Ghent",
+    "type": "town",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Castle, quays and a livelier city. Register the car for the low-emission zone first.",
+    "newYear": null,
+    "driveMin": 38,
+    "distanceKm": 44.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Bruges old town restaurants",
+    "driveMin": null,
+    "note": "Many run fixed New Year's Eve menus. Reserve before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Bruges at midnight is the reason to come: canals, bells and people in the squares. Whether the city stages fireworks this year was not confirmed.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "A city fireworks display for 31 Dec 2026 was not confirmed. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 9.5,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/hoeve-chartreuse.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ },
+ {
+  "id": "passe-partout-oedelem",
+  "name": "Passe-Partout",
+  "unitName": "Deluxe Family Room with kitchen and terrace",
+  "country": "BE",
+  "region": "West Flanders",
+  "locality": "Oedelem, near Bruges",
+  "lat": 51.18011,
+  "lng": 3.30057,
+  "coordsPrecision": "property pin",
+  "type": "Countryside B&B suite",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "near Bruges",
+   "private kitchen",
+   "terrace",
+   "garden",
+   "free parking"
+  ],
+  "distinctive": "A self-contained garden suite with its own kitchen and patio in the polders east of Bruges.",
+  "summary": "A large room with private kitchen, bathroom, terrace and garden view at a small rural B&B seven kilometres from Bruges. Outdoor fireplace and bar in the garden.",
+  "whyGo": [
+   "Space and a kitchen, so you can eat in",
+   "Booking.com 9.5",
+   "Bruges and Damme within fifteen minutes",
+   "Free parking"
+  ],
+  "drawbacks": [
+   "Only 47 reviews",
+   "Breakfast not included",
+   "Two large double beds in a family room, so less intimate",
+   "You must drive into Bruges"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/passe-partout.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Deluxe Family Room\" at £316 for the dates.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 316,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 316,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included.",
+   "cancellation": "Partially refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 47,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Two large doubles",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Heating",
+   "kitchen": "Private kitchen",
+   "sizeSqm": 36
+  },
+  "parking": "Free parking",
+  "privacy": "Self-contained room with private patio",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": "Outdoor fireplace (shared)",
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:00-20:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/205632642.jpg?k=578388eb275a108b87e7c85f5a89d16940fda30d2045470af87cb276827eeb3a",
+    "credit": "Passe-Partout via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/95195041.jpg?k=5e79c6d89fed2f9b42a2ef15a5d45026a30f25200c755c8e9eba60d10316c966",
+    "credit": "Passe-Partout via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/95195202.jpg?k=e788a7131d75d603c9f54f0e2420a8c41c043bb2ffa3214dad94f94ed86e7416",
+    "credit": "Passe-Partout via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/304317145.jpg?k=63ac0d8f971fedd40cf932c31d64341036b1d62d23ae846fae1c38aa5d70876c",
+    "credit": "Passe-Partout via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/68477521.jpg?k=9eae960daacbf790b92a4ca9f0b1ea11dad32cca1d9d8029c8341a626fb24b60",
+    "credit": "Passe-Partout via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/passe-partout.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Bruges Markt and Belfry",
+    "type": "town",
+    "lat": 51.2087089,
+    "lng": 3.2243951,
+    "note": "The medieval centre.",
+    "newYear": null,
+    "driveMin": 14,
+    "distanceKm": 7.9
+   },
+   {
+    "name": "Damme",
+    "type": "village",
+    "lat": 51.2514978,
+    "lng": 3.281482,
+    "note": "Canal-side village.",
+    "newYear": null,
+    "driveMin": 16,
+    "distanceKm": 10.8
+   },
+   {
+    "name": "Sluis",
+    "type": "town",
+    "lat": 51.3256629,
+    "lng": 3.5166309,
+    "note": "Dutch border town known for its restaurants.",
+    "newYear": null,
+    "driveMin": 40,
+    "distanceKm": 31.8
+   },
+   {
+    "name": "Ghent",
+    "type": "town",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Register the car for the low-emission zone first.",
+    "newYear": null,
+    "driveMin": 41,
+    "distanceKm": 41.9
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Bruges old town restaurants",
+    "driveMin": null,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Cook in or drive to Bruges; return to a quiet garden for midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 3,
+   "area": 9,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/passe-partout.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ },
+ {
+  "id": "a-coque-line",
+  "name": "A Coque'Line",
+  "unitName": "Standard King Room",
+  "country": "BE",
+  "region": "Pays des Collines, Hainaut",
+  "locality": "Frasnes-lez-Anvaing",
+  "lat": 50.63712,
+  "lng": 3.61734,
+  "coordsPrecision": "property pin",
+  "type": "Historic farmhouse B&B",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "rolling hills",
+   "historic building",
+   "breakfast included",
+   "bar",
+   "countryside"
+  ],
+  "distinctive": "A historic farmhouse in Wallonia's hill country scoring 9.7, the best-reviewed Belgian stay found.",
+  "summary": "A beautifully kept B&B in a historic building in the Pays des Collines, the rolling \"hill country\" between Tournai and Oudenaarde. Garden views, parquet floors, walk-in showers, a small bar and an exceptional breakfast included.",
+  "whyGo": [
+   "Booking.com 9.7 from 171 reviews",
+   "Real countryside quiet under two hours from Calais",
+   "Breakfast included",
+   "Tournai's cathedral and belfry twenty-five minutes away"
+  ],
+  "drawbacks": [
+   "Check-in closes at 19:00",
+   "Rural: you will drive to dinner",
+   "No bath or spa",
+   "Parking is not listed as a facility, though guests mention plenty of it"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/a-coque-39-line.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Standard King Room\" at £310 and \"Superior King Room\" at £326 for the dates.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 310,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 310,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable (a refundable rate was £322 until 29 Dec)",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.7,
+   "scale": 10,
+   "count": 171,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": false,
+   "shower": "Walk-in shower",
+   "heating": "Heating and air conditioning",
+   "kitchen": "None",
+   "sizeSqm": 27
+  },
+  "parking": "Not listed by Booking.com; a guest review mentions plenty of parking. Confirm with the host.",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:30-19:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/935633503.jpg?k=4c98f20b4d382d88a4d851d55ee7b5b2446bff8ff22d1ffd313f6bc3cc55ab5f",
+    "credit": "A Coque'Line via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/a-coque-39-line.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408560235.jpg?k=7b766682e9869bd147c74326c162726eaacbdcb4695de2eff6ba7365a9de31a6",
+    "credit": "A Coque'Line via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/a-coque-39-line.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/379094201.jpg?k=1771bd01d90264c9373e86fe8f3e2fd4817e5ff22a519b58c72f392ba7b7d090",
+    "credit": "A Coque'Line via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/a-coque-39-line.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408560883.jpg?k=986065c92f5e223c87840ea70700de00f89aa9c3e20e85854c9ff082b536ea62",
+    "credit": "A Coque'Line via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/a-coque-39-line.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727200578.jpg?k=3cdcc08a360a2396fbfa97f70195cf7955fe5b9ce7971ff6aa32d4a970de8549",
+    "credit": "A Coque'Line via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/a-coque-39-line.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Tournai",
+    "type": "town",
+    "lat": 50.6064788,
+    "lng": 3.3888574,
+    "note": "Five-towered cathedral and the oldest belfry in Belgium.",
+    "newYear": null,
+    "driveMin": 24,
+    "distanceKm": 23.0
+   },
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8432093,
+    "lng": 3.6047055,
+    "note": "Flamboyant Gothic town hall and brown cafés.",
+    "newYear": null,
+    "driveMin": 32,
+    "distanceKm": 27.1
+   },
+   {
+    "name": "Ellezelles",
+    "type": "village",
+    "lat": 50.7287148,
+    "lng": 3.6942082,
+    "note": "Folklore village of the hill country.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 16.8
+   },
+   {
+    "name": "Ronse",
+    "type": "town",
+    "lat": 50.7475502,
+    "lng": 3.6020879,
+    "note": "Art Deco town under the Flemish Ardennes.",
+    "newYear": null,
+    "driveMin": 20,
+    "distanceKm": 15.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Tournai Grand-Place restaurants",
+    "driveMin": null,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Tournai, then back to a silent farmhouse.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 3,
+   "area": 7.5,
+   "nye": 6.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/a-coque-39-line.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ },
+ {
+  "id": "martinushoeve-oudenaarde",
+  "name": "B&B Martinushoeve",
+  "unitName": "Double Room with Private Bathroom",
+  "country": "BE",
+  "region": "Flemish Ardennes, East Flanders",
+  "locality": "Melden, Oudenaarde",
+  "lat": 50.81575,
+  "lng": 3.56414,
+  "coordsPrecision": "property pin",
+  "type": "Historic farmstead B&B",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "Flemish Ardennes",
+   "historic farm",
+   "garden",
+   "bar",
+   "free cancellation"
+  ],
+  "distinctive": "A historic square farm at the foot of the Koppenberg, in the cobbled hills of the Tour of Flanders.",
+  "summary": "A B&B in a historic farmstead in the Scheldt valley below the Flemish Ardennes, with garden and river views, a bar and a terrace. Free cancellation until 30 Dec.",
+  "whyGo": [
+   "Booking.com 9.5",
+   "Free cancellation until 30 Dec",
+   "Free parking",
+   "Oudenaarde ten minutes away"
+  ],
+  "drawbacks": [
+   "Breakfast not included",
+   "Check-in from 17:00",
+   "Only 72 reviews",
+   "No bath, fire or spa"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Double Room with Private Bathroom\" at £283 with \"We have 1 left\".",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 283,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 283,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included.",
+   "cancellation": "Free cancellation before 30 Dec 2026",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 72,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 25
+  },
+  "parking": "Free parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "17:00-22:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/415738094.jpg?k=d4331642cd970c4fa72aa0efde5692b23bcf45787cdc3c46df203bd4b3da0aaa",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480005862.jpg?k=04493fb5b3684bb2523dfe4ac8afba5cb526251ff1166af6243978e3cac7027f",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480005859.jpg?k=31761264d8507b7e5155810089cde95a1cb9e071ea6e4658fd6b97dfec622d8f",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/480005778.jpg?k=3c1f72bbeba3d2965d973f25de6bd598d2db7f4b65ab454b9c93f2829a7e5af7",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/454682646.jpg?k=e0b84751d987dddcd85e996457441c1a5880a30f14b5875ed7d717760c16d845",
+    "credit": "B&B Martinushoeve via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8432093,
+    "lng": 3.6047055,
+    "note": "Town hall, tapestry museum and cafés.",
+    "newYear": null,
+    "driveMin": 7,
+    "distanceKm": 5.5
+   },
+   {
+    "name": "Oude Kwaremont",
+    "type": "viewpoint",
+    "lat": 50.7819489,
+    "lng": 3.5260403,
+    "note": "The famous cobbled climb and its village.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 5.9
+   },
+   {
+    "name": "Ghent",
+    "type": "town",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Register the car for the low-emission zone first.",
+    "newYear": null,
+    "driveMin": 33,
+    "distanceKm": 33.3
+   },
+   {
+    "name": "Tournai",
+    "type": "town",
+    "lat": 50.6064788,
+    "lng": 3.3888574,
+    "note": "Cathedral city across the language border.",
+    "newYear": null,
+    "driveMin": 40,
+    "distanceKm": 34.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Oudenaarde Markt brasseries",
+    "driveMin": null,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "A quiet farmhouse New Year, with Oudenaarde's square for dinner.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 7.5,
+   "nye": 6.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/b-b-martinushoeve.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ },
+ {
+  "id": "de-stuifduinen-wetteren",
+  "name": "B&B De Stuifduinen",
+  "unitName": "Deluxe Double Room with Bath",
+  "country": "BE",
+  "region": "East Flanders",
+  "locality": "Wetteren, near Ghent",
+  "lat": 51.00873,
+  "lng": 3.91074,
+  "coordsPrecision": "property pin",
+  "type": "Garden suite B&B",
+  "primaryCategory": "spa-wellness",
+  "tags": [
+   "bathtub",
+   "kitchenette",
+   "balcony",
+   "near Ghent",
+   "air conditioning"
+  ],
+  "distinctive": "A balcony room with its own bath and kitchenette, twenty minutes from the centre of Ghent.",
+  "summary": "A modern B&B room with a bath, private kitchenette, balcony and garden view in a quiet town on the Scheldt. The practical way to do Ghent on New Year's Eve: stay outside the low-emission zone and go in for the evening.",
+  "whyGo": [
+   "A bath of your own",
+   "Kitchenette and balcony",
+   "Booking.com 9.5",
+   "Ghent within twenty minutes"
+  ],
+  "drawbacks": [
+   "Only 51 reviews",
+   "Non-refundable",
+   "Suburban setting, not countryside",
+   "Breakfast £25 extra for two nights",
+   "Check-in from 17:00"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/b-amp-b-de-stuifduinen.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Deluxe Double Room with Bath\" at £276 (or £301 with breakfast).",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 276,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 276,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included (£301 with breakfast).",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.5,
+   "scale": 10,
+   "count": 51,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom with bath",
+   "bathtub": true,
+   "shower": "Not stated",
+   "heating": "Heating and air conditioning",
+   "kitchen": "Private kitchenette",
+   "sizeSqm": 20
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Self-contained room with balcony",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "In-room bath. No hot tub or sauna."
+  },
+  "checkIn": "17:00-22:00",
+  "checkOut": "10:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/363114352.jpg?k=bbf96f4b79067b60e24e54c06435f8e0e2550627b3e069a3ef212fa370bcd397",
+    "credit": "B&B De Stuifduinen via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-de-stuifduinen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/379353759.jpg?k=b6509d84a5b7c3cb199b71d1cbf44d864f723e2c350ea0e23a40d576dd909dbc",
+    "credit": "B&B De Stuifduinen via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-de-stuifduinen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/379353758.jpg?k=390db01e646c1f74da6e6663cb7504dcee7112e4d137c1e21e296283c7922803",
+    "credit": "B&B De Stuifduinen via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-de-stuifduinen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/397866075.jpg?k=b033de76a6351dc861940f1ee3e7d6f92e072bfbba062d6e1c537560002d8e14",
+    "credit": "B&B De Stuifduinen via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-de-stuifduinen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/925795930.jpg?k=0e20d83a48742b25a8296225c94e33e7026fe123b462f3d327d64d3a3a5c3f0e",
+    "credit": "B&B De Stuifduinen via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-de-stuifduinen.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ghent",
+    "type": "town",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Quays, castle and winter festival. Register the car for the low-emission zone or park outside it.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 22.3
+   },
+   {
+    "name": "Laarne Castle",
+    "type": "historic",
+    "lat": 51.0279888,
+    "lng": 3.8386502,
+    "note": "Moated castle. Check winter opening.",
+    "newYear": null,
+    "driveMin": 14,
+    "distanceKm": 7.7
+   },
+   {
+    "name": "Dendermonde",
+    "type": "town",
+    "lat": 51.031021,
+    "lng": 4.0980729,
+    "note": "Small Scheldt town with a belfry.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 15.8
+   },
+   {
+    "name": "Aalst",
+    "type": "town",
+    "lat": 50.9381962,
+    "lng": 4.0392695,
+    "note": "Market square and belfry.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 17.5
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Ghent Patershol and Korenmarkt restaurants",
+    "driveMin": null,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Ghent usually marks midnight on the water; whether there is a public show this year was not confirmed.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "A Ghent display for 31 Dec 2026 was not confirmed. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 6,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/b-amp-b-de-stuifduinen.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ },
+ {
+  "id": "villa-vauban-ypres",
+  "name": "Guesthouse Villa Vauban",
+  "unitName": "Double Room with Private Bathroom",
+  "country": "BE",
+  "region": "Westhoek, West Flanders",
+  "locality": "Ypres (Ieper)",
+  "lat": 50.8502,
+  "lng": 2.8925,
+  "coordsPrecision": "property pin",
+  "type": "Adults-only guesthouse",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "Ypres",
+   "adults only",
+   "garden view",
+   "walk to Menin Gate",
+   "short drive"
+  ],
+  "distinctive": "An adults-only villa beside the Vauban ramparts, a walk from the Menin Gate and the Cloth Hall.",
+  "summary": "A handsome guesthouse with large garden-view rooms, walk-in showers, minibar and a garden terrace, on the edge of Ypres's old town. The shortest continental drive in the collection.",
+  "whyGo": [
+   "Booking.com 9.6 from 149 reviews",
+   "Only about 1 h 15 from Calais",
+   "Large 36 m² room",
+   "The Last Post at the Menin Gate every evening at 20:00, including 31 Dec"
+  ],
+  "drawbacks": [
+   "Breakfast not included",
+   "A town stay, not a rural retreat",
+   "No bath or spa",
+   "A reflective, quiet town: no party atmosphere"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/villa-vauban.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed two \"Double Room with Private Bathroom\" types at £230 for the dates.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 230,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 230,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included.",
+   "cancellation": "Partially refundable; pay the property before arrival",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": 149,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": false,
+   "shower": "Walk-in shower",
+   "heating": "Heating",
+   "kitchen": "Coffee machine and minibar",
+   "sizeSqm": 36
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room in a small adults-only guesthouse",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "12:00-20:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486025368.jpg?k=219bb8f5fd55c6ec40e30201457cfe60e6fc1ceafc970c8caca71086bd98671e",
+    "credit": "Guesthouse Villa Vauban via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/villa-vauban.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947258823.jpg?k=66c6ef130984e9b858cd8a1bbf3272a90cc03fe9f95be546e23a6301a1a4bf0f",
+    "credit": "Guesthouse Villa Vauban via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/villa-vauban.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947263646.jpg?k=21ca8417509a7dd3d56a136886b5898680a103946eed5e05d5d20dab8f007e12",
+    "credit": "Guesthouse Villa Vauban via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/villa-vauban.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933025746.jpg?k=710fa7e43628166df2a745c57a33f9614535145f1a1ce98e4fad7ed1ac4e0b3a",
+    "credit": "Guesthouse Villa Vauban via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/villa-vauban.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933024060.jpg?k=c3f73a382f2a673c995ea07018d2093d7c0a857cc3b5422d57425741472d5273",
+    "credit": "Guesthouse Villa Vauban via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/villa-vauban.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Menin Gate",
+    "type": "historic",
+    "lat": 50.8520318,
+    "lng": 2.8912458,
+    "note": "Last Post ceremony every evening at 20:00.",
+    "newYear": null,
+    "driveMin": 1,
+    "distanceKm": 0.3
+   },
+   {
+    "name": "Ypres Grote Markt and Cloth Hall",
+    "type": "town",
+    "lat": 50.8512101,
+    "lng": 2.8862187,
+    "note": "Rebuilt medieval square and In Flanders Fields Museum. Check holiday hours.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.6
+   },
+   {
+    "name": "Kemmelberg",
+    "type": "viewpoint",
+    "lat": 50.7790139,
+    "lng": 2.8129826,
+    "note": "Wooded hill with views across Flanders.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 12.2
+   },
+   {
+    "name": "Poperinge",
+    "type": "town",
+    "lat": 50.8557772,
+    "lng": 2.726918,
+    "note": "Hop town with Talbot House.",
+    "newYear": null,
+    "driveMin": 17,
+    "distanceKm": 14.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "De Ruyffelaer",
+    "driveMin": null,
+    "note": "Traditional Flemish cooking.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "In 't Klein Stadhuis",
+    "driveMin": 3,
+    "note": "Brasserie on the Grote Markt.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.0
+   }
+  ],
+  "nye": {
+   "summary": "The Last Post at 20:00, dinner on the square and a walk on the ramparts at midnight.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": [
+    {
+     "name": "Last Post at the Menin Gate",
+     "status": "confirmed",
+     "detail": "Held every evening at 20:00 by the Last Post Association, all year.",
+     "source": "https://www.lastpost.be/en/home"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/villa-vauban.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ },
+ {
+  "id": "het-houten-paard-ypres",
+  "name": "Het Houten Paard",
+  "unitName": "Suite",
+  "country": "BE",
+  "region": "Westhoek, West Flanders",
+  "locality": "Ypres (Ieper)",
+  "lat": 50.84659,
+  "lng": 2.89094,
+  "coordsPrecision": "property pin",
+  "type": "Town-house suite",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "suite",
+   "under £200",
+   "Ypres",
+   "air conditioning",
+   "free parking"
+  ],
+  "distinctive": "A 45 m² suite in the old town of Ypres for £171, the cheapest stay across the Channel.",
+  "summary": "A large, air-conditioned suite a few minutes' walk from the Menin Gate and Grote Markt, with free parking. With the £109 ferry it brings a European New Year in at around £340 all in.",
+  "whyGo": [
+   "The best-value continental option found",
+   "A full 45 m² suite",
+   "Booking.com 9.3 from 175 reviews",
+   "Short drive from Calais"
+  ],
+  "drawbacks": [
+   "Check-in only from 18:00",
+   "Non-refundable",
+   "Breakfast not included",
+   "Functional rather than romantic interiors"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/het-houten-paard.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Suite\" at £171 for the dates.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 171,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 171,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included.",
+   "cancellation": "Non-refundable (a refundable rate was £184 until 29 Dec)",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.3,
+   "scale": 10,
+   "count": 175,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Heating and air conditioning",
+   "kitchen": "Coffee machine and kettle",
+   "sizeSqm": 45
+  },
+  "parking": "Free parking",
+  "privacy": "Private suite with private check-in",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "18:00-22:00",
+  "checkOut": "10:30",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23840210.jpg?k=19ef0cb5ea9fc6dbd974ac71402cc5c159b83a1b911c91cc9c38005a3e111a30",
+    "credit": "Het Houten Paard via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/het-houten-paard.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23840143.jpg?k=1b0d805ede49d523d84858d36d76d1050f25bdd94f1080292d95449400a860c3",
+    "credit": "Het Houten Paard via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/het-houten-paard.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23840258.jpg?k=3e1d19ab75e1eac6678bcf429bd3ef5ace1bea0f090fa677d591ace822350d5d",
+    "credit": "Het Houten Paard via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/het-houten-paard.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23840152.jpg?k=0833ca603774a2bcc4c450b6c6abb0fab407c5d13c10997adb2d6178c1e926b8",
+    "credit": "Het Houten Paard via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/het-houten-paard.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23840217.jpg?k=ddd346535678ff36ee9e5b212e5361e66f1946d4ae701a7b86044de2a715a06f",
+    "credit": "Het Houten Paard via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/het-houten-paard.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Menin Gate",
+    "type": "historic",
+    "lat": 50.8520318,
+    "lng": 2.8912458,
+    "note": "Last Post ceremony every evening at 20:00.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.8
+   },
+   {
+    "name": "Ypres Grote Markt and Cloth Hall",
+    "type": "town",
+    "lat": 50.8512101,
+    "lng": 2.8862187,
+    "note": "Check holiday hours for the museum.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.8
+   },
+   {
+    "name": "Tyne Cot Cemetery",
+    "type": "historic",
+    "lat": 50.8872105,
+    "lng": 2.9992284,
+    "note": "The largest Commonwealth war cemetery. Always open.",
+    "newYear": null,
+    "driveMin": 14,
+    "distanceKm": 11.2
+   },
+   {
+    "name": "Kemmelberg",
+    "type": "viewpoint",
+    "lat": 50.7790139,
+    "lng": 2.8129826,
+    "note": "Wooded hill with views across Flanders.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 10.5
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "De Ruyffelaer",
+    "driveMin": null,
+    "note": "Traditional Flemish cooking.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "In 't Klein Stadhuis",
+    "driveMin": 3,
+    "note": "Brasserie on the Grote Markt.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.0
+   }
+  ],
+  "nye": {
+   "summary": "The Last Post at 20:00, dinner on the square, midnight on the ramparts.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": [
+    {
+     "name": "Last Post at the Menin Gate",
+     "status": "confirmed",
+     "detail": "Held every evening at 20:00 by the Last Post Association, all year.",
+     "source": "https://www.lastpost.be/en/home"
+    }
+   ]
+  },
+  "assessment": {
+   "quality": 7,
+   "romance": 6.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/het-houten-paard.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ },
+ {
+  "id": "chateau-des-eglantines",
+  "name": "Le Château des Églantines",
+  "unitName": "Double Room with balcony",
+  "country": "BE",
+  "region": "Hainaut, Wallonia",
+  "locality": "Montigny-le-Tilleul, Sambre valley",
+  "lat": 50.38327,
+  "lng": 4.35913,
+  "coordsPrecision": "property pin",
+  "type": "Château B&B",
+  "primaryCategory": "chateaux-castles",
+  "tags": [
+   "château",
+   "hot tub",
+   "balcony",
+   "garden",
+   "free cancellation"
+  ],
+  "distinctive": "A small château B&B with a hot tub, balcony rooms and free cancellation, for £230.",
+  "summary": "A château-style house in gardens above the Sambre, with balcony rooms, a lounge and a hot tub listed among its facilities. Near the ruins of Aulne Abbey and the hill town of Thuin.",
+  "whyGo": [
+   "A château and a hot tub within the budget",
+   "Booking.com 9.2",
+   "Free parking",
+   "Aulne Abbey ruins ten minutes away"
+  ],
+  "drawbacks": [
+   "About 2 h 35 from Calais, so close to eight hours door to door",
+   "Edge of the Charleroi suburbs, not deep countryside",
+   "Hot tub is a shared house facility; charges and winter hours not confirmed",
+   "Free cancellation ended on 29 Dec",
+   "Only 83 reviews; breakfast extra"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/le-chateau-des-eglantines.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-28T16:40:00Z",
+   "evidence": "Booking.com rooms table listed \"Double Room with Private Bathroom\" at £230 with \"We have 1 left\".",
+   "unitsLeft": 1
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 230,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 230,
+   "verified": true,
+   "includes": "Taxes and charges. Breakfast not included.",
+   "cancellation": "Free cancellation before 29 Dec 2026",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 83,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (king)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not stated",
+   "heating": "Heating",
+   "kitchen": "Coffee machine",
+   "sizeSqm": 20
+  },
+  "parking": "Free private parking (garage listed)",
+  "privacy": "Room with balcony in a small château B&B",
+  "wellness": {
+   "hotTub": "Hot tub listed as a property facility (shared)",
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Whether the hot tub is free, bookable or open in winter was not confirmed."
+  },
+  "checkIn": "14:00-22:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104548582.jpg?k=57fc4bd84987f8711f98038e520009f2db3dcf580d72e61aeda0fd7f6ff20996",
+    "credit": "Le Château des Églantines via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/le-chateau-des-eglantines.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104548480.jpg?k=e6c08d345de6f8efeac8c56d2f96063bd79d2d6f2d4629110b1267c567cfc3bc",
+    "credit": "Le Château des Églantines via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/le-chateau-des-eglantines.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104548412.jpg?k=5d9809185ce157224fc86c6daece3332595806c2e3982a589429aeabbdd7da36",
+    "credit": "Le Château des Églantines via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/le-chateau-des-eglantines.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/102630862.jpg?k=bb28fa6ada3e3a22499f850b6a92a41f4034888573d8154fed05d999c9a34576",
+    "credit": "Le Château des Églantines via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/le-chateau-des-eglantines.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/102899106.jpg?k=b022677274adfaac85f5aae6e66bb8e5e7e766d58add8f7af1217d19c2a6f154",
+    "credit": "Le Château des Églantines via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/le-chateau-des-eglantines.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Aulne Abbey ruins",
+    "type": "historic",
+    "lat": 50.3656937,
+    "lng": 4.3313056,
+    "note": "Romantic Cistercian ruins by the Sambre. Check winter access.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 5.5
+   },
+   {
+    "name": "Thuin",
+    "type": "town",
+    "lat": 50.3397631,
+    "lng": 4.2868162,
+    "note": "Hilltop town with a UNESCO belfry and hanging gardens.",
+    "newYear": null,
+    "driveMin": 16,
+    "distanceKm": 11.2
+   },
+   {
+    "name": "Lacs de l'Eau d'Heure",
+    "type": "nature",
+    "lat": 50.1928533,
+    "lng": 4.3496418,
+    "note": "Belgium's largest lakes, for a New Year's Day walk.",
+    "newYear": null,
+    "driveMin": 36,
+    "distanceKm": 27.5
+   },
+   {
+    "name": "Charleroi",
+    "type": "town",
+    "lat": 50.4828562,
+    "lng": 4.55136,
+    "note": "Art Deco centre and museums.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 25.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Restaurants near Aulne Abbey and in Thuin",
+    "driveMin": null,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Champagne on the balcony of a château, with a soak if the hot tub is running.",
+   "fireworks": {
+    "status": "unverified",
+    "detail": "No confirmed display. Belgian fireworks rules are set by each municipality and many ban private fireworks outright. Do not bring any.",
+    "source": null
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 8,
+   "wellness": 6.5,
+   "area": 6.5,
+   "nye": 6.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/le-chateau-des-eglantines.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "belgium-lux"
+ }
+]

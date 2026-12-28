@@ -1,0 +1,1764 @@
+[
+  {
+    "id": "the-silo-cosy-camping-suffolk",
+    "name": "The Silo at Cosy Camping Suffolk",
+    "unitName": "The Silo (converted grain silo, sleeps 2)",
+    "country": "GB",
+    "region": "Suffolk coast and Deben estuary",
+    "locality": "Bucklesham, near Ipswich and Woodbridge, Suffolk",
+    "lat": 52.029,
+    "lng": 1.264,
+    "coordsPrecision": "approximate",
+    "type": "unusual",
+    "primaryCategory": "architectural-unusual",
+    "tags": [
+      "kitchen",
+      "firepit",
+      "unusual-building"
+    ],
+    "distinctive": "A round two-storey grain silo turned into a den for two, with a curved staircase up to a king-size bed under the conical roof.",
+    "summary": "A genuinely odd little building: kitchenette, table and en-suite shower on the ground floor, then a steep curved stair to a circular bedroom with a king bed and smart TV. Underfloor heating keeps it warm and there is a private firepit outside with logs supplied. It stands on a small, tidy glamping site rather than in splendid isolation, which is why it costs what it does.",
+    "whyGo": [
+      "By far the best value found on the specialist platforms: £270 all-in for both nights, about £295 with fuel",
+      "Only 78 miles / about 1h45 from Islington",
+      "Proper en-suite shower room, underfloor heating and king bed inside the silo itself",
+      "Woodbridge, Sutton Hoo, Pin Mill and the Deben pubs are all 10 to 20 minutes away"
+    ],
+    "drawbacks": [
+      "It is on a campsite with camping pods and tent pitches (17 pitches were also on sale for the dates), so not secluded and not a luxury setting",
+      "Steep curved staircase to the bedroom; no bath, no hot tub, no indoor fire",
+      "Non-refundable rate",
+      "The 5.0 review score is for the whole site on its booking engine, not the Silo alone",
+      "Interior is neat and comfortable rather than designer"
+    ],
+    "booking": {
+      "platform": "Direct (Cosy Camping Suffolk, hotels.uk.com booking engine)",
+      "url": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/",
+      "altUrls": [
+        "https://cosycampingsuffolk.co.uk/booking/",
+        "https://hostunusual.com/property/the-silo-at-cosy-camping/"
+      ]
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:40:47Z",
+      "evidence": "Operator's own booking engine (opened from the Silo page date picker) with 31 Dec 2026 to 2 Jan 2027, 2 adults: 'The Silo, 2 nights £280.00 £270.00, 2 Adults, En-suite Shower, Non-Refundable, Only One Left!' with a BOOK button. The rates grid on the Silo page also showed Thu 31 Dec £130 and Fri 1 Jan £140 as available.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 270,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 270,
+      "verified": true,
+      "includes": "Bed made up, towels, two nets of logs plus kindling for the private firepit",
+      "cancellation": "Non-refundable",
+      "deposit": null,
+      "notes": "Shown as £280 reduced to £270 for the two nights. Extra logs £5 a net. Return fuel about £25 (155 miles), so roughly £295 all-in. Booking step not opened, so any card fee is unknown."
+    },
+    "reviews": {
+      "score": 5.0,
+      "scale": 5,
+      "count": 349,
+      "source": "Verified reviews on the operator's booking engine (whole site, not the Silo alone)"
+    },
+    "room": {
+      "bed": "King (upstairs)",
+      "bathroom": "Private en-suite shower room on the ground floor",
+      "bathtub": false,
+      "shower": "En-suite shower with underfloor heating and heated towel rail",
+      "heating": "Underfloor heating",
+      "kitchen": "kitchenette (sink, fridge, microwave, air fryer, kettle, toaster; no hob listed)",
+      "sizeSqm": null
+    },
+    "parking": "Not stated for the Silo. It is a drive-in campsite (tent guests drive to their pitch), so on-site parking is expected but unconfirmed",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "none",
+      "notes": "Private outdoor firepit and seating area only; no hot tub or sauna."
+    },
+    "checkIn": null,
+    "checkOut": null,
+    "images": [
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/07/Outside-Area-of-Silo.jpg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/07/Outside-Silo.jpg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Up-the-stairs.jpeg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Curved-Staircase.jpeg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Dining-Area.jpg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Silo-Kitchen-Area.jpg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Silo-en-suite-with-shower.jpg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "url": "https://cosycampingsuffolk.co.uk/wp-content/uploads/2023/05/Entrance-to-Silo.jpeg",
+        "credit": "Cosy Camping Suffolk",
+        "sourceUrl": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Woodbridge",
+        "type": "town",
+        "lat": 52.0917,
+        "lng": 1.3186,
+        "driveMin": 11,
+        "distanceKm": 11.6,
+        "note": "Riverside market town with the Tide Mill, independent shops and good pubs",
+        "newYear": "Shops shut early on 31 Dec and most are closed 1 Jan; the quayside walk is always open"
+      },
+      {
+        "name": "Sutton Hoo (National Trust)",
+        "type": "attraction",
+        "lat": 52.0893,
+        "lng": 1.3385,
+        "driveMin": 20,
+        "distanceKm": 16.6,
+        "note": "Anglo-Saxon ship burial site with estate walks above the Deben",
+        "newYear": "New Year opening not checked; the National Trust usually opens grounds on 1 Jan but confirm before going"
+      },
+      {
+        "name": "Waldringfield and the River Deben",
+        "type": "walk",
+        "lat": 52.0518,
+        "lng": 1.329,
+        "driveMin": 8,
+        "distanceKm": 8.4,
+        "note": "Quiet estuary village for a river-wall walk ending at the Maybush",
+        "newYear": "Good New Year's Day walk; pub hours unconfirmed"
+      },
+      {
+        "name": "Pin Mill",
+        "type": "village",
+        "lat": 51.9966,
+        "lng": 1.211,
+        "driveMin": 19,
+        "distanceKm": 19.0,
+        "note": "Barges on the Orwell foreshore and the Butt and Oyster pub",
+        "newYear": "Walks unaffected; pub advertises food every day but New Year hours were not confirmed"
+      },
+      {
+        "name": "Felixstowe seafront",
+        "type": "nature",
+        "lat": 51.959,
+        "lng": 1.351,
+        "driveMin": 11,
+        "distanceKm": 11.6,
+        "note": "Winter promenade and beach huts for a blowy sea walk",
+        "newYear": "Open-air, fine on 1 Jan; cafes may be shut"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Maybush Inn, Waldringfield",
+        "driveMin": 8,
+        "note": "Riverside Deben Inns pub, linked from the site's own 'nearby' list",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.debeninns.co.uk/maybush/"
+      },
+      {
+        "name": "The Butt and Oyster, Pin Mill",
+        "driveMin": 19,
+        "note": "Classic Orwell-side pub; its site says food is served all day, every day, but nothing specific for 31 Dec",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.debeninns.co.uk/buttandoyster/"
+      },
+      {
+        "name": "The Shannon, Bucklesham",
+        "driveMin": 2,
+        "note": "Village pub named in the site's 'nearby' list; position approximate",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "A low-key New Year: book an early pub dinner by the Deben, then back to the Silo for a fire in your own firepit and midnight under a big Suffolk sky. No event on site that I could find.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public display found near Bucklesham or Woodbridge in a quick search.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 6.5,
+      "romance": 6.5,
+      "wellness": 2,
+      "area": 6.5,
+      "nye": 4
+    },
+    "sources": [
+      {
+        "label": "The Silo page (operator)",
+        "url": "https://cosycampingsuffolk.co.uk/camping-pods/the-silo/"
+      },
+      {
+        "label": "Host Unusual listing",
+        "url": "https://hostunusual.com/property/the-silo-at-cosy-camping/"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "42-church-street-ashbourne",
+    "name": "42 Church Street (Pegge's Almshouses)",
+    "unitName": "Whole house: one-bedroom almshouse for two",
+    "country": "GB",
+    "region": "Peak District (southern edge)",
+    "locality": "Ashbourne, Derbyshire",
+    "lat": 53.01584,
+    "lng": -1.736253,
+    "coordsPrecision": "exact",
+    "type": "cottage",
+    "primaryCategory": "architectural-unusual",
+    "tags": [
+      "historic",
+      "design",
+      "kitchen",
+      "village"
+    ],
+    "distinctive": "A Grade II* almshouse of 1669 on Ashbourne's finest street, restored as a boutique hideaway for two, with a triangular door into the bedroom.",
+    "summary": "Sandstone outside, oak beams and leather Chesterfields inside, with a king bed in Egyptian cotton, robes, a walk-in rain shower and a very good TV and sound set-up for a night in. Two front doors, one to the kitchen and one to the lounge, are part of the charm. Ashbourne's restaurants and pubs are a short walk and Dovedale is a quarter of an hour away.",
+    "whyGo": [
+      "The strongest interior of anything still available on the specialist platforms: real history, done with taste",
+      "Walk to dinner and pubs in Ashbourne, so nobody has to drive on New Year's Eve",
+      "Dovedale, Ilam, Tissington and Carsington Water within 20 minutes for a New Year's Day walk",
+      "Perfect 5.0 from its Coolstays reviews, owner-managed"
+    ],
+    "drawbacks": [
+      "£440 is above the usual ceiling for this distance (146 miles, about 3 hours), so marked stretch; all-in with fuel is about £487",
+      "Only 6 reviews so far",
+      "Electric stove, not a real fire; no bath, hot tub or sauna",
+      "Parking is one allocated space about 150 yards away, not at the door",
+      "Bathroom is downstairs and the bedroom is reached by stairs and a low, quirky door",
+      "In a town street, not secluded countryside"
+    ],
+    "booking": {
+      "platform": "Coolstays",
+      "url": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:32:00Z",
+      "evidence": "Coolstays property page with 31 Dec 2026 to 2 Jan 2027 and 2 guests pre-filled showed '£440 for 2 nights', 'Minimum stay for this property is 2 nights' and a 'Book online now' control. Time is approximate to a few minutes.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 440,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 440,
+      "verified": true,
+      "includes": "Linen, towels, robes, welcome pack of local produce, WiFi, allocated parking space",
+      "cancellation": null,
+      "deposit": null,
+      "notes": "New Year rate; the standard two-night price is £360. Page says the price excludes optional extras and any refundable damage deposit (amount not shown). Return fuel about £47 (292 miles)."
+    },
+    "reviews": {
+      "score": 5.0,
+      "scale": 5,
+      "count": 6,
+      "source": "Coolstays"
+    },
+    "room": {
+      "bed": "King",
+      "bathroom": "Private bathroom on the ground floor",
+      "bathtub": false,
+      "shower": "Walk-in rain shower",
+      "heating": "Electric stove in the lounge; main heating system not stated in the part of the listing I read",
+      "kitchen": "Full kitchen",
+      "sizeSqm": null
+    },
+    "parking": "One free allocated off-road space about 150 yards from the house; public parking nearby",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "electric",
+      "notes": "No spa facilities. Electric stove for atmosphere."
+    },
+    "checkIn": null,
+    "checkOut": null,
+    "images": [
+      {
+        "url": "https://img.coolstays.com/343567.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/343574.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/343582.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/343578.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/343579.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/343580.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/343571.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/343566.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Dovedale stepping stones",
+        "type": "walk",
+        "lat": 53.059,
+        "lng": -1.776,
+        "driveMin": 16,
+        "distanceKm": 10.1,
+        "note": "The classic limestone dale walk under Thorpe Cloud",
+        "newYear": "A favourite New Year's Day walk, so the car park fills early; go first thing"
+      },
+      {
+        "name": "Tissington",
+        "type": "village",
+        "lat": 53.068,
+        "lng": -1.74,
+        "driveMin": 8,
+        "distanceKm": 6.5,
+        "note": "Estate village with a Jacobean hall and the Tissington Trail",
+        "newYear": "Village and trail are always walkable; hall and tearoom likely closed"
+      },
+      {
+        "name": "Ilam Park (National Trust)",
+        "type": "nature",
+        "lat": 53.054,
+        "lng": -1.805,
+        "driveMin": 17,
+        "distanceKm": 12.4,
+        "note": "Parkland by the River Manifold with views to Thorpe Cloud",
+        "newYear": "Grounds are open-access; tearoom hours over New Year not checked"
+      },
+      {
+        "name": "Carsington Water",
+        "type": "nature",
+        "lat": 53.06,
+        "lng": -1.628,
+        "driveMin": 16,
+        "distanceKm": 11.2,
+        "note": "Easy lakeside paths and birdwatching",
+        "newYear": "Paths open; visitor centre hours not checked"
+      },
+      {
+        "name": "Chatsworth House",
+        "type": "attraction",
+        "lat": 53.227,
+        "lng": -1.611,
+        "driveMin": 36,
+        "distanceKm": 33.2,
+        "note": "The great Derbyshire house and its park",
+        "newYear": "House opening over New Year not checked; the park is free to walk"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Stepping Stones, Ashbourne",
+        "driveMin": 4,
+        "note": "Pub-restaurant on the edge of town advertising New Year's Eve dinner and New Year's Day lunch for 2026; table availability not checked",
+        "nyeStatus": "confirmed-open",
+        "source": "https://www.steppingstonespub.co.uk/new-year"
+      },
+      {
+        "name": "Ashbourne town-centre restaurants and pubs",
+        "driveMin": 0,
+        "note": "Several within a few minutes' walk of Church Street; individual New Year's Eve sittings were not checked. OpenTable keeps a list of places taking New Year's Eve bookings around Ashbourne",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.opentable.co.uk/events/new-years-eve/region/ashbourne"
+      }
+    ],
+    "nye": {
+      "summary": "Dinner in town on foot, then back through the almshouse door for champagne on the Chesterfield, or stay in entirely and cook. A civilised, cosy New Year rather than a spectacular one.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public New Year's Eve display found for Ashbourne.",
+        "source": null
+      },
+      "events": [
+        {
+          "name": "New Year's Eve dinner at The Stepping Stones",
+          "status": "confirmed",
+          "detail": "Advertised for New Year's Eve 2026 with New Year's Day lunch; needs booking and may be full.",
+          "source": "https://www.steppingstonespub.co.uk/new-year"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 8.5,
+      "romance": 8.5,
+      "wellness": 2.5,
+      "area": 8.5,
+      "nye": 6.5
+    },
+    "sources": [
+      {
+        "label": "Coolstays listing",
+        "url": "https://www.coolstays.com/property/42-church-street/30162?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      }
+    ],
+    "stretch": true
+  },
+  {
+    "id": "the-playhouse-rye",
+    "name": "The Playhouse, Rye",
+    "unitName": "Whole house: one-bedroom converted building for two",
+    "country": "GB",
+    "region": "East Sussex coast (1066 Country)",
+    "locality": "Rye, East Sussex",
+    "lat": 50.95101,
+    "lng": 0.73323,
+    "coordsPrecision": "exact",
+    "type": "unusual",
+    "primaryCategory": "village-retreats",
+    "tags": [
+      "design",
+      "historic",
+      "village",
+      "kitchen",
+      "dog-friendly",
+      "sea"
+    ],
+    "distinctive": "A former industrial building down a passage off Rye High Street, with a double-height living room, huge factory windows and a pink glass chandelier.",
+    "summary": "Exposed brick, timber beams and playful vintage art, a Chesterfield in front of a bioethanol fire, and a bespoke staircase up to a king bed under the rafters. There is a small courtyard garden and medieval Rye starts at the end of the passage, with Camber Sands eight minutes away by car.",
+    "whyGo": [
+      "Characterful, design-led interior in one of the prettiest small towns in the South East",
+      "Everything on foot: the Mermaid, the George and Rye's pubs and restaurants are minutes away",
+      "Camber Sands, Rye Harbour reserve and Winchelsea for New Year's Day walks",
+      "Only 70 miles from Islington"
+    ],
+    "drawbacks": [
+      "£490 is over the usual ceiling for this distance, so marked stretch; about £513 with fuel, plus any parking",
+      "Parking is not mentioned on the listing: assume a public car park in Rye and check with the agent before booking",
+      "Only one review on Coolstays",
+      "The big windows in the living areas have no curtains or blinds",
+      "Bioethanol fire rather than a log burner; shower only; no hot tub",
+      "Town-centre setting, not secluded"
+    ],
+    "booking": {
+      "platform": "Coolstays (managed by Camber Holiday Cottages)",
+      "url": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:33:00Z",
+      "evidence": "Coolstays property page with 31 Dec 2026 to 2 Jan 2027 and 2 guests pre-filled showed '£490 for 2 nights', 'Minimum stay for this property is 2 nights' and a 'Book online now' control. Time is approximate to a few minutes.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 490,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": null,
+      "total": 490,
+      "verified": true,
+      "includes": "Linen and bath towels, WiFi",
+      "cancellation": null,
+      "deposit": null,
+      "notes": "Page says the price excludes optional extras (dogs £25 each) and any refundable damage deposit. The listing says check-in days are usually Monday, Wednesday and Friday, yet it priced a Thursday 31 Dec arrival and offered online booking. Parking cost unknown. Return fuel about £23 (141 miles)."
+    },
+    "reviews": {
+      "score": 5.0,
+      "scale": 5,
+      "count": 1,
+      "source": "Coolstays"
+    },
+    "room": {
+      "bed": "King",
+      "bathroom": "Private bathroom across the landing from the bedroom",
+      "bathtub": false,
+      "shower": "Large walk-in rainfall shower",
+      "heating": "Heating listed, plus smokeless bioethanol fire (system not specified)",
+      "kitchen": "Full kitchen",
+      "sizeSqm": null
+    },
+    "parking": "Not stated on the listing; no private space evident. Public car parks in Rye (unverified)",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "open-fire",
+      "notes": "The fire is a smokeless bioethanol burner, not wood. No spa facilities."
+    },
+    "checkIn": null,
+    "checkOut": null,
+    "images": [
+      {
+        "url": "https://img.coolstays.com/155860.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/155851.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/155850.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/155859.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/155854.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/155855.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/155858.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      },
+      {
+        "url": "https://img.coolstays.com/155856.jpg",
+        "credit": "Coolstays listing",
+        "sourceUrl": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Camber Sands",
+        "type": "nature",
+        "lat": 50.933,
+        "lng": 0.797,
+        "driveMin": 8,
+        "distanceKm": 7.1,
+        "note": "Miles of dune-backed sand for a winter beach walk",
+        "newYear": "At its best on a cold New Year's Day; beach cafes may be shut"
+      },
+      {
+        "name": "Rye Harbour Nature Reserve",
+        "type": "nature",
+        "lat": 50.937,
+        "lng": 0.764,
+        "driveMin": 4,
+        "distanceKm": 3.6,
+        "note": "Shingle, saltmarsh and the red-roofed hut, with a level path to the sea",
+        "newYear": "Paths always open; Discovery Centre hours not checked"
+      },
+      {
+        "name": "Winchelsea",
+        "type": "village",
+        "lat": 50.924,
+        "lng": 0.709,
+        "driveMin": 6,
+        "distanceKm": 4.3,
+        "note": "Tiny hilltop medieval town with a ruined church and views over the marsh",
+        "newYear": "A quiet wander any day"
+      },
+      {
+        "name": "Dungeness",
+        "type": "nature",
+        "lat": 50.914,
+        "lng": 0.965,
+        "driveMin": 30,
+        "distanceKm": 22.7,
+        "note": "The strange shingle headland with lighthouses and Derek Jarman's garden",
+        "newYear": "Open landscape, good on 1 Jan; little will be open to eat"
+      },
+      {
+        "name": "Bodiam Castle (National Trust)",
+        "type": "castle",
+        "lat": 51.002,
+        "lng": 0.543,
+        "driveMin": 34,
+        "distanceKm": 23.0,
+        "note": "Moated 14th-century castle",
+        "newYear": "New Year opening not checked"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Mermaid Inn, Rye",
+        "driveMin": 0,
+        "note": "Famous medieval inn a few minutes' walk away. It sells a New Year's Eve 2026 dinner-and-stay package from £275 per person; whether non-residents can dine that night is not confirmed",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.mermaidinn.com/breaks/new-years-eve/"
+      },
+      {
+        "name": "The George in Rye",
+        "driveMin": 0,
+        "note": "High Street hotel with restaurant and bar, moments from the house; New Year's Eve arrangements not checked",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "The Standard Inn, Rye",
+        "driveMin": 0,
+        "note": "Old pub on The Mint, short walk; New Year's Eve arrangements not checked",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Rye's cobbled streets and old inns make a fine setting for a New Year's Eve on foot: early dinner or drinks in town, then home to the fire. Book a table first, as Rye is small and fills up.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "Rye's big fireworks are on Bonfire night in November; no New Year's Eve display found.",
+        "source": null
+      },
+      "events": [
+        {
+          "name": "New Year's Eve at The Mermaid Inn",
+          "status": "unverified",
+          "detail": "Fine-dining and overnight package advertised for New Year's Eve 2026; open to non-residents unconfirmed.",
+          "source": "https://www.mermaidinn.com/breaks/new-years-eve/"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 8,
+      "romance": 8,
+      "wellness": 2,
+      "area": 8.5,
+      "nye": 6.5
+    },
+    "sources": [
+      {
+        "label": "Coolstays listing",
+        "url": "https://www.coolstays.com/property/the-playhouse-rye/23536?checkin=2026-12-31&checkout=2027-01-02&guests=2"
+      }
+    ],
+    "stretch": true
+  },
+  {
+    "id": "the-stables-at-early-autumn-sevenoaks",
+    "name": "The Stables at Early Autumn",
+    "unitName": "The Stables (ref UK39233), one-bedroom stable conversion for two",
+    "country": "GB",
+    "region": "Kent Downs",
+    "locality": "Near Otford and Sevenoaks, Kent",
+    "lat": 51.329733,
+    "lng": 0.233731,
+    "coordsPrecision": "approximate",
+    "type": "barn",
+    "primaryCategory": "countryside-cottages",
+    "tags": [
+      "wood-burner",
+      "kitchen",
+      "secluded"
+    ],
+    "distinctive": "A single-storey stable conversion for two with a wood burner and veranda, behind electric gates in the Kent Downs, an hour from Islington.",
+    "summary": "A tidy little ground-floor conversion in the grounds of the owners' house: living room with a wood burner, kitchen with breakfast bar, double bedroom and a large walk-in shower. The lanes around it are quiet North Downs country, with Otford, Shoreham and Knole all close by. Nothing flashy, but it is cosy, private enough and very near.",
+    "whyGo": [
+      "Closest verified option: 29 miles, about an hour, so almost no fuel cost (about £332 all-in)",
+      "Real wood burner for the evening",
+      "Rated 5 out of 5 by guests and in the agency's Luxury collection",
+      "The Bull at Otford, 8 minutes away, has a ticketed New Year's Eve dinner"
+    ],
+    "drawbacks": [
+      "Standard double (4ft 6in) bed, not a king",
+      "In the owners' grounds with a shared garden, so not fully secluded",
+      "No hot tub, bath or view to speak of; a comfortable cottage rather than an occasion",
+      "Number of guest reviews behind the 5/5 rating was not shown",
+      "10:00 check-out",
+      "Agency booking: any booking fee or extras added at checkout were not seen"
+    ],
+    "booking": {
+      "platform": "Cottages.com",
+      "url": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:03Z",
+      "evidence": "Cottages.com property page for 31 Dec, 2 nights, 2 adults showed '31 Dec, 2 nights, £323', 'Good news - your exact dates are available!' and a 'Book it' button.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 323,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 323,
+      "verified": true,
+      "includes": "LPG central heating, electricity, bed linen, towels, WiFi, welcome pack",
+      "cancellation": null,
+      "deposit": null,
+      "notes": "Price as shown on the property page; the booking flow was not opened, so a booking fee or optional extras may be added. Return fuel about £9 (57 miles)."
+    },
+    "reviews": {
+      "score": 5,
+      "scale": 5,
+      "count": null,
+      "source": "Cottages.com guest rating"
+    },
+    "room": {
+      "bed": "Double (4ft 6in)",
+      "bathroom": "Private shower room",
+      "bathtub": false,
+      "shower": "Large walk-in shower",
+      "heating": "LPG central heating plus wood burner",
+      "kitchen": "Full kitchen",
+      "sizeSqm": null
+    },
+    "parking": "Private off-road parking for one car in front of The Stables, behind electric gates",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "wood-burner",
+      "notes": "No spa facilities. Whether logs are supplied is not stated."
+    },
+    "checkIn": "After 15:00",
+    "checkOut": "Before 10:00",
+    "images": [
+      {
+        "url": "https://img.chooseacottage.co.uk/property/110/1200/11095750.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/110/1200/11095751.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/110/1200/11095752.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/110/1200/11095753.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/110/1200/11095754.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Knole (National Trust)",
+        "type": "attraction",
+        "lat": 51.266,
+        "lng": 0.205,
+        "driveMin": 20,
+        "distanceKm": 10.6,
+        "note": "Medieval deer park and vast Tudor house on the edge of Sevenoaks",
+        "newYear": "The deer park is the draw in winter; house and New Year opening not checked"
+      },
+      {
+        "name": "Shoreham village",
+        "type": "village",
+        "lat": 51.333,
+        "lng": 0.179,
+        "driveMin": 12,
+        "distanceKm": 5.7,
+        "note": "Darent Valley village with river walks and old pubs",
+        "newYear": "Good for a New Year's Day walk; pub hours not checked"
+      },
+      {
+        "name": "Eynsford and Lullingstone",
+        "type": "walk",
+        "lat": 51.364,
+        "lng": 0.196,
+        "driveMin": 17,
+        "distanceKm": 7.3,
+        "note": "Ford, viaduct, Roman villa and country park",
+        "newYear": "Country park paths open; villa and castle likely closed"
+      },
+      {
+        "name": "Ightham Mote (National Trust)",
+        "type": "attraction",
+        "lat": 51.2585,
+        "lng": 0.27,
+        "driveMin": 22,
+        "distanceKm": 13.0,
+        "note": "Moated medieval manor in a wooded valley",
+        "newYear": "New Year opening not checked; estate walks are open"
+      },
+      {
+        "name": "Chartwell (National Trust)",
+        "type": "attraction",
+        "lat": 51.244,
+        "lng": 0.083,
+        "driveMin": 26,
+        "distanceKm": 18.0,
+        "note": "Churchill's home, with Weald views from the garden",
+        "newYear": "House closed in winter; garden opening over New Year not checked"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Bull, Otford",
+        "driveMin": 8,
+        "note": "Village pub holding 'New Year's Eve: The Bull Goes Wild', a three-course set menu at £59 per person, booking required; availability not checked",
+        "nyeStatus": "confirmed-open",
+        "source": "https://www.thebull-otford.co.uk/events/nye-2026-the-bull-goes-wild"
+      },
+      {
+        "name": "Pubs in Shoreham village",
+        "driveMin": 12,
+        "note": "Several traditional pubs in the Darent Valley; New Year's Eve arrangements not checked",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Either a taxi or a designated driver to the Bull's themed dinner in Otford, or a quiet night in with the wood burner and something good to cook. Easy, low-stress and close to home.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public display found nearby. Do not assume fireworks are allowed in the owners' grounds.",
+        "source": null
+      },
+      "events": [
+        {
+          "name": "New Year's Eve: The Bull Goes Wild (The Bull, Otford)",
+          "status": "confirmed",
+          "detail": "Western-themed evening with a three-course set menu, £59 per person, booking required.",
+          "source": "https://www.thebull-otford.co.uk/events/nye-2026-the-bull-goes-wild"
+        }
+      ]
+    },
+    "assessment": {
+      "quality": 7,
+      "romance": 6.5,
+      "wellness": 2,
+      "area": 7,
+      "nye": 5.5
+    },
+    "sources": [
+      {
+        "label": "Cottages.com listing",
+        "url": "https://www.cottages.com/cottages/the-stables-at-early-autumn-uk39233?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "hares-rest-shepherds-hut-ellesmere",
+    "name": "Hare's Rest",
+    "unitName": "Hare's Rest shepherd's hut (ref UK49522), sleeps 2",
+    "country": "GB",
+    "region": "Shropshire lakeland and Welsh border",
+    "locality": "Near Ellesmere, Shropshire",
+    "lat": 52.90655,
+    "lng": -2.817019,
+    "coordsPrecision": "approximate",
+    "type": "unusual",
+    "primaryCategory": "hidden-gems",
+    "tags": [
+      "secluded",
+      "river",
+      "kitchen"
+    ],
+    "distinctive": "A shepherd's hut for two in its own enclosed garden beside the Llangollen Canal, with an en-suite shower room and a firepit.",
+    "summary": "A proper little hut on a working farm, set in a private lawned garden with long views and narrowboats sliding past on the canal. Inside is a double bed, a small kitchen area and its own shower room, with electric central heating. Outside there is a courtyard, wrought-iron furniture and a firepit with wood provided.",
+    "whyGo": [
+      "Private garden with canal towpath walks from the gate",
+      "En-suite shower and toilet inside the hut, and central heating, so it works in winter",
+      "£301 for both nights; about £356 with fuel",
+      "Llangollen, Pontcysyllte Aqueduct and Chirk Castle are half an hour west"
+    ],
+    "drawbacks": [
+      "172 miles and about 3.5 hours each way, a long drive for a small hut",
+      "Compact: kitchen area has a microwave and fridge only, no hob or oven",
+      "Standard double bed; no indoor fire, bath or hot tub",
+      "On a working farm; number of guest reviews behind the 5/5 rating was not shown",
+      "Quiet area with little happening on New Year's Eve",
+      "10:00 check-out; any agency booking fee at checkout was not seen"
+    ],
+    "booking": {
+      "platform": "Cottages.com",
+      "url": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:45:56Z",
+      "evidence": "Cottages.com property page for 31 Dec, 2 nights, 2 adults showed '31 Dec, 2 nights, £301', 'Good news - your exact dates are available!' and a 'Book it' button.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 301,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 301,
+      "verified": true,
+      "includes": "Electric central heating, electricity, bed linen, towels, WiFi, welcome pack, wood for the firepit",
+      "cancellation": null,
+      "deposit": null,
+      "notes": "Price as shown on the property page; the booking flow was not opened, so a booking fee or optional extras may be added. Return fuel about £55 (344 miles)."
+    },
+    "reviews": {
+      "score": 5,
+      "scale": 5,
+      "count": null,
+      "source": "Cottages.com guest rating"
+    },
+    "room": {
+      "bed": "Double (4ft 6in)",
+      "bathroom": "Private shower room inside the hut",
+      "bathtub": false,
+      "shower": "Cubicle shower",
+      "heating": "Electric central heating",
+      "kitchen": "kitchenette (microwave and fridge)",
+      "sizeSqm": null
+    },
+    "parking": "Private parking for one car on site",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "none",
+      "notes": "Outdoor firepit with wood provided; no spa facilities."
+    },
+    "checkIn": "After 15:00",
+    "checkOut": "Before 10:00",
+    "images": [
+      {
+        "url": "https://img.chooseacottage.co.uk/property/115/1200/11524839.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/115/1200/11524841.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/115/1200/11524842.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/115/1200/11524843.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      },
+      {
+        "url": "https://img.chooseacottage.co.uk/property/115/1200/11524844.jpg",
+        "credit": "Cottages.com listing",
+        "sourceUrl": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Ellesmere and The Mere",
+        "type": "town",
+        "lat": 52.908,
+        "lng": -2.89,
+        "driveMin": 8,
+        "distanceKm": 6.3,
+        "note": "Small market town beside a large glacial lake with a waterside promenade",
+        "newYear": "Lakeside walk is always open; shops closed 1 Jan"
+      },
+      {
+        "name": "Pontcysyllte Aqueduct",
+        "type": "attraction",
+        "lat": 52.9705,
+        "lng": -3.0878,
+        "driveMin": 32,
+        "distanceKm": 26.2,
+        "note": "Telford's World Heritage aqueduct, walkable 38 metres above the Dee",
+        "newYear": "Open to walk across at any time; cafes may be shut"
+      },
+      {
+        "name": "Llangollen",
+        "type": "town",
+        "lat": 52.97,
+        "lng": -3.17,
+        "driveMin": 36,
+        "distanceKm": 31.5,
+        "note": "Dee valley town with riverside walks and Castell Dinas Bran above",
+        "newYear": "Lively over New Year, though opening hours vary"
+      },
+      {
+        "name": "Chirk Castle (National Trust)",
+        "type": "castle",
+        "lat": 52.935,
+        "lng": -3.089,
+        "driveMin": 37,
+        "distanceKm": 26.5,
+        "note": "Marcher fortress with parkland",
+        "newYear": "New Year opening not checked"
+      },
+      {
+        "name": "Shrewsbury",
+        "type": "town",
+        "lat": 52.7073,
+        "lng": -2.7553,
+        "driveMin": 30,
+        "distanceKm": 27.2,
+        "note": "Tudor streets inside a loop of the Severn",
+        "newYear": "Shops closed 1 Jan; good for a wander and lunch if booked"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Pubs and restaurants in Ellesmere",
+        "driveMin": 8,
+        "note": "Nearest choice of places to eat; none checked for 31 Dec",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "The Highwayman, Oswestry",
+        "driveMin": 23,
+        "note": "Advertises New Year's Eve dinner and New Year's Day lunch for 2026; table availability not checked. Drive time is to Oswestry, pub position approximate",
+        "nyeStatus": "confirmed-open",
+        "source": "https://www.highwaymanpub.co.uk/new-year"
+      }
+    ],
+    "nye": {
+      "summary": "A very private, quiet New Year: firepit, stars and the canal. Bring supper with you, since the hut has only a microwave, or book dinner in Ellesmere or Oswestry and drive back.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public display found nearby; working farm, so do not plan your own.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 6.5,
+      "romance": 7,
+      "wellness": 2,
+      "area": 6.5,
+      "nye": 3.5
+    },
+    "sources": [
+      {
+        "label": "Cottages.com listing",
+        "url": "https://www.cottages.com/cottages/hares-rest-uk49522?adult=2&child=0&infant=0&pets=0&nights=2&start=31-12-2026"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "maroon-fairground-wagon-coppins-farm",
+    "name": "Maroon Fairground Wagon, Coppins Farm",
+    "unitName": "Maroon Fairground Wagon (sleeps 4: double bedroom plus bunk room)",
+    "country": "GB",
+    "region": "Stour Valley, Suffolk and Essex border",
+    "locality": "Alphamstone, near Bures and Sudbury",
+    "lat": 51.9853,
+    "lng": 0.7352,
+    "coordsPrecision": "approximate",
+    "type": "unusual",
+    "primaryCategory": "architectural-unusual",
+    "tags": [
+      "historic",
+      "kitchen",
+      "dog-friendly",
+      "secluded"
+    ],
+    "distinctive": "A restored showman's living wagon with a fortune-teller's table, on a farm where shire horses wander over and badgers come out at dusk.",
+    "summary": "A long maroon fairground wagon with a double bedroom at one end, a bunk room at the other, and a lounge, kitchen and bathroom with bath and flushing loo in between. It sits in its own little garden among the farm buildings at Coppins Farm, in Constable country an hour and a half from London. Charming and eccentric, with some rough edges left on purpose.",
+    "whyGo": [
+      "The only Canopy & Stars place in range with exactly these two nights free: £285 total, no booking fees",
+      "Real bathroom inside the wagon, with a bath as well as a shower",
+      "62 miles, under an hour and a half; about £305 with fuel",
+      "Sudbury, Lavenham, Long Melford and three country pubs within 20 minutes"
+    ],
+    "drawbacks": [
+      "Rustic rather than polished, and set up as much for families as couples",
+      "Heated by electric heaters only, with no stove or fire; a wagon may feel cool in a hard frost",
+      "Sits among working farm buildings, with two other lets on the farm",
+      "Limited mobile signal and no WiFi in the wagon",
+      "No shop in the village, so bring provisions",
+      "I could not find a review score on the listing, so guest feedback is unverified"
+    ],
+    "booking": {
+      "platform": "Canopy & Stars",
+      "url": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2",
+      "altUrls": []
+    },
+    "availability": {
+      "status": "verified",
+      "checkedAt": "2026-12-28T16:46:35Z",
+      "evidence": "Canopy & Stars property page with 31 Dec, 2 nights, 2 adults showed 'Booking summary: Check-in Thurs 31 December 2026, Check-out Sat 02 January 2027, Price £285.00, total price, no hidden booking fees', with details and payment on the next step.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 285,
+      "cleaningFee": 0,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": 0,
+      "total": 285,
+      "verified": true,
+      "includes": "Bed linen and towels; basics such as tea, coffee and cooking oil",
+      "cancellation": null,
+      "deposit": null,
+      "notes": "Three nights (31 Dec to 3 Jan) were £345. Pets £25 each per stay. Return fuel about £20 (123 miles)."
+    },
+    "reviews": {
+      "score": null,
+      "scale": null,
+      "count": null,
+      "source": "Canopy & Stars (no score found on the listing)"
+    },
+    "room": {
+      "bed": "Double (plus a separate bunk room)",
+      "bathroom": "Private bathroom inside the wagon with flushing toilet",
+      "bathtub": true,
+      "shower": "Shower",
+      "heating": "Electric heaters",
+      "kitchen": "Full kitchen (electric hob and oven)",
+      "sizeSqm": null
+    },
+    "parking": "Park in the farmyard marked by the railway carriage, near the wagon",
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "none",
+      "notes": "No spa facilities and no fire."
+    },
+    "checkIn": "From 14:30",
+    "checkOut": "By 10:30",
+    "images": [
+      {
+        "url": "https://www.canopyandstars.co.uk/var/self_catering_site/storage/images/canopy-and-stars/britain/england/suffolk/coppins-farm/maroon-fairground-wagon/maroon-fairground-wagon-gallery/exterior-of-maroon-fairground-wagon-at-coppins-farm-in-suffolk/192255983-3-eng-GB/exterior-of-maroon-fairground-wagon-at-coppins-farm-in-suffolk_cs_large_gallery_preview.jpg",
+        "credit": "Canopy & Stars listing",
+        "sourceUrl": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      },
+      {
+        "url": "https://www.canopyandstars.co.uk/var/self_catering_site/storage/images/canopy-and-stars/britain/england/suffolk/coppins-farm/maroon-fairground-wagon/maroon-fairground-wagon-gallery/main-cabin/198892928-1-eng-GB/main-cabin_cs_large_gallery_preview.jpg",
+        "credit": "Canopy & Stars listing",
+        "sourceUrl": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      },
+      {
+        "url": "https://www.canopyandstars.co.uk/var/self_catering_site/storage/images/canopy-and-stars/britain/england/suffolk/coppins-farm/maroon-fairground-wagon/maroon-fairground-wagon-gallery/living-area/198892922-1-eng-GB/living-area_cs_large_gallery_preview.jpg",
+        "credit": "Canopy & Stars listing",
+        "sourceUrl": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      },
+      {
+        "url": "https://www.canopyandstars.co.uk/var/self_catering_site/storage/images/canopy-and-stars/britain/england/suffolk/coppins-farm/maroon-fairground-wagon/maroon-fairground-wagon-gallery/bed/198892904-1-eng-GB/bed_cs_large_gallery_preview.jpg",
+        "credit": "Canopy & Stars listing",
+        "sourceUrl": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      },
+      {
+        "url": "https://www.canopyandstars.co.uk/var/self_catering_site/storage/images/canopy-and-stars/britain/england/suffolk/coppins-farm/maroon-fairground-wagon/maroon-fairground-wagon-gallery/kitchen/198892916-1-eng-GB/kitchen_cs_large_gallery_preview.jpg",
+        "credit": "Canopy & Stars listing",
+        "sourceUrl": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      },
+      {
+        "url": "https://www.canopyandstars.co.uk/var/self_catering_site/storage/images/canopy-and-stars/britain/england/suffolk/coppins-farm/maroon-fairground-wagon/maroon-fairground-wagon-gallery/bunk-beds/198892898-1-eng-GB/bunk-beds_cs_large_gallery_preview.jpg",
+        "credit": "Canopy & Stars listing",
+        "sourceUrl": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      },
+      {
+        "url": "https://www.canopyandstars.co.uk/var/self_catering_site/storage/images/canopy-and-stars/britain/england/suffolk/coppins-farm/maroon-fairground-wagon/maroon-fairground-wagon-gallery/wensleydale-sheep/192289293-1-eng-GB/wensleydale-sheep_cs_large_gallery_preview.jpg",
+        "credit": "Canopy & Stars listing",
+        "sourceUrl": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Sudbury",
+        "type": "town",
+        "lat": 52.039,
+        "lng": 0.731,
+        "driveMin": 9,
+        "distanceKm": 8.7,
+        "note": "Gainsborough's home town, with water meadows by the Stour",
+        "newYear": "Meadow walks always open; Gainsborough's House New Year hours not checked"
+      },
+      {
+        "name": "Long Melford",
+        "type": "village",
+        "lat": 52.074,
+        "lng": 0.718,
+        "driveMin": 17,
+        "distanceKm": 17.2,
+        "note": "Long antique-shop high street, great church and two Tudor halls",
+        "newYear": "Shops closed 1 Jan; nice for a stroll and a pub"
+      },
+      {
+        "name": "Lavenham",
+        "type": "village",
+        "lat": 52.109,
+        "lng": 0.796,
+        "driveMin": 20,
+        "distanceKm": 19.5,
+        "note": "England's best-preserved medieval wool town, all crooked timber frames",
+        "newYear": "Quiet and atmospheric on New Year's Day; book ahead for lunch"
+      },
+      {
+        "name": "Flatford and Dedham Vale",
+        "type": "walk",
+        "lat": 51.9597,
+        "lng": 1.0215,
+        "driveMin": 29,
+        "distanceKm": 28.0,
+        "note": "Constable's mill and riverside paths to Dedham",
+        "newYear": "Paths open; tearoom and exhibition likely closed"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "The Lamarsh Lion, Lamarsh",
+        "driveMin": 2,
+        "note": "14th-century community-owned pub about a mile away, walkable in 20 minutes; New Year's Eve arrangements not checked",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      },
+      {
+        "name": "The Henny Swan, Great Henny",
+        "driveMin": 3,
+        "note": "Riverside pub-restaurant on the Stour; booking advised. Nothing specific for 31 Dec found",
+        "nyeStatus": "unconfirmed",
+        "source": "https://www.thehennyswan.co.uk/"
+      },
+      {
+        "name": "The Kings Head, Pebmarsh",
+        "driveMin": 3,
+        "note": "Village pub two miles away, closed Mondays; New Year's Eve arrangements not checked",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Walk across the fields to the Lamarsh Lion if it is open, then back to the wagon to wait up for the badgers. Private and peaceful, more storybook than glamorous.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public display found nearby; farm animals on site, so fireworks would not be appropriate.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 5.5,
+      "romance": 5.5,
+      "wellness": 1,
+      "area": 7,
+      "nye": 4
+    },
+    "sources": [
+      {
+        "label": "Canopy & Stars listing",
+        "url": "https://www.canopyandstars.co.uk/britain/england/suffolk/coppins-farm/maroon-fairground-wagon?check_in_date=2026-12-31&nights=2&adults=2"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "rowden-mill-station-parcel-office",
+    "name": "Rowden Mill Station",
+    "unitName": "The Parcel Office (studio for two)",
+    "country": "GB",
+    "region": "Herefordshire",
+    "locality": "Bredenbury, near Bromyard, Herefordshire",
+    "lat": 52.214,
+    "lng": -2.563,
+    "coordsPrecision": "approximate",
+    "type": "unusual",
+    "primaryCategory": "architectural-unusual",
+    "tags": [
+      "historic",
+      "wood-burner",
+      "kitchen",
+      "secluded"
+    ],
+    "distinctive": "The parcel office of a preserved Victorian country railway station, now a studio for two with a wood burner and a projector home cinema.",
+    "summary": "A self-contained studio on the platform of a lovingly kept disused station: double bed, sofa, wood-burning stove that the owners light before you arrive on cold days, en-suite shower room, kitchenette and a big-screen home cinema. Sliding doors open straight onto the platform with views across rolling hills.",
+    "whyGo": [
+      "A one-off setting with real romance: your own station platform and a fire already lit",
+      "Wood burner with winter logs included, plus a proper home cinema for the night in",
+      "The owners' homepage is advertising last-minute New Year's Eve availability",
+      "Three nights cost £375, which is still inside the budget even with fuel"
+    ],
+    "drawbacks": [
+      "NOT bookable online for exactly 31 Dec to 2 Jan: the calendar only allows arrival on Wed 30 Dec, minimum 3 nights (to 2 Jan)",
+      "You would either go a day early or pay for 30 Dec and arrive on the 31st; ask the owners whether a two-night stay from the 31st is possible",
+      "153 miles, about 3 hours 20 each way",
+      "Studio layout with a standard double bed; no hot tub or bath",
+      "Review score not gathered; other units on the station may be occupied"
+    ],
+    "booking": {
+      "platform": "Direct (Bookalet calendar)",
+      "url": "https://www.rowdenmillstation.uk/parcel-office-sleeps-2",
+      "altUrls": [
+        "https://www.rowdenmillstation.uk/parcel-office",
+        "https://hostunusual.com/property/rowden-mill-station-building-and-parcel-office/"
+      ]
+    },
+    "availability": {
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-28T16:44:00Z",
+      "evidence": "Owner's live calendar: 31 Dec, 1 Jan and 2 Jan all show as free, but 31 Dec is not selectable as an arrival day. Selecting Wed 30 Dec offers '3 Nights (£375.00)' (30 Dec to 2 Jan) as the shortest stay. The GWR Brake Van for two shows the same pattern. Homepage banner reads 'LAST MINUTE - New Year's Eve Availability'.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": 375,
+      "cleaningFee": null,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": null,
+      "total": 375,
+      "verified": false,
+      "includes": "Wood and kindling over winter",
+      "cancellation": null,
+      "deposit": null,
+      "notes": "£375 is the THREE-night price for 30 Dec to 2 Jan, the shortest stay the calendar offers. No two-night price for 31 Dec to 2 Jan exists online. Return fuel about £49 (307 miles)."
+    },
+    "reviews": {
+      "score": null,
+      "scale": null,
+      "count": null,
+      "source": null
+    },
+    "room": {
+      "bed": "Double",
+      "bathroom": "Private en-suite shower room",
+      "bathtub": false,
+      "shower": "Shower",
+      "heating": "Wood-burning stove (other heating not stated)",
+      "kitchen": "kitchenette (two-ring gas hob, fridge, microwave)",
+      "sizeSqm": null
+    },
+    "parking": null,
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "wood-burner",
+      "notes": "No spa facilities."
+    },
+    "checkIn": null,
+    "checkOut": null,
+    "images": [
+      {
+        "url": "https://le-cdn.website-editor.net/s/717b2a1730714a58b42c6a3a031d168e/dms3rep/multi/opt/2+Parcel+Office+sunny+platform+view-1920w.jpg",
+        "credit": "Rowden Mill Station",
+        "sourceUrl": "https://www.rowdenmillstation.uk/parcel-office"
+      },
+      {
+        "url": "https://le-cdn.website-editor.net/s/717b2a1730714a58b42c6a3a031d168e/dms3rep/multi/opt/2-Parcel-Office-posters-and-new-table-59a9dd8c-1920w.jpg",
+        "credit": "Rowden Mill Station",
+        "sourceUrl": "https://www.rowdenmillstation.uk/parcel-office"
+      },
+      {
+        "url": "https://le-cdn.website-editor.net/s/717b2a1730714a58b42c6a3a031d168e/dms3rep/multi/opt/lamps+lit-1920w.jpeg",
+        "credit": "Rowden Mill Station",
+        "sourceUrl": "https://www.rowdenmillstation.uk/parcel-office"
+      },
+      {
+        "url": "https://le-cdn.website-editor.net/s/717b2a1730714a58b42c6a3a031d168e/dms3rep/multi/opt/homecinema8-1920w.JPG",
+        "credit": "Rowden Mill Station",
+        "sourceUrl": "https://www.rowdenmillstation.uk/parcel-office"
+      },
+      {
+        "url": "https://le-cdn.website-editor.net/s/717b2a1730714a58b42c6a3a031d168e/dms3rep/multi/opt/2+Parcel+Office+bistro+set+view-1920w.jpg",
+        "credit": "Rowden Mill Station",
+        "sourceUrl": "https://www.rowdenmillstation.uk/parcel-office"
+      },
+      {
+        "url": "https://le-cdn.website-editor.net/s/717b2a1730714a58b42c6a3a031d168e/dms3rep/multi/opt/20261025_135411-1920w.jpg",
+        "credit": "Rowden Mill Station",
+        "sourceUrl": "https://www.rowdenmillstation.uk/parcel-office"
+      },
+      {
+        "url": "https://le-cdn.website-editor.net/s/717b2a1730714a58b42c6a3a031d168e/dms3rep/multi/opt/2+Parcel+Office+towards+station+view-1920w.jpg",
+        "credit": "Rowden Mill Station",
+        "sourceUrl": "https://www.rowdenmillstation.uk/parcel-office"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Bromyard",
+        "type": "town",
+        "lat": 52.19,
+        "lng": -2.508,
+        "driveMin": 9,
+        "distanceKm": 7.4,
+        "note": "Small hilltop market town with black-and-white buildings",
+        "newYear": "Shops closed 1 Jan; pubs likely open"
+      },
+      {
+        "name": "Brockhampton Estate (National Trust)",
+        "type": "attraction",
+        "lat": 52.201,
+        "lng": -2.457,
+        "driveMin": 20,
+        "distanceKm": 12.4,
+        "note": "Moated medieval manor in orchards and woodland, with waymarked walks",
+        "newYear": "New Year opening not checked; estate walks are the point in winter"
+      },
+      {
+        "name": "Ludlow",
+        "type": "town",
+        "lat": 52.368,
+        "lng": -2.718,
+        "driveMin": 29,
+        "distanceKm": 30.7,
+        "note": "Castle, market square and some of the best food in the Marches",
+        "newYear": "Castle and many restaurants shut 1 Jan; lovely to walk"
+      },
+      {
+        "name": "Malvern Hills (British Camp)",
+        "type": "viewpoint",
+        "lat": 52.059,
+        "lng": -2.35,
+        "driveMin": 30,
+        "distanceKm": 31.6,
+        "note": "Iron Age hillfort ridge with huge views both ways",
+        "newYear": "A classic New Year's Day walk; car park busy by late morning"
+      },
+      {
+        "name": "Hereford Cathedral",
+        "type": "attraction",
+        "lat": 52.054,
+        "lng": -2.716,
+        "driveMin": 32,
+        "distanceKm": 28.8,
+        "note": "Home of the Mappa Mundi and Chained Library",
+        "newYear": "Exhibition hours over New Year not checked"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Pubs in Bromyard",
+        "driveMin": 9,
+        "note": "Nearest places to eat; none checked for 31 Dec",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Fire lit, film on the big screen and a bottle on the platform at midnight: about as private as New Year gets. Bring food or book in Bromyard.",
+      "fireworks": {
+        "status": "none-known",
+        "detail": "No public display found nearby.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 7,
+      "romance": 7.5,
+      "wellness": 1.5,
+      "area": 6.5,
+      "nye": 3
+    },
+    "sources": [
+      {
+        "label": "Rowden Mill Station, Parcel Office",
+        "url": "https://www.rowdenmillstation.uk/parcel-office"
+      },
+      {
+        "label": "Owner's booking page",
+        "url": "https://www.rowdenmillstation.uk/parcel-office-sleeps-2"
+      }
+    ],
+    "stretch": false
+  },
+  {
+    "id": "the-windmill-blackthorn-hill",
+    "name": "The Windmill Blackthorn Hill",
+    "unitName": "Whole windmill (two en-suite doubles, exclusive use)",
+    "country": "GB",
+    "region": "Oxfordshire",
+    "locality": "Blackthorn Hill, near Bicester, Oxfordshire",
+    "lat": 51.879,
+    "lng": -1.109,
+    "coordsPrecision": "approximate",
+    "type": "mill",
+    "primaryCategory": "architectural-unusual",
+    "tags": [
+      "historic",
+      "design",
+      "kitchen",
+      "secluded"
+    ],
+    "distinctive": "An 18th-century Grade II listed windmill tower with a glazed sky lounge at the top giving 360-degree views over open country.",
+    "summary": "An adults-only restored windmill: you enter from a roof garden, climb past two en-suite double bedrooms and a kitchen, and end in a sky lounge with sofas, a big screen and sunsets all round. The owners say it scores 4.97 on Airbnb and 9.8 on Booking.com. It is just 55 miles from Islington.",
+    "whyGo": [
+      "The most memorable building in this whole search, and squarely a windmill conversion",
+      "Sky lounge for midnight: any fireworks for miles around would be visible from the top",
+      "Under an hour and a half from Islington",
+      "The owners' calendar shows it free from 31 Dec through 7 Jan"
+    ],
+    "drawbacks": [
+      "NOT confirmed for 31 Dec to 2 Jan: the owners state a three-night minimum over bank holidays, and I could not get the booking widget to show a price",
+      "Likely over budget: Host Unusual quotes from £235 a night midweek, so three New Year nights could be £700 or more; there is a reduced rate for two guests",
+      "Lots of stairs",
+      "No hot tub, sauna or fire mentioned",
+      "Scores quoted are the owners' own claims; I did not open the Airbnb or Booking.com listings"
+    ],
+    "booking": {
+      "platform": "Direct (SuperControl)",
+      "url": "https://www.thewindmillblackthornhill.co.uk/Book-online/",
+      "altUrls": [
+        "https://hostunusual.com/property/the-windmill-blackthorn-hill/"
+      ]
+    },
+    "availability": {
+      "status": "unconfirmed",
+      "checkedAt": "2026-12-28T16:42:00Z",
+      "evidence": "Owner's SuperControl calendar shows 31 Dec 2026 to 7 Jan 2027 as 'available / check-in' (28 to 30 Dec booked). Selecting 31 Dec opens a booking box for arrival Thu 31 December 2026, but the length-of-stay list would not load, so no price was seen. The page states 'Three-night minimum stay applies over bank holidays'.",
+      "unitsLeft": 1
+    },
+    "price": {
+      "currency": "GBP",
+      "accommodation": null,
+      "cleaningFee": null,
+      "touristTax": 0,
+      "mandatoryExtras": [],
+      "parkingFee": null,
+      "total": null,
+      "verified": false,
+      "includes": "Welcome basics, coffee pods, toiletries",
+      "cancellation": "Free cancellation up to 14 days before arrival, so effectively non-refundable now",
+      "deposit": "Full payment at booking when arrival is within 30 days",
+      "notes": "No price obtained for these dates. Guide only: Host Unusual lists it 'from £235/night mid week'. Probably a three-night minimum (31 Dec to 3 Jan). The owners say booking direct avoids prices about 20% higher on Airbnb and Booking.com."
+    },
+    "reviews": {
+      "score": 9.8,
+      "scale": 10,
+      "count": null,
+      "source": "Booking.com score as quoted on the owners' website (not independently checked)"
+    },
+    "room": {
+      "bed": "Double",
+      "bathroom": "Private en-suite to each bedroom",
+      "bathtub": null,
+      "shower": null,
+      "heating": "Not specified; bedrooms described as kept cosy and warm",
+      "kitchen": "Full kitchen",
+      "sizeSqm": null
+    },
+    "parking": null,
+    "privacy": "entire-place",
+    "wellness": {
+      "hotTub": "none",
+      "sauna": "none",
+      "pool": "none",
+      "spa": null,
+      "included": true,
+      "extraCharges": null,
+      "openOverNewYear": "unconfirmed",
+      "fireplace": "none",
+      "notes": "No spa facilities mentioned."
+    },
+    "checkIn": "From 16:00",
+    "checkOut": "By 11:00",
+    "images": [
+      {
+        "url": "https://www.thewindmillblackthornhill.co.uk/gallery_gen/a8e67c1859a85a14831260a685492bf9_2800x1866_fit.jpg",
+        "credit": "The Windmill Blackthorn Hill",
+        "sourceUrl": "https://www.thewindmillblackthornhill.co.uk/"
+      },
+      {
+        "url": "https://www.thewindmillblackthornhill.co.uk/gallery_gen/649774f9571379a0f4cdeef0540bb602_2800x1866_fit.jpg",
+        "credit": "The Windmill Blackthorn Hill",
+        "sourceUrl": "https://www.thewindmillblackthornhill.co.uk/"
+      },
+      {
+        "url": "https://www.thewindmillblackthornhill.co.uk/gallery_gen/072abf657d476e670b107ec07db186c5_2800x1866_fit.jpg",
+        "credit": "The Windmill Blackthorn Hill",
+        "sourceUrl": "https://www.thewindmillblackthornhill.co.uk/"
+      },
+      {
+        "url": "https://www.thewindmillblackthornhill.co.uk/gallery_gen/3abda6c966323349d867400981102bd6_2800x1866_fit.jpg",
+        "credit": "The Windmill Blackthorn Hill",
+        "sourceUrl": "https://www.thewindmillblackthornhill.co.uk/"
+      },
+      {
+        "url": "https://www.thewindmillblackthornhill.co.uk/gallery_gen/4838f5f12e774220890a2c5ca094d9f9_fit.jpg",
+        "credit": "The Windmill Blackthorn Hill",
+        "sourceUrl": "https://www.thewindmillblackthornhill.co.uk/"
+      },
+      {
+        "url": "https://www.thewindmillblackthornhill.co.uk/gallery_gen/e30d9a7c4d8d54b077aeb0d7d2dadc9e_fit.jpg",
+        "credit": "The Windmill Blackthorn Hill",
+        "sourceUrl": "https://www.thewindmillblackthornhill.co.uk/"
+      }
+    ],
+    "nearby": [
+      {
+        "name": "Bicester Village",
+        "type": "market",
+        "lat": 51.892,
+        "lng": -1.156,
+        "driveMin": 9,
+        "distanceKm": 5.2,
+        "note": "Designer outlet shopping",
+        "newYear": "Opening hours over New Year not checked; sales make it very busy"
+      },
+      {
+        "name": "Waddesdon Manor (National Trust)",
+        "type": "attraction",
+        "lat": 51.842,
+        "lng": -0.937,
+        "driveMin": 17,
+        "distanceKm": 15.0,
+        "note": "Rothschild chateau with winter light trail and grounds",
+        "newYear": "Christmas season dates and New Year opening not checked"
+      },
+      {
+        "name": "Oxford",
+        "type": "town",
+        "lat": 51.752,
+        "lng": -1.2577,
+        "driveMin": 25,
+        "distanceKm": 26.7,
+        "note": "Colleges, covered market and riverside walks",
+        "newYear": "Colleges and shops largely closed 1 Jan; fine for a walk and a pub"
+      },
+      {
+        "name": "Blenheim Palace",
+        "type": "attraction",
+        "lat": 51.841,
+        "lng": -1.361,
+        "driveMin": 25,
+        "distanceKm": 26.9,
+        "note": "Palace, park and winter illuminations",
+        "newYear": "New Year opening and trail dates not checked"
+      }
+    ],
+    "restaurants": [
+      {
+        "name": "Pubs and restaurants in Bicester and nearby villages",
+        "driveMin": 9,
+        "note": "None checked for 31 Dec",
+        "nyeStatus": "unconfirmed",
+        "source": null
+      }
+    ],
+    "nye": {
+      "summary": "Cook in, carry the champagne up to the sky lounge and watch midnight break out across Oxfordshire from the top of a windmill. Hard to beat if the price and the three-night rule can be made to work.",
+      "fireworks": {
+        "status": "possible",
+        "detail": "No specific display confirmed, but the 360-degree sky lounge would show any private or village fireworks for miles.",
+        "source": null
+      },
+      "events": []
+    },
+    "assessment": {
+      "quality": 9,
+      "romance": 9,
+      "wellness": 2,
+      "area": 6.5,
+      "nye": 6
+    },
+    "sources": [
+      {
+        "label": "Owner's website",
+        "url": "https://www.thewindmillblackthornhill.co.uk/"
+      },
+      {
+        "label": "Owner's booking page",
+        "url": "https://www.thewindmillblackthornhill.co.uk/Book-online/"
+      },
+      {
+        "label": "Host Unusual listing",
+        "url": "https://hostunusual.com/property/the-windmill-blackthorn-hill/"
+      }
+    ],
+    "stretch": true
+  }
+]

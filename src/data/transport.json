@@ -1,0 +1,524 @@
+{
+ "checkedAt": "2026-12-28T16:36:00Z",
+ "fx": {
+  "gbpToEur": 1.1971,
+  "asOf": "2026-12-28",
+  "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+ },
+ "fuel": {
+  "GB": {
+   "price": 1.483,
+   "currency": "GBP",
+   "asOf": "2026-12-21",
+   "source": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
+   "label": "UK average, unleaded"
+  },
+  "FR": {
+   "price": 1.934,
+   "currency": "EUR",
+   "asOf": "2026-12-21",
+   "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+   "label": "France"
+  },
+  "BE": {
+   "price": 1.692,
+   "currency": "EUR",
+   "asOf": "2026-12-21",
+   "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+   "label": "Belgium"
+  },
+  "NL": {
+   "price": 2.088,
+   "currency": "EUR",
+   "asOf": "2026-12-21",
+   "source": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+   "label": "Netherlands"
+  }
+ },
+ "vehicle": {
+  "model": "2021 Mercedes-Benz GLA 180 AMG Line, 1.3 petrol",
+  "defaultMpg": 36,
+  "wltpMpg": 42.2,
+  "tankLitres": 43,
+  "note": "36 mpg is our estimate: about 85% of the official 42.2 mpg, allowing for winter motorway driving with luggage."
+ },
+ "ukLegs": {
+  "dover": {
+   "out": {
+    "km": 128.0,
+    "miles": 79.5,
+    "min": 113,
+    "roads": [
+     "A12",
+     "A2",
+     "M2"
+    ],
+    "charged": [
+     "blackwall"
+    ]
+   },
+   "back": {
+    "km": 127.4,
+    "miles": 79.2,
+    "min": 110,
+    "roads": [
+     "A2",
+     "M2",
+     "A102"
+    ],
+    "charged": [
+     "blackwall"
+    ]
+   }
+  },
+  "folkestone": {
+   "out": {
+    "km": 112.1,
+    "miles": 69.7,
+    "min": 101,
+    "roads": [
+     "A12",
+     "A2",
+     "M2",
+     "M20"
+    ],
+    "charged": [
+     "blackwall"
+    ]
+   },
+   "back": {
+    "km": 116.1,
+    "miles": 72.1,
+    "min": 104,
+    "roads": [
+     "M20",
+     "M2",
+     "A2",
+     "A102"
+    ],
+    "charged": [
+     "blackwall"
+    ]
+   }
+  }
+ },
+ "crossings": [
+  {
+   "id": "irish-ferries-calais-0",
+   "operator": "Irish Ferries",
+   "mode": "ferry",
+   "label": "Irish Ferries, mid-morning",
+   "ukPort": "dover",
+   "euPort": "calais",
+   "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+   "euTerminal": "Calais (ferry port)",
+   "out": {
+    "depart": "10:15",
+    "arrive": "12:45"
+   },
+   "back": {
+    "depart": "15:55",
+    "arrive": "16:25"
+   },
+   "crossingMin": 90,
+   "checkInMin": 60,
+   "checkInNote": "Irish Ferries Dover-Calais route page (read 28 Dec 2026): check-in 1 hour before departure for a car (1 hour 30 for coaches). Its FAQ says that at Calais border control comes after check-in, so allow time for both, and to allow 'additional time' for EES without giving a figure. No recommended arrival figure is given. Port of Dover asks drivers to arrive no more than 2 hours before the sailing. Sources: https://www.irishferries.com/uk-en/routes-and-times/dover-calais/ , https://www.irishferries.com/uk-en/frequently-asked-questions/your-trip/Sailing-check-in/ , https://www.irishferries.com/uk-en/frequently-asked-questions/travelling-on-dover-calais/",
+   "disembarkMin": 15,
+   "price": 109.0,
+   "priceIsLive": true,
+   "ticketType": "Short Break",
+   "flexibility": "Short Break: promotional fare for return trips of 6 hours to 5 days. Changes cost £20 (EUR 25) per journey plus any fare difference, and the short-trip duration must still be met. On the day at Dover or Calais you may take one sailing before or after the booked one.",
+   "cancellation": "Non-refundable (100% cancellation fee). Full payment at booking.",
+   "source": "https://www.irishferries.com/uk-en/booking/step-2/",
+   "bookingUrl": "https://www.irishferries.com/uk-en/routes-and-times/dover-calais/",
+   "notes": ""
+  },
+  {
+   "id": "irish-ferries-calais-1",
+   "operator": "Irish Ferries",
+   "mode": "ferry",
+   "label": "Irish Ferries, early start",
+   "ukPort": "dover",
+   "euPort": "calais",
+   "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+   "euTerminal": "Calais (ferry port)",
+   "out": {
+    "depart": "07:50",
+    "arrive": "10:20"
+   },
+   "back": {
+    "depart": "15:55",
+    "arrive": "16:25"
+   },
+   "crossingMin": 90,
+   "checkInMin": 60,
+   "checkInNote": "Irish Ferries Dover-Calais route page (read 28 Dec 2026): check-in 1 hour before departure for a car (1 hour 30 for coaches). Its FAQ says that at Calais border control comes after check-in, so allow time for both, and to allow 'additional time' for EES without giving a figure. No recommended arrival figure is given. Port of Dover asks drivers to arrive no more than 2 hours before the sailing. Sources: https://www.irishferries.com/uk-en/routes-and-times/dover-calais/ , https://www.irishferries.com/uk-en/frequently-asked-questions/your-trip/Sailing-check-in/ , https://www.irishferries.com/uk-en/frequently-asked-questions/travelling-on-dover-calais/",
+   "disembarkMin": 15,
+   "price": 109.0,
+   "priceIsLive": true,
+   "ticketType": "Short Break",
+   "flexibility": "Short Break: promotional fare for return trips of 6 hours to 5 days. Changes cost £20 (EUR 25) per journey plus any fare difference, and the short-trip duration must still be met. On the day at Dover or Calais you may take one sailing before or after the booked one.",
+   "cancellation": "Non-refundable (100% cancellation fee). Full payment at booking.",
+   "source": "https://www.irishferries.com/uk-en/booking/step-2/",
+   "bookingUrl": "https://www.irishferries.com/uk-en/routes-and-times/dover-calais/",
+   "notes": ""
+  },
+  {
+   "id": "po-calais-0",
+   "operator": "P&O Ferries",
+   "mode": "ferry",
+   "label": "P&O, later return",
+   "ukPort": "dover",
+   "euPort": "calais",
+   "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+   "euTerminal": "Calais (ferry port)",
+   "out": {
+    "depart": "09:45",
+    "arrive": "12:20"
+   },
+   "back": {
+    "depart": "17:15",
+    "arrive": "17:50"
+   },
+   "crossingMin": 95,
+   "checkInMin": 90,
+   "checkInNote": "P&O's Dover-Calais route page contradicts itself (read 28 Dec 2026): the 'Travelling With Car/Motorbike' list says 'Check-in for the Dover to Calais route closes 90 minutes before departure', while the FAQ on the same page says check-in 'closes 60 minutes before your scheduled departure time if you are travelling with a vehicle'. 90 is recorded as the safe figure. P&O gives no recommended arrival figure, only 'plenty of time'; its EES page says to allow 'additional time' without a number. Port of Dover asks drivers to arrive no more than 2 hours before the sailing. Sources: https://www.poferries.com/en/routes/dover-to-calais , https://www.poferries.com/en/travel-information/ees , https://www.portofdover.com/ferry/travel-advice/getaway/",
+   "disembarkMin": 15,
+   "price": 160.5,
+   "priceIsLive": true,
+   "ticketType": "Standard",
+   "flexibility": "Standard: can travel within 4 hours either side of the booked time, subject to availability; other amendments incur a fee plus any fare difference.",
+   "cancellation": "Non-refundable.",
+   "source": "https://booking.poferries.com/",
+   "bookingUrl": "https://www.poferries.com/en/routes/dover-to-calais",
+   "notes": ""
+  },
+  {
+   "id": "dfds-calais-1",
+   "operator": "DFDS",
+   "mode": "ferry",
+   "label": "DFDS to Calais",
+   "ukPort": "dover",
+   "euPort": "calais",
+   "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+   "euTerminal": "Calais (ferry port)",
+   "out": {
+    "depart": "07:40",
+    "arrive": "10:20"
+   },
+   "back": {
+    "depart": "16:35",
+    "arrive": "17:15"
+   },
+   "crossingMin": 100,
+   "checkInMin": 60,
+   "checkInNote": "DFDS check-in page (undated, read 28 Dec 2026), both directions: 'Check in typically closes 60 minutes prior to the scheduled departure time. In high season we advise customers to allow 120 minutes before check in closes to pass through all controls.' Check-in and departure times are local. Port of Dover separately asks drivers to arrive no more than 2 hours before the sailing; the 120 here is that ceiling. Sources: https://www.dfds.com/en-gb/passenger-ferries/passenger-information/check-in-and-boarding and https://www.portofdover.com/ferry/travel-advice/getaway/",
+   "disembarkMin": 15,
+   "price": 192,
+   "priceIsLive": true,
+   "ticketType": "Economy",
+   "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+   "cancellation": "Non-refundable.",
+   "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais",
+   "bookingUrl": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais",
+   "notes": ""
+  },
+  {
+   "id": "dfds-dunkirk-0",
+   "operator": "DFDS",
+   "mode": "ferry",
+   "label": "DFDS to Dunkirk",
+   "ukPort": "dover",
+   "euPort": "dunkirk",
+   "ukTerminal": "Dover (Port of Dover, Eastern Docks)",
+   "euTerminal": "Dunkirk (Dunkerque ferry port, Loon-Plage)",
+   "out": {
+    "depart": "08:00",
+    "arrive": "11:00"
+   },
+   "back": {
+    "depart": "16:00",
+    "arrive": "17:00"
+   },
+   "crossingMin": 120,
+   "checkInMin": 60,
+   "checkInNote": "DFDS check-in page (undated, read 28 Dec 2026), both directions: 'Check in typically closes 60 minutes prior to the scheduled departure time. In high season we advise customers to allow 120 minutes before check in closes to pass through all controls.' Check-in and departure times are local. Port of Dover separately asks drivers to arrive no more than 2 hours before the sailing; the 120 here is that ceiling. Sources: https://www.dfds.com/en-gb/passenger-ferries/passenger-information/check-in-and-boarding and https://www.portofdover.com/ferry/travel-advice/getaway/",
+   "disembarkMin": 15,
+   "price": 192,
+   "priceIsLive": true,
+   "ticketType": "Economy",
+   "flexibility": "Economy: can travel on another available ferry up to 4 hours before or after the booked departure; other amendments for a fee.",
+   "cancellation": "Non-refundable.",
+   "source": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-calais",
+   "bookingUrl": "https://www.dfds.com/en-gb/passenger-ferries/ferry-crossings/ferries-to-france/dover-dunkirk",
+   "notes": ""
+  },
+  {
+   "id": "leshuttle-0",
+   "operator": "LeShuttle",
+   "mode": "train",
+   "label": "LeShuttle, saver",
+   "ukPort": "folkestone",
+   "euPort": "coquelles",
+   "ukTerminal": "Folkestone (Eurotunnel UK Terminal, M20 J11A)",
+   "euTerminal": "Calais (Coquelles)",
+   "out": {
+    "depart": "09:24",
+    "arrive": "10:59"
+   },
+   "back": {
+    "depart": "13:36",
+    "arrive": "13:11"
+   },
+   "crossingMin": 35,
+   "checkInMin": 60,
+   "checkInNote": "LeShuttle 'On the day' page (undated, read 28 Dec 2026): 'arrive at the terminal no more than 2 hours and no less than 1 hour before your booked departure time'; early access is not guaranteed. Boarding starts 25 minutes before departure. Advance Passenger Information must be completed for all passengers 24 hours before travel. The page gives no separate hard check-in cut-off, so 60 is the operator's stated minimum, not a verified gate-closing time. Source: https://www.leshuttle.com/uk-en/travelling-with-us/before-you-go/on-the-day",
+   "disembarkMin": 10,
+   "price": 415,
+   "priceIsLive": true,
+   "ticketType": "Short Stay Saver",
+   "flexibility": "Short Stay Saver: must be part of a return completed by midnight (local) on the 5th calendar day; date/time can be changed before departure for a fee (fare increase may apply; fee amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+   "cancellation": "Non-refundable.",
+   "source": "https://www.leshuttle.com/booking/outbound-ticket-types",
+   "bookingUrl": "https://www.leshuttle.com/",
+   "notes": ""
+  },
+  {
+   "id": "leshuttle-4",
+   "operator": "LeShuttle",
+   "mode": "train",
+   "label": "LeShuttle, early start",
+   "ukPort": "folkestone",
+   "euPort": "coquelles",
+   "ukTerminal": "Folkestone (Eurotunnel UK Terminal, M20 J11A)",
+   "euTerminal": "Calais (Coquelles)",
+   "out": {
+    "depart": "07:54",
+    "arrive": "09:29"
+   },
+   "back": {
+    "depart": "15:24",
+    "arrive": "14:59"
+   },
+   "crossingMin": 35,
+   "checkInMin": 60,
+   "checkInNote": "LeShuttle 'On the day' page (undated, read 28 Dec 2026): 'arrive at the terminal no more than 2 hours and no less than 1 hour before your booked departure time'; early access is not guaranteed. Boarding starts 25 minutes before departure. Advance Passenger Information must be completed for all passengers 24 hours before travel. The page gives no separate hard check-in cut-off, so 60 is the operator's stated minimum, not a verified gate-closing time. Source: https://www.leshuttle.com/uk-en/travelling-with-us/before-you-go/on-the-day",
+   "disembarkMin": 10,
+   "price": 448,
+   "priceIsLive": true,
+   "ticketType": "Standard",
+   "flexibility": "Standard: any duration; date/time can be changed for a fee (amount not shown at quote stage); can travel up to 1 hour after the booked time at no extra charge, subject to availability.",
+   "cancellation": "Non-refundable.",
+   "source": "https://www.leshuttle.com/booking/outbound-ticket-types",
+   "bookingUrl": "https://www.leshuttle.com/",
+   "notes": ""
+  }
+ ],
+ "ukCharges": {
+  "blackwall": {
+   "name": "Blackwall Tunnel",
+   "gbpEachWay": 4.2,
+   "verified": false,
+   "avoidable": true,
+   "altExtraMin": 15,
+   "note": "£4.20 without TfL Auto Pay, £1.55 off-peak with it. Reported by Auto Express, not re-read on TfL. Tower Bridge is free but adds roughly 10 to 20 minutes."
+  },
+  "m6toll": {
+   "name": "M6 Toll",
+   "gbpEachWay": 12.0,
+   "verified": true,
+   "avoidable": true,
+   "altExtraMin": 15,
+   "note": "Optional; the M6 is free."
+  }
+ },
+ "recommended": {
+  "cheapest": "irish-ferries-calais-0",
+  "fastest": "leshuttle-0",
+  "best": "irish-ferries-calais-0",
+  "why": {
+   "cheapestReturn": "Irish Ferries Short Break, Dover 10:15 (or 07:50) to Calais, back from Calais 15:55 on 2 Jan: £109.00 all-in, the cheapest return with a morning outbound and an afternoon return. P&O is close at £111.50 but only with a midday (12:00) return; its late-afternoon return makes £160.50. The absolute cheapest at any hour is P&O at £81.50 (03:30 out, 01:40 back), then Irish Ferries at £99.50 (00:20 out, 01:30 back).",
+   "fastestPractical": "LeShuttle is a 35-minute crossing from Folkestone, which is also a shorter drive than Dover. Short Stay Saver 09:24 out and 13:36 back is £415 (£425 with a 14:24 to 14:54 return; £454 on Standard for 15:24; £386 if you take the 07:54 out). It costs roughly four times the cheapest ferry because 2 Jan returns are heavily booked: the saver fare is sold out from 15:06 to 19:06 and many afternoon departures are sold out entirely.",
+   "bestOverall": "Lowest price for the times the couple want, with a 10:15 sailing that suits leaving home at about 07:00 and a 15:55 return landing at Dover at 16:25. Trade-offs: non-refundable, changes cost £20 per journey, only one sailing either side on the day, and the two evening sailings after 15:55 are already full, so there is no later fallback until 23:00. If a later return or more slack matters, P&O Standard 09:45 out / 17:15 back at £160.50 allows 4 hours either side; if speed matters most, LeShuttle from £415."
+  }
+ },
+ "rules": {
+  "lez": [
+   {
+    "zone": "France - Crit'Air sticker (all ZFE-m zones: Lille metropole, Rouen, Reims, Strasbourg, Greater Paris and others)",
+    "cost": "EUR 4.51-4.91 including postage for a foreign-registered vehicle (two official service-public pages disagree; the RAC quotes EUR 4.91; one guide reported EUR 5.11 in Nov 2026). Pay what the official site shows.",
+    "applies": "Only when driving on ordinary streets inside a zone: staying in or visiting central Lille, Rouen or Reims. Boulogne, Le Touquet, Montreuil, the Somme bay, Dieppe, Le Havre/Honfleur, Arras, Saint-Quentin, Laon, Epernay, Chalons, Charleville and Compiegne were not found to have an enforced zone. The repeal of the ZFE law was struck down by the Conseil constitutionnel on 21 May 2026, so the zones remain in force.",
+    "requirement": "A 2021 Euro 6d petrol car is Crit'Air 1, which is not restricted in any French zone. But every vehicle driving inside a ZFE, including foreign-registered ones, is supposed to display its Crit'Air sticker. The sticker can only be ordered on the official site certificat-air.gouv.fr (upload a scan of the V5C); ignore reseller sites charging EUR 20-40."
+   },
+   {
+    "zone": "Antwerp LEZ and Ghent LEZ (Flanders)",
+    "cost": "Free",
+    "applies": "Only when driving into central Antwerp (inside the R1 ring, plus part of Linkeroever) or central Ghent (inside the R40 inner ring). Motorways past both cities (E17, E40, R4, Antwerp R1 ring and the Kennedytunnel) are outside the zones - this last point is from general knowledge and was not re-verified today. Bruges has no LEZ.",
+    "requirement": "A Euro 6 petrol car is allowed, but EVERY foreign-registered vehicle except Dutch ones must be registered once, free of charge, even though it complies. Register online with a scan of the V5C. Ghent's city page says registration is possible up to and including the day after entering; entering before the confirmation arrives is at your own risk. One Flemish registration was reported to cover both cities (check on the form)."
+   },
+   {
+    "zone": "Brussels-Capital Region LEZ (all 19 communes; the R0 ring is outside)",
+    "cost": "Free",
+    "applies": "Only when leaving the R0 ring to drive into the Brussels region.",
+    "requirement": "Euro 6 petrol is allowed (from 1 Jan 2026 the bans reach Euro 5 diesel and Euro 2 petrol). Foreign-registered vehicles (except Dutch) must register once, free, at lez.brussels - a separate registration from Flanders."
+   },
+   {
+    "zone": "Wallonia",
+    "cost": "n/a",
+    "applies": "Never (Ardennes, Namur, Liege, Mons, Tournai all free to enter).",
+    "requirement": "None. The planned region-wide low-emission zone was repealed by the Walloon Parliament in April 2024; communes may create their own zones but none was found in force for cars."
+   },
+   {
+    "zone": "Dutch milieuzones (Maastricht, Breda, Tilburg, Eindhoven, Den Bosch, Rotterdam, Utrecht, Amsterdam and others)",
+    "cost": "n/a",
+    "applies": "Never for this car.",
+    "requirement": "None for a petrol car: the zones restrict only diesel vehicles. No sticker and no registration."
+   }
+  ],
+  "winter": [
+   {
+    "country": "United Kingdom (England and Wales)",
+    "winterTyres": "No requirement.",
+    "compulsoryKit": "None by law. Sensible: scraper, de-icer, screenwash, torch, warm clothes, phone charger."
+   },
+   {
+    "country": "France",
+    "winterTyres": "Not required anywhere on these routes. The Loi Montagne (winter tyres or chains, 1 Nov 2026 - 31 Mar 2027) applies only in designated communes of 34 mountain departements (Alps, Corsica, Massif Central, Jura, Pyrenees, Vosges). It does NOT cover Hauts-de-France, Normandy, Champagne or the French Ardennes.",
+    "compulsoryKit": "UK identifier (a 'UK' sticker, or number plates showing UK with the Union flag - GB or EU-star plates do not count); warning triangle; hi-vis vest reachable from the driver's seat (carry two); headlamp beam adjusted for driving on the right (deflector stickers, or the 'tourist/right-hand traffic' setting in the car's light menu if it has adaptive LED lamps - static LED units on many Mercedes need no change: check the handbook, not verified for this car); Crit'Air sticker when in a zone. Breathalyser: not legally required since 2020. Spare bulbs: recommended only. Devices or sat-nav layers that show speed-camera locations are illegal (up to EUR 1,500)."
+   },
+   {
+    "country": "Belgium",
+    "winterTyres": "No winter-tyre obligation.",
+    "compulsoryKit": "UK identifier, warning triangle, hi-vis vest (EUR 58 fine for not wearing one after a motorway breakdown), headlamp beam adjustment. First-aid kit and fire extinguisher are compulsory only for Belgian-registered cars."
+   },
+   {
+    "country": "Netherlands",
+    "winterTyres": "No winter-tyre obligation.",
+    "compulsoryKit": "UK identifier and headlamp beam adjustment. Warning triangle and hi-vis are recommended, not compulsory."
+   }
+  ],
+  "documents": [
+   "Full UK photocard driving licence for each driver. No International Driving Permit is needed in France, Belgium, the Netherlands, Germany or Luxembourg for a photocard licence (verified=false: from general GOV.UK guidance, not re-read today). Source: https://www.gov.uk/driving-abroad",
+   "Original V5C registration certificate (logbook), not a photocopy. Source: https://www.rac.co.uk/drive/travel/country/france/ (read 28 Dec 2026)",
+   "Motor insurance certificate. A green card is no longer required in the EU; check the policy gives fully comprehensive (not just third-party) cover abroad and that breakdown cover extends to Europe. Source: https://www.rac.co.uk/drive/travel/country/belgium/ (read 28 Dec 2026)",
+   "Passports: each must have been issued less than 10 years before the day of entry AND be valid for at least 3 months after the planned day of leaving the Schengen area (i.e. expiry after 2 April 2027 for a 2 January return). Source: https://www.gov.uk/foreign-travel-advice/france/entry-requirements (read 28 Dec 2026)",
+   "EES (EU Entry/Exit System): in operation (full roll-out April 2026). British travellers are registered - photo and fingerprints, no fee, record valid 3 years - at the French border controls in Dover or at the Folkestone LeShuttle terminal BEFORE leaving the UK, and checked out again in Calais on the way back. GOV.UK warns of longer waits. Whether car passengers are currently being put through the full biometric step at Dover/Folkestone is unclear (an August 2026 guide said it was still switched off for cars; France has suspended it at Dover during peak queues). Sources: https://www.gov.uk/foreign-travel-advice/france/entry-requirements ; https://www.getlinkgroup.com/en/our-group/eurotunnel/ees-at-eurotunnel-terminals/ ; https://blog.wego.com/dover-eurotunnel-ees-delays/ (secondary) - verified=false for current car-lane practice",
+   "ETIAS: NOT required. The EU travel authorisation is not yet in operation; launch is now expected in spring / Q2 2027. Nothing to apply or pay for; any site selling an 'ETIAS' now is not official. Source: https://www.connexionfrance.com/transport/etias-update-eu-travel-authorisation-scheme-set-to-launch-spring-2027/837708 (Dec 2026)",
+   "Border officers may ask for proof of accommodation, a return crossing booking, sufficient funds and travel insurance: carry the booking confirmations. Stay counts toward the 90-days-in-180 limit. Source: https://www.gov.uk/foreign-travel-advice/france/entry-requirements",
+   "UK identifier on the car: 'UK' sticker or UK-with-Union-flag number plates (GB stickers and EU/GB-euro plates are not valid). Source: https://www.rac.co.uk/drive/travel/country/france/",
+   "Recommended, not compulsory: UK Global Health Insurance Card (GHIC/EHIC) and travel insurance; crossing booking reference; the printed Crit'Air order email and Belgian LEZ registration confirmation if applicable."
+  ],
+  "fireworks": [
+   {
+    "country": "England and Wales",
+    "rule": "Adults (18+) may buy category F2/F3 fireworks from registered sellers between 26 and 31 December and set them off on private land. The usual 23:00-07:00 curfew is extended to 01:00 on New Year's Eve. It is an offence to set off or throw fireworks, including sparklers, in the street or any public place. Penalties: unlimited fine and up to 6 months in prison, or a GBP 90 on-the-spot fine. Check the rules of any rented cottage - most ban them.",
+    "source": "https://www.gov.uk/fireworks-the-law"
+   },
+   {
+    "country": "France",
+    "rule": "No single national rule for the public: each prefect issues an order for the New Year period, and most ban the sale, carrying and use of fireworks and firecrackers (typically categories F2-F4) on the public highway around 31 Dec. Pas-de-Calais was reported to have restrictions from 30 Dec 12:00 to 4 Jan 08:00 this year (secondary report; the prefectoral order itself was not read; other departements not checked). Assume private fireworks are not allowed in public places; small F1 items such as sparklers are generally fine.",
+    "source": "https://www.pas-de-calais.gouv.fr"
+   },
+   {
+    "country": "Belgium",
+    "rule": "No federal ban: rules are set by each municipality. Roughly 70-75% of Flemish municipalities ban private fireworks outright (others require a permit) and about 98% of Walloon municipalities restrict or ban them; private fireworks are banned in the Brussels region's communes. Assume not allowed unless the commune says otherwise; fines are municipal (often up to EUR 350-500).",
+    "source": "https://be.brussels/fr/securite-prevention/prevention-incendie-et-avis-de-securite/organisation-devenements/feux-dartifice"
+   },
+   {
+    "country": "Netherlands",
+    "rule": "The national consumer fireworks ban IS in force for New Year 2026/27 (Wet veilige jaarwisseling, in force 1 Aug 2026): consumers may not buy, possess or set off F2/F3 fireworks; only F1 'fop- en schertsvuurwerk' (sparklers, party poppers) remains legal. Municipalities and organisations may stage organised displays. Do not bring fireworks across the border from Belgium or Germany.",
+    "source": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+   }
+  ],
+  "traffic": [
+   {
+    "corridor": "Islington to Dover / Folkestone, morning of Thursday 31 Dec 2026 (A12/A102 Blackwall Tunnel or Tower Bridge, A2, M2 or M25/M20)",
+    "expectation": "A normal working day but in the quietest commuting week of the year: expect light traffic out of London, roughly 1h45-2h15 to Folkestone and 2h-2h30 to Dover (ESTIMATE; free-flow is about 1h35-1h50). No New Year-specific forecast was published by the RAC or AA. The AA says half of festive travellers set off between 09:00 and 12:00, and names the M25 near Bluewater/Dartford as a hotspot - leave before 08:00. National Highways has lifted almost all roadworks on motorways and major A-roads from 18 Dec to 3 Jan. Operation Brock: the National Highways page read 'M20 is open' on 28 Dec 2026 and no Christmas 2026 deployment announcement was found (in 2024 and 2025 it was deployed only for the week before Christmas). At the Port of Dover the busiest window on peak days is 06:00-13:00 and the port asks passengers not to arrive more than 2 hours before sailing; allow extra time for EES at either terminal.",
+    "source": "https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways"
+   },
+   {
+    "corridor": "Return, afternoon of Saturday 2 Jan 2027 (Calais to Folkestone/Dover, M20/M2/A2 into London)",
+    "expectation": "ESTIMATE, no published forecast found: this is the last weekend of the school holidays in England and in France (French schools return Mon 4 Jan), so it is one of the busier return days of the fortnight. Expect queues at the juxtaposed UK and French (EES exit) controls in Calais/Coquelles from late morning to early evening - arrive at check-in at the early end of the allowed window - and steady but moving traffic on the M20/A2. Into London the Blackwall Tunnel northbound and the A12/A102 approach are the usual pinch point; the tunnel charge applies until 22:00 and the Congestion Charge applies 12:00-18:00 if the route enters the central zone. Roadworks remain lifted until 3 Jan.",
+    "source": "https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways"
+   },
+   {
+    "corridor": "UK motorway hotspots for UK destinations (M25, M1, M6, M5, M4, A303, A1(M))",
+    "expectation": "AA-named festive hotspots: M25 (especially near Heathrow J10-J16 and around Bluewater/Dartford), M1 near Meadowhall (Sheffield, J32-J35a), M6 around Birmingham (J4-J10a), M4/M5 interchange at Bristol (Almondsbury). Typical additional pinch points (general knowledge, not a 2026 forecast): M1 J6a-J13 out of London, M5 J15-J23 towards Devon, A303 at Stonehenge (single carriageway), A1(M) at Peterborough and the A1/A19 split, M6 J16-J19 and the Lancaster-Penrith section in bad weather. The RAC's advice is to travel before about 10:00 or after 18:00. New Year's Eve itself is usually much lighter than the pre-Christmas getaway; 2 Jan (Saturday) is a return day with heavier southbound/London-bound flows from late morning.",
+    "source": "https://www.theaa.com/about-us/newsroom/Christmas-getaway-2026"
+   },
+   {
+    "corridor": "Planned roadworks and closures, 31 Dec 2026 - 2 Jan 2027 (England)",
+    "expectation": "National Highways announced on 18 Dec 2026 that almost all roadworks on motorways and major A-roads are lifted or completed over Christmas and New Year, until 3 Jan. The release does not list the exceptions, so individual long-term schemes with narrow lanes and 50 mph limits may remain. No specific full closure on the M25, M1, M6, M5, M4, A303, A1(M), M2 or M20 for these dates was found - but none was positively ruled out. Check https://nationalhighways.co.uk/travel-updates/ on the day. Central London has road closures for the New Year's Eve fireworks (Westminster/South Bank) from the afternoon of 31 Dec and the New Year's Day Parade on 1 Jan - neither affects a morning departure or a 2 Jan return (general knowledge).",
+    "source": "https://www.gov.uk/government/news/thousands-of-miles-of-roadworks-lifted-for-smoother-festive-getaways"
+   },
+   {
+    "corridor": "France: A16 and A26 from Calais",
+    "expectation": "Both are lightly trafficked motorways; delays at New Year are rare outside the Calais port/tunnel approaches. Bison Fute had no forecast page for 31 Dec - 2 Jan that could be found. Sat 2 Jan is a return day at the end of the French school holidays, so the A1 (Lille-Paris) and the A16/A28 towards Paris and Rouen will be busier southbound in the afternoon (estimate). Lorries over 7.5 t are banned from 22:00 on the eve of a public holiday to 22:00 on the holiday (so 31 Dec 22:00 - 1 Jan 22:00) and from Saturday 22:00 to Sunday 22:00, which empties the motorways on New Year's Day. Winter hazards: fog and black ice on the A26 plateau between Saint-Omer and Arras and in the Ardennes.",
+    "source": "https://www.bison-fute.gouv.fr/restrictions-in-europe-european,langen.html"
+   },
+   {
+    "corridor": "Belgium: E40 (Adinkerke - Bruges - Ghent - Brussels), E17, Antwerp ring R1, E34",
+    "expectation": "The E40 is free-flowing to Bruges; the Ghent interchanges and the Brussels ring (R0) are the regular slow points, and the Antwerp ring/Kennedytunnel is congested for much of any working day - 31 Dec is a working day until mid-afternoon, then roads empty. 1 Jan is very quiet. Belgium has no general holiday lorry ban, so HGV traffic continues on 31 Dec and resumes on 2 Jan; Germany bans lorries on Sundays and public holidays 00:00-22:00 and Luxembourg restricts transit lorries on holidays. Expect police drink-drive checkpoints (the Belgian 'BOB' winter campaign) on the night of 31 Dec (general knowledge).",
+    "source": "https://www.bison-fute.gouv.fr/restrictions-in-europe-european,langen.html"
+   }
+  ],
+  "disruption": [
+   {
+    "topic": "Operation Brock (M20)",
+    "detail": "Not deployed. National Highways' status page said 'M20 is open' (undated, read 28 Dec 2026). The Transport Secretary told MPs on 10 Dec that Brock would not be deployed over the Christmas holidays, and the Kent Resilience Forum said the same (BBC, 18 Dec, updated 21 Dec). No statement names New Year specifically."
+   },
+   {
+    "topic": "Dover TAP (A20 traffic holding)",
+    "detail": "Dover TAP was in use on 23 Dec during the Christmas getaway. No notice was found scheduling it for 31 Dec to 2 Jan; it is switched on as needed."
+   },
+   {
+    "topic": "Port of Dover advice",
+    "detail": "Getaway page (modified 18 Dec): use only the M20/A20 or M2/A2 to reach the port, arrive no more than 2 hours before your sailing, and if you miss your sailing you are put on the next available one. It lists no New Year peak days or hours."
+   },
+   {
+    "topic": "Recent incident: French border IT outage",
+    "detail": "On 23 Dec a French border IT system outage caused waits of up to 90 minutes at Dover; it was fixed at about 13:30 the same day."
+   },
+   {
+    "topic": "LeShuttle live status",
+    "detail": "On 28 Dec at about 16:25 UK time LeShuttle showed services running normally, fluid check-in and about 20 minutes at border controls. This is a snapshot, not a forecast for 31 Dec or 2 Jan."
+   },
+   {
+    "topic": "UK strikes",
+    "detail": "PCS held a national strike on 17 Dec and has run a continuous overtime ban since 18 Dec; further action is under consideration with no new dates. The PCS page does not name Border Force, so any effect at the ports is unconfirmed."
+   },
+   {
+    "topic": "French strikes",
+    "detail": "No strike notice was found for Calais or Dunkirk ports, the ferry operators, Eurotunnel or the French border police for these dates. FCDO travel advice for France (updated 18 Dec) carries only its general warning about demonstrations."
+   },
+   {
+    "topic": "Weather",
+    "detail": "The Met Office showed no weather warnings for 28 Dec to 3 Jan, but its page carried a banner saying warnings may be out of date. Meteo-France was not checked."
+   },
+   {
+    "topic": "Return-day capacity (2 Jan)",
+    "detail": "From the live engines on 28 Dec: LeShuttle had 12 Calais departures between 14:00 and 20:30 sold out on every fare and its saver fare sold out from 15:06 to 19:06; Irish Ferries showed 'No Availability' on its 18:20 and 20:40 Calais sailings. DFDS and P&O still had space on every sailing listed."
+   }
+  ],
+  "unverified": [
+   "Real-world owner mpg for the H247 GLA 180 (all three owner databases inaccessible) - default 36 mpg is an estimate.",
+   "UK motorway-services and supermarket petrol prices for late December (latest RAC split is end-November).",
+   "France SP95-E10 specific price (secondary source); French autoroute-station premium.",
+   "Blackwall/Silvertown tunnel charge amounts (GBP 4.20 / 1.55) - from Auto Express, not re-read on a TfL page.",
+   "Humber Bridge, Tyne Tunnel, Mersey Gateway, Mersey Tunnels and Tamar Bridge car tolls (search summaries / conflicting secondary sources; Mersey and Tamar left null).",
+   "Liefkenshoektunnel tariff (Touring.be table dated 28 Sep 2026; operator site blocked).",
+   "A1 time-modulated toll period applying to Compiegne on 31 Dec / 2 Jan.",
+   "Exact Crit'Air price for a UK car (EUR 4.51 vs 4.91 on official pages) and whether the emailed receipt is accepted as proof before the sticker arrives.",
+   "Lille ZFE banned classes, motorway exemptions in Lille/Reims/Rouen, and whether Amiens has any enforced zone.",
+   "Processing time for Flemish and Brussels LEZ registration of a UK car; whether one Flemish registration covers both Antwerp and Ghent; exact fine (EUR 150 vs 185).",
+   "German sticker fine (EUR 100 vs 80) and opening hours of sticker outlets on 31 Dec / 2 Jan; absence of an Umweltzone in Monschau/Eifel not checked against an official list.",
+   "Absence of a Luxembourg low-emission zone (no positive official statement).",
+   "Headlamp setting procedure for this specific GLA (LED High Performance vs MULTIBEAM) - check the handbook.",
+   "Current EES practice for car passengers at Dover and Folkestone, and queue lengths.",
+   "All traffic expectations for 31 Dec and 2 Jan (no New Year-specific forecast from National Highways, RAC, AA, Bison Fute or the Port of Dover was found); Operation Brock status beyond the 'M20 is open' banner on 28 Dec.",
+   "French, Belgian, German and Luxembourg local fireworks orders for the specific commune/departement visited.",
+   "Drink-drive limit in England and Wales (80 mg) and IDP position taken from standing guidance, not re-read today.",
+   "Toll-free alternative times and distances are open-source router output (Valhalla), not operator data; the Charleville-Mezieres toll-free path was not hand-checked."
+  ]
+ }
+}
