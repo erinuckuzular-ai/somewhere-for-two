@@ -185,6 +185,7 @@ body:has(.map-page) .foot { display: none; }
   .bar .marks .chip { padding-inline: 0.6rem; min-height: 2.5rem; }
   .bar-end { margin: 0; width: 100%; justify-content: space-between; flex-wrap: nowrap; gap: 0.5rem; }
   .bar-end .btn, .bar-end .seg button { padding-inline: 0.7rem; }
+  .bar-end .seg svg { display: none; }
   .finder { display: block; }
   .map-page { height: calc(100dvh - 8.05rem - env(safe-area-inset-bottom)); min-height: 30rem; }
   body:has(.tray) .map-page { height: calc(100dvh - 11.75rem - env(safe-area-inset-bottom)); }
