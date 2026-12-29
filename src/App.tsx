@@ -1,9 +1,10 @@
-import { Component, lazy, Suspense, useEffect, useRef, type ReactNode } from 'react'
+import { Component, Fragment, lazy, Suspense, useEffect, useRef, type ReactNode } from 'react'
 import { Link, NavLink, Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
 import { Heart, Layers, Map as MapIcon, Scale, Users } from 'lucide-react'
 import { actions, useStore } from './lib/store'
 import { meta } from './lib/data'
 import { checkedAt } from './lib/format'
+import { CITIES, city } from './lib/cities'
 import Home from './pages/Home'
 import Places from './pages/Places'
 import Stay from './pages/Stay'
@@ -17,9 +18,10 @@ const Shortlist = lazy(() => import('./pages/Shortlist'))
 const Join = lazy(() => import('./pages/Join'))
 const Guide = lazy(() => import('./pages/Guide'))
 
-const MAIN = [['/places', 'Map'], ['/ghent', 'Near Ghent'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/shortlist', 'Shortlist']]
+const MAIN = [['/places', 'Map'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/shortlist', 'Shortlist']]
+const BELGIUM = CITIES.map((c) => [`/${c}`, city[c].title])
 const EXTRA = [['/head-to-head', 'Head to head'], ['/compare', 'Compare'], ['/budget', 'Budget'], ['/guide', 'Our picks']]
-const LINKS = [...MAIN, ...EXTRA]
+const LINKS = [MAIN[0], ...BELGIUM, ...MAIN.slice(1), ...EXTRA]
 const EDITIONS = [['quarterly', 'Quarterly'], ['almanac', 'Almanac'], ['lamplight', 'Lamplight']]
 
 /** If one page fails, say so and keep the rest of the site working. */
@@ -65,13 +67,13 @@ export default function App() {
   return (
     <>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Skip to content</a>
-      <header className="top"><div className="wrap top-in"><Link className="brand" to="/">Somewhere for Two</Link><nav className="nav" aria-label="Main">{MAIN.map(([to, l]) => <NavLink key={to} to={to}>{l}{to === '/shortlist' && saved > 0 ? ` (${saved})` : ''}</NavLink>)}<More /></nav><span className="more-sm"><More /></span></div></header>
+      <header className="top"><div className="wrap top-in"><Link className="brand" to="/">Somewhere for Two</Link><nav className="nav" aria-label="Main">{MAIN.map(([to, l], i) => <Fragment key={to}><NavLink to={to}>{l}{to === '/shortlist' && saved > 0 ? ` (${saved})` : ''}</NavLink>{i === 0 && <Link to="/brussels" className={BELGIUM.some(([x]) => x === pathname) ? 'active' : ''}>Belgium</Link>}</Fragment>)}<More /></nav><span className="more-sm"><More /></span></div></header>
       <main id="main" tabIndex={-1} style={{ outline: 'none' }}>
         <Guard at={pathname}><Suspense fallback={<div className="wrap empty" aria-busy="true"><p className="muted">Loading…</p></div>}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/places" element={<Places key="main" />} />
-            <Route path="/ghent" element={<Places key="ghent" ghent />} />
+            {CITIES.map((c) => <Route key={c} path={`/${c}`} element={<Places key={c} at={c} />} />)}
             <Route path="/stay/:id" element={<Stay />} />
             <Route path="/decide" element={<Decide />} />
             <Route path="/couples" element={<Couples />} />

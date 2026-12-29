@@ -1,8 +1,9 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, NavLink, useSearchParams } from 'react-router-dom'
-import { LayoutGrid, List, Map as MapIcon, SlidersHorizontal, X } from 'lucide-react'
+import { Beer, LayoutGrid, List, Map as MapIcon, SlidersHorizontal, X } from 'lucide-react'
 import { emptyFilters, activeChips, categoryName, collections, countryName, passes, sortRows, useRows, type Filters, type Row, type SortKey } from '../lib/data'
 import { resetFilters, setFilters, setSort, setTab as setMainTab, useFilters, type Tab } from '../lib/filters'
+import { CITIES, city, TREATS_CHECKED, type City, type CityInfo } from '../lib/cities'
 import { featureLabels, gbp, hm, miles, review } from '../lib/format'
 import { actions, useStore } from '../lib/store'
 import { useSync } from '../lib/sync'
@@ -32,26 +33,43 @@ function Line({ r, hover }: { r: Row; hover: (id: string | null) => void }) {
         <h3><Link to={`/stay/${p.id}`}>{p.name}</Link></h3>
         <p className="small muted">{p.locality}{seen && !said ? '. Looked at' : ''}</p>
         <p className="num line-figs"><b>{p.price.amount == null ? 'Ask' : gbp(plan.total)}</b> all in <b>{hm(plan.out.elapsedMin)}</b> away</p>
-        <p className="small muted">{featureLabels(p, 3).join(', ')}{review(p) ? `. Guests: ${review(p)}` : ''}</p>
+        <p className="small muted">{[featureLabels(p, 3).join(', '), review(p) && `Guests: ${review(p)}`].filter(Boolean).join('. ')}</p>
         <Verdict p={p} />
       </div>
     </li>
   )
 }
 
-/** Places on the main list that already sit within easy reach of Ghent. */
-const km = (p: Row['p']) => Math.hypot((p.lat - 51.0543) * 111.2, (p.lng - 3.7174) * 69.9)
+const km = (p: Row['p'], [lat, lng]: [number, number]) => Math.hypot((p.lat - lat) * 111.2, (p.lng - lng) * 69.9)
 
-/** The main list, or with `ghent` the separate Near Ghent list, which has its own tabs and no filters. */
-export default function Places({ ghent = false }: { ghent?: boolean }) {
+function Treats({ of }: { of: NonNullable<CityInfo['treats']> }) {
+  return <>
+    <p>{of.tip}</p>
+    {(['beer', 'waffles', 'chocolate'] as const).map((k) => (
+      <section key={k}><h3>{k[0].toUpperCase() + k.slice(1)}</h3>
+        <ul className="treats">{of[k].map((t) => (
+          <li key={t.name}>
+            <h4>{t.name}</h4>
+            <p className="small">{t.note} <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${t.name} ${t.where}`)}`} target="_blank" rel="noreferrer">{t.where}</a></p>
+            <dl className="small num">{['31 Dec', '1 Jan', '2 Jan'].map((d, i) => <div key={d}><dt className="muted">{d}</dt><dd className={t.hours[i] === 'Closed' ? 'muted' : ''}>{t.hours[i]}</dd></div>)}</dl>
+          </li>))}
+        </ul>
+      </section>))}
+    <p className="small muted">Hours as listed online on {TREATS_CHECKED}. Kitchens and bars often change plans at New Year, so check before you set off.</p>
+  </>
+}
+
+/** The main list, or with `at` one of the separate city lists, which have their own tabs and no filters. */
+export default function Places({ at }: { at?: City }) {
+  const info = at && city[at]
   const all = useRows()
-  const rows = ghent ? all.ghent : all.rows
+  const rows = at ? all.lists[at] : all.rows
   const main = useFilters()
   const { sort } = main
-  const f = ghent ? emptyFilters : main.f
-  const [ghentTab, setGhentTab] = useState<Tab>('all')
-  const tab = ghent ? ghentTab : main.tab
-  const setTab = ghent ? setGhentTab : setMainTab
+  const f = at ? emptyFilters : main.f
+  const [cityTab, setCityTab] = useState<Tab>('all')
+  const tab = at ? cityTab : main.tab
+  const setTab = at ? setCityTab : setMainTab
   const said = useStore((s) => s.ratings.us)
   const shared = useSync().code
   const [hot, setHot] = useState<string | null>(null)
@@ -59,9 +77,10 @@ export default function Places({ ghent = false }: { ghent?: boolean }) {
   const onBounds = useCallback((fn: ((r: Row) => boolean) | null) => setInView(() => fn), [])
   const view = useStore((s) => s.view)
   const [open, setOpen] = useState(false)
+  const [treats, setTreats] = useState(false)
   const [sp, setSp] = useSearchParams()
   const c = sp.get('c')
-  useEffect(() => { if (c && !ghent) resetFilters({ collection: c }) }, [c, ghent])
+  useEffect(() => { if (c && !at) resetFilters({ collection: c }) }, [c, at])
 
   const match = useMemo(() => sortRows(rows.filter((r) => passes(r, f)), sort), [rows, f, sort])
   const list = useMemo(() => match.filter((r) => tab === 'all' || (tab === 'todo' ? !said[r.p.id] : said[r.p.id] === tab)), [match, tab, said])
@@ -86,11 +105,11 @@ export default function Places({ ghent = false }: { ghent?: boolean }) {
   )
 
   const tabs: [Tab, string][] = [['all', 'All'], ['todo', 'To decide'], ['love', 'Love'], ['maybe', 'Maybe'], ['pass', 'No']]
-  const fitKey = JSON.stringify([ghent, f, tab])
-  const title = ghent ? 'Near Ghent' : coll ? coll.title : 'All the places'
-  const near = ghent ? all.rows.filter((r) => r.rank > 0 && km(r.p) <= 40).sort((a, b) => km(a.p) - km(b.p)) : []
+  const fitKey = JSON.stringify([at, f, tab])
+  const title = info ? info.title : coll ? coll.title : 'All the places'
+  const near = info ? [...all.map.values()].filter((r) => r.rank > 0 && r.p.list !== at && km(r.p, info.at) <= info.reach).sort((a, b) => km(a.p, info.at) - km(b.p, info.at)) : []
   useEffect(() => { document.title = `${title} | Somewhere for Two` }, [title])
-  const showAll = () => { if (!ghent) clear(); setTab('all') }
+  const showAll = () => { if (!at) clear(); setTab('all') }
 
   const shown = inView && view === 'map' ? list.filter(inView) : list
   const empty = (
@@ -107,9 +126,9 @@ export default function Places({ ghent = false }: { ghent?: boolean }) {
     </div>
   )
 
-  const also = near.length > 0 && (
+  const also = info && near.length > 0 && (
     <div className="also-near">
-      <h2 className="h4">Also near Ghent, on your main list</h2>
+      <h2 className="h4">Also near {info.name}, on your other lists</h2>
       <ul>{near.map((r) => <li key={r.p.id}><Link to={`/stay/${r.p.id}`}>{r.p.name}</Link> <span className="small muted num">{r.p.locality}, {gbp(r.plan.total)} all in{said[r.p.id] ? `. ${tabs.find(([k]) => k === said[r.p.id])![1]}` : ''}</span></li>)}</ul>
     </div>
   )
@@ -123,15 +142,16 @@ export default function Places({ ghent = false }: { ghent?: boolean }) {
       <div className={view === 'map' ? 'map-page' : ''}>
       <div className={`wrap bar ${view === 'map' ? 'wide' : ''}`}>
         <h1>{title}</h1>
-        <nav className="lists num" aria-label="Which list"><NavLink to="/places">Main list</NavLink><NavLink to="/ghent">Near Ghent ({all.ghent.filter((r) => r.rank > 0).length})</NavLink></nav>
+        <nav className="lists num" aria-label="Which list"><NavLink to="/places">Main list</NavLink>{CITIES.map((x) => <NavLink key={x} to={`/${x}`}>{city[x].name} ({all.lists[x].filter((r) => r.rank > 0).length})</NavLink>)}</nav>
         <div className="scroll-x marks" role="group" aria-label="Show">
           {tabs.map(([k, l]) => <button key={k} className={`chip num ${k}`} aria-pressed={tab === k} onClick={() => setTab(k)}>{l} {counts[k]}</button>)}
         </div>
         <div className="row bar-end">
-          {!ghent && <button className="btn quiet" onClick={() => setOpen(true)}><SlidersHorizontal size={17} />Filters{chips.length ? ` (${chips.length})` : ''}</button>}
+          {info?.treats && <button className="btn quiet" onClick={() => setTreats(true)}><Beer size={17} /><span className="wide-only">Beer, waffles, chocolate</span><span className="small-only">Treats</span></button>}
+          {!at && <button className="btn quiet" onClick={() => setOpen(true)}><SlidersHorizontal size={17} />Filters{chips.length ? ` (${chips.length})` : ''}</button>}
           <Seg label="View" value={view} onChange={actions.setView} options={[{ value: 'map', label: <><MapIcon size={16} />Map</> }, { value: 'grid', label: <><LayoutGrid size={16} />Photos</> }, { value: 'list', label: <><List size={16} />Table</> }]} />
         </div>
-        {ghent && <p className="small muted chips">A separate list, so your main one is unchanged. Ghent's free fireworks over the water are confirmed for midnight at <a href="https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest" target="_blank" rel="noreferrer">Portus Ganda</a>.</p>}
+        {info && <p className="small muted chips">{info.intro} <a href={info.show.url} target="_blank" rel="noreferrer">{info.show.text}</a>.</p>}
         {(coll || chips.length > 0) && <div className="row chips">
           {coll && <span className="small muted">{coll.line}</span>}
           {chips.map((x) => <button key={x.label} className="chip" onClick={() => drop(x.clear)}>{x.label}<X size={14} aria-label="Remove" /></button>)}
@@ -180,6 +200,7 @@ export default function Places({ ghent = false }: { ghent?: boolean }) {
       )}
       </div>
 
+      {info?.treats && <Sheet open={treats} onClose={() => setTreats(false)} title={`Beer, waffles and chocolate in ${info.name}`}><Treats of={info.treats} /></Sheet>}
       <Sheet open={open} onClose={() => setOpen(false)} title="Filters" footer={<><button className="link" onClick={clear}>Reset all</button><button className="btn solid" onClick={() => setOpen(false)}>Show {places(list.length)}</button></>}>
         <label className="field"><span>Search</span><input type="search" value={f.q} placeholder="Name, place or feature" onChange={(e) => setFilters({ q: e.target.value })} /></label>
         <div className="stack">

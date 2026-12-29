@@ -56,6 +56,12 @@ To change the shared-list service, edit `sync/worker.js` and run `npx wrangler d
 
 Maps © OpenStreetMap contributors. Routes from OSRM using OpenStreetMap data. Photographs belong to the owners and platforms credited on each page. They load from the original listings and are not copied into this repository.
 
-## The Near Ghent list
+## The Belgian city lists
 
-A separate list with its own page (`/#/ghent`). Its places live in `research/properties/ghent.json`, written by `research/tools/build_ghent.py`, and carry `list: "ghent"` in the dataset. They never affect the main list's order, scores or counts. To update it: edit the script or `ghent-facts.json`, run `python3 research/tools/build_ghent.py`, `python3 research/tools/routes.py`, then `npm run data`.
+Ghent, Brussels and Antwerp each have a separate list and page (`/#/ghent`, `/#/brussels`, `/#/antwerp`). Their places live in `research/properties/<city>.json` and carry `list: "<city>"` in the dataset, so they never change the main list's order, ranks or counts. Marks and notes are shared with the main list.
+
+- Ghent is written by `research/tools/build_ghent.py`; Brussels and Antwerp by `research/tools/build_brussels_antwerp.py`. Prices, scores and photos are in the matching `-facts.json` file.
+- After a change, run the builder, then `python3 research/tools/routes.py`, then `npm run data`.
+- Page text, fireworks links and the beer, waffles and chocolate hours are in `src/lib/cities.ts`.
+- These lists may include places a little over the eight-hour limit, because the cities were asked for by name.
+

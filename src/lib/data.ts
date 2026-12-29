@@ -3,6 +3,7 @@ import propertiesJson from '../data/properties.json'
 import metaJson from '../data/meta.json'
 import { plan, score, type Plan, type Score } from './calc'
 import { useStore } from './store'
+import { CITIES, type City } from './cities'
 import type { Meta, Property } from './types'
 
 export const properties = propertiesJson as unknown as Property[]
@@ -23,8 +24,8 @@ export interface Row {
   rank: number
 }
 
-/** The main list (`rows`), the separate Near Ghent list (`ghent`), and `map` to look up any place in either. */
-export function useRows(): { rows: Row[]; ghent: Row[]; map: Map<string, Row> } {
+/** The main list (`rows`), the separate city lists (`lists`), and `map` to look up any place in any of them. */
+export function useRows(): { rows: Row[]; lists: Record<City, Row[]>; map: Map<string, Row> } {
   const settings = useStore((s) => s.settings)
   const weights = useStore((s) => s.weights)
   const routeChoice = useStore((s) => s.routeChoice)
@@ -34,12 +35,12 @@ export function useRows(): { rows: Row[]; ghent: Row[]; map: Map<string, Row> } 
       return { p, plan: pl, score: score(p, pl, weights, settings), rank: 0 }
     })
     const rows = every.filter((r) => !r.p.list)
-    const ghent = every.filter((r) => r.p.list === 'ghent')
-    for (const set of [rows, ghent]) {
+    const lists = Object.fromEntries(CITIES.map((c) => [c, every.filter((r) => r.p.list === c)])) as Record<City, Row[]>
+    for (const set of [rows, ...Object.values(lists)]) {
       const ranked = set.filter((r) => r.p.tier === 'main' || r.p.tier === 'stretch').sort((a, b) => b.score.total - a.score.total)
       ranked.forEach((r, i) => (r.rank = i + 1))
     }
-    return { rows, ghent, map: new Map(every.map((r) => [r.p.id, r])) }
+    return { rows, lists, map: new Map(every.map((r) => [r.p.id, r])) }
   }, [settings, weights, routeChoice])
 }
 

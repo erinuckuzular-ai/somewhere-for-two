@@ -229,7 +229,7 @@ body:has(.map-page) .foot { display: none; }
 
 .share-line { padding: 0 0 0.6rem; }
 
-/* Main list / Near Ghent */
+/* Main list and the city lists */
 .lists { display: flex; gap: 1.1rem; font-size: 0.95rem; }
 .lists a { padding: 0.6rem 0; color: var(--ink-2); text-decoration: none; border-bottom: 2px solid transparent; }
 .lists a.active { color: inherit; border-color: currentColor; font-weight: 600; }
@@ -239,3 +239,11 @@ body:has(.map-page) .foot { display: none; }
 .also-near ul { padding: 0; }
 .finder-list .verdict button { padding-inline: 0.45rem; }
 .finder-list .verdict { max-width: none; }
+@media (max-width: 60rem) { .lists { flex-basis: 100%; justify-content: space-between; gap: 0.5rem; font-size: 0.9rem; } .lists a { white-space: nowrap; } }
+
+.treats { padding: 0; }
+.treats li { list-style: none; padding: 0.9rem 0; border-top: 1px solid var(--rule); }
+.treats dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin: 0.6rem 0 0; }
+.treats dd { margin: 0; }
+.small-only { display: none; }
+@media (max-width: 60rem) { .wide-only { display: none; } .small-only { display: inline; } }

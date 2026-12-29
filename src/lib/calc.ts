@@ -86,6 +86,8 @@ export interface Plan {
   customised: boolean
 }
 
+/** Check-in that ends at midnight or just after belongs to the end of the day, not the start. */
+const closing = (t: string) => (toMin(t) < 6 * 60 ? toMin(t) + 1440 : toMin(t))
 const toMin = (hhmm: string) => {
   const [h, m] = hhmm.split(':').map(Number)
   return h * 60 + m
@@ -215,7 +217,7 @@ export function plan(p: Property, s: Settings, choice?: string | null): Plan {
     const oElapsed = oSegs.reduce((a, b) => a + b.min, 0)
     // Aim to arrive as check-in opens, but never suggest leaving before 07:00 or after 13:00.
     const depart = Math.min(13 * 60, Math.max(7 * 60, toMin(p.checkInFrom) - oElapsed))
-    const late = p.checkInUntil && depart + oElapsed > toMin(p.checkInUntil)
+    const late = p.checkInUntil && depart + oElapsed > closing(p.checkInUntil)
     out = summarise(oSegs, depart, 0, 'UK time', 'UK time', late ? `Check-in closes at ${p.checkInUntil}: arrange a later arrival with the host.` : null)
     back = summarise(bSegs, toMin(p.checkOutBy), 0, 'UK time', 'UK time', null)
     ukKm = oSeg.km! + bSeg.km!
@@ -294,7 +296,7 @@ export function plan(p: Property, s: Settings, choice?: string | null): Plan {
     const oSegs = [oUk, wait('out'), cross('out'), off, ...withStops(oEu, s, 'on the continental leg')]
     const depart = toMin(c.out.depart) - (c.checkInMin + s.bufferMin) - oUk.min
     const oEnd = toMin(c.out.arrive) + off.min + oSegs.slice(4).reduce((a, b) => a + b.min, 0)
-    const lateOut = p.checkInUntil && oEnd > toMin(p.checkInUntil)
+    const lateOut = p.checkInUntil && oEnd > closing(p.checkInUntil)
     out = summarise(
       oSegs,
       depart,

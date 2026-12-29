@@ -1,0 +1,1278 @@
+[
+ {
+  "id": "urban-chic-mechelen",
+  "name": "Urban Chic Apartment",
+  "unitName": "Deluxe Apartment",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Mechelen, 25 km from Antwerp",
+  "lat": 51.02357,
+  "lng": 4.47423,
+  "coordsPrecision": "property pin",
+  "type": "Whole apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "design",
+   "whole place",
+   "walk to dinner",
+   "free parking"
+  ],
+  "distinctive": "A whole stylish apartment in the old town, with parking",
+  "summary": "Tall windows, herringbone floors, a curved rust-red sofa and a proper kitchen, in the middle of a handsome small city halfway between Antwerp and Brussels.",
+  "whyGo": [
+   "A whole 65 m² apartment in the old town",
+   "Free private parking, rare this central",
+   "Full kitchen for a private New Year's Eve dinner",
+   "Booking.com score 9 from 67 reviews"
+  ],
+  "drawbacks": [
+   "In Mechelen, between the two cities, not in Antwerp",
+   "Free cancellation ends before 30 December",
+   "No spa or fireplace"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £351 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 351,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0.0,
+   "total": 351,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 30 December",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9,
+   "scale": 10,
+   "count": 67,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Full kitchen",
+   "sizeSqm": 65
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-00:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531605.jpg?k=78456384557af349b01f86ae92f04a7dc61de628471877b8889fefad92a2785d",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611532109.jpg?k=235b777eb162edd21af1e1e037beb056ce5ba92a2d15d039997c490382487bed",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531637.jpg?k=39b054011cc8e2c08157b5b101a65ffb4fb6f366d02c0f2714e421807d1907b7",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531607.jpg?k=9a41fa293f61735bd69906d937ade2bda9970e92058c3453b5c39463d9aa1638",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531646.jpg?k=d094fab09548a7251385bf51c3b5ccf3787621e4f371dbbf1df23beee6aa6417",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611532091.jpg?k=cf392d2b9d8df3c6f6bcec2288ed00c7b58f240296ffaf8864464d44fa924e0f",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 4.3
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 32.1
+   },
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 17.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Mechelen restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 4.3
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 29,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 32.1
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9.5,
+   "romance": 8.5,
+   "wellness": 2,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "antwerp"
+ },
+ {
+  "id": "porta-superia-mechelen",
+  "name": "Porta Superia",
+  "unitName": "Deluxe Junior Suite",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Mechelen, 25 km from Antwerp",
+  "lat": 51.01976,
+  "lng": 4.47806,
+  "coordsPrecision": "property pin",
+  "type": "Boutique bed and breakfast",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "design",
+   "historic",
+   "suite",
+   "walk to dinner"
+  ],
+  "distinctive": "A gold-ceilinged suite with arched windows",
+  "summary": "The showstopper: a gold-ceilinged salon with herringbone floors, arched windows and a deep green bed.",
+  "whyGo": [
+   "45 m² suite with a gilded ceiling and arched windows",
+   "Mustard and teal, with a velvet swivel chair",
+   "Mechelen's old centre is a walk away",
+   "Booking.com score 9.3 from 109 reviews"
+  ],
+  "drawbacks": [
+   "Just above your £550 maximum",
+   "We could not confirm the parking price, so €15 a night is our estimate",
+   "Breakfast is extra. Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £351 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 351,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 25.06,
+   "total": 351,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.3,
+   "scale": 10,
+   "count": 109,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 45
+  },
+  "parking": "Parking available, estimated at €15 a night",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:00-18:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356848.jpg?k=55bf485a8f004893711611d09cfde693cb2e5a7732f2037fc8a701247ddd359b",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356852.jpg?k=1a5d0b1722a8a93ec4b69b21f7ae9f8d66b2e412e4ccf2597d1b965f3f6ef9b7",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356837.jpg?k=4e18ebca84fb65ebe67cced9f79bb48be78eeb6dbde028f2263e7da643b39e4e",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356851.jpg?k=8917f0c1c82361269901b0d3389a8c743fe278636b1d1ef6ff4d3a905d769a46",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641361272.jpg?k=784095cab9188407566cecc35a766e077986fdd6d66d20986ca0c90efaa49c80",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null,
+    "driveMin": 7,
+    "distanceKm": 3.8
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 31.3
+   },
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null,
+    "driveMin": 24,
+    "distanceKm": 16.8
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Mechelen restaurants",
+    "driveMin": 7,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 3.8
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 27,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 31.3
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9.5,
+   "romance": 9,
+   "wellness": 2,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "antwerp"
+ },
+ {
+  "id": "martins-patershof",
+  "name": "Martin's Patershof",
+  "unitName": "Superior Double Room in Church area",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Mechelen, 25 km from Antwerp",
+  "lat": 51.02574,
+  "lng": 4.47409,
+  "coordsPrecision": "property pin",
+  "type": "Hotel in a former church",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "historic",
+   "converted church",
+   "bath",
+   "walk to dinner"
+  ],
+  "distinctive": "A hotel room built inside a church",
+  "summary": "Bedrooms built into the body of a church, with dark four-poster beds and deep baths. Ask for a room with a window onto the old stonework.",
+  "whyGo": [
+   "You sleep inside a converted 19th-century church",
+   "Bath in the room",
+   "Free cancellation before 30 December",
+   "Booking.com score 8.4 from 2,139 reviews"
+  ],
+  "drawbacks": [
+   "Hotel parking was €32 a night in a guest review and cannot be reserved; it is included in our total",
+   "Rooms vary, and the photos show several types",
+   "Breakfast is about £23 extra"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £278 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 278,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 53.46,
+   "total": 278,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 30 December",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.4,
+   "scale": 10,
+   "count": 2139,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom with bath",
+   "bathtub": true,
+   "shower": "Shower over the bath",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 20
+  },
+  "parking": "Small hotel garage, about €32 a night, or a public car park two minutes away",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-23:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377748656.jpg?k=fbbd73035063eee08ea03f68c592d36b2cc4602c5462b79aad7a421896e7a13c",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377748602.jpg?k=06eaf3fd364581c7cc84dee17724e83a854c456da2b8351578cd67cc95748963",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377749697.jpg?k=b4723e871febdbc319fe9107dc9c159d45d36f2a35df941edc6be9d3a2c490f1",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377750356.jpg?k=eff60cc8a11b1d784257eeab3b7abaa67e440900559a36f58e105e63c6634b31",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/22152243.jpg?k=3b68a0b811677befa7c297b5f3a1388c53e2c0e942d1f3a645bb40f77db15d2e",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 4.6
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null,
+    "driveMin": 27,
+    "distanceKm": 27.0
+   },
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null,
+    "driveMin": 26,
+    "distanceKm": 19.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Mechelen restaurants",
+    "driveMin": 9,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 4.6
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 27,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 27.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 9,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "antwerp"
+ },
+ {
+  "id": "escape-to-unwind",
+  "name": "Escape to Unwind",
+  "unitName": "Double Room with Terrace",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Putte, 26 km from Antwerp",
+  "lat": 51.04159,
+  "lng": 4.64229,
+  "coordsPrecision": "property pin",
+  "type": "Countryside bed and breakfast",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "countryside",
+   "terrace",
+   "breakfast included",
+   "free parking"
+  ],
+  "distinctive": "A big beamed room with a terrace over the fields",
+  "summary": "A big charcoal attic room with old beams, a wide terrace and nothing but fields beyond.",
+  "whyGo": [
+   "The best guest score on this list",
+   "50 m² under the beams, with a private-feeling terrace over the fields",
+   "Breakfast and parking included",
+   "Booking.com score 9.6 from 30 reviews"
+  ],
+  "drawbacks": [
+   "Check-in is only 18:00 to 18:30",
+   "The listing mentions a hot tub and sauna. Ask if they run in winter and what they cost",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £336 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 336,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0.0,
+   "total": 336,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": 30,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 50
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "The listing mentions a hot tub, a sauna and a seasonal outdoor pool. We could not confirm they are open or free over New Year."
+  },
+  "checkIn": "18:00-18:30",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107645.jpg?k=3d24ebd42adaaf8ac1e40d79503f9e6e7a313fac4584b0b5a962d4aea53e756e",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107642.jpg?k=d9947ce8192c546d449663746816934ab9f4d60dffc43a26a879da301ddff7e0",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107650.jpg?k=d4eb36c39b6ac4202750102691f0fd97b4ff44140db93ddcaae580960f066dfe",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107644.jpg?k=54f37fffc854845a98512341c1672a67bc486db444e6399a2ab762442d945004",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107646.jpg?k=ddbed0a8835b662228807c7b0cd1ef208525a36caf2325843f4b05080e932607",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null,
+    "driveMin": 20,
+    "distanceKm": 13.6
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null,
+    "driveMin": 18,
+    "distanceKm": 14.1
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null,
+    "driveMin": 35,
+    "distanceKm": 37.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lier restaurants",
+    "driveMin": 20,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 13.6
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 35,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 37.1
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 5,
+   "area": 7.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "antwerp"
+ },
+ {
+  "id": "via-antwerp",
+  "name": "Via Antwerp",
+  "unitName": "Superior King Room",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Antwerp",
+  "lat": 51.20925,
+  "lng": 4.43042,
+  "coordsPrecision": "property pin",
+  "type": "City hotel",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "city",
+   "modern",
+   "walk to dinner"
+  ],
+  "distinctive": "Warm, freshly done rooms in Antwerp itself",
+  "summary": "A fresh, softly lit room in warm neutrals with a curved headboard and an arty wallpaper wall, on the edge of the centre.",
+  "whyGo": [
+   "The only one here actually in Antwerp",
+   "Warm new rooms in sand and clay tones",
+   "Extra-large bed and a city view",
+   "Booking.com score 8.5 from 2,754 reviews"
+  ],
+  "drawbacks": [
+   "Just above your £550 maximum",
+   "Parking is €25 a day, first come first served, included in our total",
+   "Non-refundable. Central Antwerp is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £330 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 330,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 41.77,
+   "total": 330,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.5,
+   "scale": 10,
+   "count": 2754,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 18
+  },
+  "parking": "At the hotel, €25 a day, cannot be reserved",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-00:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228632.jpg?k=ef22d9f12a7f9f16f85e5e643cd9de6c8f32b91264f920653bef5c1287d90704",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228627.jpg?k=5e36cc7b5d9504a9e22a7d0c114f7cae3857a8ff2751ca71803da294c8b63b7b",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228672.jpg?k=8c19099364c7cf57ad7d4785bda0a9f03600361b192bf13b8e23048bd27f7553",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228660.jpg?k=bbf99f97618601facf286b07b1a27e5fbddb55b909d21d8c5c99a71fe4129530",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 3.8
+   },
+   {
+    "name": "MAS and the docks",
+    "type": "architecture",
+    "lat": 51.2289354,
+    "lng": 4.4047321,
+    "note": "Red sandstone tower with a view. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 9,
+    "distanceKm": 4.4
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null,
+    "driveMin": 21,
+    "distanceKm": 24.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 9,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 3.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 1,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/via-antwerp.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "antwerp"
+ },
+ {
+  "id": "hotel-guzy-lier",
+  "name": "Hotel Guzy",
+  "unitName": "Superior King Room",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Lier, 17 km from Antwerp",
+  "lat": 51.13432,
+  "lng": 4.56632,
+  "coordsPrecision": "property pin",
+  "type": "Small town hotel",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "town",
+   "beams",
+   "breakfast included",
+   "walk to dinner"
+  ],
+  "distinctive": "A beamed attic room in the middle of pretty Lier",
+  "summary": "A beamed attic king room in one of the prettiest small towns in Flanders, with breakfast included.",
+  "whyGo": [
+   "Breakfast included, and guests call it exceptional",
+   "Black beams and teal chairs under the roof",
+   "In the middle of pretty Lier",
+   "Booking.com score 8.6 from 501 reviews"
+  ],
+  "drawbacks": [
+   "Parking has an extra charge we could not confirm, so €15 a night is our estimate",
+   "Check-in ends at 19:00",
+   "One night's cost to cancel"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/guzy.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £259 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 259,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 25.06,
+   "total": 259,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Costs the first night to cancel",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.6,
+   "scale": 10,
+   "count": 501,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 32
+  },
+  "parking": "Private parking, estimated at €15 a night",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "14:00-19:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153859.jpg?k=689096f120456412ba3e7a301fa97bb1feda58a68e353813fae466e9148f5f1f",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153887.jpg?k=8742c6bd6062a395cb7b3cd95eb07bc6d109d5dd5194c1f4045652acc6dc0235",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153876.jpg?k=b3e886192cad6e61183b09eff7d77f85dedc8b6f65bd919bdffa643a162bbe42",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153899.jpg?k=3ca6d0d6e007693d795db1cc1b19590ffed0ca18013d5c1e42e5b25c3c7080dc",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null,
+    "driveMin": 2,
+    "distanceKm": 0.6
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null,
+    "driveMin": 28,
+    "distanceKm": 18.8
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 15.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lier restaurants",
+    "driveMin": 2,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 0.6
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 28,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 18.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 1,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/guzy.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "antwerp"
+ },
+ {
+  "id": "b-inn-lier",
+  "name": "B-INN Lier",
+  "unitName": "Comfort Double Room",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Lier, 17 km from Antwerp",
+  "lat": 51.12446,
+  "lng": 4.57528,
+  "coordsPrecision": "property pin",
+  "type": "Modern town hotel",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "town",
+   "modern",
+   "breakfast included",
+   "free parking"
+  ],
+  "distinctive": "Easy and good value, with breakfast and parking",
+  "summary": "Clean white rooms with rust-red throws and a clockwork mural, a nod to Lier's famous clock tower. Easy and good value.",
+  "whyGo": [
+   "Breakfast and parking included",
+   "Free cancellation before 30 December",
+   "Crisp rooms with clockwork murals",
+   "Booking.com score 8.4 from 1,339 reviews"
+  ],
+  "drawbacks": [
+   "A straightforward hotel, not a hideaway",
+   "Slightly below the guest score you asked for",
+   "No spa"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £260 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 260,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0.0,
+   "total": 260,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Free cancellation before 30 December",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.4,
+   "scale": 10,
+   "count": 1339,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 28
+  },
+  "parking": "Free parking at the hotel",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "14:00-23:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196340694.jpg?k=fe0664075433fa30eaeb2bafba59343659fde22dfa12540ac88b35fa7b69c755",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328921804.jpg?k=aa9aa1f397db9343d3cb71ec903c96e9b935bb778398fb625defb2243d8665ad",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328921831.jpg?k=0fe9d3f34d9626edddb565fe88ff6562b439e9af3d74af2934ad2f946da0477b",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196177911.jpg?k=baeb1811d33d0ade7100522633d9709aceb7a3e0db71a1389d27f0ad6d54b294",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null,
+    "driveMin": 4,
+    "distanceKm": 1.7
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 21.4
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null,
+    "driveMin": 20,
+    "distanceKm": 14.5
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lier restaurants",
+    "driveMin": 4,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.7
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 30,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 21.4
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 6.5,
+   "wellness": 1,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "antwerp"
+ }
+]

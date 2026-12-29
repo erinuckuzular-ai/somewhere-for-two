@@ -1,3 +1,5 @@
+import type { City } from './cities'
+
 // Shape of the generated datasets in src/data. They are produced by scripts/build_data.py
 // from the research files; nothing in the components hard-codes a property.
 
@@ -137,8 +139,8 @@ export interface Property {
   assessment: { quality: number; romance: number; wellness: number; area: number; nye: number }
   sources: string[]
   tier: Tier
-  /** Set only on places in the separate Near Ghent list. */
-  list?: 'ghent'
+  /** Set only on places in one of the separate city lists. */
+  list?: City
   tierReason: string | null
   journey: UkJourney | EuJourney
 }

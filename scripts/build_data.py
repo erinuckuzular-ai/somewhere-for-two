@@ -44,6 +44,7 @@ def correct(x):
 TARGET = 120
 SOFT_MAX = 550            # above this = stretch
 MAX_DOOR_MIN = 8 * 60 + 15  # above this = beyond the limit
+LISTS = ('ghent', 'brussels', 'antwerp')  # separate city lists, each with its own page
 KEEP = {'wren-lodge-lingwood-norfolk', 'kerkhotel-biervliet', 'bb-petit-chateau-biervliet'}
 HERO = {  # which listing photo opens each place (index into the research file's images)
     'ellasfield-shepherd-hut': 2, 'mendip-magic-cottage': 1, 'waterfield-house-dorset': 2, 'swan-inn-swinbrook': 3,
@@ -324,15 +325,15 @@ for f in sorted(glob.glob(R('properties', '*.json'))):
         h = f'{door // 60} h {door % 60:02d}'
         if rec['availability']['status'] != 'verified':
             rec['tier'], rec['tierReason'] = 'unverified', 'We could not confirm these exact two nights at a final price. Contact the owner before relying on it.'
-        elif door > MAX_DOOR_MIN:
+        elif door > MAX_DOOR_MIN and rec['_ws'] not in LISTS:  # the city lists were asked for by name, so they keep places a little over
             rec['tier'], rec['tierReason'] = 'beyond', f'About {h} door to door by the cheapest ferry, past your eight-hour limit.'
         elif tot > SOFT_MAX:
             rec['tier'], rec['tierReason'] = 'stretch', f'About £{tot:.0f} all in, above your £550 maximum.'
         props.append(rec)
 
-# The separate Near Ghent list: kept apart, so it never changes the main list's order, ranks or counts.
-ghent = sorted([p for p in props if p['_ws'] == 'ghent'], key=lambda p: -p['_s'])
-props = [p for p in props if p['_ws'] != 'ghent']
+# The separate city lists: kept apart, so they never change the main list's order, ranks or counts.
+extra = [p for ws in LISTS for p in sorted((p for p in props if p['_ws'] == ws), key=lambda p: -p['_s'])]
+props = [p for p in props if p['_ws'] not in LISTS]
 
 held = []
 for p in list(props):
@@ -390,10 +391,11 @@ meta = dict(
         'Fuel economy, traffic, rest stops and time to leave the ferry are estimates.',
         'Nearby places and some restaurants come from general knowledge of the area; only those marked confirmed were checked for New Year.',
         'Photographs are loaded from the original listings and belong to their owners.'])
-meta['counts']['ghent'] = sum(p['tier'] in ('main', 'stretch') for p in ghent)
-for p in ghent: print('ghent', p['id'], round(p['_t']), p['_d'], p['tier'])
-for p in ghent: p['list'] = 'ghent'
-for p in props + ghent:
+for ws in LISTS: meta['counts'][ws] = sum(p['_ws'] == ws and p['tier'] in ('main', 'stretch') for p in extra)
+for p in extra:
+    print(p['_ws'], p['id'], round(p['_t']), p['_d'], p['tier'])
+    p['list'] = p['_ws']
+for p in props + extra:
     for k in ('_ws', '_s', '_t', '_d'): p.pop(k)
 
 PHRASES = [
@@ -434,7 +436,7 @@ def tidy(o, key=None):
         o = re.sub(r'\bGBP ?(?=\d)', '£', o); o = re.sub(r'\bEUR ?(?=\d)', '€', o)
         if key == 'bed': o = re.sub(r'^1 ', '', o).replace(' cm) bed', ' cm)').replace('cm)s', 'cm) beds')
     return o
-props = tidy(props + ghent)
+props = tidy(props + extra)
 
 os.makedirs(os.path.join(ROOT, 'src/data'), exist_ok=True); os.makedirs(os.path.join(ROOT, 'public/routes'), exist_ok=True)
 for f in glob.glob(os.path.join(ROOT, 'public/routes/*.json')): os.remove(f)

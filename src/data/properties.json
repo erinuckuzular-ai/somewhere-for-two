@@ -27779,5 +27779,5211 @@
   "tier": "main",
   "tierReason": null,
   "list": "ghent"
+ },
+ {
+  "id": "kamerrijk-pepingen",
+  "name": "Kamerrijk",
+  "unitName": "King Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Pepingen, 17 km from Brussels",
+  "lat": 50.7576,
+  "lng": 4.15301,
+  "coordsNote": "Property location",
+  "type": "Village bed and breakfast",
+  "category": "countryside-cottages",
+  "tags": [
+   "design",
+   "countryside",
+   "good for the price",
+   "free parking"
+  ],
+  "distinctive": "The prettiest rooms on the list, in lambic beer country.",
+  "summary": "Bird and blossom wallpaper, velvet chairs, soft linen and colour-tiled bathrooms, in a village in lambic beer country.",
+  "whyGo": [
+   "Beautifully decorated, with a rainfall shower behind glass",
+   "In the green Pajottenland hills, where lambic beer comes from",
+   "Free parking, and the cheapest here but one of the prettiest",
+   "Booking.com score 9 from 62 reviews"
+  ],
+  "drawbacks": [
+   "Breakfast is extra",
+   "You need the car for dinner",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/kamerrijk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £228 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 228,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9,
+   "scale": 10,
+   "count": 62,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 20
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room in a small B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458408152.jpg?k=781129e51b4b249d3cf5c28ed847582bf6e1261354a7c3f29b1746d4daa9f73f",
+    "credit": "Kamerrijk via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/kamerrijk.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458408563.jpg?k=d4bb601ec23a38efa871cc944ed9dfe521b4053bd713b7293cae63dc41c44263",
+    "credit": "Kamerrijk via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/kamerrijk.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458407224.jpg?k=2beaf41d6b10ce4f621563ede1a6b2a205057be4af2dc9feb9607573c6ba38fb",
+    "credit": "Kamerrijk via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/kamerrijk.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458408330.jpg?k=43bd664c582e13d5e86d6325222d338ebd199ba01ece81710df64d2d62fdec4b",
+    "credit": "Kamerrijk via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/kamerrijk.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458406882.jpg?k=ce80f57a158dcb3b9e67be1c8adb694c536f9b81a8ffa56484a4e36a741ec6a7",
+    "credit": "Kamerrijk via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/kamerrijk.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458406275.jpg?k=6c8eeb82802f30df6706a0989c987270e67bacfb549b107487c52f591ec6cffa",
+    "credit": "Kamerrijk via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/kamerrijk.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Gaasbeek Castle",
+    "type": "historic",
+    "lat": 50.7965012,
+    "lng": 4.1970478,
+    "driveMin": 13,
+    "distanceKm": 8.0,
+    "note": "Castle and park in the Pajottenland hills. The castle closes for winter, so go for the park.",
+    "newYear": null
+   },
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 35,
+    "distanceKm": 20.9,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 33,
+    "distanceKm": 20.0,
+    "note": "The chocolate square.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Halle restaurants",
+    "driveMin": 11,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 35,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 7.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/kamerrijk.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 196.7,
+      "miles": 122.2,
+      "min": 140,
+      "roads": [
+       "A 16",
+       "E40",
+       "N45",
+       "N28"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 196.9,
+      "miles": 122.4,
+      "min": 140,
+      "roads": [
+       "N28",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 197.8,
+      "miles": 122.9,
+      "min": 140,
+      "roads": [
+       "A 16",
+       "E40",
+       "N45",
+       "N28"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 198.9,
+      "miles": 123.6,
+      "min": 145,
+      "roads": [
+       "N28",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 172.6,
+      "miles": 107.3,
+      "min": 126,
+      "roads": [
+       "A 16",
+       "E40",
+       "N45",
+       "N28"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 172.3,
+      "miles": 107.1,
+      "min": 125,
+      "roads": [
+       "N28",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "brussels"
+ },
+ {
+  "id": "dolce-la-hulpe",
+  "name": "Dolce by Wyndham La Hulpe",
+  "unitName": "Superior Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "La Hulpe, in the Sonian Forest",
+  "lat": 50.74548,
+  "lng": 4.45533,
+  "coordsNote": "Property location",
+  "type": "Forest spa hotel",
+  "category": "spa-wellness",
+  "tags": [
+   "forest",
+   "spa",
+   "free cancellation"
+  ],
+  "distinctive": "A spa hotel with glass walls onto the forest.",
+  "summary": "Wide glass walls looking straight into the Sonian Forest, robes in the bathroom and a spa downstairs.",
+  "whyGo": [
+   "Spa on site",
+   "Free cancellation before 30 December",
+   "Booking.com score 8.4 from 2,479 reviews"
+  ],
+  "drawbacks": [
+   "A big conference hotel, so the least intimate here",
+   "Ask what the spa costs and its New Year hours",
+   "Breakfast is about £27 extra"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/dolce-la-hulpe-brussels.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £331 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 331,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 30 December",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.4,
+   "scale": 10,
+   "count": 2479,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 28
+  },
+  "parking": "On site. Check whether there is a charge",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Spa on site. Ask what it costs and when it opens over New Year."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57743635.jpg?k=667f7e0bde70c7bcc74eb4b75a641b316c728cf67e4bf9b85dc18e7e955b6293",
+    "credit": "Dolce by Wyndham La Hulpe via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/dolce-la-hulpe-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57743343.jpg?k=511ee624bc697f4a4468e388b6f3c111a681b3d1af512d6a8c39c256bda7138e",
+    "credit": "Dolce by Wyndham La Hulpe via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/dolce-la-hulpe-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/327423459.jpg?k=e17cee24e6bec34b39743bd429d2b13b1dc2735cba2f047827ea06a060db6ad1",
+    "credit": "Dolce by Wyndham La Hulpe via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/dolce-la-hulpe-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/327423466.jpg?k=2b98372bdada41d373c5469e17303c40e059921b57ed482c0d3e0f96a8a76d20",
+    "credit": "Dolce by Wyndham La Hulpe via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/dolce-la-hulpe-brussels.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Sonian Forest",
+    "type": "nature",
+    "lat": 50.7680323,
+    "lng": 4.4405365,
+    "driveMin": 9,
+    "distanceKm": 3.8,
+    "note": "Tall beech woods on the edge of the city.",
+    "newYear": null
+   },
+   {
+    "name": "Waterloo battlefield",
+    "type": "historic",
+    "lat": 50.6784463,
+    "lng": 4.4048222,
+    "driveMin": 18,
+    "distanceKm": 14.4,
+    "note": "Climb the Lion's Mound. Check holiday opening.",
+    "newYear": null
+   },
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 30,
+    "distanceKm": 15.7,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "La Hulpe restaurants",
+    "driveMin": 10,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 30,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 7,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/dolce-la-hulpe-brussels.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 226.0,
+      "miles": 140.4,
+      "min": 162,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 225.5,
+      "miles": 140.1,
+      "min": 159,
+      "roads": [
+       "R0",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 227.1,
+      "miles": 141.1,
+      "min": 162,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 227.5,
+      "miles": 141.4,
+      "min": 164,
+      "roads": [
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 201.9,
+      "miles": 125.5,
+      "min": 148,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 200.9,
+      "miles": 124.8,
+      "min": 144,
+      "roads": [
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "brussels"
+ },
+ {
+  "id": "royal-horses-overijse",
+  "name": "Royal Horses",
+  "unitName": "Deluxe King Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Overijse, 10 km from Brussels",
+  "lat": 50.78254,
+  "lng": 4.45332,
+  "coordsNote": "Property location",
+  "type": "Adults-only suite",
+  "category": "countryside-cottages",
+  "tags": [
+   "adults only",
+   "garden",
+   "near the forest",
+   "free parking"
+  ],
+  "distinctive": "A huge adults-only room by the forest, with Brussels close by.",
+  "summary": "A huge, high-ceilinged room with dark wood floors, a teal velvet bed and a crisp new bathroom, beside the Sonian Forest. Adults only.",
+  "whyGo": [
+   "70 m² with your own kitchen",
+   "Adults only, with a garden and courtyard",
+   "Free parking, outside the city's low-emission zone",
+   "Booking.com score 9 from 76 reviews"
+  ],
+  "drawbacks": [
+   "You need to drive or take a taxi into Brussels",
+   "The chandelier look is a little glamorous",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/royal-horses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £264 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 264,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9,
+   "scale": 10,
+   "count": 76,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Private kitchen",
+   "sizeSqm": 70
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room with its own kitchen",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/881744911.jpg?k=72def9b782c9e8131a978fe7e626e03ba9748ac840c851a8436bd024453ba0e9",
+    "credit": "Royal Horses via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/royal-horses.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/736224041.jpg?k=13adab7d5f0610b63ca8d21d2d8760494c7ddd3ca40df5e2c6d014c22b088001",
+    "credit": "Royal Horses via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/royal-horses.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/881744893.jpg?k=504cd147b4e967fbfe81fe3d147d9f4db5c5b7da8bec11f684830407d51c084d",
+    "credit": "Royal Horses via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/royal-horses.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/736157600.jpg?k=07ede58ca7bb9d7b5a5a48581891f9c4075548e60c8a21154a15fecf1822c660",
+    "credit": "Royal Horses via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/royal-horses.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/736157594.jpg?k=7d796a7fa66bb8eb9a33ae96c0d4b9980bc7989b4efc116197d73b6f628e7b9b",
+    "credit": "Royal Horses via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/royal-horses.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Sonian Forest",
+    "type": "nature",
+    "lat": 50.7680323,
+    "lng": 4.4405365,
+    "driveMin": 8,
+    "distanceKm": 3.9,
+    "note": "Tall beech woods on the edge of the city.",
+    "newYear": null
+   },
+   {
+    "name": "Waterloo battlefield",
+    "type": "historic",
+    "lat": 50.6784463,
+    "lng": 4.4048222,
+    "driveMin": 17,
+    "distanceKm": 14.5,
+    "note": "Climb the Lion's Mound. Check holiday opening.",
+    "newYear": null
+   },
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 22,
+    "distanceKm": 14.5,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Overijse restaurants",
+    "driveMin": 11,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 22,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/royal-horses.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 224.1,
+      "miles": 139.2,
+      "min": 156,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 220.2,
+      "miles": 136.8,
+      "min": 149,
+      "roads": [
+       "R0",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 225.2,
+      "miles": 139.9,
+      "min": 156,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 222.2,
+      "miles": 138.1,
+      "min": 154,
+      "roads": [
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 200.0,
+      "miles": 124.3,
+      "min": 142,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 195.6,
+      "miles": 121.6,
+      "min": 134,
+      "roads": [
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "brussels"
+ },
+ {
+  "id": "viticolo-tubize",
+  "name": "Viticolo",
+  "unitName": "Large Double Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Tubize, 22 km from Brussels",
+  "lat": 50.66216,
+  "lng": 4.23351,
+  "coordsNote": "Property location",
+  "type": "Attic suite",
+  "category": "hidden-gems",
+  "tags": [
+   "modern",
+   "terrace",
+   "good for the price",
+   "free parking"
+  ],
+  "distinctive": "A snug wood-lined attic suite with a terrace.",
+  "summary": "A snug new attic suite in slatted oak and charcoal, with a corner sofa and sliding doors to a terrace.",
+  "whyGo": [
+   "50 m² with a sitting area and its own terrace",
+   "Slatted wood walls and a big walk-in shower",
+   "Free parking on site",
+   "Booking.com score 9.2 from 52 reviews"
+  ],
+  "drawbacks": [
+   "Tubize itself is an ordinary small town",
+   "You need the car for the city",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/viticolo-chambres-et-gites.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £251 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 251,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 52,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm), plus a sofa bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 50
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room in a small B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": false,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643070030.jpg?k=800f9497645c365fa4744672da5449858b91879100b5c221bf00b65100a02aeb",
+    "credit": "Viticolo via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/viticolo-chambres-et-gites.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/651766776.jpg?k=e83259edd5c6d1b0d8f9783ee7af2d159a0bfa010f0c7596cc1eb2c33b33320c",
+    "credit": "Viticolo via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/viticolo-chambres-et-gites.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/651765731.jpg?k=02e37c91bf815b2dd8949fd20df15e44b35784829552e8c8c8575c69060dec27",
+    "credit": "Viticolo via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/viticolo-chambres-et-gites.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/651766460.jpg?k=3a4dda2e0a462c4cf30c5556f1b253cb0177e7e58efc93a48980bb3f2c243e78",
+    "credit": "Viticolo via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/viticolo-chambres-et-gites.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643069888.jpg?k=eb9e2a11fd4e27ee54f86fb2e1edc30e7abb22596eb28428efe2beb6773585c6",
+    "credit": "Viticolo via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/viticolo-chambres-et-gites.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Waterloo battlefield",
+    "type": "historic",
+    "lat": 50.6784463,
+    "lng": 4.4048222,
+    "driveMin": 17,
+    "distanceKm": 17.4,
+    "note": "Climb the Lion's Mound. Check holiday opening.",
+    "newYear": null
+   },
+   {
+    "name": "Gaasbeek Castle",
+    "type": "historic",
+    "lat": 50.7965012,
+    "lng": 4.1970478,
+    "driveMin": 32,
+    "distanceKm": 19.5,
+    "note": "Castle and park in the Pajottenland hills. The castle closes for winter, so go for the park.",
+    "newYear": null
+   },
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 40,
+    "distanceKm": 29.6,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Halle restaurants",
+    "driveMin": 18,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 40,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8,
+   "wellness": 3,
+   "area": 7,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/viticolo-chambres-et-gites.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 204.2,
+      "miles": 126.9,
+      "min": 143,
+      "roads": [
+       "A 16",
+       "N 225",
+       "A 25",
+       "A 27",
+       "E42",
+       "E429"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 204.5,
+      "miles": 127.1,
+      "min": 145,
+      "roads": [
+       "E429",
+       "E42",
+       "A 27",
+       "A 25",
+       "N 225",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 205.2,
+      "miles": 127.5,
+      "min": 143,
+      "roads": [
+       "A 16",
+       "N 225",
+       "A 25",
+       "A 27",
+       "E42",
+       "E429"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 206.6,
+      "miles": 128.3,
+      "min": 150,
+      "roads": [
+       "E429",
+       "E42",
+       "A 27",
+       "A 25",
+       "N 225",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 180.1,
+      "miles": 111.9,
+      "min": 129,
+      "roads": [
+       "A 16",
+       "N 225",
+       "A 25",
+       "A 27",
+       "E42",
+       "E429"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 179.9,
+      "miles": 111.8,
+      "min": 130,
+      "roads": [
+       "E429",
+       "E42",
+       "A 27",
+       "A 25",
+       "N 225",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "brussels"
+ },
+ {
+  "id": "jam-brussels",
+  "name": "JAM Brussels",
+  "unitName": "Double Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Saint-Gilles, Brussels",
+  "lat": 50.8271,
+  "lng": 4.3553,
+  "coordsNote": "Approximate: the platform hides the exact address",
+  "type": "Converted art school hotel",
+  "category": "architectural-unusual",
+  "tags": [
+   "city",
+   "design",
+   "rooftop pool"
+  ],
+  "distinctive": "A playful concrete and plywood hotel with a rooftop pool.",
+  "summary": "The Brussels sister of the playful JAM hotels: rough concrete, warm plywood and a rooftop pool, in a former art school.",
+  "whyGo": [
+   "Raw concrete, plywood and patchwork throws",
+   "In a lively area full of bars",
+   "Small pool on the roof",
+   "Airbnb score 4.77 from 775 reviews"
+  ],
+  "drawbacks": [
+   "Above your £550 maximum",
+   "Parking is about €19 a night if a space is free, included in our total",
+   "Rooms are compact. Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1610201945081149062?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Airbnb showed £350 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 350,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 31.74,
+   "extras": []
+  },
+  "reviews": {
+   "score": 4.77,
+   "scale": 5,
+   "count": 775,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Not itemised on the listing",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 16
+  },
+  "parking": "In front of the hotel, €19 a night, if a space is free",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": "shared",
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": "Shared rooftop pool",
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "Ask whether the rooftop pool is open in winter."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1610201945081149062/original/8781cc81-6260-4e9d-ac0f-d3456905a8d0.jpeg?im_w=1200",
+    "credit": "JAM Brussels via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610201945081149062"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1610201945081149062/original/f5926baa-71ab-4955-8930-94aa9eada423.jpeg?im_w=1200",
+    "credit": "JAM Brussels via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610201945081149062"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1610201945081149062/original/c7ab5e13-4a52-4169-bb07-85e4eec5048a.jpeg?im_w=1200",
+    "credit": "JAM Brussels via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610201945081149062"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1673933077810043126/original/f82d8bd6-04ba-47e4-aa38-19c1bf9f9b96.jpeg?im_w=1200",
+    "credit": "JAM Brussels via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610201945081149062"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1610201945081149062/original/aba3d051-738d-421c-a64f-49b03fd09192.jpeg?im_w=1200",
+    "credit": "JAM Brussels via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610201945081149062"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 8,
+    "distanceKm": 2.8,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 5,
+    "distanceKm": 2.0,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 21,
+    "distanceKm": 10.6,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 8,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 4,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1610201945081149062?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 203.1,
+      "miles": 126.2,
+      "min": 145,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 202.3,
+      "miles": 125.7,
+      "min": 144,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 204.2,
+      "miles": 126.9,
+      "min": 145,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 204.3,
+      "miles": 127.0,
+      "min": 148,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 179.0,
+      "miles": 111.3,
+      "min": 131,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 177.7,
+      "miles": 110.4,
+      "min": 128,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £574 all in, above your £550 maximum.",
+  "list": "brussels"
+ },
+ {
+  "id": "l-avenue-brussels",
+  "name": "L-Avenue",
+  "unitName": "Deluxe Double Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Avenue Louise, Brussels",
+  "lat": 50.82262,
+  "lng": 4.36807,
+  "coordsNote": "Property location",
+  "type": "Design aparthotel",
+  "category": "architectural-unusual",
+  "tags": [
+   "city",
+   "design",
+   "kitchen"
+  ],
+  "distinctive": "A calm design room with a kitchen, and the best city reviews.",
+  "summary": "A calm, glass-walled room with a slate shower and a small kitchen, looking over the trees of Avenue Louise.",
+  "whyGo": [
+   "The highest-rated city stay here",
+   "Your own kitchenette for champagne and a late breakfast",
+   "Slate shower and huge windows over the avenue",
+   "Booking.com score 9.2 from 1,597 reviews"
+  ],
+  "drawbacks": [
+   "Above your £550 maximum",
+   "The hotel car park is low, so check the height limit",
+   "Non-refundable. Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/l-avenue.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £375 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 375,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 35.08,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 1597,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette",
+   "sizeSqm": 23
+  },
+  "parking": "Underground, about €21 a night. Low ceiling",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "From 16:00",
+  "checkOut": "11:00",
+  "checkInFrom": "16:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/550166969.jpg?k=104c37075b5892140dfcd448e23248b037596c0b1a52df08e658e29b7760993a",
+    "credit": "L-Avenue via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/l-avenue.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/550166964.jpg?k=2a65c79a012eafb8aaa923da20fd5661a75b903921d00421e99d9d75696804dc",
+    "credit": "L-Avenue via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/l-avenue.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/550166972.jpg?k=16518008ff427acd94afcb20273d264dacc6b8b5e755d3f5fdc9e79c3f5ba1fb",
+    "credit": "L-Avenue via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/l-avenue.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/550166960.jpg?k=532f8e368c3d2cb4c8e8c5c377d6fc2bbf8c99b4e6bfd600e4d6b2e4b13de5b6",
+    "credit": "L-Avenue via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/l-avenue.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/550166976.jpg?k=0a84acb4b2ca342aba747cb0e59144e8ee4d3b23a295b8d111b3565725928ab4",
+    "credit": "L-Avenue via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/l-avenue.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 9,
+    "distanceKm": 4.0,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 6,
+    "distanceKm": 3.2,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 22,
+    "distanceKm": 11.8,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 9,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 8,
+   "wellness": 2,
+   "area": 9,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/l-avenue.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 203.4,
+      "miles": 126.4,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 203.5,
+      "miles": 126.4,
+      "min": 145,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 204.5,
+      "miles": 127.1,
+      "min": 145,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 205.5,
+      "miles": 127.7,
+      "min": 149,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 179.3,
+      "miles": 111.4,
+      "min": 130,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 178.9,
+      "miles": 111.2,
+      "min": 129,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £602 all in, above your £550 maximum.",
+  "list": "brussels"
+ },
+ {
+  "id": "nhow-brussels-bloom",
+  "name": "nhow Brussels Bloom",
+  "unitName": "nhow Room Atelier",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Botanique, Brussels",
+  "lat": 50.85517,
+  "lng": 4.36652,
+  "coordsNote": "Property location",
+  "type": "Art hotel",
+  "category": "architectural-unusual",
+  "tags": [
+   "city",
+   "design",
+   "art",
+   "walk to dinner"
+  ],
+  "distinctive": "A dark, arty city hotel you can walk home to.",
+  "summary": "Dark ceilings, pale timber beds and a different artwork in every room. The most characterful of the city hotels.",
+  "whyGo": [
+   "Black-tiled showers, raw wood and good lighting",
+   "Opposite the Botanique gardens",
+   "Walk to the Grand-Place",
+   "Booking.com score 8.6 from 4,340 reviews"
+  ],
+  "drawbacks": [
+   "Ask for the double bed when you book",
+   "Parking is about €27 a night, included in our total",
+   "Full cost to cancel. Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/nh-brusselsbloom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £329 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 329,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Full cost to cancel",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 45.11,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.6,
+   "scale": 10,
+   "count": 4340,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm), on request",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 24
+  },
+  "parking": "Private, about €27 a night",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-00:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": "00:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647627956.jpg?k=98846d64a8d5749c9718eb7165fbaf210efbff31137e5fbe7b8ce4338c1005da",
+    "credit": "nhow Brussels Bloom via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/nh-brusselsbloom.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647627801.jpg?k=3963b57942cbc2452ee259bb607f2ff800782dd9dd9122328a5afad4bdc867a3",
+    "credit": "nhow Brussels Bloom via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/nh-brusselsbloom.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647627858.jpg?k=cf3c452983e87c53db3c5f8e23c97265fcb9fdd4d2f237b717fff4ce6f9a5cad",
+    "credit": "nhow Brussels Bloom via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/nh-brusselsbloom.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647627741.jpg?k=d75383412074b82f25597a2a1d1fdf2d6b459bcadb10d123a44fa4be2621652a",
+    "credit": "nhow Brussels Bloom via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/nh-brusselsbloom.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 7,
+    "distanceKm": 2.3,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 6,
+    "distanceKm": 3.1,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 15,
+    "distanceKm": 6.3,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 7,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 7.5,
+   "wellness": 2,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/nh-brusselsbloom.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 199.3,
+      "miles": 123.8,
+      "min": 139,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 199.0,
+      "miles": 123.6,
+      "min": 139,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 200.4,
+      "miles": 124.5,
+      "min": 140,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 201.0,
+      "miles": 124.9,
+      "min": 143,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 175.2,
+      "miles": 108.9,
+      "min": 126,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 174.4,
+      "miles": 108.4,
+      "min": 123,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £565 all in, above your £550 maximum.",
+  "list": "brussels"
+ },
+ {
+  "id": "eurostars-avenue-louise",
+  "name": "Eurostars Avenue Louise",
+  "unitName": "Double Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Avenue Louise, Brussels",
+  "lat": 50.82297,
+  "lng": 4.36785,
+  "coordsNote": "Property location",
+  "type": "City hotel",
+  "category": "hidden-gems",
+  "tags": [
+   "city",
+   "modern",
+   "shopping"
+  ],
+  "distinctive": "Low light, dark wood and marble on Avenue Louise.",
+  "summary": "Buttoned leather headboards, hidden lighting and veined marble. The most classically comfortable of the city hotels.",
+  "whyGo": [
+   "Warm low lighting, dark wood and marble bathrooms",
+   "On Brussels' smartest shopping avenue",
+   "Quiet, grown-up feel",
+   "Booking.com score 8.8 from 397 reviews"
+  ],
+  "drawbacks": [
+   "The photos may show a bigger room type than this one",
+   "We could not confirm the parking price, so €25 a night is our estimate",
+   "Full cost to cancel. Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/brussels-belgium.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £319 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 319,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Full cost to cancel",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 41.77,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.8,
+   "scale": 10,
+   "count": 397,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Double, on request (you choose the bed type)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Public car parks nearby, estimated at €25 a night",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "From 15:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/844437941.jpg?k=c0c8e0455cb4311b999e579ff263e6a1eab04f613ea539685970d1a8d6917320",
+    "credit": "Eurostars Avenue Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/brussels-belgium.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/844437944.jpg?k=ab08936b2cf173dc6a64da7258daa4c428244a1c300e31bbca07f021aea24b36",
+    "credit": "Eurostars Avenue Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/brussels-belgium.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/905728745.jpg?k=bedcff888c074c1322da71d4f9a0abf32c14bd7d49b49cb303ef2309c2bbff16",
+    "credit": "Eurostars Avenue Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/brussels-belgium.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/905740510.jpg?k=8b9e5597618811cb32b14201aebfcc4481ff3834d04e99d734c575d7fd44c744",
+    "credit": "Eurostars Avenue Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/brussels-belgium.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 9,
+    "distanceKm": 4.0,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 6,
+    "distanceKm": 3.2,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 22,
+    "distanceKm": 11.9,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 9,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 2,
+   "area": 9,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/brussels-belgium.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 203.4,
+      "miles": 126.4,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 203.5,
+      "miles": 126.5,
+      "min": 145,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 204.4,
+      "miles": 127.0,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 205.6,
+      "miles": 127.7,
+      "min": 149,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 179.3,
+      "miles": 111.4,
+      "min": 130,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 178.9,
+      "miles": 111.2,
+      "min": 129,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £553 all in, above your £550 maximum.",
+  "list": "brussels"
+ },
+ {
+  "id": "pestana-schuman",
+  "name": "Pestana Brussels Schuman",
+  "unitName": "Superior King Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "European Quarter, Brussels",
+  "lat": 50.84054,
+  "lng": 4.38078,
+  "coordsNote": "Property location",
+  "type": "City hotel",
+  "category": "hidden-gems",
+  "tags": [
+   "city",
+   "modern",
+   "views"
+  ],
+  "distinctive": "The best-value big hotel room in the city.",
+  "summary": "A big king room with a city-map headboard and wide windows. The best-value proper hotel in the city for your nights.",
+  "whyGo": [
+   "Roomy at 28 m², with an open double-sink bathroom",
+   "Big windows over the city",
+   "Parking at the hotel",
+   "Booking.com score 8.8 from 2,670 reviews"
+  ],
+  "drawbacks": [
+   "Parking is about €25 a night, included in our total",
+   "The European Quarter goes quiet at New Year",
+   "Non-refundable. Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/aloft-brussels-schuman.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £310 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 310,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 41.77,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.8,
+   "scale": 10,
+   "count": 2670,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 28
+  },
+  "parking": "At the hotel, about €25 a night",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-23:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": "23:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/806429533.jpg?k=264b1b4656381ba2936a8d20b6faac3da3da211cc63499ce8954f5d045ea6afc",
+    "credit": "Pestana Brussels Schuman via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aloft-brussels-schuman.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/806429521.jpg?k=3bfad54aaa00af5a72890e3975ec713aa6df05d27b83796b6c7ea371d2ef9632",
+    "credit": "Pestana Brussels Schuman via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aloft-brussels-schuman.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/806429520.jpg?k=62cd4d80b6ce1cb1cad47f540d0e47cbac7b3dd45a8f6fbc97f7016926448498",
+    "credit": "Pestana Brussels Schuman via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aloft-brussels-schuman.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/806429568.jpg?k=77418ec3a5d57787595898de35c1c31d69c1904ff1965635a6b5a516fdb2512b",
+    "credit": "Pestana Brussels Schuman via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aloft-brussels-schuman.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/806429535.jpg?k=961f487b0c04e425b1709390ed5f58100ec6e1673882953f9e64e622528d71be",
+    "credit": "Pestana Brussels Schuman via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aloft-brussels-schuman.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 9,
+    "distanceKm": 2.9,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 7,
+    "distanceKm": 3.1,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 19,
+    "distanceKm": 9.2,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 9,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 2,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/aloft-brussels-schuman.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 201.5,
+      "miles": 125.2,
+      "min": 143,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 200.9,
+      "miles": 124.8,
+      "min": 141,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 202.6,
+      "miles": 125.9,
+      "min": 143,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 202.9,
+      "miles": 126.1,
+      "min": 146,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 177.5,
+      "miles": 110.3,
+      "min": 129,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 176.3,
+      "miles": 109.5,
+      "min": 126,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "brussels"
+ },
+ {
+  "id": "moxy-brussels",
+  "name": "Moxy Brussels City Center",
+  "unitName": "Moxy Queen Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Porte de Namur, Brussels",
+  "lat": 50.83464,
+  "lng": 4.36351,
+  "coordsNote": "Property location",
+  "type": "City hotel with a bar",
+  "category": "hidden-gems",
+  "tags": [
+   "city",
+   "modern",
+   "bar",
+   "walk to dinner"
+  ],
+  "distinctive": "Small and good-looking, a short walk from the chocolate square.",
+  "summary": "A small, good-looking room with leather window seats and a lively bar downstairs, between Avenue Louise and the old town.",
+  "whyGo": [
+   "Tan leather, pale wood and moody blue walls",
+   "Free cancellation before 31 December",
+   "Short walk to Sablon for chocolate",
+   "Booking.com score 8.9 from 2,124 reviews"
+  ],
+  "drawbacks": [
+   "Above your £550 maximum, and a small 17 m² room",
+   "We could not confirm the parking price, so €25 a night is our estimate",
+   "Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/moxy-brussels-city-center.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £346 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 346,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 31 December",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 41.77,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.9,
+   "scale": 10,
+   "count": 2124,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 17
+  },
+  "parking": "Limited at the hotel, or public car parks nearby. Estimated at €25 a night",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "From 15:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/517621758.jpg?k=bbb9eb4d1552e64734ca1eb166fe1b8e8119f839a1772be628b45d854333648c",
+    "credit": "Moxy Brussels City Center via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/moxy-brussels-city-center.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643124333.jpg?k=6a9e310661020690718360976347be36e3e2bcf759727d87c7ab7b9ee8858b3a",
+    "credit": "Moxy Brussels City Center via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/moxy-brussels-city-center.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/517621599.jpg?k=20538926ec266d9b5478174ef87178fbce004599819783f81530d6cebb3d127e",
+    "credit": "Moxy Brussels City Center via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/moxy-brussels-city-center.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647672225.jpg?k=ea66905f49dcf9390a9c158ddd637b3fff9ccec7753b7d3f465cfee2f1d467c8",
+    "credit": "Moxy Brussels City Center via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/moxy-brussels-city-center.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 8,
+    "distanceKm": 2.3,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 5,
+    "distanceKm": 1.5,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 19,
+    "distanceKm": 9.4,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 8,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 1,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/moxy-brussels-city-center.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 201.9,
+      "miles": 125.5,
+      "min": 143,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 201.1,
+      "miles": 125.0,
+      "min": 142,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 203.0,
+      "miles": 126.1,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 203.1,
+      "miles": 126.2,
+      "min": 146,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 177.8,
+      "miles": 110.5,
+      "min": 129,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 176.5,
+      "miles": 109.7,
+      "min": 126,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £580 all in, above your £550 maximum.",
+  "list": "brussels"
+ },
+ {
+  "id": "welcome-to-my-place",
+  "name": "Welcome to My Place",
+  "unitName": "Small Double Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Saint-Josse, Brussels",
+  "lat": 50.85279,
+  "lng": 4.36852,
+  "coordsNote": "Property location",
+  "type": "Adults-only bed and breakfast",
+  "category": "hidden-gems",
+  "tags": [
+   "city",
+   "adults only",
+   "good for the price"
+  ],
+  "distinctive": "A small, dark and cosy townhouse room for less.",
+  "summary": "A little chocolate-brown bedroom with a paper-flower lamp and a neat slate shower room, in a small adults-only townhouse.",
+  "whyGo": [
+   "Dark, cosy room in a real Brussels house",
+   "Adults only",
+   "The cheapest stay here inside the city",
+   "Booking.com score 9.2 from 117 reviews"
+  ],
+  "drawbacks": [
+   "A small room",
+   "No parking of its own, so €25 a night is our estimate for a car park",
+   "Non-refundable. Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/b-amp-b-welcome-to-my-place.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £280 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 280,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 41.77,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.2,
+   "scale": 10,
+   "count": 117,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Public car park nearby, estimated at €25 a night",
+  "privacy": "Room in a small B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:30-23:00",
+  "checkOut": "11:00",
+  "checkInFrom": "16:30",
+  "checkInUntil": "23:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/535113279.jpg?k=7de8c19b0be3d4504d48e759378fccdcc112b296937b9607b24daa1b4bf697c9",
+    "credit": "Welcome to My Place via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-welcome-to-my-place.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/535113292.jpg?k=d98128194e356f5c5280db0a83279a8e22a6490cd3889026fa2bbb50a64b5e53",
+    "credit": "Welcome to My Place via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-welcome-to-my-place.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/535113285.jpg?k=cd5e0847e66a6cd5d3aa32ce3a35c52fb3a5ba08fd119f4fae7cc7fb23291666",
+    "credit": "Welcome to My Place via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-welcome-to-my-place.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/535113224.jpg?k=877f6da172de82b4de545ceb45ba00ee93b1832b4c39bcb52315745c2191d66c",
+    "credit": "Welcome to My Place via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/b-amp-b-welcome-to-my-place.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 7,
+    "distanceKm": 2.6,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 6,
+    "distanceKm": 2.7,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 16,
+    "distanceKm": 7.3,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 7,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 1,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/b-amp-b-welcome-to-my-place.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 199.4,
+      "miles": 123.9,
+      "min": 139,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 199.0,
+      "miles": 123.6,
+      "min": 138,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 200.5,
+      "miles": 124.6,
+      "min": 140,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 201.0,
+      "miles": 124.9,
+      "min": 143,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 175.3,
+      "miles": 108.9,
+      "min": 126,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 174.4,
+      "miles": 108.4,
+      "min": 123,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "brussels"
+ },
+ {
+  "id": "bb-hotel-louise",
+  "name": "B&B HOTEL Brussels Louise",
+  "unitName": "Superior Double Room",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Avenue Louise, Brussels",
+  "lat": 50.82808,
+  "lng": 4.36487,
+  "coordsNote": "Property location",
+  "type": "Colourful city hotel",
+  "category": "hidden-gems",
+  "tags": [
+   "city",
+   "colourful",
+   "free cancellation"
+  ],
+  "distinctive": "A comic-strip hotel you can cancel on the day.",
+  "summary": "A bright, funny room with comic-strip headboards and teal bed frames. The safest booking here, since you can cancel on the day.",
+  "whyGo": [
+   "Free cancellation until 14:00 on 31 December",
+   "Comic-strip headboards, very Brussels",
+   "Extra-large bed and a garden or city view",
+   "Booking.com score 8.8 from 4,984 reviews"
+  ],
+  "drawbacks": [
+   "Slightly above your £550 maximum",
+   "Parking is about €20 a night if a space is free, included in our total",
+   "Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/qbic-brussels.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £342 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 342,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation until 14:00 on 31 December",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 33.41,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.8,
+   "scale": 10,
+   "count": 4984,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 24
+  },
+  "parking": "At the hotel, about €20 a night, if a space is free",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-00:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": "00:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/533046973.jpg?k=79f5dcdc2d3b0c2424ff4fd174b8a115a6cd2ac741ac036355adaba415d58d84",
+    "credit": "B&B HOTEL Brussels Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/qbic-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/533046974.jpg?k=f3ead483a0d9a20a580688c18e5555e9d4ae40c4cb128baa68c98a4d9339a38e",
+    "credit": "B&B HOTEL Brussels Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/qbic-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/533046971.jpg?k=c3789d5015e29a329a9faeccf07f56a35f8fcbd3a775bfb08bdc96579bc93564",
+    "credit": "B&B HOTEL Brussels Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/qbic-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/533044205.jpg?k=2dddfd872e9815d59a99e0c1b329ed02659f4555ab782995dd09e3ba76849f06",
+    "credit": "B&B HOTEL Brussels Louise via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/qbic-brussels.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 9,
+    "distanceKm": 3.6,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 7,
+    "distanceKm": 2.7,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 22,
+    "distanceKm": 10.4,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 9,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks at the Atomium, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 6.5,
+   "wellness": 2,
+   "area": 9,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/qbic-brussels.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 203.0,
+      "miles": 126.1,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 202.1,
+      "miles": 125.6,
+      "min": 145,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 204.0,
+      "miles": 126.8,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 204.1,
+      "miles": 126.8,
+      "min": 149,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 178.9,
+      "miles": 111.2,
+      "min": 130,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 177.5,
+      "miles": 110.3,
+      "min": 129,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £567 all in, above your £550 maximum.",
+  "list": "brussels"
+ },
+ {
+  "id": "porta-superia-mechelen",
+  "name": "Porta Superia",
+  "unitName": "Deluxe Junior Suite",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Mechelen, 25 km from Antwerp",
+  "lat": 51.01976,
+  "lng": 4.47806,
+  "coordsNote": "Property location",
+  "type": "Boutique bed and breakfast",
+  "category": "architectural-unusual",
+  "tags": [
+   "design",
+   "historic",
+   "suite",
+   "walk to dinner"
+  ],
+  "distinctive": "A gold-ceilinged suite with arched windows.",
+  "summary": "The showstopper: a gold-ceilinged salon with herringbone floors, arched windows and a deep green bed.",
+  "whyGo": [
+   "Mustard and teal, with a velvet swivel chair",
+   "Mechelen's old centre is a walk away",
+   "Booking.com score 9.3 from 109 reviews"
+  ],
+  "drawbacks": [
+   "Just above your £550 maximum",
+   "We could not confirm the parking price, so €15 a night is our estimate",
+   "Breakfast is extra. Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £351 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 351,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 25.06,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.3,
+   "scale": 10,
+   "count": 109,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 45
+  },
+  "parking": "Parking available, estimated at €15 a night",
+  "privacy": "Room in a small B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:00-18:00",
+  "checkOut": "11:00",
+  "checkInFrom": "16:00",
+  "checkInUntil": "18:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356848.jpg?k=55bf485a8f004893711611d09cfde693cb2e5a7732f2037fc8a701247ddd359b",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356852.jpg?k=1a5d0b1722a8a93ec4b69b21f7ae9f8d66b2e412e4ccf2597d1b965f3f6ef9b7",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356837.jpg?k=4e18ebca84fb65ebe67cced9f79bb48be78eeb6dbde028f2263e7da643b39e4e",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641356851.jpg?k=8917f0c1c82361269901b0d3389a8c743fe278636b1d1ef6ff4d3a905d769a46",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/641361272.jpg?k=784095cab9188407566cecc35a766e077986fdd6d66d20986ca0c90efaa49c80",
+    "credit": "Porta Superia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "driveMin": 7,
+    "distanceKm": 3.8,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "driveMin": 27,
+    "distanceKm": 31.3,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null
+   },
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "driveMin": 24,
+    "distanceKm": 16.8,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Mechelen restaurants",
+    "driveMin": 7,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 27,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9.5,
+   "romance": 9,
+   "wellness": 2,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/porta-superia-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 221.8,
+      "miles": 137.8,
+      "min": 152,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0",
+       "E19"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 220.8,
+      "miles": 137.2,
+      "min": 150,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 222.9,
+      "miles": 138.5,
+      "min": 152,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0",
+       "E19"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 222.8,
+      "miles": 138.4,
+      "min": 154,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 197.7,
+      "miles": 122.9,
+      "min": 138,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0",
+       "E19"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 196.2,
+      "miles": 121.9,
+      "min": 134,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £572 all in, above your £550 maximum.",
+  "list": "antwerp"
+ },
+ {
+  "id": "escape-to-unwind",
+  "name": "Escape to Unwind",
+  "unitName": "Double Room with Terrace",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Putte, 26 km from Antwerp",
+  "lat": 51.04159,
+  "lng": 4.64229,
+  "coordsNote": "Property location",
+  "type": "Countryside bed and breakfast",
+  "category": "countryside-cottages",
+  "tags": [
+   "countryside",
+   "terrace",
+   "breakfast included",
+   "free parking"
+  ],
+  "distinctive": "A big beamed room with a terrace over the fields.",
+  "summary": "A big charcoal attic room with old beams, a wide terrace and nothing but fields beyond.",
+  "whyGo": [
+   "The best guest score on this list",
+   "50 m² under the beams, with a private-feeling terrace over the fields",
+   "Breakfast and parking included",
+   "Booking.com score 9.6 from 30 reviews"
+  ],
+  "drawbacks": [
+   "Check-in is only 18:00 to 18:30",
+   "The listing mentions a hot tub and sauna. Ask if they run in winter and what they cost",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £336 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 336,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": 30,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 50
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room in a small B&B",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": true,
+   "scenic": false,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "The listing mentions a hot tub, a sauna and a seasonal outdoor pool. We could not confirm they are open or free over New Year."
+  },
+  "checkIn": "18:00-18:30",
+  "checkOut": "11:00",
+  "checkInFrom": "18:00",
+  "checkInUntil": "18:30",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107645.jpg?k=3d24ebd42adaaf8ac1e40d79503f9e6e7a313fac4584b0b5a962d4aea53e756e",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107642.jpg?k=d9947ce8192c546d449663746816934ab9f4d60dffc43a26a879da301ddff7e0",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107650.jpg?k=d4eb36c39b6ac4202750102691f0fd97b4ff44140db93ddcaae580960f066dfe",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107644.jpg?k=54f37fffc854845a98512341c1672a67bc486db444e6399a2ab762442d945004",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918107646.jpg?k=ddbed0a8835b662228807c7b0cd1ef208525a36caf2325843f4b05080e932607",
+    "credit": "Escape to Unwind via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "driveMin": 20,
+    "distanceKm": 13.6,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "driveMin": 18,
+    "distanceKm": 14.1,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "driveMin": 35,
+    "distanceKm": 37.1,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lier restaurants",
+    "driveMin": 20,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 35,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 5,
+   "area": 7.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/escape-to-unwind.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 234.3,
+      "miles": 145.6,
+      "min": 167,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0",
+       "E19"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 236.2,
+      "miles": 146.7,
+      "min": 164,
+      "roads": [
+       "R6",
+       "E19",
+       "R1",
+       "E17",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 235.3,
+      "miles": 146.2,
+      "min": 167,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0",
+       "E19"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 238.2,
+      "miles": 148.0,
+      "min": 169,
+      "roads": [
+       "R6",
+       "E19",
+       "R1",
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 210.2,
+      "miles": 130.6,
+      "min": 153,
+      "roads": [
+       "A 16",
+       "E40",
+       "R0",
+       "E19"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 211.6,
+      "miles": 131.5,
+      "min": 149,
+      "roads": [
+       "R6",
+       "E19",
+       "R1",
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "antwerp"
+ },
+ {
+  "id": "martins-patershof",
+  "name": "Martin's Patershof",
+  "unitName": "Superior Double Room in Church area",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Mechelen, 25 km from Antwerp",
+  "lat": 51.02574,
+  "lng": 4.47409,
+  "coordsNote": "Property location",
+  "type": "Hotel in a former church",
+  "category": "architectural-unusual",
+  "tags": [
+   "historic",
+   "converted church",
+   "bath",
+   "walk to dinner"
+  ],
+  "distinctive": "A hotel room built inside a church.",
+  "summary": "Bedrooms built into the body of a church, with dark four-poster beds and deep baths. Ask for a room with a window onto the old stonework.",
+  "whyGo": [
+   "You sleep inside a converted 19th-century church",
+   "Bath in the room",
+   "Free cancellation before 30 December",
+   "Booking.com score 8.4 from 2,139 reviews"
+  ],
+  "drawbacks": [
+   "Hotel parking was €32 a night in a guest review and cannot be reserved; it is included in our total",
+   "Rooms vary, and the photos show several types",
+   "Breakfast is about £23 extra"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £278 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 278,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 30 December",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 53.46,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.4,
+   "scale": 10,
+   "count": 2139,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double (151 to 180 cm)",
+   "bathroom": "Private bathroom with bath",
+   "bathtub": true,
+   "shower": "Shower over the bath",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 20
+  },
+  "parking": "Small hotel garage, about €32 a night, or a public car park two minutes away",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": true,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-23:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": "23:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377748656.jpg?k=fbbd73035063eee08ea03f68c592d36b2cc4602c5462b79aad7a421896e7a13c",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377748602.jpg?k=06eaf3fd364581c7cc84dee17724e83a854c456da2b8351578cd67cc95748963",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377749697.jpg?k=b4723e871febdbc319fe9107dc9c159d45d36f2a35df941edc6be9d3a2c490f1",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/377750356.jpg?k=eff60cc8a11b1d784257eeab3b7abaa67e440900559a36f58e105e63c6634b31",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/22152243.jpg?k=3b68a0b811677befa7c297b5f3a1388c53e2c0e942d1f3a645bb40f77db15d2e",
+    "credit": "Martin's Patershof via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "driveMin": 9,
+    "distanceKm": 4.6,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "driveMin": 27,
+    "distanceKm": 27.0,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null
+   },
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "driveMin": 26,
+    "distanceKm": 19.4,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Mechelen restaurants",
+    "driveMin": 9,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 27,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 9,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/martin-s-patershof.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 226.4,
+      "miles": 140.7,
+      "min": 155,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 221.9,
+      "miles": 137.9,
+      "min": 152,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 227.5,
+      "miles": 141.4,
+      "min": 156,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 223.9,
+      "miles": 139.1,
+      "min": 157,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 202.4,
+      "miles": 125.7,
+      "min": 141,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 197.3,
+      "miles": 122.6,
+      "min": 137,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "antwerp"
+ },
+ {
+  "id": "urban-chic-mechelen",
+  "name": "Urban Chic Apartment",
+  "unitName": "Deluxe Apartment",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Mechelen, 25 km from Antwerp",
+  "lat": 51.02357,
+  "lng": 4.47423,
+  "coordsNote": "Property location",
+  "type": "Whole apartment",
+  "category": "village-retreats",
+  "tags": [
+   "design",
+   "whole place",
+   "walk to dinner",
+   "free parking"
+  ],
+  "distinctive": "A whole stylish apartment in the old town, with parking.",
+  "summary": "Tall windows, herringbone floors, a curved rust-red sofa and a proper kitchen, in the middle of a handsome small city halfway between Antwerp and Brussels.",
+  "whyGo": [
+   "A whole 65 m² apartment in the old town",
+   "Free private parking, rare this central",
+   "Full kitchen for a private New Year's Eve dinner",
+   "Booking.com score 9 from 67 reviews"
+  ],
+  "drawbacks": [
+   "In Mechelen, between the two cities, not in Antwerp",
+   "Free cancellation ends before 30 December",
+   "No spa or fireplace"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £351 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 351,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation before 30 December",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9,
+   "scale": 10,
+   "count": 67,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Full kitchen",
+   "sizeSqm": 65
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Entire place",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": true,
+   "entire": true,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-00:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": "00:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531605.jpg?k=78456384557af349b01f86ae92f04a7dc61de628471877b8889fefad92a2785d",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611532109.jpg?k=235b777eb162edd21af1e1e037beb056ce5ba92a2d15d039997c490382487bed",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531637.jpg?k=39b054011cc8e2c08157b5b101a65ffb4fb6f366d02c0f2714e421807d1907b7",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531607.jpg?k=9a41fa293f61735bd69906d937ade2bda9970e92058c3453b5c39463d9aa1638",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611531646.jpg?k=d094fab09548a7251385bf51c3b5ccf3787621e4f371dbbf1df23beee6aa6417",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/611532091.jpg?k=cf392d2b9d8df3c6f6bcec2288ed00c7b58f240296ffaf8864464d44fa924e0f",
+    "credit": "Urban Chic Apartment via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "driveMin": 8,
+    "distanceKm": 4.3,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "driveMin": 29,
+    "distanceKm": 32.1,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null
+   },
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "driveMin": 25,
+    "distanceKm": 17.3,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Mechelen restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 29,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9.5,
+   "romance": 8.5,
+   "wellness": 2,
+   "area": 8.5,
+   "nye": 8.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/urbanchic-apartment-in-the-heart-of-mechelen.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 214.9,
+      "miles": 133.5,
+      "min": 156,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17",
+       "N16"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 221.5,
+      "miles": 137.7,
+      "min": 151,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 216.0,
+      "miles": 134.2,
+      "min": 156,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17",
+       "N16"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 223.6,
+      "miles": 138.9,
+      "min": 156,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 190.8,
+      "miles": 118.6,
+      "min": 142,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17",
+       "N16"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 197.0,
+      "miles": 122.4,
+      "min": 136,
+      "roads": [
+       "E19",
+       "R0",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "antwerp"
+ },
+ {
+  "id": "hotel-guzy-lier",
+  "name": "Hotel Guzy",
+  "unitName": "Superior King Room",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Lier, 17 km from Antwerp",
+  "lat": 51.13432,
+  "lng": 4.56632,
+  "coordsNote": "Property location",
+  "type": "Small town hotel",
+  "category": "village-retreats",
+  "tags": [
+   "town",
+   "beams",
+   "breakfast included",
+   "walk to dinner"
+  ],
+  "distinctive": "A beamed attic room in the middle of pretty Lier.",
+  "summary": "A beamed attic king room in one of the prettiest small towns in Flanders, with breakfast included.",
+  "whyGo": [
+   "Breakfast included, and guests call it exceptional",
+   "Black beams and teal chairs under the roof",
+   "In the middle of pretty Lier",
+   "Booking.com score 8.6 from 501 reviews"
+  ],
+  "drawbacks": [
+   "Parking has an extra charge we could not confirm, so €15 a night is our estimate",
+   "Check-in ends at 19:00",
+   "One night's cost to cancel"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/guzy.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £259 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 259,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Costs the first night to cancel",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 25.06,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.6,
+   "scale": 10,
+   "count": 501,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 32
+  },
+  "parking": "Private parking, estimated at €15 a night",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": true,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "14:00-19:00",
+  "checkOut": "11:00",
+  "checkInFrom": "14:00",
+  "checkInUntil": "19:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153859.jpg?k=689096f120456412ba3e7a301fa97bb1feda58a68e353813fae466e9148f5f1f",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153887.jpg?k=8742c6bd6062a395cb7b3cd95eb07bc6d109d5dd5194c1f4045652acc6dc0235",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153876.jpg?k=b3e886192cad6e61183b09eff7d77f85dedc8b6f65bd919bdffa643a162bbe42",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287153899.jpg?k=3ca6d0d6e007693d795db1cc1b19590ffed0ca18013d5c1e42e5b25c3c7080dc",
+    "credit": "Hotel Guzy via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/guzy.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "driveMin": 2,
+    "distanceKm": 0.6,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "driveMin": 28,
+    "distanceKm": 18.8,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "driveMin": 22,
+    "distanceKm": 15.3,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lier restaurants",
+    "driveMin": 2,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 28,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 1,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/guzy.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 219.3,
+      "miles": 136.3,
+      "min": 158,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 218.5,
+      "miles": 135.8,
+      "min": 157,
+      "roads": [
+       "E17",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 220.4,
+      "miles": 136.9,
+      "min": 158,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 220.6,
+      "miles": 137.1,
+      "min": 162,
+      "roads": [
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 195.2,
+      "miles": 121.3,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 194.0,
+      "miles": 120.5,
+      "min": 142,
+      "roads": [
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "antwerp"
+ },
+ {
+  "id": "via-antwerp",
+  "name": "Via Antwerp",
+  "unitName": "Superior King Room",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Antwerp",
+  "lat": 51.20925,
+  "lng": 4.43042,
+  "coordsNote": "Property location",
+  "type": "City hotel",
+  "category": "hidden-gems",
+  "tags": [
+   "city",
+   "modern",
+   "walk to dinner"
+  ],
+  "distinctive": "Warm, freshly done rooms in Antwerp itself.",
+  "summary": "A fresh, softly lit room in warm neutrals with a curved headboard and an arty wallpaper wall, on the edge of the centre.",
+  "whyGo": [
+   "The only one here actually in Antwerp",
+   "Warm new rooms in sand and clay tones",
+   "Extra-large bed and a city view",
+   "Booking.com score 8.5 from 2,754 reviews"
+  ],
+  "drawbacks": [
+   "Just above your £550 maximum",
+   "Parking is €25 a day, first come first served, included in our total",
+   "Non-refundable. Central Antwerp is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £330 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 330,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 41.77,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.5,
+   "scale": 10,
+   "count": 2754,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Extra-large double (181 to 210 cm)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 18
+  },
+  "parking": "At the hotel, €25 a day, cannot be reserved",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-00:00",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": "00:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228632.jpg?k=ef22d9f12a7f9f16f85e5e643cd9de6c8f32b91264f920653bef5c1287d90704",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228627.jpg?k=5e36cc7b5d9504a9e22a7d0c114f7cae3857a8ff2751ca71803da294c8b63b7b",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228672.jpg?k=8c19099364c7cf57ad7d4785bda0a9f03600361b192bf13b8e23048bd27f7553",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/792228660.jpg?k=bbf99f97618601facf286b07b1a27e5fbddb55b909d21d8c5c99a71fe4129530",
+    "credit": "Via Antwerp via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/via-antwerp.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "driveMin": 9,
+    "distanceKm": 3.8,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null
+   },
+   {
+    "name": "MAS and the docks",
+    "type": "architecture",
+    "lat": 51.2289354,
+    "lng": 4.4047321,
+    "driveMin": 9,
+    "distanceKm": 4.4,
+    "note": "Red sandstone tower with a view. Check holiday opening.",
+    "newYear": null
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "driveMin": 21,
+    "distanceKm": 24.6,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 9,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 1,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/via-antwerp.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 207.8,
+      "miles": 129.1,
+      "min": 143,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 209.0,
+      "miles": 129.9,
+      "min": 142,
+      "roads": [
+       "R1",
+       "E17",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 208.9,
+      "miles": 129.8,
+      "min": 144,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 211.0,
+      "miles": 131.1,
+      "min": 146,
+      "roads": [
+       "R1",
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 183.7,
+      "miles": 114.2,
+      "min": 130,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 184.4,
+      "miles": 114.6,
+      "min": 126,
+      "roads": [
+       "R1",
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £565 all in, above your £550 maximum.",
+  "list": "antwerp"
+ },
+ {
+  "id": "b-inn-lier",
+  "name": "B-INN Lier",
+  "unitName": "Comfort Double Room",
+  "country": "BE",
+  "region": "Antwerp",
+  "locality": "Lier, 17 km from Antwerp",
+  "lat": 51.12446,
+  "lng": 4.57528,
+  "coordsNote": "Property location",
+  "type": "Modern town hotel",
+  "category": "hidden-gems",
+  "tags": [
+   "town",
+   "modern",
+   "breakfast included",
+   "free parking"
+  ],
+  "distinctive": "Easy and good value, with breakfast and parking.",
+  "summary": "Clean white rooms with rust-red throws and a clockwork mural, a nod to Lier's famous clock tower. Easy and good value.",
+  "whyGo": [
+   "Breakfast and parking included",
+   "Free cancellation before 30 December",
+   "Crisp rooms with clockwork murals",
+   "Booking.com score 8.4 from 1,339 reviews"
+  ],
+  "drawbacks": [
+   "A straightforward hotel, not a hideaway",
+   "Slightly below the guest score you asked for",
+   "No spa"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:40:00Z",
+   "evidence": "Booking.com showed £260 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 260,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Free cancellation before 30 December",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 0,
+   "extras": []
+  },
+  "reviews": {
+   "score": 8.4,
+   "scale": 10,
+   "count": 1339,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 28
+  },
+  "parking": "Free parking at the hotel",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": true,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "14:00-23:00",
+  "checkOut": "11:00",
+  "checkInFrom": "14:00",
+  "checkInUntil": "23:00",
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196340694.jpg?k=fe0664075433fa30eaeb2bafba59343659fde22dfa12540ac88b35fa7b69c755",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328921804.jpg?k=aa9aa1f397db9343d3cb71ec903c96e9b935bb778398fb625defb2243d8665ad",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328921831.jpg?k=0fe9d3f34d9626edddb565fe88ff6562b439e9af3d74af2934ad2f946da0477b",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196177911.jpg?k=baeb1811d33d0ade7100522633d9709aceb7a3e0db71a1389d27f0ad6d54b294",
+    "credit": "B-INN Lier via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Lier",
+    "type": "town",
+    "lat": 51.1313512,
+    "lng": 4.569707,
+    "driveMin": 4,
+    "distanceKm": 1.7,
+    "note": "Pretty small town with a beguinage and an astronomical clock tower.",
+    "newYear": null
+   },
+   {
+    "name": "Antwerp old town",
+    "type": "historic",
+    "lat": 51.2211713,
+    "lng": 4.4003514,
+    "driveMin": 30,
+    "distanceKm": 21.4,
+    "note": "Guildhalls, the cathedral and brown cafes.",
+    "newYear": null
+   },
+   {
+    "name": "Mechelen old town",
+    "type": "town",
+    "lat": 51.0280162,
+    "lng": 4.4797697,
+    "driveMin": 20,
+    "distanceKm": 14.5,
+    "note": "A cathedral tower and a compact old centre.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Lier restaurants",
+    "driveMin": 4,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   },
+   {
+    "name": "Antwerp restaurants",
+    "driveMin": 30,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Dinner, then the free midnight fireworks over the Scheldt in Antwerp, or stay in with champagne and chocolates.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Antwerp's free show over the Scheldt at midnight, best from the quays between Sint-Michielskaai and De Gerlachekaai. It is in the city, not at this stay. Personal fireworks are banned there.",
+    "source": "https://www.brusselstimes.com/1897364/city-of-antwerp-will-launch-fireworks-over-river-scheldt"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 6.5,
+   "wellness": 1,
+   "area": 8,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/best-western-zimmer.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 221.9,
+      "miles": 137.9,
+      "min": 160,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 221.1,
+      "miles": 137.4,
+      "min": 160,
+      "roads": [
+       "E17",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 223.0,
+      "miles": 138.6,
+      "min": 161,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 223.1,
+      "miles": 138.6,
+      "min": 164,
+      "roads": [
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 197.9,
+      "miles": 122.9,
+      "min": 147,
+      "roads": [
+       "A 16",
+       "E40",
+       "E17"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 196.5,
+      "miles": 122.1,
+      "min": 144,
+      "roads": [
+       "E17",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "main",
+  "tierReason": null,
+  "list": "antwerp"
  }
 ]
