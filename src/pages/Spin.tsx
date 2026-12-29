@@ -4,7 +4,7 @@ import { useRows, type Row } from '../lib/data'
 import { gbp, hm, plural } from '../lib/format'
 import { useStore } from '../lib/store'
 import { useSync } from '../lib/sync'
-import { handful, pick, useVerdict } from '../lib/wheel'
+import { ABROAD, affordable, handful, pick, UK, useVerdict } from '../lib/wheel'
 import { PageHead, Photo, Seg } from '../components/ui'
 
 type Pool = 'belgium' | 'anywhere' | 'love'
@@ -69,11 +69,9 @@ function Result({ row, fresh, onGone }: { row: Row; fresh: boolean; onGone: () =
 export default function Spin() {
   const { map } = useRows()
   const said = useStore((s) => s.ratings.us)
-  const max = useStore((s) => s.settings.softMax)
   const shared = useSync().code
   const verdict = useVerdict()
   const [pool, setPool] = useState<Pool>('belgium')
-  const [cap, setCap] = useState(true)
   const [turn, setTurn] = useState(0)
   const [ms, setMs] = useState(0)
   const [spinning, setSpinning] = useState(false)
@@ -83,7 +81,7 @@ export default function Spin() {
 
   const ids = [...map.values()].filter(({ p, plan, rank }) =>
     rank > 0 && p.price.amount != null && said[p.id] !== 'pass' && !verdict.gone.includes(p.id) &&
-    (!cap || plan.total <= max) && (pool === 'anywhere' || (pool === 'belgium' ? p.country === 'BE' : said[p.id] === 'love'))).map((r) => r.p.id)
+    affordable(p.country, plan.total) && (pool === 'anywhere' || (pool === 'belgium' ? p.country === 'BE' : said[p.id] === 'love'))).map((r) => r.p.id)
   const key = ids.join()
   // Twelve drawn at random from everything that qualifies, so every place has the same chance.
   const drawn = useMemo(() => handful(key ? key.split(',') : [], SLICES), [key])
@@ -115,16 +113,15 @@ export default function Spin() {
   }
   return (
     <>
-      <PageHead title="Spin the wheel">One spin. Wherever it stops, you go.</PageHead>
+      <PageHead title="Spin the wheel">One spin. Wherever it stops, you go. The whole trip is under {gbp(UK)} in the UK, or up to {gbp(ABROAD)} abroad.</PageHead>
       <div className="wrap spin">
         {slices.length > 1 ? <Wheel rows={slices} turn={turn} ms={ms} /> : (
-          <div className="empty stack"><h2>Not enough to spin</h2><p>{pool === 'love' ? 'Love at least two places first, or spin a bigger group.' : 'Fewer than two places fit. Try a bigger group.'}</p></div>
+          <div className="empty stack"><h2>Not enough to spin</h2><p>{pool === 'love' ? 'Love at least two places that fit the budget, or spin a bigger group.' : 'Fewer than two places fit. Try a bigger group.'}</p></div>
         )}
         <div className="stack spin-side">
           <fieldset disabled={spinning} className="stack">
             <legend className="sr">What goes on the wheel</legend>
             <Seg label="Where" value={pool} onChange={setPool} options={[{ value: 'belgium', label: 'Belgium' }, { value: 'anywhere', label: 'Anywhere' }, { value: 'love', label: 'Ones we love' }]} />
-            <label className="check"><input type="checkbox" checked={cap} onChange={(e) => setCap(e.target.checked)} />Only up to {gbp(max)} all in</label>
           </fieldset>
           <button className="btn solid spin-go" disabled={spinning || slices.length < 2} onClick={spin}>{spinning ? 'Spinning…' : 'Spin'}</button>
           <p className="small muted num">{ids.length > SLICES ? `${SLICES} on the wheel, drawn at random from ${ids.length}. ` : `${plural(ids.length, 'place')} on the wheel. `}Anything you marked No is left out.</p>

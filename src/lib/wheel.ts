@@ -3,19 +3,25 @@
 import { actions, useStore } from './store'
 
 const KEY = 'the-wheel'
+/** The most a whole trip can cost, in pounds, to go on the wheel: under £400 in the UK, up to £450 abroad. */
+export const UK = 400
+export const ABROAD = 450
+export const affordable = (country: string, total: number) => (country === 'GB' ? total < UK : Math.round(total) <= ABROAD)
+const RULE = `${UK}/${ABROAD}`
 export interface Verdict { id: string | null; at: string; gone: string[] }
 
 function parse(raw: string | undefined): Verdict {
   try {
-    const v = JSON.parse(raw || '{}') as Partial<Verdict>
-    return { id: typeof v.id === 'string' ? v.id : null, at: String(v.at ?? ''), gone: Array.isArray(v.gone) ? v.gone.filter((x) => typeof x === 'string') : [] }
+    const v = JSON.parse(raw || '{}') as Partial<Verdict> & { rule?: string }
+    // A spin made under a different price rule no longer counts.
+    return { id: typeof v.id === 'string' && v.rule === RULE ? v.id : null, at: String(v.at ?? ''), gone: Array.isArray(v.gone) ? v.gone.filter((x) => typeof x === 'string') : [] }
   } catch { return { id: null, at: '', gone: [] } }
 }
 
 export function useVerdict() {
   const raw = useStore((s) => s.notes[KEY])
   const v = parse(raw)
-  const save = (next: Verdict) => actions.setNote(KEY, JSON.stringify(next))
+  const save = (next: Verdict) => actions.setNote(KEY, JSON.stringify({ ...next, rule: RULE }))
   return {
     ...v,
     decide: (id: string) => save({ id, at: new Date().toISOString(), gone: v.gone }),
