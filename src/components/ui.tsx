@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { Heart, X } from 'lucide-react'
-import type { Row } from '../lib/data'
+import { isCentral, stayAndParking, type Row } from '../lib/data'
 import { featureLabels, gbp, hm, miles, plural, review, statusLabel, flag } from '../lib/format'
 import { actions, useStore } from '../lib/store'
 import type { Plan } from '../lib/calc'
@@ -117,6 +117,7 @@ export function Card({ row, shape = '', eager = false }: { row: Row; shape?: '' 
             {pl.crossing ? crossingWord(pl) + '. ' : ''}
             {review(p) ? `Guests: ${review(p)}.` : 'No guest score.'}
           </p>
+          {isCentral(p) && <p className="small num"><b>{gbp(stayAndParking(p))}</b> for the room and parking</p>}
           <p className="small">{featureLabels(p).join(', ')}</p>
         </div>
       </Link>

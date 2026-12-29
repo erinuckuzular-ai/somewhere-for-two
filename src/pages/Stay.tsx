@@ -36,7 +36,7 @@ export default function Stay() {
         <div>
           <h1>{p.name}</h1>
           <p className="lede">{p.distinctive}</p>
-          <p className="muted">{p.locality}, {p.region}, {countryName[p.country]}. {p.type}, in {categoryName[p.category].toLowerCase()}.</p>
+          <p className="muted">{p.locality}{p.locality.endsWith(p.region) ? '' : `, ${p.region}`}, {countryName[p.country]}. {p.type}, in {categoryName[p.category].toLowerCase()}.</p>
           {award.map((a) => <p key={a.key}><strong>{a.title}.</strong> {a.reason}</p>)}
         </div>
       </div>

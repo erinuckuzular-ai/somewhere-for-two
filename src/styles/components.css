@@ -247,3 +247,5 @@ body:has(.map-page) .foot { display: none; }
 .treats dd { margin: 0; }
 .small-only { display: none; }
 @media (max-width: 60rem) { .wide-only { display: none; } .small-only { display: inline; } }
+.bar-end .btn[aria-pressed='true'] { background: var(--forest); border-color: var(--forest); color: var(--on-forest); }
+@media (max-width: 30rem) { .bar-end { flex-wrap: wrap; } }

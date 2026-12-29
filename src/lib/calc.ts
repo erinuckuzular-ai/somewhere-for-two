@@ -355,7 +355,7 @@ export function plan(p: Property, s: Settings, choice?: string | null): Plan {
   if (p.price.cleaning) costs.push({ key: 'cleaning', label: 'Cleaning fee', gbp: p.price.cleaning, verified: p.price.verified })
   if (p.price.touristTax) costs.push({ key: 'tax', label: 'Tourist tax', gbp: p.price.touristTax, verified: p.price.verified })
   p.price.extras.forEach((e, i) => costs.push({ key: `extra${i}`, label: e.label, gbp: e.amount, verified: p.price.verified }))
-  costs.push({ key: 'parking', label: 'Parking', gbp: parking, verified: s.parkingExtra === 0, note: parking === 0 ? p.parking || 'Free at the property' : 'Includes your own parking estimate' })
+  costs.push({ key: 'parking', label: 'Parking', gbp: parking, verified: s.parkingExtra === 0 && !/estimat|about|listed|listings|check whether/i.test(p.parking ?? ''), note: s.parkingExtra > 0 ? 'Includes your own parking estimate' : p.parking || 'Free at the property' })
   if (crossing)
     costs.push({
       key: 'crossing',

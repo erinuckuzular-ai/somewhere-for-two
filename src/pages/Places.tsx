@@ -1,7 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, NavLink, useSearchParams } from 'react-router-dom'
-import { Beer, LayoutGrid, List, Map as MapIcon, SlidersHorizontal, X } from 'lucide-react'
-import { emptyFilters, activeChips, categoryName, collections, countryName, passes, sortRows, useRows, type Filters, type Row, type SortKey } from '../lib/data'
+import { Beer, CircleParking, LayoutGrid, List, Map as MapIcon, SlidersHorizontal, X } from 'lucide-react'
+import { CENTRAL_MAX, emptyFilters, activeChips, categoryName, collections, countryName, isCentral, passes, sortRows, stayAndParking, useRows, type Filters, type Row, type SortKey } from '../lib/data'
 import { resetFilters, setFilters, setSort, setTab as setMainTab, useFilters, type Tab } from '../lib/filters'
 import { CITIES, city, TREATS_CHECKED, type City, type CityInfo } from '../lib/cities'
 import { featureLabels, gbp, hm, miles, review } from '../lib/format'
@@ -33,6 +33,7 @@ function Line({ r, hover }: { r: Row; hover: (id: string | null) => void }) {
         <h3><Link to={`/stay/${p.id}`}>{p.name}</Link></h3>
         <p className="small muted">{p.locality}{seen && !said ? '. Looked at' : ''}</p>
         <p className="num line-figs"><b>{p.price.amount == null ? 'Ask' : gbp(plan.total)}</b> all in <b>{hm(plan.out.elapsedMin)}</b> away</p>
+        {isCentral(p) && <p className="small num">{gbp(stayAndParking(p))} for the room and parking</p>}
         <p className="small muted">{[featureLabels(p, 3).join(', '), review(p) && `Guests: ${review(p)}`].filter(Boolean).join('. ')}</p>
         <Verdict p={p} />
       </div>
@@ -80,13 +81,16 @@ export default function Places({ at }: { at?: City }) {
   const [treats, setTreats] = useState(false)
   const [sp, setSp] = useSearchParams()
   const c = sp.get('c')
+  const central = at === 'brussels' && sp.has('central')
   useEffect(() => { if (c && !at) resetFilters({ collection: c }) }, [c, at])
 
-  const match = useMemo(() => sortRows(rows.filter((r) => passes(r, f)), sort), [rows, f, sort])
+  const match = useMemo(() => central
+    ? rows.filter((r) => isCentral(r.p)).sort((a, b) => stayAndParking(a.p) - stayAndParking(b.p))
+    : sortRows(rows.filter((r) => passes(r, f)), sort), [rows, f, sort, central])
   const list = useMemo(() => match.filter((r) => tab === 'all' || (tab === 'todo' ? !said[r.p.id] : said[r.p.id] === tab)), [match, tab, said])
   const counts = { all: match.length, todo: 0, love: 0, maybe: 0, pass: 0 }
   match.forEach((r) => { counts[said[r.p.id] ?? 'todo']++ })
-  const sorter = (
+  const sorter = central ? <span className="small muted">Cheapest room and parking first</span> : (
     <label className="row small" style={{ gap: '.6rem' }}>Sort by
       <select className="input" style={{ width: 'auto' }} value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
         <option value="score">Our score</option><option value="total">Total trip cost</option><option value="journey">Journey time</option><option value="review">Guest reviews</option><option value="accommodation">Price of the stay</option><option value="distance">Road distance</option>
@@ -105,7 +109,7 @@ export default function Places({ at }: { at?: City }) {
   )
 
   const tabs: [Tab, string][] = [['all', 'All'], ['todo', 'To decide'], ['love', 'Love'], ['maybe', 'Maybe'], ['pass', 'No']]
-  const fitKey = JSON.stringify([at, f, tab])
+  const fitKey = JSON.stringify([at, f, tab, central])
   const title = info ? info.title : coll ? coll.title : 'All the places'
   const near = info ? [...all.map.values()].filter((r) => r.rank > 0 && r.p.list !== at && km(r.p, info.at) <= info.reach).sort((a, b) => km(a.p, info.at) - km(b.p, info.at)) : []
   useEffect(() => { document.title = `${title} | Somewhere for Two` }, [title])
@@ -147,10 +151,12 @@ export default function Places({ at }: { at?: City }) {
           {tabs.map(([k, l]) => <button key={k} className={`chip num ${k}`} aria-pressed={tab === k} onClick={() => setTab(k)}>{l} {counts[k]}</button>)}
         </div>
         <div className="row bar-end">
+          {at === 'brussels' && <button className="btn quiet" aria-pressed={central} onClick={() => setSp(central ? {} : { central: '1' }, { replace: true })}><CircleParking size={17} /><span className="wide-only">City centre with parking</span><span className="small-only">Central</span></button>}
           {info?.treats && <button className="btn quiet" onClick={() => setTreats(true)}><Beer size={17} /><span className="wide-only">Beer, waffles, chocolate</span><span className="small-only">Treats</span></button>}
           {!at && <button className="btn quiet" onClick={() => setOpen(true)}><SlidersHorizontal size={17} />Filters{chips.length ? ` (${chips.length})` : ''}</button>}
           <Seg label="View" value={view} onChange={actions.setView} options={[{ value: 'map', label: <><MapIcon size={16} />Map</> }, { value: 'grid', label: <><LayoutGrid size={16} />Photos</> }, { value: 'list', label: <><List size={16} />Table</> }]} />
         </div>
+        {central && <p className="small chips">Within about 2 miles of the Grand-Place, with the room and two nights' parking coming to £{CENTRAL_MAX} or less. Ferry and fuel are on top, and are in the “all in” price.</p>}
         {info && <p className="small muted chips">{info.intro} <a href={info.show.url} target="_blank" rel="noreferrer">{info.show.text}</a>.</p>}
         {(coll || chips.length > 0) && <div className="row chips">
           {coll && <span className="small muted">{coll.line}</span>}

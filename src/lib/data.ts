@@ -306,3 +306,10 @@ export function activeChips(f: Filters): { label: string; clear: Partial<Filters
   if (!f.verifiedOnly) chips.push({ label: 'Including unconfirmed', clear: { verifiedOnly: true } })
   return chips
 }
+
+/** Central Brussels stays where the room and two nights' parking together come to about £400. */
+export const CENTRAL_KM = 3
+export const CENTRAL_MAX = 440
+export const stayAndParking = (p: Property) => (p.price.amount ?? 0) + p.price.parking
+export const isCentral = (p: Property) =>
+  p.list === 'brussels' && p.price.amount != null && p.price.parking > 0 && stayAndParking(p) <= CENTRAL_MAX && Math.hypot((p.lat - 50.8467) * 111.2, (p.lng - 4.3525) * 69.9) <= CENTRAL_KM

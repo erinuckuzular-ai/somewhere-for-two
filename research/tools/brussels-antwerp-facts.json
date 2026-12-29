@@ -271,5 +271,132 @@
    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/466915797.jpg?k=a946122f19266b9fbf272144312dd4ef88ee4ff8dcaf66e77d0a4817c77eb054",
    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/466915600.jpg?k=2fc0077ed1a68b9660e72c3580cdd63bc66f27d84db51979c1c4be082bab9051"
   ]
+ },
+ "ibis-styles-brussels-centre-stephanie": {
+  "price": 293,
+  "lat": 50.83004,
+  "lng": 4.3562,
+  "score": 8.3,
+  "count": 1088,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948592418.jpg?k=d9eef5d6f6b9b6f2e38f016553d66aafc26697e8dec1dc0afd91a20539c3b716",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948592432.jpg?k=2dd0ee5d3e9c86e9cfd6e8e0e912fbdbd1c58cca50e469cf3458d4371b7ddc72",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948592428.jpg?k=f9512656c3b1d625c80c46897eeed8d23ac7c05f48dab6fe0cd4785315d4bdd9",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948592423.jpg?k=a89db664a3157d86dab61093d15e121e644b6fbcdd8b95ef9a5c97125d2f7b13"
+  ]
+ },
+ "martins-brussels-eu": {
+  "price": 332,
+  "lat": 50.8456,
+  "lng": 4.38236,
+  "score": 8.1,
+  "count": 1377,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/386012911.jpg?k=f1cff40e10005d7b00f444319e8da9f2ad08a5d9a39de3e3153b9db87d1ed25d",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/386012767.jpg?k=aa6f8e5a7fad8cf03fb8d4bd2d6b7e99a1437cc05d77ef58f2a008c1f68ed5ad",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/60640889.jpg?k=d0c4719180ddcdf44b669fdb2afcd656e2e7f53ec6da42388e552c8866745d4a",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/113879553.jpg?k=2e415c24d154eb5c22b5534ebd4f76eb1604ba8ff0c3b17830567f85de3c1f1d"
+  ]
+ },
+ "aqua": {
+  "price": 344,
+  "lat": 50.83653,
+  "lng": 4.36064,
+  "score": 8.5,
+  "count": 3766,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/698496747.jpg?k=15913041ee53735600aa28d37fb8fc464b1686c39d1cc22223f5ca4cdb79d0d3",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/698496741.jpg?k=79e6ca7c279728243053fb2de4b4110d37115dbf114fd41753f2b93a0a44457d",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/698503053.jpg?k=649e51050817e55350b35a457f124a6c553db75bcfb06501a4267970d327147c"
+  ]
+ },
+ "concorde-hotel": {
+  "price": 350,
+  "lat": 50.83238,
+  "lng": 4.35985,
+  "score": 8.7,
+  "count": 1412,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/784380864.jpg?k=eeec30d2fc3c197b6cbbc7dbfb50891a4f4273c8b803b3eefe7cc51ccc336090",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/784381999.jpg?k=c81d94d527a476d5ec557264ceffbd425061566de43e5e777805a6798a5e4e9d",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/783849470.jpg?k=5388d6638e1842ebb7f5254a79cdd5434ce516df7ca6378c17a2b70fd163eb47",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/783849463.jpg?k=bf2fe77c2ecaca3cd0fb53732e79c057e7e1196d59927eab270efcd642e8c8f6"
+  ]
+ },
+ "courtyard-by-marriott-brussels-eu": {
+  "price": 350,
+  "lat": 50.84603,
+  "lng": 4.37179,
+  "score": 8.5,
+  "count": 1769,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627319185.jpg?k=046b96c44cf6c9884f44d197074e64c826cdddadef40493cae255c349cd0b3bb",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/627319192.jpg?k=29ed9caedbd0deb33acd3d63d83ade4a4dd8bbe05ea93621c21d9249e20e48fa",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/577141041.jpg?k=9bb92b5e169e2010fe2533cf003f8515e873f4bfc75a6b50816af97c3aef9032"
+  ]
+ },
+ "appart-39-city-confort-bruxelles-midi": {
+  "price": 349,
+  "lat": 50.83818,
+  "lng": 4.33154,
+  "score": 8.5,
+  "count": 4081,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/844539340.jpg?k=5057a77922f961cb1acdbb6de3f71012296e0f8e153c3b44a08bb6b5eaf5d44a",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/844539333.jpg?k=e0bf3be590436a1fd51f4ca5a023aff061f1fad41ced7cc2aa607c0b3037ce56",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/844539339.jpg?k=c95ae163fac0fc154d49198d68ea006138b0093bec442d95760943532fe8b567",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/844539331.jpg?k=909bb84f4c8c509bc07e29266ea1014fcd6cc801d3f8c1f006d79a4c2b962d9b"
+  ]
+ },
+ "thon-eu": {
+  "price": 342,
+  "lat": 50.84396,
+  "lng": 4.37563,
+  "score": 8.9,
+  "count": 2379,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/368738398.jpg?k=95c3b84dd8ac17876ea863b46ae6328c1b055c21f6c3b839e540b1c5abc5b046",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/368738343.jpg?k=5789921db174e0bfac3ad964352d1c2aedcd5c585739584f5408cd9ac9bb4247",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/368738122.jpg?k=84a7bad575f15a067696d6e30b5f93a38ac16eaf117c9449c9caa448ef5c5e90",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/368738104.jpg?k=f11e073eb9e654390021ec5ed41456294c5df701d0f8140d4cde4fa8bf008f0d"
+  ]
+ },
+ "tibrusselsboulevard": {
+  "price": 377,
+  "lat": 50.85587,
+  "lng": 4.3573,
+  "score": 8.3,
+  "count": 6464,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/289855788.jpg?k=0c22064141ad141d13a96755cac889185d2f0d0802cd96dc951c63a540b0ad54",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/289855595.jpg?k=b755ef3d1f2100de1edbf69c39a65335f454ae760804993b3f48fb6348fabfd6",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426835031.jpg?k=d847945bbaa6d38ea9327d466f06ac35fb91c2b464665380bd0c326ab82ab655",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/170566711.jpg?k=8a0a375c3d9d69402f799e844da167c709114389f8b6341ab64afbb6a2ba7a7c"
+  ]
+ },
+ "cascade": {
+  "price": 367,
+  "lat": 50.83231,
+  "lng": 4.35023,
+  "score": 8.4,
+  "count": 5692,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904800591.jpg?k=45c0334fb76a8a1a5c68d5cbf165ddff505298df09430a9d99b587308092985d",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904800594.jpg?k=7cf62d30a8a30f2589bd2b1dd6d0d32a5303afec011b1824287a272e36a2d227",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904800600.jpg?k=bd5b600bc52cb1dd35c52b877027fb941d99a4228096c919daf6f19999ed3221",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/904800610.jpg?k=a61830d780608020e9ce3586a2d3b1a0bb08316b46227c4ab964c0fe849da243"
+  ]
+ },
+ "nh-collection-brussels-centre": {
+  "price": 400,
+  "lat": 50.85222,
+  "lng": 4.35416,
+  "score": 8.4,
+  "count": 5975,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/664886246.jpg?k=a345051d8a2cfd778ccadf5de16736421e3a7957116b20612e9df7b771d33386",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756424260.jpg?k=602a83f0d8320f08b9b98ec16bc23c0745605574c72edb1dde0f945279cbab95",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/664886520.jpg?k=1ff57a9c10cb43bb0f3d70f75fe80c966a8d63c8e43c0f8e64a326dfa12c06ec"
+  ]
  }
 }
