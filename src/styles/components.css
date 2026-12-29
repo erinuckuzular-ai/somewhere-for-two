@@ -237,4 +237,5 @@ body:has(.map-page) .foot { display: none; }
 .also-near h2 { font-size: 1.1rem; margin-bottom: 0.6rem; }
 .also-near li { padding: 0.45rem 0; list-style: none; }
 .also-near ul { padding: 0; }
-.finder-list .verdict button { padding-inline: 0.7rem; }
+.finder-list .verdict button { padding-inline: 0.45rem; }
+.finder-list .verdict { max-width: none; }
