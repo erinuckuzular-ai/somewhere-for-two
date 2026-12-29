@@ -39,11 +39,12 @@ def go(ws, i, key, name, unit, loc, typ, cat, bed, near, town, why, draw, text, 
     """park = euros a night for parking."""
     f = F[key]; c = CITY[ws]; plat = 'Airbnb' if key.isdigit() else 'Booking.com'
     url = L.ab(key) if key.isdigit() else L.bk('be/' + key)
+    book = k.pop('direct', None)  # (link, evidence) when booking with the hotel itself is cheaper; scores and photos still come from plat
     well = k.pop('well', {}); well.setdefault('notes', 'No spa facilities.')
     L.add(ws, id=i, name=name, unit=unit, country='BE', region=c['region'], locality=loc, lat=f['lat'], lng=f['lng'], type=typ, cat=cat,
           tags=k.pop('tags'), distinctive=line, summary=text, why=why + [f'{plat} score {f["score"]} from {f["count"]:,} reviews'], draw=draw,
-          platform=plat, url=url, price=f['price'], incl=incl, cancel=cancel, left=None, t=T,
-          ev=f'{plat} showed £{f["price"]} in total for 31 December to 2 January, two adults.',
+          platform='the hotel’s own site' if book else plat, url=book[0] if book else url, price=f['price'], incl=incl, cancel=cancel, left=None, t=k.pop('checked', T),
+          ev=book[1] if book else f'{plat} showed £{f["price"]} in total for 31 December to 2 January, two adults.',
           rev=(f['score'], 5 if plat == 'Airbnb' else 10, f['count'], plat), bed=bed, bath=k.pop('bath', 'Private bathroom'), tub=k.pop('tub', None),
           shower=k.pop('shower', 'Shower'), heat='Heating', kitchen=k.pop('kitchen', 'None'), size=k.pop('size', None),
           parking=k.pop('parking', FREE), privacy=k.pop('privacy', 'Hotel room'), well=well,
@@ -118,6 +119,13 @@ go(B, 'dolce-la-hulpe', 'dolce-la-hulpe-brussels', 'Dolce by Wyndham La Hulpe', 
    ['A big conference hotel, so the least intimate here', 'Ask what the spa costs and its New Year hours', 'Breakfast is about £27 extra'],
    'Wide glass walls looking straight into the Sonian Forest, robes in the bathroom and a spa downstairs.', 'A spa hotel with glass walls onto the forest', (7.5, 7, 7, 8, 7.5), cancel='Free cancellation before 30 December',
    tags=['forest', 'spa', 'free cancellation'], size=28, parking='On site. Check whether there is a charge', well=dict(notes='Spa on site. Ask what it costs and when it opens over New Year.'))
+go(B, 'the-hoxton-brussels', 'the-hoxton-brussels', 'The Hoxton, Brussels', 'Cosy, with skyline view', 'Botanique', 'Design hotel', 'architectural-unusual', 'Queen-size bed', CITY_NEAR, 'city',
+   ['Lovely warm rooms with a skyline view', 'Its own New Year\'s Eve: dinner, a cabaret or a rooftop party with fireworks views', 'By the Botanique gardens, close to the centre'],
+   ['Well above your £550 maximum', 'A party hotel on the night, so not a quiet New Year', 'Public car park next door. We could not confirm the price, so €25 a night is our estimate. ' + LB],
+   'A curved patterned headboard, lamplight, a pink basin against navy tiles and a view over the city, in a hotel with its own big New Year\'s Eve. The splurge on this list.', 'The splurge: warm rooms, skyline views and a rooftop party', (9, 7.5, 2, 9, 9.5), incl='Hotel\'s own total, €518.20 including taxes and fees', cancel='Check the terms on the hotel site. The same room on Booking.com was non-refundable', park=25,
+   tags=['city', 'design', 'views', 'party', 'walk to dinner'], size=20, parking='Indigo public car park next door, estimated at €25 a night', checked='2026-12-29T01:00:00Z',
+   nye='Four-course Peruvian dinner at the hotel from €99, at 18:30 or 21:00, then a choice of cabaret or the rooftop party. Tickets are separate and may sell out.',
+   direct=('https://booking.thehoxton.com/en-US?hotelCode=hoxton.brussels-brussels&checkin=2026-12-31&checkout=2027-01-02&rooms-total=1&rooms%5B0%5D.adults=2&location=brussels', 'The hotel site showed €518.20 in total for 31 December to 2 January, two adults. Booking.com showed £463 for the same room.'))
 # ── Antwerp ──
 go(A, 'urban-chic-mechelen', 'urbanchic-apartment-in-the-heart-of-mechelen', 'Urban Chic Apartment', 'Deluxe Apartment', 'Mechelen, 25 km from Antwerp', 'Whole apartment', 'village-retreats', 'Extra-large double bed', [MEC, ANT, LIE], ('Mechelen', 'Grote Markt, Mechelen'),
    ['A whole 65 m² apartment in the old town', 'Free private parking, rare this central', 'Full kitchen for a private New Year\'s Eve dinner'],

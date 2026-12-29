@@ -257,5 +257,19 @@
    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328921831.jpg?k=0fe9d3f34d9626edddb565fe88ff6562b439e9af3d74af2934ad2f946da0477b",
    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196177911.jpg?k=baeb1811d33d0ade7100522633d9709aceb7a3e0db71a1389d27f0ad6d54b294"
   ]
+ },
+ "the-hoxton-brussels": {
+  "price": 433,
+  "lat": 50.85572,
+  "lng": 4.36327,
+  "score": 9.0,
+  "count": 4057,
+  "pics": [
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/733929024.jpg?k=7cb4a87bc1694e3d2fb195fd983bdf39fa04325d1f6e46d166de0fccaa71509a",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/733928953.jpg?k=8971879cb8ca02d0c99bd1a3570468f2fbd609abe22d5d9f6a138f9f5f74f5d2",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/404130209.jpg?k=d1692553f4877f14de01af7a2523477a77f894385a704cb6dc4403ce58cc8515",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/466915797.jpg?k=a946122f19266b9fbf272144312dd4ef88ee4ff8dcaf66e77d0a4817c77eb054",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/466915600.jpg?k=2fc0077ed1a68b9660e72c3580cdd63bc66f27d84db51979c1c4be082bab9051"
+  ]
  }
 }

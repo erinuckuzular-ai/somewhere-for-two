@@ -29446,6 +29446,277 @@
   "list": "brussels"
  },
  {
+  "id": "the-hoxton-brussels",
+  "name": "The Hoxton, Brussels",
+  "unitName": "Cosy, with skyline view",
+  "country": "BE",
+  "region": "Brussels",
+  "locality": "Botanique",
+  "lat": 50.85572,
+  "lng": 4.36327,
+  "coordsNote": "Property location",
+  "type": "Design hotel",
+  "category": "architectural-unusual",
+  "tags": [
+   "city",
+   "design",
+   "views",
+   "party",
+   "walk to dinner"
+  ],
+  "distinctive": "The splurge: warm rooms, skyline views and a rooftop party.",
+  "summary": "A curved patterned headboard, lamplight, a pink basin against navy tiles and a view over the city, in a hotel with its own big New Year's Eve. The splurge on this list.",
+  "whyGo": [
+   "Lovely warm rooms with a skyline view",
+   "Its own New Year's Eve: dinner, a cabaret or a rooftop party with fireworks views",
+   "By the Botanique gardens, close to the centre",
+   "Booking.com score 9.0 from 4,057 reviews"
+  ],
+  "drawbacks": [
+   "Well above your £550 maximum",
+   "A party hotel on the night, so not a quiet New Year",
+   "Public car park next door. We could not confirm the price, so €25 a night is our estimate. Brussels is a low-emission zone. Register the car online first. It is free"
+  ],
+  "booking": {
+   "platform": "the hotel’s own site",
+   "url": "https://booking.thehoxton.com/en-US?hotelCode=hoxton.brussels-brussels&checkin=2026-12-31&checkout=2027-01-02&rooms-total=1&rooms%5B0%5D.adults=2&location=brussels"
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T01:00:00Z",
+   "evidence": "The hotel site showed €518.20 in total for 31 December to 2 January, two adults. Booking.com showed £463 for the same room.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 433,
+   "verified": true,
+   "includes": "Hotel's own total, €518.20 including taxes and fees",
+   "cancellation": "Check the terms on the hotel site. The same room on Booking.com was non-refundable",
+   "notes": null,
+   "cleaning": 0,
+   "touristTax": 0,
+   "parking": 41.77,
+   "extras": []
+  },
+  "reviews": {
+   "score": 9.0,
+   "scale": 10,
+   "count": 4057,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Queen-size bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 20
+  },
+  "parking": "Indigo public car park next door, estimated at €25 a night",
+  "privacy": "Hotel room",
+  "features": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "spa": false,
+   "fireplace": null,
+   "bathtub": false,
+   "kitchen": false,
+   "entire": false,
+   "breakfast": false,
+   "scenic": true,
+   "restaurantOnSite": false
+  },
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": "unconfirmed",
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "checkInFrom": "15:00",
+  "checkInUntil": null,
+  "checkOutBy": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/733929024.jpg?k=7cb4a87bc1694e3d2fb195fd983bdf39fa04325d1f6e46d166de0fccaa71509a",
+    "credit": "The Hoxton, Brussels via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/the-hoxton-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/733928953.jpg?k=8971879cb8ca02d0c99bd1a3570468f2fbd609abe22d5d9f6a138f9f5f74f5d2",
+    "credit": "The Hoxton, Brussels via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/the-hoxton-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/404130209.jpg?k=d1692553f4877f14de01af7a2523477a77f894385a704cb6dc4403ce58cc8515",
+    "credit": "The Hoxton, Brussels via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/the-hoxton-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/466915797.jpg?k=a946122f19266b9fbf272144312dd4ef88ee4ff8dcaf66e77d0a4817c77eb054",
+    "credit": "The Hoxton, Brussels via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/the-hoxton-brussels.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/466915600.jpg?k=2fc0077ed1a68b9660e72c3580cdd63bc66f27d84db51979c1c4be082bab9051",
+    "credit": "The Hoxton, Brussels via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/the-hoxton-brussels.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Grand-Place",
+    "type": "historic",
+    "lat": 50.8467291,
+    "lng": 4.3524081,
+    "driveMin": 9,
+    "distanceKm": 2.7,
+    "note": "Gilded guildhalls, best after dark. Chocolate and waffles all around it.",
+    "newYear": null
+   },
+   {
+    "name": "Sablon",
+    "type": "town",
+    "lat": 50.8412956,
+    "lng": 4.3542199,
+    "driveMin": 8,
+    "distanceKm": 3.4,
+    "note": "The chocolate square.",
+    "newYear": null
+   },
+   {
+    "name": "Atomium",
+    "type": "architecture",
+    "lat": 50.8949208,
+    "lng": 4.341377,
+    "driveMin": 16,
+    "distanceKm": 6.4,
+    "note": "Where the midnight fireworks are.",
+    "newYear": null
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brussels restaurants",
+    "driveMin": 9,
+    "note": "The biggest choice nearby. Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null
+   }
+  ],
+  "nye": {
+   "summary": "Four-course Peruvian dinner at the hotel from €99, at 18:30 or 21:00, then a choice of cabaret or the rooftop party. Tickets are separate and may sell out.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Free show at the Atomium: DJ from 21:00, lasers at 23:50 and fireworks at midnight, ending at 01:00. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://bruxellessecrete.com/en/free-event-atomium-new-years-eve-brussels/"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 7.5,
+   "wellness": 2,
+   "area": 9,
+   "nye": 9.5
+  },
+  "sources": [
+   "https://booking.thehoxton.com/en-US?hotelCode=hoxton.brussels-brussels&checkin=2026-12-31&checkout=2027-01-02&rooms-total=1&rooms%5B0%5D.adults=2&location=brussels"
+  ],
+  "journey": {
+   "kind": "eu",
+   "legs": {
+    "calais": {
+     "out": {
+      "km": 198.9,
+      "miles": 123.6,
+      "min": 138,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 199.4,
+      "miles": 123.9,
+      "min": 140,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16",
+       "A 216"
+      ],
+      "charged": []
+     }
+    },
+    "coquelles": {
+     "out": {
+      "km": 200.0,
+      "miles": 124.3,
+      "min": 139,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 201.4,
+      "miles": 125.1,
+      "min": 144,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    },
+    "dunkirk": {
+     "out": {
+      "km": 174.8,
+      "miles": 108.6,
+      "min": 125,
+      "roads": [
+       "A 16",
+       "E40",
+       "R20"
+      ],
+      "charged": []
+     },
+     "back": {
+      "km": 174.8,
+      "miles": 108.6,
+      "min": 124,
+      "roads": [
+       "R20",
+       "E40",
+       "A 16"
+      ],
+      "charged": []
+     }
+    }
+   },
+   "notes": [],
+   "tolls": []
+  },
+  "tier": "stretch",
+  "tierReason": "About £666 all in, above your £550 maximum.",
+  "list": "brussels"
+ },
+ {
   "id": "nhow-brussels-bloom",
   "name": "nhow Brussels Bloom",
   "unitName": "nhow Room Atelier",
