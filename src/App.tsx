@@ -15,12 +15,13 @@ const HeadToHead = lazy(() => import('./pages/HeadToHead'))
 const Compare = lazy(() => import('./pages/Compare'))
 const Budget = lazy(() => import('./pages/Budget'))
 const Shortlist = lazy(() => import('./pages/Shortlist'))
+const Spin = lazy(() => import('./pages/Spin'))
 const Join = lazy(() => import('./pages/Join'))
 const Guide = lazy(() => import('./pages/Guide'))
 
 const MAIN = [['/places', 'Map'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/shortlist', 'Shortlist']]
 const BELGIUM = CITIES.map((c) => [`/${c}`, city[c].title])
-const EXTRA = [['/head-to-head', 'Head to head'], ['/compare', 'Compare'], ['/budget', 'Budget'], ['/guide', 'Our picks']]
+const EXTRA = [['/spin', 'Spin the wheel'], ['/head-to-head', 'Head to head'], ['/compare', 'Compare'], ['/budget', 'Budget'], ['/guide', 'Our picks']]
 const LINKS = [MAIN[0], ...BELGIUM, ...MAIN.slice(1), ...EXTRA]
 const EDITIONS = [['quarterly', 'Quarterly'], ['almanac', 'Almanac'], ['lamplight', 'Lamplight']]
 
@@ -77,6 +78,7 @@ export default function App() {
             <Route path="/stay/:id" element={<Stay />} />
             <Route path="/decide" element={<Decide />} />
             <Route path="/couples" element={<Couples />} />
+            <Route path="/spin" element={<Spin />} />
             <Route path="/head-to-head" element={<HeadToHead />} />
             <Route path="/compare" element={<Compare />} />
             <Route path="/budget" element={<Budget />} />

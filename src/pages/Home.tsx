@@ -67,6 +67,7 @@ export default function Home() {
           <div className="row">
             <Link className="btn solid" to="/places" onClick={() => { resetFilters(); actions.setView('map') }}>See all {meta.counts.collection} on the map</Link>
             <Link className="btn" to="/decide">Decide one by one</Link>
+            <Link className="btn" to="/spin">Spin the wheel</Link>
           </div>
         </div>
         <Link to={`/stay/${lead.p.id}`} className="hero-pic">

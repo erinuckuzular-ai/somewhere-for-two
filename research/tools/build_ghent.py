@@ -54,7 +54,7 @@ go('ghent-garden-flat', 'p8236779', 'Garden Flat by the Bourgoyen', FLAT, 'Ghent
 go('ghent-garden-flat-two', 'p8317010', 'Garden Flat by the Bourgoyen, No. 2', 'Whole ground-floor studio flat', 'Ghent, 3 km from the centre', 'Architect-owned garden flat', 'architectural-unusual', 'King-size (two 90 x 210 cm mattresses)', [BOURG, GENT, BAVO], 'Gent',
    ['The sister flat, with its own private garden', 'Free private parking', 'Nature reserve on the doorstep'],
    ['Booking is by request, so the owner has to accept', 'One open room; kitchenette with no hob', 'Only four reviews on Vrbo'],
-   'The second flat in the same quiet architect-designed setting: one bright open room, a private garden and the Bourgoyen meadows next door.', 'The sister flat to the one above, with the same garden setting', (8.5, 8.5, 3, 9, 9), 'Vrbo total including taxes and fees', NR, nye=CITY,
+   'The second flat in the same quiet architect-designed setting: one bright open room, a private garden and the Bourgoyen meadows next door.', 'One of two sister flats, with the same garden setting', (8.5, 8.5, 3, 9, 9), 'Vrbo total including taxes and fees', NR, nye=CITY,
    tags=['garden', 'design', 'nature reserve', 'near the city', 'free parking'], kitchen='Kitchenette: microwave, fridge and coffee machine', privacy='Entire place', cin='From 16:00')
 go('wijndomein-leine', 'be/wijndomein-leine', 'Wijndomein Leine', 'Standard King Room', 'Opwijk', 'Vineyard hotel', 'architectural-unusual', 'Large double bed', [DEN, AAL, GENT], 'Opwijk',
    ['Dark green rooms with floor-to-ceiling glass', 'Set in its own vineyard', 'Terrace and a wine bar on site'],

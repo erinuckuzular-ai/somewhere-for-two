@@ -249,3 +249,22 @@ body:has(.map-page) .foot { display: none; }
 @media (max-width: 60rem) { .wide-only { display: none; } .small-only { display: inline; } }
 .bar-end .btn[aria-pressed='true'] { background: var(--forest); border-color: var(--forest); color: var(--on-forest); }
 @media (max-width: 30rem) { .bar-end { flex-wrap: wrap; } }
+
+/* Spin the wheel */
+.spin { display: grid; grid-template-columns: minmax(0, 34rem) minmax(0, 22rem); gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; }
+.spin fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.spin-go { min-height: 3.6rem; font-size: 1.2rem; width: 100%; }
+.wheel svg { display: block; width: 100%; height: auto; }
+.wheel-disc { transform-origin: 0 0; transition: transform 0s cubic-bezier(0.12, 0.72, 0.08, 1); }
+.slice path { stroke: var(--paper); stroke-width: 0.6; }
+.slice text { font: 500 6.3px var(--sans); }
+.s0 path { fill: var(--forest); } .s0 text { fill: var(--on-forest); }
+.s1 path { fill: var(--paper-3); } .s1 text { fill: var(--ink); }
+.s2 path { fill: var(--ember); } .s2 text { fill: var(--paper); }
+.wheel-rim { fill: none; stroke: var(--ink); stroke-width: 1.4; }
+.wheel-hub { fill: var(--paper); stroke: var(--ink); stroke-width: 1.4; }
+.wheel-pin { fill: var(--ink); stroke: var(--paper); stroke-width: 1; }
+.spin-result { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.spin-result .photo { aspect-ratio: 4 / 3; }
+.spin-result h2:focus { outline: none; }
+@media (max-width: 52rem) { .spin, .spin-result { grid-template-columns: minmax(0, 1fr); } .spin { gap: 1.25rem; } }
