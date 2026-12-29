@@ -1,8 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { Link, NavLink, useSearchParams } from 'react-router-dom'
 import { LayoutGrid, List, Map as MapIcon, SlidersHorizontal, X } from 'lucide-react'
-import { activeChips, categoryName, collections, countryName, passes, sortRows, useRows, type Filters, type Row, type SortKey } from '../lib/data'
-import { resetFilters, setFilters, setSort, setTab, useFilters, type Tab } from '../lib/filters'
+import { emptyFilters, activeChips, categoryName, collections, countryName, passes, sortRows, useRows, type Filters, type Row, type SortKey } from '../lib/data'
+import { resetFilters, setFilters, setSort, setTab as setMainTab, useFilters, type Tab } from '../lib/filters'
 import { featureLabels, gbp, hm, miles, review } from '../lib/format'
 import { actions, useStore } from '../lib/store'
 import { useSync } from '../lib/sync'
@@ -39,9 +39,19 @@ function Line({ r, hover }: { r: Row; hover: (id: string | null) => void }) {
   )
 }
 
-export default function Places() {
-  const { rows } = useRows()
-  const { f, sort, tab } = useFilters()
+/** Places on the main list that already sit within easy reach of Ghent. */
+const km = (p: Row['p']) => Math.hypot((p.lat - 51.0543) * 111.2, (p.lng - 3.7174) * 69.9)
+
+/** The main list, or with `ghent` the separate Near Ghent list, which has its own tabs and no filters. */
+export default function Places({ ghent = false }: { ghent?: boolean }) {
+  const all = useRows()
+  const rows = ghent ? all.ghent : all.rows
+  const main = useFilters()
+  const { sort } = main
+  const f = ghent ? emptyFilters : main.f
+  const [ghentTab, setGhentTab] = useState<Tab>('all')
+  const tab = ghent ? ghentTab : main.tab
+  const setTab = ghent ? setGhentTab : setMainTab
   const said = useStore((s) => s.ratings.us)
   const shared = useSync().code
   const [hot, setHot] = useState<string | null>(null)
@@ -51,7 +61,7 @@ export default function Places() {
   const [open, setOpen] = useState(false)
   const [sp, setSp] = useSearchParams()
   const c = sp.get('c')
-  useEffect(() => { if (c) resetFilters({ collection: c }) }, [c])
+  useEffect(() => { if (c && !ghent) resetFilters({ collection: c }) }, [c, ghent])
 
   const match = useMemo(() => sortRows(rows.filter((r) => passes(r, f)), sort), [rows, f, sort])
   const list = useMemo(() => match.filter((r) => tab === 'all' || (tab === 'todo' ? !said[r.p.id] : said[r.p.id] === tab)), [match, tab, said])
@@ -76,10 +86,11 @@ export default function Places() {
   )
 
   const tabs: [Tab, string][] = [['all', 'All'], ['todo', 'To decide'], ['love', 'Love'], ['maybe', 'Maybe'], ['pass', 'No']]
-  const fitKey = JSON.stringify([f, tab])
-  const title = coll ? coll.title : 'All the places'
+  const fitKey = JSON.stringify([ghent, f, tab])
+  const title = ghent ? 'Near Ghent' : coll ? coll.title : 'All the places'
+  const near = ghent ? all.rows.filter((r) => r.rank > 0 && km(r.p) <= 40).sort((a, b) => km(a.p) - km(b.p)) : []
   useEffect(() => { document.title = `${title} | Somewhere for Two` }, [title])
-  const showAll = () => { clear(); setTab('all') }
+  const showAll = () => { if (!ghent) clear(); setTab('all') }
 
   const shown = inView && view === 'map' ? list.filter(inView) : list
   const empty = (
@@ -96,6 +107,13 @@ export default function Places() {
     </div>
   )
 
+  const also = near.length > 0 && (
+    <div className="also-near">
+      <h2 className="h4">Also near Ghent, on your main list</h2>
+      <ul>{near.map((r) => <li key={r.p.id}><Link to={`/stay/${r.p.id}`}>{r.p.name}</Link> <span className="small muted num">{r.p.locality}, {gbp(r.plan.total)} all in{said[r.p.id] ? `. ${tabs.find(([k]) => k === said[r.p.id])![1]}` : ''}</span></li>)}</ul>
+    </div>
+  )
+
   // The list scrolls on its own beside the map, so remember where it was.
   const listEl = useRef<HTMLDivElement>(null)
   useEffect(() => { if (listEl.current && spot.key === fitKey) listEl.current.scrollTop = spot.top; else listEl.current?.scrollTo(0, 0) }, [fitKey, view])
@@ -105,13 +123,15 @@ export default function Places() {
       <div className={view === 'map' ? 'map-page' : ''}>
       <div className={`wrap bar ${view === 'map' ? 'wide' : ''}`}>
         <h1>{title}</h1>
+        <nav className="lists num" aria-label="Which list"><NavLink to="/places">Main list</NavLink><NavLink to="/ghent">Near Ghent ({all.ghent.filter((r) => r.rank > 0).length})</NavLink></nav>
         <div className="scroll-x marks" role="group" aria-label="Show">
           {tabs.map(([k, l]) => <button key={k} className={`chip num ${k}`} aria-pressed={tab === k} onClick={() => setTab(k)}>{l} {counts[k]}</button>)}
         </div>
         <div className="row bar-end">
-          <button className="btn quiet" onClick={() => setOpen(true)}><SlidersHorizontal size={17} />Filters{chips.length ? ` (${chips.length})` : ''}</button>
+          {!ghent && <button className="btn quiet" onClick={() => setOpen(true)}><SlidersHorizontal size={17} />Filters{chips.length ? ` (${chips.length})` : ''}</button>}
           <Seg label="View" value={view} onChange={actions.setView} options={[{ value: 'map', label: <><MapIcon size={16} />Map</> }, { value: 'grid', label: <><LayoutGrid size={16} />Photos</> }, { value: 'list', label: <><List size={16} />Table</> }]} />
         </div>
+        {ghent && <p className="small muted chips">A separate list, so your main one is unchanged. Ghent's free fireworks over the water are confirmed for midnight at <a href="https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest" target="_blank" rel="noreferrer">Portus Ganda</a>.</p>}
         {(coll || chips.length > 0) && <div className="row chips">
           {coll && <span className="small muted">{coll.line}</span>}
           {chips.map((x) => <button key={x.label} className="chip" onClick={() => drop(x.clear)}>{x.label}<X size={14} aria-label="Remove" /></button>)}
@@ -130,6 +150,7 @@ export default function Places() {
             {!list.length ? empty : !shown.length ? <p className="muted">No places in this part of the map. Zoom out, or press “Show them all”.</p> : (
               <ul>{shown.map((r) => <Line key={r.p.id} r={r} hover={setHot} />)}</ul>
             )}
+            {also}
           </div>
           <Suspense fallback={<div className="map-hold" aria-busy="true"><div className="map" /></div>}><CollectionMap rows={list} fitKey={fitKey} hot={hot} onBounds={onBounds} /></Suspense>
         </div>
@@ -154,6 +175,7 @@ export default function Places() {
         ) : (
           <div className="grid">{list.map((r, i) => <Card key={r.p.id} row={r} shape={i % 7 === 0 && list.length > 3 ? 'wide' : ''} eager={i < 3} />)}</div>
         )}
+        {also}
       </div>
       )}
       </div>

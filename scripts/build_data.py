@@ -330,6 +330,10 @@ for f in sorted(glob.glob(R('properties', '*.json'))):
             rec['tier'], rec['tierReason'] = 'stretch', f'About £{tot:.0f} all in, above your £550 maximum.'
         props.append(rec)
 
+# The separate Near Ghent list: kept apart, so it never changes the main list's order, ranks or counts.
+ghent = sorted([p for p in props if p['_ws'] == 'ghent'], key=lambda p: -p['_s'])
+props = [p for p in props if p['_ws'] != 'ghent']
+
 held = []
 for p in list(props):
     if p['id'] in DROP: held.append((p, DROP[p['id']])); props.remove(p)
@@ -386,7 +390,10 @@ meta = dict(
         'Fuel economy, traffic, rest stops and time to leave the ferry are estimates.',
         'Nearby places and some restaurants come from general knowledge of the area; only those marked confirmed were checked for New Year.',
         'Photographs are loaded from the original listings and belong to their owners.'])
-for p in props:
+meta['counts']['ghent'] = sum(p['tier'] in ('main', 'stretch') for p in ghent)
+for p in ghent: print('ghent', p['id'], round(p['_t']), p['_d'], p['tier'])
+for p in ghent: p['list'] = 'ghent'
+for p in props + ghent:
     for k in ('_ws', '_s', '_t', '_d'): p.pop(k)
 
 PHRASES = [
@@ -427,7 +434,7 @@ def tidy(o, key=None):
         o = re.sub(r'\bGBP ?(?=\d)', '£', o); o = re.sub(r'\bEUR ?(?=\d)', '€', o)
         if key == 'bed': o = re.sub(r'^1 ', '', o).replace(' cm) bed', ' cm)').replace('cm)s', 'cm) beds')
     return o
-props = tidy(props)
+props = tidy(props + ghent)
 
 os.makedirs(os.path.join(ROOT, 'src/data'), exist_ok=True); os.makedirs(os.path.join(ROOT, 'public/routes'), exist_ok=True)
 for f in glob.glob(os.path.join(ROOT, 'public/routes/*.json')): os.remove(f)

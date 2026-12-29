@@ -55,3 +55,7 @@ To change the shared-list service, edit `sync/worker.js` and run `npx wrangler d
 ## Credits
 
 Maps © OpenStreetMap contributors. Routes from OSRM using OpenStreetMap data. Photographs belong to the owners and platforms credited on each page. They load from the original listings and are not copied into this repository.
+
+## The Near Ghent list
+
+A separate list with its own page (`/#/ghent`). Its places live in `research/properties/ghent.json`, written by `research/tools/build_ghent.py`, and carry `list: "ghent"` in the dataset. They never affect the main list's order, scores or counts. To update it: edit the script or `ghent-facts.json`, run `python3 research/tools/build_ghent.py`, `python3 research/tools/routes.py`, then `npm run data`.

@@ -137,6 +137,8 @@ export interface Property {
   assessment: { quality: number; romance: number; wellness: number; area: number; nye: number }
   sources: string[]
   tier: Tier
+  /** Set only on places in the separate Near Ghent list. */
+  list?: 'ghent'
   tierReason: string | null
   journey: UkJourney | EuJourney
 }

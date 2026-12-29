@@ -1,0 +1,2584 @@
+[
+ {
+  "id": "ghent-garden-flat",
+  "name": "Garden Flat by the Bourgoyen",
+  "unitName": "Whole ground-floor flat",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Ghent, 3 km from the centre",
+  "lat": 51.0655,
+  "lng": 3.6825,
+  "coordsPrecision": "property pin",
+  "type": "Architect-owned garden flat",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "garden",
+   "design",
+   "nature reserve",
+   "near the city",
+   "free parking"
+  ],
+  "distinctive": "A calm garden flat beside a nature reserve, 3 km from the middle of Ghent",
+  "summary": "A calm white flat with a wall of glass onto its own leafy garden, on the edge of the Bourgoyen nature reserve. The old town is 3 km away, with a bus stop close by.",
+  "whyGo": [
+   "Your own flat and private garden, a minute from a nature reserve",
+   "Free private parking, and the owners say no city permit is needed",
+   "Owned by an architect and an interior designer",
+   "Vrbo score 9.4 from 3 reviews"
+  ],
+  "drawbacks": [
+   "Booking is by request, so the owner has to accept",
+   "Kitchenette with a microwave and no hob",
+   "Only three reviews on Vrbo"
+  ],
+  "booking": {
+   "platform": "Vrbo",
+   "url": "https://www.vrbo.com/en-gb/p8236779?chkin=2026-12-31&chkout=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Vrbo showed £257 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 257,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 257,
+   "verified": true,
+   "includes": "Vrbo total including taxes and fees",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.4,
+   "scale": 10,
+   "count": 3,
+   "source": "Vrbo"
+  },
+  "room": {
+   "bed": "King-size (two 90 x 210 cm mattresses)",
+   "bathroom": "Private bathroom with a walk-in shower or bath-shower",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette: microwave, fridge and coffee machine",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "From 16:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34740000/34734100/34734023/69ac0357.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8236779"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34740000/34734100/34734023/v2/a4fcb3a3.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8236779"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34740000/34734100/34734023/68ce83d8.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8236779"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34740000/34734100/34734023/7fa4438b.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8236779"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34740000/34734100/34734023/43c5a96a.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8236779"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Bourgoyen nature reserve",
+    "type": "nature",
+    "lat": 51.0620665,
+    "lng": 3.6748358,
+    "note": "Flooded winter meadows full of geese.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 3.4
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 4.6
+   },
+   {
+    "name": "St Bavo's Cathedral",
+    "type": "historic",
+    "lat": 51.0529795,
+    "lng": 3.7271609,
+    "note": "Home of the Ghent Altarpiece. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 12,
+    "distanceKm": 5.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Gent restaurants",
+    "driveMin": 12,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 5.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the old town, then the midnight show over the water at Portus Ganda.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 4,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.vrbo.com/en-gb/p8236779?chkin=2026-12-31&chkout=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "ghent-garden-flat-two",
+  "name": "Garden Flat by the Bourgoyen, No. 2",
+  "unitName": "Whole ground-floor studio flat",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Ghent, 3 km from the centre",
+  "lat": 51.0655,
+  "lng": 3.6825,
+  "coordsPrecision": "property pin",
+  "type": "Architect-owned garden flat",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "garden",
+   "design",
+   "nature reserve",
+   "near the city",
+   "free parking"
+  ],
+  "distinctive": "The sister flat to the one above, with the same garden setting",
+  "summary": "The second flat in the same quiet architect-designed setting: one bright open room, a private garden and the Bourgoyen meadows next door.",
+  "whyGo": [
+   "The sister flat, with its own private garden",
+   "Free private parking",
+   "Nature reserve on the doorstep",
+   "Vrbo score 9.6 from 4 reviews"
+  ],
+  "drawbacks": [
+   "Booking is by request, so the owner has to accept",
+   "One open room; kitchenette with no hob",
+   "Only four reviews on Vrbo"
+  ],
+  "booking": {
+   "platform": "Vrbo",
+   "url": "https://www.vrbo.com/en-gb/p8317010?chkin=2026-12-31&chkout=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Vrbo showed £257 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 257,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 257,
+   "verified": true,
+   "includes": "Vrbo total including taxes and fees",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.6,
+   "scale": 10,
+   "count": 4,
+   "source": "Vrbo"
+  },
+  "room": {
+   "bed": "King-size (two 90 x 210 cm mattresses)",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette: microwave, fridge and coffee machine",
+   "sizeSqm": null
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "From 16:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34750000/34743000/34742964/e0dc1768.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen, No. 2 via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8317010"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34750000/34743000/34742964/3e450b3a.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen, No. 2 via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8317010"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34750000/34743000/34742964/b65f53fc.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen, No. 2 via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8317010"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34750000/34743000/34742964/eb0e4f33.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen, No. 2 via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8317010"
+   },
+   {
+    "url": "https://media.vrbo.com/lodging/35000000/34750000/34743000/34742964/75940650.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+    "credit": "Garden Flat by the Bourgoyen, No. 2 via Vrbo",
+    "sourceUrl": "https://www.vrbo.com/en-gb/p8317010"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Bourgoyen nature reserve",
+    "type": "nature",
+    "lat": 51.0620665,
+    "lng": 3.6748358,
+    "note": "Flooded winter meadows full of geese.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 3.4
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 4.6
+   },
+   {
+    "name": "St Bavo's Cathedral",
+    "type": "historic",
+    "lat": 51.0529795,
+    "lng": 3.7271609,
+    "note": "Home of the Ghent Altarpiece. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 12,
+    "distanceKm": 5.1
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Gent restaurants",
+    "driveMin": 12,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 5.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the old town, then the midnight show over the water at Portus Ganda.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.vrbo.com/en-gb/p8317010?chkin=2026-12-31&chkout=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "wijndomein-leine",
+  "name": "Wijndomein Leine",
+  "unitName": "Standard King Room",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Opwijk",
+  "lat": 50.9526657,
+  "lng": 4.1859748,
+  "coordsPrecision": "property pin",
+  "type": "Vineyard hotel",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "vineyard",
+   "design",
+   "terrace",
+   "new",
+   "countryside"
+  ],
+  "distinctive": "Moody green rooms with a glass wall onto the vines",
+  "summary": "A striking new wine estate with moody green rooms, terrazzo floors and a glass wall facing the vines. The best-looking rooms on this list.",
+  "whyGo": [
+   "Dark green rooms with floor-to-ceiling glass",
+   "Set in its own vineyard",
+   "Terrace and a wine bar on site",
+   "Booking.com score 8.6 from 11 reviews"
+  ],
+  "drawbacks": [
+   "Breakfast is about £17 extra",
+   "New, with only 11 reviews",
+   "Further from Ghent than most here"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £336 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 336,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 336,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Full cost to cancel",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.6,
+   "scale": 10,
+   "count": 11,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 27
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "From 16:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891891370.jpg?k=d8efc5bcf4c85fd0f53db4506adfc076e3b2b7b6624605ec348e268c7d1648d9&o=",
+    "credit": "Wijndomein Leine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/935507942.jpg?k=d702973b402d624f8bf5fa6e88ced2859a57fa2e2e14409192b4e25fe9f8532a&o=&hp=1",
+    "credit": "Wijndomein Leine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891891722.jpg?k=371a6ba5b30b97188bab2e9ca4acfeef3d55ace946d83b6d742d0af65a0f3dd8&o=",
+    "credit": "Wijndomein Leine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/942282018.jpg?k=c58b8ad2e806adedfce7c6698dd5c34d1b2800b0b9be7d2b948313fcd97a7f34&o=",
+    "credit": "Wijndomein Leine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891892187.jpg?k=32e58495f52ba0f87210cc7e658a8feda9b6a41706ba0e6bec019864bd1f2e49&o=&hp=1",
+    "credit": "Wijndomein Leine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891891835.jpg?k=37d5f058f641ba0c82a59aac1e4e6176ae25b6c143b3a0fa2a3e16f1543cd06f&o=",
+    "credit": "Wijndomein Leine via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Dendermonde",
+    "type": "town",
+    "lat": 51.0312293,
+    "lng": 4.098112,
+    "note": "Belfry, béguinage and riverside walks.",
+    "newYear": null,
+    "driveMin": 19,
+    "distanceKm": 12.3
+   },
+   {
+    "name": "Aalst",
+    "type": "town",
+    "lat": 50.9381962,
+    "lng": 4.0392695,
+    "note": "Market square with one of the oldest belfries in the Low Countries.",
+    "newYear": null,
+    "driveMin": 22,
+    "distanceKm": 14.0
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 48,
+    "distanceKm": 45.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Opwijk restaurants",
+    "driveMin": 6,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.9
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 47,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 45.2
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9.5,
+   "romance": 9,
+   "wellness": 3,
+   "area": 7,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/wijndomein-leine.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "jezuietenplein-21",
+  "name": "Jezuietenplein 21",
+  "unitName": "Deluxe Double Room with Shower",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Oudenaarde",
+  "lat": 50.844031,
+  "lng": 3.607689,
+  "coordsPrecision": "property pin",
+  "type": "Townhouse bed and breakfast",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "historic",
+   "design",
+   "town",
+   "walk to dinner",
+   "garden"
+  ],
+  "distinctive": "A softly restored townhouse a short walk from Oudenaarde's market square",
+  "summary": "A handsome townhouse on a quiet square, redone in soft greys and pale oak with old marble fireplaces left in place. You can walk to dinner on the market square.",
+  "whyGo": [
+   "Beautifully restored old house with calm, modern rooms",
+   "A short walk to the main square for dinner",
+   "Garden, terrace and bar",
+   "Booking.com score 8.9 from 251 reviews"
+  ],
+  "drawbacks": [
+   "Parking is on the street outside",
+   "Breakfast not included",
+   "Fireplaces in the photos are decorative"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/j21.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £267 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 267,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 267,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.9,
+   "scale": 10,
+   "count": 251,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 30
+  },
+  "parking": "Free street parking",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-18:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/204950647.jpg?k=c4dbd6a3d38ec57f760fc2fcf994c6911f7c2acda41e85947cae1717d7ff287c&o=",
+    "credit": "Jezuietenplein 21 via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/j21.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/204950365.jpg?k=1dba9894630e2436244245e5fd1caed0293ecd8d5638cdd660ec93e7af9ee304&o=",
+    "credit": "Jezuietenplein 21 via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/j21.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/205077053.jpg?k=9e3b4a46b404cd33ba3e96eb608310d71c0c1e3146f0c2cc752b508d6aa2eed4&o=",
+    "credit": "Jezuietenplein 21 via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/j21.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/213872539.jpg?k=8cbaf13807c5d1b7c3abdd0d706aa0d7bec3707ad86d610966c43b9257823f49&o=",
+    "credit": "Jezuietenplein 21 via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/j21.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/213872559.jpg?k=147237f6aac21638a233c3d6e149e2a4310fa6a0e30809b87d3a1f7da027673a&o=",
+    "credit": "Jezuietenplein 21 via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/j21.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/204950656.jpg?k=c6af443135b7922f0ae7af6a6b141efa646c9a3eb6adc3a64b1186c094067551&o=",
+    "credit": "Jezuietenplein 21 via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/j21.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8433705,
+    "lng": 3.6041443,
+    "note": "Gothic town hall and the Tour of Flanders museum.",
+    "newYear": null,
+    "driveMin": 3,
+    "distanceKm": 1.1
+   },
+   {
+    "name": "Geraardsbergen",
+    "type": "town",
+    "lat": 50.7715779,
+    "lng": 3.8827287,
+    "note": "Steep cobbles, a famous climb and almond tarts.",
+    "newYear": null,
+    "driveMin": 32,
+    "distanceKm": 24.5
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 31,
+    "distanceKm": 30.0
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Oudenaarde restaurants",
+    "driveMin": 3,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.1
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 30,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 29.9
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 9,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 8,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/j21.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "leeliam-tielt",
+  "name": "LeeLiam Boutique Stay",
+  "unitName": "Private room with own entrance",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Tielt",
+  "lat": 50.9544,
+  "lng": 3.3094,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Boutique garden room",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "design",
+   "garden",
+   "good for the price",
+   "cosy"
+  ],
+  "distinctive": "A warm pink hideaway halfway between Ghent and Bruges",
+  "summary": "A warm, pretty room for two with a curved sofa, low lamps and dried grasses. You get your own entrance, toilet and shower.",
+  "whyGo": [
+   "Soft pink and rattan room with a sitting area",
+   "Own entrance, and the garden to use",
+   "Halfway between Ghent and Bruges",
+   "Airbnb score 5.0 from 5 reviews"
+  ],
+  "drawbacks": [
+   "Your shower is in a separate room, though only you use it",
+   "No kitchen, just a mini fridge and coffee",
+   "Only five reviews so far"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1755951736322510537?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Airbnb showed £198 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 198,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 198,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 5,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private toilet, plus a separate shower room only you use",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None (mini fridge and coffee)",
+   "sizeSqm": null
+  },
+  "parking": "Free street parking",
+  "privacy": "Private room with its own entrance",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1755951736322510537/original/ad3083b5-d6e3-44bb-b510-37b8c40d5862.jpeg?im_w=1200",
+    "credit": "LeeLiam Boutique Stay via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1755951736322510537"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1755951736322510537/original/982b5efd-a286-40d9-bdbb-38e450f09440.jpeg?im_w=1200",
+    "credit": "LeeLiam Boutique Stay via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1755951736322510537"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1755951736322510537/original/1a3d9368-dadf-4b6b-92e7-c0b51c9ff6aa.jpeg?im_w=1200",
+    "credit": "LeeLiam Boutique Stay via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1755951736322510537"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1755951736322510537/original/1a348721-4d19-450e-938e-44cb76b5b708.jpeg?im_w=1200",
+    "credit": "LeeLiam Boutique Stay via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1755951736322510537"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1755951736322510537/original/2ae4b714-4221-42e5-bbe8-c646b54c45e2.jpeg?im_w=1200",
+    "credit": "LeeLiam Boutique Stay via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1755951736322510537"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Bruges",
+    "type": "town",
+    "lat": 51.2087089,
+    "lng": 3.2243951,
+    "note": "Canals and cobbles.",
+    "newYear": null,
+    "driveMin": 36,
+    "distanceKm": 39.7
+   },
+   {
+    "name": "Sint-Martens-Latem",
+    "type": "village",
+    "lat": 51.020971,
+    "lng": 3.6397549,
+    "note": "Artists' village on the river Leie.",
+    "newYear": null,
+    "driveMin": 34,
+    "distanceKm": 29.3
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 42,
+    "distanceKm": 40.7
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Tielt restaurants",
+    "driveMin": 10,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 6.6
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 41,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 40.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8.5,
+   "wellness": 3,
+   "area": 7.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1755951736322510537?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "liziejacko-moortsele",
+  "name": "Liziejacko",
+  "unitName": "Private apartment",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Moortsele, Oosterzele",
+  "lat": 50.9565,
+  "lng": 3.7798,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Village apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "sauna",
+   "garden",
+   "village",
+   "balcony",
+   "free parking"
+  ],
+  "distinctive": "A village flat with a sauna in the garden and a train to Ghent",
+  "summary": "A cosy flat with a warm wood kitchen and a dark-tiled shower, at the edge of the Flemish Ardennes. Ask to use the sauna in the garden pool house.",
+  "whyGo": [
+   "Whole apartment with a balcony over the garden",
+   "Sauna and swimming pond you can book",
+   "Village train to Ghent, six minutes' walk away",
+   "Airbnb score 5.0 from 4 reviews"
+  ],
+  "drawbacks": [
+   "The sauna is €30 a day extra",
+   "Attached to the owners' house",
+   "Only four reviews so far"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1030419617624061302?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Airbnb showed £324 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 324,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 324,
+   "verified": true,
+   "includes": "Airbnb total for the stay. The sauna costs extra.",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 5.0,
+   "scale": 5,
+   "count": 4,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Full kitchen",
+   "sizeSqm": null
+  },
+  "parking": "Free parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": "In the garden pool house, for an extra charge",
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": false,
+   "extraCharges": "Sauna and pond €30 a day.",
+   "openOverNewYear": null,
+   "notes": "Tell the hosts when you want to use it."
+  },
+  "checkIn": "Not stated",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1030419617624061302/original/6e601f1f-cbf2-4421-9e9f-287702b3600c.jpeg?im_w=1200",
+    "credit": "Liziejacko via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1030419617624061302"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1030419617624061302/original/aa8a352c-5b77-479c-a087-408092f0ac44.jpeg?im_w=1200",
+    "credit": "Liziejacko via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1030419617624061302"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTAzMDQxOTYxNzYyNDA2MTMwMg%3D%3D/original/9ff6f86b-1090-40e7-bf5e-6fbb651a74a0.jpeg?im_w=1200",
+    "credit": "Liziejacko via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1030419617624061302"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-1030419617624061302/original/22731258-0bef-4f59-911a-ef1d303ea5bd.jpeg?im_w=1200",
+    "credit": "Liziejacko via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1030419617624061302"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/miso/Hosting-1030419617624061302/original/75e63521-eabf-4723-8511-5e8ab304c8a4.jpeg?im_w=1200",
+    "credit": "Liziejacko via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1030419617624061302"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1030419617624061302/original/5ea59a1c-8847-42c2-993a-f5968f896a42.jpeg?im_w=1200",
+    "credit": "Liziejacko via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1030419617624061302"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 23,
+    "distanceKm": 16.5
+   },
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8433705,
+    "lng": 3.6041443,
+    "note": "Gothic town hall and the Tour of Flanders museum.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 21.4
+   },
+   {
+    "name": "Geraardsbergen",
+    "type": "town",
+    "lat": 50.7715779,
+    "lng": 3.8827287,
+    "note": "Steep cobbles, a famous climb and almond tarts.",
+    "newYear": null,
+    "driveMin": 31,
+    "distanceKm": 24.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Oosterzele restaurants",
+    "driveMin": 4,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.6
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 21,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 16.3
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 7.5,
+   "area": 8,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1030419617624061302?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "q-studio-herzele",
+  "name": "Q Studio",
+  "unitName": "Deluxe Queen Studio",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Herzele",
+  "lat": 50.9004882,
+  "lng": 3.86600569999996,
+  "coordsPrecision": "property pin",
+  "type": "Garden studio",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "modern",
+   "terrace",
+   "good for the price",
+   "free parking"
+  ],
+  "distinctive": "A roomy modern studio with its own terrace, for very little",
+  "summary": "A roomy, modern studio with dark curtains, a proper kitchen and its own terrace, between Ghent and the Flemish Ardennes. The cheapest whole place on this list.",
+  "whyGo": [
+   "A whole 40 m² studio for £184",
+   "Smart kitchen, big shower and a terrace",
+   "Free cancellation until 30 December",
+   "Booking.com score 9.1 from 157 reviews"
+  ],
+  "drawbacks": [
+   "The outdoor pool is seasonal",
+   "Booking.com also lists a hot tub, so ask whether it runs in winter",
+   "In a residential street"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £184 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 184,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 184,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Free cancellation until 30 December",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.1,
+   "scale": 10,
+   "count": 157,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Private kitchen",
+   "sizeSqm": 40
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:30-22:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/608323893.jpg?k=41444fd838c10ec01063823784e4b4d7acdb0c00a056c5b663fce25f767c33ca&o=&hp=1",
+    "credit": "Q Studio via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/358950439.jpg?k=f61d22d7e629869681a6c96370ad0deecbda5d0dab6c00a6e64d32b51a63c383&o=&hp=1",
+    "credit": "Q Studio via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/850687335.jpg?k=b21bcbfaeba2f7c207dbaede292f01acc80a4fef38178705bbfc129e7dc8eefc&o=&hp=1",
+    "credit": "Q Studio via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111178431.jpg?k=eedc147b1f6a86073cc9d0737aae70bed83944d861932a2b8c9489ba9803f368&o=&hp=1",
+    "credit": "Q Studio via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/358950341.jpg?k=6c478fef1b957da4957c3374ef0a6c2de5464717d9a0977b06f4f4ddf211a0d1&o=&hp=1",
+    "credit": "Q Studio via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104331035.jpg?k=68b37e7d1214026f523a2394da77749ca9c8786536eced00e21c157e329e8ce1&o=&hp=1",
+    "credit": "Q Studio via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Geraardsbergen",
+    "type": "town",
+    "lat": 50.7715779,
+    "lng": 3.8827287,
+    "note": "Steep cobbles, a famous climb and almond tarts.",
+    "newYear": null,
+    "driveMin": 25,
+    "distanceKm": 19.8
+   },
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8433705,
+    "lng": 3.6041443,
+    "note": "Gothic town hall and the Tour of Flanders museum.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 23.2
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 30,
+    "distanceKm": 27.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Herzele restaurants",
+    "driveMin": 13,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 7.3
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 29,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 27.2
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7.5,
+   "wellness": 4,
+   "area": 7.5,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/q-b-amp-b.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "riche-terre-damme",
+  "name": "Riche Terre",
+  "unitName": "Superior Double Room",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Damme",
+  "lat": 51.205374342881576,
+  "lng": 3.302443027496338,
+  "coordsPrecision": "property pin",
+  "type": "Countryside bed and breakfast",
+  "primaryCategory": "countryside-cottages",
+  "tags": [
+   "countryside",
+   "breakfast included",
+   "balcony",
+   "near Bruges"
+  ],
+  "distinctive": "Soft green rooms and a big breakfast in the fields outside Bruges",
+  "summary": "Soft green rooms with wall-washed light and leaf murals, in the polder country outside Bruges. Guests rate the breakfast as exceptional.",
+  "whyGo": [
+   "Seven kilometres from Bruges",
+   "Balcony, bath and countryside views",
+   "Breakfast included",
+   "Booking.com score 9.4 from 311 reviews"
+  ],
+  "drawbacks": [
+   "Closer to Bruges than Ghent",
+   "On a road, though guests call it quiet",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £346 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 346,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 346,
+   "verified": true,
+   "includes": "Taxes and charges; breakfast included",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.4,
+   "scale": 10,
+   "count": 311,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom with bath",
+   "bathtub": true,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 37
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Room in a small B&B",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "14:00-19:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/5042790.jpg?k=0f9c3377f2c14d41d20cd8f00ca7c85f10dc7b47ae3f790466b784af24cf9a38&o=",
+    "credit": "Riche Terre via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/4591379.jpg?k=5b79525d4ff5de008e57b4b5f34316d96e6a0c90e5403e1c1ee37b0cee8e3707&o=&hp=1",
+    "credit": "Riche Terre via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/4591418.jpg?k=c0d1d9f647ace643e4cffad25ca301063e470bc20a38f1153fa16af5b42aef99&o=",
+    "credit": "Riche Terre via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/4591702.jpg?k=f4aab6177f7b3ca79add2741c2046a68049d6ca131e707d5c9ac54cdc0116013&o=&hp=1",
+    "credit": "Riche Terre via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/4591254.jpg?k=df52554c8dc6f487be7b3c0a368de91a922b34e18ac820880c136be146e869db&o=&hp=1",
+    "credit": "Riche Terre via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/4591029.jpg?k=280e3e5f154b0c2b240ff0c9bda9e0da0b5dde52fc5f9f0089306b8dce04e468&o=&hp=1",
+    "credit": "Riche Terre via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Damme",
+    "type": "village",
+    "lat": 51.2514978,
+    "lng": 3.281482,
+    "note": "Tiny canal town with a windmill.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 7.0
+   },
+   {
+    "name": "Bruges",
+    "type": "town",
+    "lat": 51.2087089,
+    "lng": 3.2243951,
+    "note": "Canals and cobbles.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 5.9
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 46,
+    "distanceKm": 42.3
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Damme restaurants",
+    "driveMin": 10,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 7.0
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 46,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 41.6
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in Bruges or Damme and a quiet midnight. Ghent's fireworks are a longer drive from here.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 8,
+   "wellness": 3,
+   "area": 8.5,
+   "nye": 8
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/riche-terre-chambres-d-hotes.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "jam-ghent",
+  "name": "JAM Ghent",
+  "unitName": "Double Room",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Ghent",
+  "lat": 51.0418,
+  "lng": 3.7227,
+  "coordsPrecision": "approximate (platform map pin)",
+  "type": "Converted barracks hotel",
+  "primaryCategory": "architectural-unusual",
+  "tags": [
+   "city",
+   "design",
+   "rooftop pool",
+   "walk to dinner"
+  ],
+  "distinctive": "A playful city hotel with a rooftop pool, in an old barracks",
+  "summary": "Bright patchwork quilts, exposed concrete and a rooftop plunge pool inside a red-brick former barracks. The most fun place in the city itself.",
+  "whyGo": [
+   "Playful design in a grand old barracks",
+   "Small pool on the roof",
+   "15 to 20 minutes' walk to the old town",
+   "Airbnb score 4.81 from 627 reviews"
+  ],
+  "drawbacks": [
+   "Parking is about €19 a night, included in our total, and spaces are limited",
+   "Its restaurant was marked temporarily closed",
+   "Central Ghent is a low-emission zone. Register the car free online before driving inside the inner ring"
+  ],
+  "booking": {
+   "platform": "Airbnb",
+   "url": "https://www.airbnb.co.uk/rooms/1610203174760362596?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Airbnb showed £329 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 329,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 31.74,
+   "total": 329,
+   "verified": true,
+   "includes": "Airbnb total for the stay, including fees",
+   "cancellation": "Check the cancellation terms before you pay",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 4.81,
+   "scale": 5,
+   "count": 627,
+   "source": "Airbnb"
+  },
+  "room": {
+   "bed": "Double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": null
+  },
+  "parking": "Underground, about €19 a night. Reserve ahead",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": "Shared rooftop plunge pool",
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "Ask whether the rooftop pool is open in winter."
+  },
+  "checkIn": "From 15:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1610203174760362596/original/493cb8cf-0147-492c-b9a2-e243557ccd46.jpeg?im_w=1200",
+    "credit": "JAM Ghent via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610203174760362596"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1701478819265993872/original/31eab245-5298-433c-b442-632c7d08d785.jpeg?im_w=1200",
+    "credit": "JAM Ghent via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610203174760362596"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1701478819265993872/original/228a860a-24e9-4a1c-9379-f0d27cbbe0b8.jpeg?im_w=1200",
+    "credit": "JAM Ghent via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610203174760362596"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1610203174760362596/original/53b511fb-6601-4b10-94e6-b60bcb3dd94c.jpeg?im_w=1200",
+    "credit": "JAM Ghent via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610203174760362596"
+   },
+   {
+    "url": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1701478819265993872/original/767b8f74-f3e9-4bbc-844e-981626313a70.jpeg?im_w=1200",
+    "credit": "JAM Ghent via Airbnb",
+    "sourceUrl": "https://www.airbnb.co.uk/rooms/1610203174760362596"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 2.9
+   },
+   {
+    "name": "St Bavo's Cathedral",
+    "type": "historic",
+    "lat": 51.0529795,
+    "lng": 3.7271609,
+    "note": "Home of the Ghent Altarpiece. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 7,
+    "distanceKm": 2.1
+   },
+   {
+    "name": "Bourgoyen nature reserve",
+    "type": "nature",
+    "lat": 51.0620665,
+    "lng": 3.6748358,
+    "note": "Flooded winter meadows full of geese.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 4.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Gent restaurants",
+    "driveMin": 7,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.2
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the old town, then the midnight show over the water at Portus Ganda.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8.5,
+   "romance": 7.5,
+   "wellness": 4,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.airbnb.co.uk/rooms/1610203174760362596?check_in=2026-12-31&check_out=2027-01-02&adults=2"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "hotel-chamade-ghent",
+  "name": "Hotel Chamade",
+  "unitName": "Comfort Twin Room",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Ghent",
+  "lat": 51.03741367580182,
+  "lng": 3.7146851420402527,
+  "coordsPrecision": "property pin",
+  "type": "City hotel",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "city",
+   "modern",
+   "free parking"
+  ],
+  "distinctive": "Pale oak rooms and free parking inside Ghent",
+  "summary": "A well-run hotel by Sint-Pieters station with slatted oak headboards and stone bathrooms. Take the tram in for dinner and the fireworks.",
+  "whyGo": [
+   "In Ghent, near the main station",
+   "Freshly done rooms in pale oak",
+   "Free parking, rare in the city",
+   "Booking.com score 9.1 from 2443 reviews"
+  ],
+  "drawbacks": [
+   "Parking spaces are limited, so ask for one",
+   "Two mattresses rather than one: ask for them together",
+   "A smart hotel, not a hideaway. Central Ghent is a low-emission zone. Register the car free online before driving inside the inner ring"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/bwchamade.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £334 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 334,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 334,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.1,
+   "scale": 10,
+   "count": 2443,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Two single beds, pushed together in the photos",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 23
+  },
+  "parking": "Free, but spaces are limited",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-23:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592054823.jpg?k=e183e564fc1d4f2b4c9009533bbbe29f8e989c9e82c342a48228053072e90dab&o=",
+    "credit": "Hotel Chamade via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/bwchamade.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592054719.jpg?k=87b14f8ccd34768d174dea979e8116eb44950c703593e2ccb98d9cb86b38a768&o=",
+    "credit": "Hotel Chamade via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/bwchamade.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592054791.jpg?k=2b0aaed52885e1c5f912a4a17a7fb4097ba860e833a3be0eec05a66d7d25534b&o=",
+    "credit": "Hotel Chamade via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/bwchamade.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/338607806.jpg?k=35c5aac60cbd2dcdf585b22a17c8cae7c60b20ffb978499004311dd030417839&o=",
+    "credit": "Hotel Chamade via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/bwchamade.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592054703.jpg?k=f44e3a8a1e4ef7d99df9a5375f82cd6d22f4ecde5cf905d73abb9c442d497624&o=",
+    "credit": "Hotel Chamade via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/bwchamade.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 3.5
+   },
+   {
+    "name": "St Bavo's Cathedral",
+    "type": "historic",
+    "lat": 51.0529795,
+    "lng": 3.7271609,
+    "note": "Home of the Ghent Altarpiece. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 2.8
+   },
+   {
+    "name": "Bourgoyen nature reserve",
+    "type": "nature",
+    "lat": 51.0620665,
+    "lng": 3.6748358,
+    "note": "Flooded winter meadows full of geese.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 4.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Gent restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 2.9
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the old town, then the midnight show over the water at Portus Ganda.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 6.5,
+   "wellness": 2,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/bwchamade.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "astoria-ghent",
+  "name": "Hotel Astoria Gent",
+  "unitName": "Sweet Room",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Ghent",
+  "lat": 51.03338588245892,
+  "lng": 3.7172144651412964,
+  "coordsPrecision": "property pin",
+  "type": "City hotel",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "city",
+   "garden",
+   "parking"
+  ],
+  "distinctive": "A small, warm city hotel with its own car park",
+  "summary": "A small hotel behind the station with some lovely renovated rooms in warm plaster tones. Rooms vary, so ask for a new one.",
+  "whyGo": [
+   "Near Ghent's main station",
+   "Warm neutral rooms and a garden",
+   "Private parking with chargers",
+   "Booking.com score 8.8 from 1753 reviews"
+  ],
+  "drawbacks": [
+   "Parking is €15 a night, included in our total",
+   "Small room at 18 m²; ask for a renovated one",
+   "Full cost to cancel. Central Ghent is a low-emission zone. Register the car free online before driving inside the inner ring"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/hotelastoriagent.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £345 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 345,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 25.06,
+   "total": 345,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Full cost to cancel",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.8,
+   "scale": 10,
+   "count": 1753,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 18
+  },
+  "parking": "Private, €15 a night",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-20:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613444404.jpg?k=7c11db1602fa924de93dfb42f4adfd39e15e34f1c0f5c8114cebe83bc9c02ce1&o=",
+    "credit": "Hotel Astoria Gent via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hotelastoriagent.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/475520962.jpg?k=fcce8973389b56eee932f1d0e10a93d16c41a1cc2fc580e1818687f499ed0188&o=",
+    "credit": "Hotel Astoria Gent via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hotelastoriagent.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/475531887.jpg?k=d7022ac9f3a46ec21e99aa0edf38ca6e953a55683b16547dc48e3836fe94df93&o=",
+    "credit": "Hotel Astoria Gent via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hotelastoriagent.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613444401.jpg?k=0354f748f2af1be7211bc6e3b1dc581d0842b11dd3e49191cd1b5f3d1032e76a&o=",
+    "credit": "Hotel Astoria Gent via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hotelastoriagent.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/93634276.jpg?k=f460181a56b0760ff951b421ff46f515d2009319cbd0cfa5abe839557f380bc3&o=",
+    "credit": "Hotel Astoria Gent via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hotelastoriagent.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 4.5
+   },
+   {
+    "name": "St Bavo's Cathedral",
+    "type": "historic",
+    "lat": 51.0529795,
+    "lng": 3.7271609,
+    "note": "Home of the Ghent Altarpiece. Check holiday opening.",
+    "newYear": null,
+    "driveMin": 8,
+    "distanceKm": 3.7
+   },
+   {
+    "name": "Sint-Martens-Latem",
+    "type": "village",
+    "lat": 51.020971,
+    "lng": 3.6397549,
+    "note": "Artists' village on the river Leie.",
+    "newYear": null,
+    "driveMin": 11,
+    "distanceKm": 7.0
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Gent restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 3.8
+   }
+  ],
+  "nye": {
+   "summary": "Dinner in the old town, then the midnight show over the water at Portus Ganda.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 3,
+   "area": 9,
+   "nye": 9
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/hotelastoriagent.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "flanders-cobblestone-brakel",
+  "name": "Flanders Cobblestone",
+  "unitName": "One-Bedroom Apartment with Terrace",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Brakel",
+  "lat": 50.8210285,
+  "lng": 3.7171139,
+  "coordsPrecision": "property pin",
+  "type": "Modern apartment",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "modern",
+   "terrace",
+   "hills",
+   "free parking"
+  ],
+  "distinctive": "A big, calm new apartment in the Flemish hills",
+  "summary": "A whole new-build apartment with an oak-slat bedroom, a green velvet sofa and a proper kitchen, in the middle of the Flemish Ardennes.",
+  "whyGo": [
+   "65 m² to yourselves, with a terrace",
+   "New, calm interiors and a full kitchen",
+   "Restaurant and bar in the building",
+   "Booking.com score 9.0 from 70 reviews"
+  ],
+  "drawbacks": [
+   "Two single beds pushed together",
+   "Popular with cyclists",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £267 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 267,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 267,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 9.0,
+   "scale": 10,
+   "count": 70,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Two single beds, side by side",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Private kitchen",
+   "sizeSqm": 65
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Entire place",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "15:00-18:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/547661859.jpg?k=e4df652917360d797c584a02327dddbd2cec13b074d15816bfd95ba81d78cf15&o=",
+    "credit": "Flanders Cobblestone via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/547662067.jpg?k=a815af584320f5e91cd46af5bdf86cde84925963862f69cbf87f015592f43477&o=",
+    "credit": "Flanders Cobblestone via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/547661310.jpg?k=78a5a322bb49ab282fd6e83b2d0f0645a54f5b3364e4ff7c20207342b8afa88c&o=",
+    "credit": "Flanders Cobblestone via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/547728715.jpg?k=0330dcfaa87c61ac34ac2913d48d388081346a29d5c05ec8eaa7caf2a343c25d&o=",
+    "credit": "Flanders Cobblestone via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/547772823.jpg?k=019a9c663e0b508f3a5937f33c9aab9c398c8be65374304f1e34db148652310f&o=",
+    "credit": "Flanders Cobblestone via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/592351793.jpg?k=2c1df70d6da98eb6c718b2bd9e19b936708e3e3f03ad5feaaa840ac634775689&o=",
+    "credit": "Flanders Cobblestone via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Oudenaarde",
+    "type": "town",
+    "lat": 50.8433705,
+    "lng": 3.6041443,
+    "note": "Gothic town hall and the Tour of Flanders museum.",
+    "newYear": null,
+    "driveMin": 15,
+    "distanceKm": 10.5
+   },
+   {
+    "name": "Geraardsbergen",
+    "type": "town",
+    "lat": 50.7715779,
+    "lng": 3.8827287,
+    "note": "Steep cobbles, a famous climb and almond tarts.",
+    "newYear": null,
+    "driveMin": 20,
+    "distanceKm": 14.9
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 39,
+    "distanceKm": 36.2
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Brakel restaurants",
+    "driveMin": 8,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 5.5
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 38,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 36.0
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 8,
+   "romance": 7,
+   "wellness": 2,
+   "area": 7.5,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/cobblestone-lodge.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "hostellerie-de-biek",
+  "name": "Hostellerie De Biek",
+  "unitName": "Standard Double Room",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Moorsel, Aalst",
+  "lat": 50.94791865400672,
+  "lng": 4.098149836063385,
+  "coordsPrecision": "property pin",
+  "type": "Courtyard inn",
+  "primaryCategory": "village-retreats",
+  "tags": [
+   "village",
+   "courtyard",
+   "restaurant on site",
+   "free parking"
+  ],
+  "distinctive": "Exposed brick and a courtyard, with dinner downstairs",
+  "summary": "An old village inn with brick-walled rooms, mustard curtains and a courtyard fountain. Ask whether the restaurant has a New Year's Eve table left.",
+  "whyGo": [
+   "Exposed brick rooms around a courtyard",
+   "Two restaurants on site",
+   "Free private parking",
+   "Booking.com score 8.8 from 265 reviews"
+  ],
+  "drawbacks": [
+   "Rooms vary; the brick ones are the ones to ask for",
+   "Breakfast is about £15 extra",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/hostellerie-de-biek.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £226 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 226,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 226,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.8,
+   "scale": 10,
+   "count": 265,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "None",
+   "sizeSqm": 20
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Hotel room",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:00-23:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/323221738.jpg?k=ef0ccd1c37733ab184284e42ac691610394b9d5e0aa905aab80559c3096a4d5d&o=&hp=1",
+    "credit": "Hostellerie De Biek via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hostellerie-de-biek.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/903521864.jpg?k=5deb969fc9ebc5381b15c48dde2145ad988efb6ba943be59bedfb30a0358de1b&o=",
+    "credit": "Hostellerie De Biek via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hostellerie-de-biek.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/903521662.jpg?k=c6c4c3af1e3681088662bf2f8f2bdae6b246720748f8b4b7ae6ed9975e9211dd&o=",
+    "credit": "Hostellerie De Biek via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hostellerie-de-biek.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/248287260.jpg?k=28b2330f526d6b5b2b95a34378717401ccce7826928129158ccffa6a06bcb1d9&o=",
+    "credit": "Hostellerie De Biek via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hostellerie-de-biek.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/323221717.jpg?k=dc4cd0cc251787358478cfdd75c06b97ddedeb6bb693048b3f61ca46ff2c607c&o=&hp=1",
+    "credit": "Hostellerie De Biek via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/hostellerie-de-biek.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Aalst",
+    "type": "town",
+    "lat": 50.9381962,
+    "lng": 4.0392695,
+    "note": "Market square with one of the oldest belfries in the Low Countries.",
+    "newYear": null,
+    "driveMin": 10,
+    "distanceKm": 5.9
+   },
+   {
+    "name": "Dendermonde",
+    "type": "town",
+    "lat": 51.0312293,
+    "lng": 4.098112,
+    "note": "Belfry, béguinage and riverside walks.",
+    "newYear": null,
+    "driveMin": 18,
+    "distanceKm": 11.5
+   },
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 36,
+    "distanceKm": 37.4
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Aalst restaurants",
+    "driveMin": 10,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 5.9
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 35,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 37.2
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7.5,
+   "wellness": 2,
+   "area": 7,
+   "nye": 7.5
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/hostellerie-de-biek.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ },
+ {
+  "id": "aparthotel-acacia-eeklo",
+  "name": "Aparthotel Acacia",
+  "unitName": "Standard Studio",
+  "country": "BE",
+  "region": "Near Ghent",
+  "locality": "Eeklo",
+  "lat": 51.1762570331194,
+  "lng": 3.57911867377623,
+  "coordsPrecision": "property pin",
+  "type": "Studio with kitchenette",
+  "primaryCategory": "hidden-gems",
+  "tags": [
+   "modern",
+   "free parking",
+   "town"
+  ],
+  "distinctive": "A neat beamed studio between Ghent and Bruges",
+  "summary": "A renovated studio with white beams, olive bedding and warm lighting, in a small town north-west of Ghent.",
+  "whyGo": [
+   "Recently renovated, with painted beams",
+   "Kitchenette and free private parking",
+   "Good base for Ghent and Bruges",
+   "Booking.com score 8.7 from 72 reviews"
+  ],
+  "drawbacks": [
+   "Compact at 25 m²",
+   "Breakfast is about £18 extra",
+   "Non-refundable"
+  ],
+  "booking": {
+   "platform": "Booking.com",
+   "url": "https://www.booking.com/hotel/be/aparthotel-acacia.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0",
+   "altUrls": []
+  },
+  "availability": {
+   "status": "verified",
+   "checkedAt": "2026-12-29T00:20:00Z",
+   "evidence": "Booking.com showed £248 in total for 31 December to 2 January, two adults.",
+   "unitsLeft": null
+  },
+  "price": {
+   "currency": "GBP",
+   "accommodation": 248,
+   "cleaningFee": 0,
+   "touristTax": 0,
+   "mandatoryExtras": [],
+   "parkingFee": 0,
+   "total": 248,
+   "verified": true,
+   "includes": "Taxes and charges",
+   "cancellation": "Non-refundable",
+   "deposit": null,
+   "notes": "Total as displayed by the platform for 2 adults, 31 Dec 2026 to 2 Jan 2027."
+  },
+  "reviews": {
+   "score": 8.7,
+   "scale": 10,
+   "count": 72,
+   "source": "Booking.com"
+  },
+  "room": {
+   "bed": "Large double bed",
+   "bathroom": "Private bathroom",
+   "bathtub": null,
+   "shower": "Shower",
+   "heating": "Heating",
+   "kitchen": "Kitchenette",
+   "sizeSqm": 25
+  },
+  "parking": "Free private parking on site",
+  "privacy": "Entire studio",
+  "wellness": {
+   "hotTub": null,
+   "sauna": null,
+   "pool": null,
+   "fireplace": null,
+   "spa": null,
+   "included": null,
+   "extraCharges": null,
+   "openOverNewYear": null,
+   "notes": "No spa facilities."
+  },
+  "checkIn": "16:00-22:00",
+  "checkOut": "11:00",
+  "images": [
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763915530.jpg?k=e680f965a2f480b8efd306f7a5d8f40005c7c072c14b99291f70055153febcdf&o=",
+    "credit": "Aparthotel Acacia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aparthotel-acacia.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763915508.jpg?k=39f0461dd93eb0afd4ee9a132bdf9a8a076d362f6316ee96e38077e30a8e12e1&o=",
+    "credit": "Aparthotel Acacia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aparthotel-acacia.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763915471.jpg?k=746f670310c42abcf4255bb2bab9949d7434106c7cb002b366218215cdf65706&o=",
+    "credit": "Aparthotel Acacia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aparthotel-acacia.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763915376.jpg?k=80d952c076ea05e42107c51d925660aa8beeba793536e0f6d96c2112c1a98ba1&o=",
+    "credit": "Aparthotel Acacia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aparthotel-acacia.en-gb.html"
+   },
+   {
+    "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763915533.jpg?k=915f46ec556c38b2926bbd295ba00fb39853604918068b003b5d7c4c31d53a98&o=",
+    "credit": "Aparthotel Acacia via Booking.com",
+    "sourceUrl": "https://www.booking.com/hotel/be/aparthotel-acacia.en-gb.html"
+   }
+  ],
+  "nearby": [
+   {
+    "name": "Ghent castle and canals",
+    "type": "historic",
+    "lat": 51.0571809,
+    "lng": 3.7207652,
+    "note": "Moated castle, then the guildhalls along Graslei, lit up after dark.",
+    "newYear": null,
+    "driveMin": 24,
+    "distanceKm": 18.6
+   },
+   {
+    "name": "Damme",
+    "type": "village",
+    "lat": 51.2514978,
+    "lng": 3.281482,
+    "note": "Tiny canal town with a windmill.",
+    "newYear": null,
+    "driveMin": 29,
+    "distanceKm": 29.3
+   },
+   {
+    "name": "Bruges",
+    "type": "town",
+    "lat": 51.2087089,
+    "lng": 3.2243951,
+    "note": "Canals and cobbles.",
+    "newYear": null,
+    "driveMin": 36,
+    "distanceKm": 30.6
+   }
+  ],
+  "restaurants": [
+   {
+    "name": "Eeklo restaurants",
+    "driveMin": 3,
+    "note": "Reserve a New Year's Eve table before you travel.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 1.7
+   },
+   {
+    "name": "Ghent restaurants",
+    "driveMin": 24,
+    "note": "The biggest choice nearby. Reserve ahead.",
+    "nyeStatus": "unconfirmed",
+    "source": null,
+    "distanceKm": 18.1
+   }
+  ],
+  "nye": {
+   "summary": "Dinner nearby, then drive into Ghent for the midnight show over the water, or stay in with champagne.",
+   "fireworks": {
+    "status": "confirmed",
+    "detail": "Ghent's official show at Portus Ganda, Voorhoutkaai: fireworks, lasers and music, from 23:00 with fireworks at midnight. Free. It is in the city, not at this stay. Do not bring your own fireworks.",
+    "source": "https://visit.gent.be/nl/agenda/vuurwerk-een-sprankelend-feest"
+   },
+   "events": []
+  },
+  "assessment": {
+   "quality": 7.5,
+   "romance": 7,
+   "wellness": 2,
+   "area": 7.5,
+   "nye": 7
+  },
+  "sources": [
+   "https://www.booking.com/hotel/be/aparthotel-acacia.en-gb.html?checkin=2026-12-31&checkout=2027-01-02&group_adults=2&no_rooms=1&group_children=0"
+  ],
+  "stretch": false,
+  "workstream": "ghent"
+ }
+]

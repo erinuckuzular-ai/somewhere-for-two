@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-28T20:45:19Z",
+ "builtAt": "2026-12-29T00:20:33Z",
  "counts": {
   "collection": 87,
   "main": 86,
@@ -19,7 +19,8 @@
   "cat:village-retreats": 19,
   "cat:chateaux-castles": 3,
   "cat:hidden-gems": 10,
-  "cat:mountain-forest-chalets": 2
+  "cat:mountain-forest-chalets": 2,
+  "ghent": 14
  },
  "coverage": [
   {

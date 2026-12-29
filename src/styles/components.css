@@ -228,3 +228,13 @@ body:has(.map-page) .foot { display: none; }
 @media (max-width: 60rem) { .more-sm { display: block; } }
 
 .share-line { padding: 0 0 0.6rem; }
+
+/* Main list / Near Ghent */
+.lists { display: flex; gap: 1.1rem; font-size: 0.95rem; }
+.lists a { padding: 0.6rem 0; color: var(--ink-2); text-decoration: none; border-bottom: 2px solid transparent; }
+.lists a.active { color: inherit; border-color: currentColor; font-weight: 600; }
+.also-near { margin-top: 2rem; padding: 1.2rem 0 2rem; border-top: 1px solid var(--rule); }
+.also-near h2 { font-size: 1.1rem; margin-bottom: 0.6rem; }
+.also-near li { padding: 0.45rem 0; list-style: none; }
+.also-near ul { padding: 0; }
+.finder-list .verdict button { padding-inline: 0.7rem; }

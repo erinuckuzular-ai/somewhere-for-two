@@ -10,7 +10,7 @@ export const meta = metaJson as unknown as Meta
 export const byId = new Map(properties.map((p) => [p.id, p]))
 
 /** The collection people choose from: verified and bookable, main list plus the stretch set. */
-export const collection = properties.filter((p) => p.tier === 'main' || p.tier === 'stretch')
+export const collection = properties.filter((p) => !p.list && (p.tier === 'main' || p.tier === 'stretch'))
 export const mainList = properties.filter((p) => p.tier === 'main')
 export const stretchList = properties.filter((p) => p.tier === 'stretch')
 export const beyondList = properties.filter((p) => p.tier === 'beyond')
@@ -23,19 +23,23 @@ export interface Row {
   rank: number
 }
 
-/** Every property with its journey, costs and score under the current settings and route choices. */
-export function useRows(): { rows: Row[]; map: Map<string, Row> } {
+/** The main list (`rows`), the separate Near Ghent list (`ghent`), and `map` to look up any place in either. */
+export function useRows(): { rows: Row[]; ghent: Row[]; map: Map<string, Row> } {
   const settings = useStore((s) => s.settings)
   const weights = useStore((s) => s.weights)
   const routeChoice = useStore((s) => s.routeChoice)
   return useMemo(() => {
-    const rows: Row[] = properties.map((p) => {
+    const every: Row[] = properties.map((p) => {
       const pl = plan(p, settings, routeChoice[p.id])
       return { p, plan: pl, score: score(p, pl, weights, settings), rank: 0 }
     })
-    const ranked = [...rows].filter((r) => r.p.tier === 'main' || r.p.tier === 'stretch').sort((a, b) => b.score.total - a.score.total)
-    ranked.forEach((r, i) => (r.rank = i + 1))
-    return { rows, map: new Map(rows.map((r) => [r.p.id, r])) }
+    const rows = every.filter((r) => !r.p.list)
+    const ghent = every.filter((r) => r.p.list === 'ghent')
+    for (const set of [rows, ghent]) {
+      const ranked = set.filter((r) => r.p.tier === 'main' || r.p.tier === 'stretch').sort((a, b) => b.score.total - a.score.total)
+      ranked.forEach((r, i) => (r.rank = i + 1))
+    }
+    return { rows, ghent, map: new Map(every.map((r) => [r.p.id, r])) }
   }, [settings, weights, routeChoice])
 }
 

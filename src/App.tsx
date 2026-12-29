@@ -17,7 +17,7 @@ const Shortlist = lazy(() => import('./pages/Shortlist'))
 const Join = lazy(() => import('./pages/Join'))
 const Guide = lazy(() => import('./pages/Guide'))
 
-const MAIN = [['/places', 'Map'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/shortlist', 'Shortlist']]
+const MAIN = [['/places', 'Map'], ['/ghent', 'Near Ghent'], ['/decide', 'Decide'], ['/couples', 'Couples'], ['/shortlist', 'Shortlist']]
 const EXTRA = [['/head-to-head', 'Head to head'], ['/compare', 'Compare'], ['/budget', 'Budget'], ['/guide', 'Our picks']]
 const LINKS = [...MAIN, ...EXTRA]
 const EDITIONS = [['quarterly', 'Quarterly'], ['almanac', 'Almanac'], ['lamplight', 'Lamplight']]
@@ -70,7 +70,8 @@ export default function App() {
         <Guard at={pathname}><Suspense fallback={<div className="wrap empty" aria-busy="true"><p className="muted">Loading…</p></div>}>
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/places" element={<Places />} />
+            <Route path="/places" element={<Places key="main" />} />
+            <Route path="/ghent" element={<Places key="ghent" ghent />} />
             <Route path="/stay/:id" element={<Stay />} />
             <Route path="/decide" element={<Decide />} />
             <Route path="/couples" element={<Couples />} />
